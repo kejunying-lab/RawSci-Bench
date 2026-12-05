@@ -1,7 +1,9 @@
 # Empirical reanalysis: climatology ensemble baseline for the NEON post-cutoff water-temperature test.
 # Uses only observations dated before (origin - 3 days), same site, day of year within +/-W days, prior years.
 import csv,gzip,json,datetime as dt,statistics,random,sys
-X="experiment/exp1/conversions/"
+import os
+from pathlib import Path
+X=str(Path(os.environ.get("RAWSCI_EXPERIMENT", Path(__file__).resolve().parents[2] / "experiment/exp1")) / "conversions") + "/"
 def load_targets(path):
     obs={}
     with gzip.open(path,"rt") as f:

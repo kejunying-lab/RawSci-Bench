@@ -288,7 +288,7 @@ def missing_runs(tests, standard):
 
 
 def climatology():
-    module = ROOT / "checks/review_2026-11-29/workflow/scratch/neon-consequence/d_clim.py"
+    module = Path(os.environ.get("RAWSCI_CODE", ROOT / "scripts")) / "checks/d_clim.py"
     proc = subprocess.run([sys.executable, "-B", str(module)], cwd=ROUND, capture_output=True, text=True, check=True)
     (ROUND / "climatology.log").write_text(proc.stdout)
     data = read(ROUND / "clim_w4-neon-prospective_W7.json")

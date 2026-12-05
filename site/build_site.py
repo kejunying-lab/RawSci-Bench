@@ -356,12 +356,16 @@ def check_standing(tests, frontier_ids, class_summaries):
 def run_progress(main_ids):
     """Inspect live run status on disk for each catalog model."""
     prog = {}
+    archived = {(row["test"], row["model"]): int(row["answered"] or row["units"] or 0)
+                for row in rows("scores.csv") if row["condition"] == "record"}
     for mid, label, short, fam, tier in MODEL_CATALOG:
         eligible = [c for c in main_ids if not (fam == "gemini" and c in IMAGES)]
         done = 0
         running = 0
         for c in eligible:
             rj = EXP / "conversions" / c / "runs" / mid / "run.json"
+            if not rj.is_file() and archived.get((c, mid), 0) >= 20:
+                done += 1
             if rj.is_file():
                 try:
                     d = json.loads(rj.read_text())
@@ -535,7 +539,7 @@ def data():
     for mid, label, short, fam, tier in MODEL_CATALOG:
         p = prog[mid]
         if mid in scored_models or tier == "frontier":
-            status = "complete" if p["done"] >= p["eligible"] else ("running" if (p["running"] > 0 or (tier == "frontier" and p["done"] < p["eligible"])) else "partial")
+            status = "complete" if p["done"] >= p["eligible"] else ("running" if p["running"] > 0 else "partial")
             active_models.append({
                 "id": mid,
                 "label": label,

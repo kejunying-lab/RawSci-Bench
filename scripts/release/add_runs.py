@@ -101,6 +101,14 @@ def write_manifest(root):
 
 def add_runs(root, source):
     counts, replacements, missing = Counter(), {}, []
+    inventory_path = root / "RUNS.tsv"
+    inventory = {}
+    if inventory_path.is_file():
+        with inventory_path.open() as stream:
+            inventory = {row["path"]: (row["answer_rows"], row["source_predictions_sha256"],
+                                       row["released_predictions_sha256"])
+                         for row in csv.DictReader(stream, delimiter="\t")}
+
     status = {}
     with (root / "LICENCES.tsv").open() as stream:
         for row in csv.DictReader(stream, delimiter="\t"):
@@ -131,21 +139,33 @@ def add_runs(root, source):
             if entry.get("predictions_sha256", frozen_digest) != frozen_digest:
                 missing.append((relative.as_posix(), "prediction digest mismatch"))
                 continue
+            prediction_payload, _ = scrub(raw)
+            release_digest = hashlib.sha256(prediction_payload).hexdigest()
             for name in RUN_FILES:
                 item = meta.with_name(name)
                 if not item.is_file():
                     continue
                 out = dest / name
                 payload, changes = scrub(raw if name == pred.name else item.read_bytes())
+                if name == "run.json" and release_digest != frozen_digest:
+                    metadata = json.loads(payload)
+                    metadata["frozen_predictions_sha256"] = frozen_digest
+                    metadata["predictions_sha256"] = release_digest
+                    payload = (json.dumps(metadata, ensure_ascii=True, indent=1) + "\n").encode()
                 if not (root / out).exists():
                     write(root / out, payload)
                     for key, count in changes.items():
                         replacements[out.as_posix(), key] = count
                 elif (root / out).read_bytes() != payload:
-                    raise ValueError(f"Archived completed run changed: {out}")
+                    if name != "run.json" or read(root / out) != json.loads(payload):
+                        raise ValueError(f"Archived completed run changed: {out}")
             counts["runs"] += 1
-            counts["answers"] += sum(bool(line.strip()) for line in raw.splitlines())
+            answers = sum(bool(line.strip()) for line in raw.splitlines())
+            counts["answers"] += answers
+            inventory[dest.as_posix()] = (answers, frozen_digest, release_digest)
     record_scrubs(root, replacements)
+    write_tsv(inventory_path, ("path", "answer_rows", "source_predictions_sha256", "released_predictions_sha256"),
+              ((name, *values) for name, values in sorted(inventory.items())))
     return counts, missing
 
 

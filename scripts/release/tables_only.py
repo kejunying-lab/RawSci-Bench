@@ -71,6 +71,9 @@ def main():
             name = command[1]
             command = ("-c", f'import sys; sys.path.insert(0, {str(CODE)!r}); '
                               f'import audit_supplements as m; m.{name}()')
+            if name == "strong_baselines":
+                command = ("-c", command[1] + f'; sys.path.insert(0, {str(CODE / "analysis")!r}); '
+                           'import round_supplements as supplements; supplements.climatology()')
         elif command[0] == "@supplement":
             name = command[1]
             command = ("-c", f'import sys; sys.path.insert(0, {str(CODE / "analysis")!r}); '
