@@ -1,0 +1,119 @@
+{
+  "bootstrap": {
+    "level": 0.95,
+    "method": "percentile by unit",
+    "replicates": 200,
+    "seed": 20261123
+  },
+  "metric": {
+    "best": 1,
+    "direction": "higher",
+    "id": "native",
+    "missing": 0,
+    "name": "Coarse perception accuracy",
+    "scorer": {
+      "aggregation": "pooled",
+      "argv": [
+        ".venv/bin/python",
+        "scorer.py"
+      ]
+    }
+  },
+  "models": {
+    "claude-opus-5-5": {
+      "predictions_sha256": "0f7ac3f0a8ef9d8c78afc68326b8d06c2911218318a6618b0a6ce25e0723e57c",
+      "record_minus_metadata": {
+        "bootstrap_defined": 0,
+        "interval": null,
+        "units": 0,
+        "value": null
+      },
+      "run_fingerprint": "d8b53021e1da7f251e5cf6d2d1db329041d9d63def7db673d09714da6b9214a1",
+      "state": "completed",
+      "tool_flagged": 0,
+      "track": "direct",
+      "views": {
+        "metadata": {
+          "answered": 0,
+          "bootstrap_defined": 0,
+          "interval": null,
+          "parse_coverage": null,
+          "parsed": 0,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 0.0,
+          "tool_flagged": 0,
+          "units": 0,
+          "unparseable": 0,
+          "value": null
+        },
+        "record": {
+          "answered": 40,
+          "bootstrap_defined": 200,
+          "interval": [
+            0.5259657009657009,
+            0.740209677419355
+          ],
+          "parse_coverage": 0.825,
+          "parsed": 33,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 7,
+          "value": 0.6428571428571429
+        }
+      }
+    },
+    "gpt-6.2-sol": {
+      "predictions_sha256": "344c1699095e89670640aa51b15d76a9bdbdcae333374b0cad1e05503680c072",
+      "record_minus_metadata": {
+        "bootstrap_defined": 0,
+        "interval": null,
+        "units": 0,
+        "value": null
+      },
+      "run_fingerprint": "de66f674ef2178f1d0f6dc30de98d29aa8600205963e746f34f2289a4ce13ff6",
+      "state": "completed",
+      "tool_flagged": 0,
+      "track": "direct",
+      "views": {
+        "metadata": {
+          "answered": 0,
+          "bootstrap_defined": 0,
+          "interval": null,
+          "parse_coverage": null,
+          "parsed": 0,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 0.0,
+          "tool_flagged": 0,
+          "units": 0,
+          "unparseable": 0,
+          "value": null
+        },
+        "record": {
+          "answered": 40,
+          "bootstrap_defined": 200,
+          "interval": [
+            0.2689873417721519,
+            0.5396965195246181
+          ],
+          "parse_coverage": 0.95,
+          "parsed": 38,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 2,
+          "value": 0.4025974025974026
+        }
+      }
+    }
+  },
+  "task_id": "w3-micro-bench-choices",
+  "track": "direct",
+  "version": "1"
+}

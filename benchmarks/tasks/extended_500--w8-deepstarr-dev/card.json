@@ -1,0 +1,98 @@
+{
+  "bars": {
+    "floor": {
+      "answers": {
+        "strategy": "constant",
+        "value": 0
+      },
+      "kind": "Constant log2 enrichment of zero"
+    },
+    "human": null,
+    "specialist": {
+      "locator": "Fig. 1d, developmental, held-out chr 2R",
+      "name": "DeepSTARR",
+      "predictions_column": "deepstarr_prediction",
+      "score": 0.68,
+      "snippet": "PCC: 0.68",
+      "url": "https://www.nature.com/articles/s41588-022-01048-5#Fig1"
+    }
+  },
+  "comparability": "Developmental is the first reporter task named in the abstract. Same held-out chr2R examples as Fig. 1d. The released full-split predictions reproduce r=0.677004 from https://data.starklab.org/almeida/DeepSTARR/Figures_data/STARRseq_data_DeepSTARR_predictions.txt. Figure-table labels agree with the Zenodo originals within six-decimal rounding. the check also scores them on the same 40 IDs as both prompt views. DREAM reports cross-validation folds. The official notebook calls SciPy Pearson r. The adapter gives missing predictions zero log2 enrichment and assigns score zero to a constant vector so every item remains in the denominator. The prompts are redistributable with attribution.",
+  "context": "The 249-base window was tested with a developmental core promoter in Drosophila S2 cells. Activity is the measured developmental reporter log2 enrichment.",
+  "domain": "Sequences",
+  "id": "w8-deepstarr-dev",
+  "metric": {
+    "best": 1.0,
+    "direction": "higher",
+    "id": "native",
+    "missing": 0.0,
+    "name": "Pearson correlation",
+    "scorer": {
+      "aggregation": "pooled",
+      "argv": [
+        ".venv/bin/python",
+        "-B",
+        "scorer.py"
+      ]
+    }
+  },
+  "observations": [
+    {
+      "column": "sequence",
+      "kind": "text",
+      "name": "DNA sequence"
+    }
+  ],
+  "question": "infer",
+  "question_text": "What developmental reporter log2 enrichment does this sequence produce?",
+  "record_type": "dna",
+  "source": {
+    "access": "public",
+    "data_url": "https://zenodo.org/records/5502060",
+    "files": [
+      {
+        "path": "source/deepstarr-test.fa",
+        "sha256": "98f7c7861eddcde2f7725282fe0ae3b75782f909dc342dc243fd81d1a6b17d06"
+      },
+      {
+        "path": "source/deepstarr-test.txt",
+        "sha256": "93bb0adb31680fcdbb9c522def6ea46f8fe2fd144532d82e407b08ce81edf878"
+      },
+      {
+        "path": "source/deepstarr-meta.json",
+        "sha256": "c1662fbd0e2b07a7097f39f8155185c7c21043b0922893f5a1e945cc814972f5"
+      },
+      {
+        "path": "source/deepstarr-training.ipynb",
+        "sha256": "465f095d7877d8295f97b7c5ddebcb4aaa74b7b0d5fcf5e8bf3bd40d71ff7934"
+      },
+      {
+        "path": "source/deepstarr-code.tar.gz",
+        "sha256": "1520210b2ed0cb75eb78b28b4d74de50de64ede43bdc69f986ec5a03ddf86a74"
+      },
+      {
+        "path": "source/deepstarr-predictions-complete.tsv",
+        "sha256": "cbcd56a7e02faf89df431aa0f56529ad2abf7e47d695bf533ae078a4929fba6c"
+      }
+    ],
+    "licence": "Deposited input sequences and targets are CC BY 4.0; “Share — copy and redistribute the material in any medium or format” (https://zenodo.org/api/records/5502060; https://creativecommons.org/licenses/by/4.0/).",
+    "name": "DeepSTARR held-out chromosome 2R developmental reporter",
+    "retrieved": "2026-11-25",
+    "url": "https://doi.org/10.1038/s41588-022-01048-5"
+  },
+  "split": {
+    "description": "Author test FASTA and measurement table for the held-out chromosome arm.",
+    "kind": "official",
+    "sample": 40,
+    "seed": 20261123,
+    "test_units_total": 41186
+  },
+  "target": {
+    "column": "dev_log2_enrichment",
+    "type": "number"
+  },
+  "title": "Developmental enhancer activity from sequence",
+  "track": "direct",
+  "unit": "One Drosophila melanogaster genomic DNA window",
+  "version": "1"
+}

@@ -1,0 +1,93 @@
+{
+  "allow_missing_specialist": false,
+  "card_sha256": "0521784be75100e097777bd44728238a503189c38bef5776025573e5c63e72da",
+  "gates": {
+    "floor_declared": {
+      "status": "pass"
+    },
+    "no_identifiers": {
+      "status": "pass"
+    },
+    "no_labelled_target": {
+      "status": "pass"
+    },
+    "observation_roundtrip": {
+      "status": "pass"
+    },
+    "records": {
+      "status": "pass"
+    },
+    "schema": {
+      "status": "pass"
+    },
+    "source_sha256": {
+      "status": "pass"
+    },
+    "specialist_evidence": {
+      "status": "pass"
+    },
+    "target_not_observed": {
+      "status": "pass"
+    },
+    "token_budget": {
+      "status": "pass"
+    }
+  },
+  "grading_sha256": "0c2cc877cc0254facb7f6a417025df8d3dda289bd7c6107396388aa0ee8a4815",
+  "max_estimated_tokens": 388.571,
+  "prompts_sha256": "2e10002be2184641b667148256dcece74585abf3ebbfe1f3a20458d9f36a6469",
+  "records_sha256": "d050d998bc618b36989d59b52ae63b2f1732ca8a392144d42ff3badc1ce1672b",
+  "seed": 20261123,
+  "source_files": [
+    {
+      "path": "matbench_log_kvrh.json.gz",
+      "sha256": "44b113ddb7e23aa18731a62c74afa7e5aa654199e0db5f951c8248a00955c9cd"
+    },
+    {
+      "path": "matbench_v0.1_validation.json",
+      "sha256": "94c17bc3dac32c67d33d69289927a5fec174497e74bbc47293e23d3d147e9a6d"
+    }
+  ],
+  "units": [
+    "u001",
+    "u002",
+    "u003",
+    "u004",
+    "u005",
+    "u006",
+    "u007",
+    "u008",
+    "u009",
+    "u010",
+    "u011",
+    "u012",
+    "u013",
+    "u014",
+    "u015",
+    "u016",
+    "u017",
+    "u018",
+    "u019",
+    "u020",
+    "u021",
+    "u022",
+    "u023",
+    "u024",
+    "u025",
+    "u026",
+    "u027",
+    "u028",
+    "u029",
+    "u030",
+    "u031",
+    "u032",
+    "u033",
+    "u034",
+    "u035",
+    "u036",
+    "u037",
+    "u038",
+    "u039",
+    "u040"
+  ]
+}

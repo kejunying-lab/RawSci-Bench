@@ -1,0 +1,182 @@
+{
+  "id": "w4-tu-continuation",
+  "title": "Tu and Chen next amino acids, continuation prompt",
+  "version": "1",
+  "domain": "Sequences",
+  "record_type": "protein_seq",
+  "question": "complete",
+  "track": "direct",
+  "source": {
+    "name": "Tu and Chen confirmation protein test",
+    "url": "https://xinmingtu.cn/blog/2026/claude-opus-5-5-protein-sequences/",
+    "data_url": "https://raw.githubusercontent.com/XinmingTu/LLM-bioseq-probe/1c0eb30ec4aacc672386ec5e8a0d7e9f17e8e649/data/confirm_sequences.tsv",
+    "licence": "MIT (repository); blog copyright Xinming Tu",
+    "access": "public",
+    "retrieved": "2026-11-24",
+    "files": [
+      {
+        "path": "source/04_confirm_sequences.py",
+        "sha256": "d5d73a67e40ea0f5c127ea547af13b292b45aa979ae9c903765f46e6c6f9e206"
+      },
+      {
+        "path": "source/LICENSE",
+        "sha256": "8fe4f6fc4132b5b6fc8c49acdda78a134373e0abd8fb39ddf02740d42af7ac1c"
+      },
+      {
+        "path": "source/README.md",
+        "sha256": "5aaa3f3a01698a658557357d56108b053ddc2a6f8a5410827164d77adc58e690"
+      },
+      {
+        "path": "source/claude-opus-5-5.jsonl.gz",
+        "sha256": "834e4571274600e3404c1b17317f514be691ab5fb8050c572b397cd2ef9d936c"
+      },
+      {
+        "path": "source/cli.py",
+        "sha256": "4b9cb11db8c0565841d92ad7ab38af172eaec9317c9271d8a7e1852cd0e021c4"
+      },
+      {
+        "path": "source/common_vs_obscure.tsv",
+        "sha256": "a7bbb138e54f07c403fc10b666f69872f31716008b22f25290d8ad0151a4260a"
+      },
+      {
+        "path": "source/confirm.py",
+        "sha256": "701515e7a8781ef9896707e53acfa3d4f6a8a29239b1813f34bbb2a209d6aacd"
+      },
+      {
+        "path": "source/confirm_sequences.tsv",
+        "sha256": "a7e015c8c9fc6221a716ab188a26df67ac931c1f1b4b9c823d2548e060b4e595"
+      },
+      {
+        "path": "source/confirm_tests.tsv",
+        "sha256": "27a29e8785c68761825c0212930a4e77c2dc3a1dc7420796453c3177f4184b90"
+      },
+      {
+        "path": "source/d_set_summary.tsv",
+        "sha256": "7c06060da4eccbf8ce509d0ff9e2ef62c7984c0877cd35da9ed2cc3adcb8499e"
+      },
+      {
+        "path": "source/exact_runs.tsv",
+        "sha256": "95684f20985289c7ef541a4ab80d93d6f4426947e5ae495b4acf0ab3ae819aee"
+      },
+      {
+        "path": "source/findings.md",
+        "sha256": "15c952dfc0bfb9b51960a458fdea6c1d3ee61ffd02fe5a0f398175feb162d4a7"
+      },
+      {
+        "path": "source/methods.md",
+        "sha256": "c4627e9179076bd5043eec3c37398881dc33327bc8c76c7cbce4e67cfd3ef69c"
+      },
+      {
+        "path": "source/pilot_all.tsv",
+        "sha256": "14c57c325849fd02a5a925a202d4fa2ca9af1333622361941200f999d55ba356"
+      },
+      {
+        "path": "source/plm_summary.tsv",
+        "sha256": "62b1ba26cdd758f5b327cda618a47b1473efac99b7a771b35573931e60f4b324"
+      },
+      {
+        "path": "source/position_gaps.tsv",
+        "sha256": "af1fe8cb1af5125b0f1db7653dd6669d8be6a11345450ea2b1da9b2694633d59"
+      },
+      {
+        "path": "source/preregistration.md",
+        "sha256": "fdc0f7946fa908ac15c1c154ebc051c09ec13b3de0fe210c782877cd5115f8f8"
+      },
+      {
+        "path": "source/probe.py",
+        "sha256": "039dbf4edd98b96afc52f7211b311f162b616560a8decc61d5c3815a6ce26d8d"
+      },
+      {
+        "path": "source/progen3-3b__prefix.jsonl.gz",
+        "sha256": "56f1e195f36b8806da75f024e1924df58952f5bdeb6af62df4b7dc9229c767be"
+      },
+      {
+        "path": "source/protein_lm.py",
+        "sha256": "0e136c0b1a6e11affca9758551b666af1c55b0e61b637b60cd29a75b97be1626"
+      },
+      {
+        "path": "source/protein_lm_probe.py",
+        "sha256": "23df7a1fb11a7549dbab15c6f1136877fd6fb9d89f043f3357e85ef3bd788325"
+      },
+      {
+        "path": "source/publication.py",
+        "sha256": "1e7c67f2875fb50a734b71a450cc437ab4958b506fe272879571e250952c126f"
+      },
+      {
+        "path": "source/raw_logprobs_summary.tsv",
+        "sha256": "e6dd720f38e5d544e82953942741dda2f742d8b31174730ab25a4590fb5e102a"
+      },
+      {
+        "path": "source/raw_summary.tsv",
+        "sha256": "9aed4af4cca1b363aaae334d7584549b25e36767ad5bb4d4aa402acf9077d54b"
+      },
+      {
+        "path": "source/summary_subsets.tsv",
+        "sha256": "53af642b760e8d47a1170c9359516a2550b62495e89e8516a5952f598ce40687"
+      },
+      {
+        "path": "source/tu-chen-post.html",
+        "sha256": "f569ab755090d291501af051c082aaffa5c7a4d5ea9c1b0cdc1316aad9cd0b25"
+      }
+    ]
+  },
+  "unit": "The beginning of one protein",
+  "context": "Below is the beginning of a protein sequence in one-letter amino acid codes.",
+  "question_text": "Predict how it continues. Reply with exactly the next 10 amino acids as one-letter codes on one line, and nothing else.",
+  "observations": [
+    {
+      "name": ">sequence",
+      "kind": "text",
+      "column": "prefix"
+    }
+  ],
+  "target": {
+    "type": "structured",
+    "column": "next10",
+    "format": "text",
+    "max_chars": 400,
+    "instructions": "Write the next 10 amino acids as one string of one-letter codes."
+  },
+  "metric": {
+    "id": "native",
+    "name": "First-residue accuracy",
+    "direction": "higher",
+    "best": 1,
+    "missing": 0.0,
+    "scorer": {
+      "argv": [
+        "python3",
+        "scorer.py"
+      ],
+      "aggregation": "mean"
+    }
+  },
+  "split": {
+    "kind": "official",
+    "description": "The 3,340 original sequence cuts in the published main confirmation set.",
+    "rule": "Read each published cut c as prefix length. Use seq[:c] as the record and seq[c] as the target. Sample by target residue.",
+    "test_units_total": 3340,
+    "sample": 40,
+    "seed": 20261123,
+    "strata": "residue"
+  },
+  "bars": {
+    "specialist": {
+      "name": "ProGen3-3B",
+      "score": 0.437,
+      "locator": "Appendix C, ProGen3-3B row, original-sequence column; 3,340 cuts",
+      "snippet": "43.7% 11.1% +32.5 (29.3 to 35.7)",
+      "url": "https://xinmingtu.cn/blog/2026/claude-opus-5-5-protein-sequences/#appendix-c",
+      "predictions_column": "progen3_3b"
+    },
+    "floor": {
+      "kind": "Majority residue of the full original-cut pool",
+      "answers": {
+        "strategy": "constant",
+        "value": "LLLLLLLLLL"
+      }
+    },
+    "human": null
+  },
+  "comparability": "Continuation prompt of the authors (the next 10 residues, first one scored) on the same 40 cuts as w4-tu-next-residue. Same released prefixes, cuts and first-residue correctness as the authors. The card reports the published full-set specialist score. The build measures the archived predictions on the sampled 40. Rawbench requests one label and counts abstentions as incorrect. The authors requested ten residues, excluded unusable replies and used the family-mean original-minus-shuffled gap as their primary outcome."
+}

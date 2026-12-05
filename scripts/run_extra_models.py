@@ -3,10 +3,10 @@
 import json, os, subprocess, sys, time
 from pathlib import Path
 
-EXP = Path("/Users/A.Y/Documents/Manual Library/Dendron/.cache/raw-data-bench-2026-11-22/rawbench-work/exp1")
+EXP = (Path(os.environ.get("RAWSCI_EXPERIMENT", Path(os.environ.get("RAWSCI_ROOT", Path(__file__).resolve().parents[2])) / "experiment/exp1")))
 MANIFEST = json.loads((EXP / "kept_v2_manifest.json").read_text())
 ALL_53 = MANIFEST["main_51"] + MANIFEST["post_cutoff_2"]
-RB = "/Users/A.Y/programs/ai-skills/rawbench/scripts/rawbench.py"
+RB = str(Path(os.environ.get("RAWSCI_TOOL", Path(os.environ.get("RAWSCI_ROOT", Path(__file__).resolve().parents[2])) / "rawbench")) / "rawbench.py")
 
 
 def has_images(conv_dir: Path) -> bool:

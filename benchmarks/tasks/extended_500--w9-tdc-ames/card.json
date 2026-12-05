@@ -1,0 +1,68 @@
+{
+  "bars": {
+    "floor": {
+      "kind": "chance by definition",
+      "score": 0.5
+    },
+    "human": null,
+    "specialist": {
+      "locator": "TDC AMES leaderboard rank 1 AUROC column",
+      "name": "ZairaChem",
+      "score": 0.871,
+      "snippet": "ZairaChem 0.871 ± 0.002",
+      "url": "https://tdcommons.ai/benchmark/admet_group/12ames/"
+    }
+  },
+  "comparability": "same split, sampled",
+  "context": "The compound is given as a SMILES string. Positive (1) indicates mutagenic activity in the Ames test; negative (0) indicates non-mutagenic.",
+  "domain": "Health records and society",
+  "id": "w9-tdc-ames",
+  "metric": {
+    "direction": "higher",
+    "id": "auroc"
+  },
+  "observations": [
+    {
+      "column": "smiles",
+      "kind": "text",
+      "name": "Compound SMILES"
+    }
+  ],
+  "question": "infer",
+  "question_text": "What probability do you assign to this compound testing positive for mutagenicity in the Ames assay?",
+  "record_type": "small_molecule",
+  "source": {
+    "access": "public",
+    "data_url": "https://dataverse.harvard.edu/api/access/datafile/4426004",
+    "files": [
+      {
+        "path": "source/admet_group.zip",
+        "sha256": "bd0005246cb6f1672333c28ad202112a8bf071ab65d847848715030308faf1f1"
+      },
+      {
+        "path": "source/tdc-LICENSE",
+        "sha256": "72e5316186039779896dc7a9f19170478847195e97b9c5300aa25297c67a0773"
+      }
+    ],
+    "licence": "Official TDC ADMET benchmark archive CC0 1.0 in Harvard Dataverse; PyTDC code MIT.",
+    "name": "TDC ADMET AMES Mutagenicity",
+    "retrieved": "2026-11-25",
+    "url": "https://tdcommons.ai/benchmark/admet_group/12ames/"
+  },
+  "split": {
+    "description": "ames official TDC ADMET group scaffold-held-out test split (1457 rows).",
+    "kind": "official",
+    "sample": 40,
+    "seed": 20261125,
+    "strata": "mutagenic",
+    "test_units_total": 1457
+  },
+  "target": {
+    "column": "mutagenic",
+    "type": "probability"
+  },
+  "title": "Ames mutagenicity from molecular structure",
+  "track": "direct",
+  "unit": "One compound evaluated in the Ames bacterial mutagenicity assay",
+  "version": "1"
+}

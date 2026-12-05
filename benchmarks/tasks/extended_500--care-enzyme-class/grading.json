@@ -1,0 +1,1735 @@
+{
+  "seed": 20261123,
+  "task_id": "care-enzyme-class",
+  "units": {
+    "u001": {
+      "source_id": "A9FRJ0",
+      "target": "1.18.1.2"
+    },
+    "u002": {
+      "source_id": "D2IYS2",
+      "target": "2.7.10.1"
+    },
+    "u003": {
+      "source_id": "D4GQN9",
+      "target": "3.1.12.1"
+    },
+    "u004": {
+      "source_id": "H6LC30",
+      "target": "7.2.1.2"
+    },
+    "u005": {
+      "source_id": "O31671",
+      "target": "2.7.13.3"
+    },
+    "u006": {
+      "source_id": "O32147",
+      "target": "1.17.1.4"
+    },
+    "u007": {
+      "source_id": "O51127",
+      "target": "5.1.1.3"
+    },
+    "u008": {
+      "source_id": "O55716",
+      "target": "1.17.4.1"
+    },
+    "u009": {
+      "source_id": "O74524",
+      "target": "1.5.5.2"
+    },
+    "u010": {
+      "source_id": "O87697",
+      "target": "3.7.1.12"
+    },
+    "u011": {
+      "source_id": "O87877",
+      "target": "1.3.7.8"
+    },
+    "u012": {
+      "source_id": "P03627",
+      "target": "6.5.1.1"
+    },
+    "u013": {
+      "source_id": "P03697",
+      "target": "3.1.11.3"
+    },
+    "u014": {
+      "source_id": "P08761",
+      "target": "1.8.4.11"
+    },
+    "u015": {
+      "source_id": "P0C1J7",
+      "target": "5.2.1.8"
+    },
+    "u016": {
+      "source_id": "P0CF21",
+      "target": "4.3.1.17"
+    },
+    "u017": {
+      "source_id": "P0DTS9",
+      "target": "3.2.2.6"
+    },
+    "u018": {
+      "source_id": "P16639",
+      "target": "2.3.2.8"
+    },
+    "u019": {
+      "source_id": "P22319",
+      "target": "1.12.1.2"
+    },
+    "u020": {
+      "source_id": "P25338",
+      "target": "1.14.18.12"
+    },
+    "u021": {
+      "source_id": "P29934",
+      "target": "6.6.1.2"
+    },
+    "u022": {
+      "source_id": "P35150",
+      "target": "3.4.16.4"
+    },
+    "u023": {
+      "source_id": "P40099",
+      "target": "6.3.3.2"
+    },
+    "u024": {
+      "source_id": "P51691",
+      "target": "3.1.6.1"
+    },
+    "u025": {
+      "source_id": "P9WJQ7",
+      "target": "2.10.1.1"
+    },
+    "u026": {
+      "source_id": "Q07540",
+      "target": "1.16.3.1"
+    },
+    "u027": {
+      "source_id": "Q0PBX7",
+      "target": "4.3.99.3"
+    },
+    "u028": {
+      "source_id": "Q11090",
+      "target": "2.7.11.1"
+    },
+    "u029": {
+      "source_id": "Q12284",
+      "target": "1.8.3.2"
+    },
+    "u030": {
+      "source_id": "Q12404",
+      "target": "5.3.4.1"
+    },
+    "u031": {
+      "source_id": "Q54EP3",
+      "target": "3.1.26.5"
+    },
+    "u032": {
+      "source_id": "Q58030",
+      "target": "4.2.99.18"
+    },
+    "u033": {
+      "source_id": "Q58456",
+      "target": "6.3.5.4"
+    },
+    "u034": {
+      "source_id": "Q5UQ96",
+      "target": "3.6.4.13"
+    },
+    "u035": {
+      "source_id": "Q7UNE1",
+      "target": "6.3.4.19"
+    },
+    "u036": {
+      "source_id": "Q8I295",
+      "target": "1.17.7.4"
+    },
+    "u037": {
+      "source_id": "Q8U0Z6",
+      "target": "1.12.7.2"
+    },
+    "u038": {
+      "source_id": "Q9I2Q1",
+      "target": "3.4.19.11"
+    },
+    "u039": {
+      "source_id": "Q9JN69",
+      "target": "1.11.1.23"
+    },
+    "u040": {
+      "source_id": "Q9YAD8",
+      "target": "3.1.21.4"
+    },
+    "u041": {
+      "source_id": "A0A075BSX9",
+      "target": "1.5.3.5"
+    },
+    "u042": {
+      "source_id": "A0A075HNX4",
+      "target": "1.1.3.20"
+    },
+    "u043": {
+      "source_id": "A0A096ZED0",
+      "target": "3.3.2.14"
+    },
+    "u044": {
+      "source_id": "A0A0A2JP58",
+      "target": "4.2.3.100"
+    },
+    "u045": {
+      "source_id": "A0A0F5HNH9",
+      "target": "1.16.3.1"
+    },
+    "u046": {
+      "source_id": "A0A0H2V8B5",
+      "target": "3.2.2.6"
+    },
+    "u047": {
+      "source_id": "A0A0H3GEM5",
+      "target": "3.1.2.28"
+    },
+    "u048": {
+      "source_id": "A0A0U5GNT1",
+      "target": "4.2.3.194"
+    },
+    "u049": {
+      "source_id": "A0A1D8PT03",
+      "target": "1.6.5.2"
+    },
+    "u050": {
+      "source_id": "A0A1V0HUU2",
+      "target": "3.2.2.5"
+    },
+    "u051": {
+      "source_id": "A0A1W7HCY1",
+      "target": "1.16.1.10"
+    },
+    "u052": {
+      "source_id": "A0A2I2F2J6",
+      "target": "5.5.1.6"
+    },
+    "u053": {
+      "source_id": "A0A2U7XUH7",
+      "target": "5.5.1.6"
+    },
+    "u054": {
+      "source_id": "A0A345BJN2",
+      "target": "3.1.1.1"
+    },
+    "u055": {
+      "source_id": "A0A5Q0QN66",
+      "target": "4.2.3.135"
+    },
+    "u056": {
+      "source_id": "A0KYQ7",
+      "target": "3.5.99.6"
+    },
+    "u057": {
+      "source_id": "A0QIR4",
+      "target": "2.8.4.3"
+    },
+    "u058": {
+      "source_id": "A1A6M1",
+      "target": "5.3.4.1"
+    },
+    "u059": {
+      "source_id": "A1XI30",
+      "target": "2.5.1.150"
+    },
+    "u060": {
+      "source_id": "A4VFY3",
+      "target": "2.7.2.4"
+    },
+    "u061": {
+      "source_id": "A5UK38",
+      "target": "6.3.4.16"
+    },
+    "u062": {
+      "source_id": "A6BM06",
+      "target": "1.14.17.4"
+    },
+    "u063": {
+      "source_id": "A6LKE9",
+      "target": "2.4.1.14"
+    },
+    "u064": {
+      "source_id": "A7J2C6",
+      "target": "3.1.1.6"
+    },
+    "u065": {
+      "source_id": "A7M907",
+      "target": "2.1.3.15"
+    },
+    "u066": {
+      "source_id": "A8HQD7",
+      "target": "1.14.16.1"
+    },
+    "u067": {
+      "source_id": "A9CH39",
+      "target": "4.1.99.13"
+    },
+    "u068": {
+      "source_id": "B0G0Y8",
+      "target": "3.1.4.35"
+    },
+    "u069": {
+      "source_id": "B0R542",
+      "target": "3.5.3.8"
+    },
+    "u070": {
+      "source_id": "B0R5G4",
+      "target": "7.6.2.8"
+    },
+    "u071": {
+      "source_id": "B0R753",
+      "target": "5.5.1.19"
+    },
+    "u072": {
+      "source_id": "B1AIC1",
+      "target": "7.1.2.2"
+    },
+    "u073": {
+      "source_id": "B2KZE7",
+      "target": "3.4.13.23"
+    },
+    "u074": {
+      "source_id": "B2S303",
+      "target": "5.1.1.3"
+    },
+    "u075": {
+      "source_id": "B2S3D9",
+      "target": "1.17.7.4"
+    },
+    "u076": {
+      "source_id": "B2ULP2",
+      "target": "1.2.1.70"
+    },
+    "u077": {
+      "source_id": "B2UNU8",
+      "target": "3.2.1.22"
+    },
+    "u078": {
+      "source_id": "B7J192",
+      "target": "5.1.1.1"
+    },
+    "u079": {
+      "source_id": "B9K712",
+      "target": "1.21.1.1"
+    },
+    "u080": {
+      "source_id": "C0HLG3",
+      "target": "4.6.1.23"
+    },
+    "u081": {
+      "source_id": "C0HM52",
+      "target": "6.5.1.3"
+    },
+    "u082": {
+      "source_id": "C0SPA0",
+      "target": "3.2.1.41"
+    },
+    "u083": {
+      "source_id": "C4R360",
+      "target": "4.1.1.65"
+    },
+    "u084": {
+      "source_id": "C8VC05",
+      "target": "4.2.99.18"
+    },
+    "u085": {
+      "source_id": "C8WLE3",
+      "target": "1.3.99.33"
+    },
+    "u086": {
+      "source_id": "D0ZLR2",
+      "target": "4.1.2.14"
+    },
+    "u087": {
+      "source_id": "D3RVD4",
+      "target": "1.8.2.2"
+    },
+    "u088": {
+      "source_id": "D4APQ6",
+      "target": "1.8.1.9"
+    },
+    "u089": {
+      "source_id": "D4AXL1",
+      "target": "3.5.2.6"
+    },
+    "u090": {
+      "source_id": "D4GP40",
+      "target": "4.2.1.82"
+    },
+    "u091": {
+      "source_id": "D4GWR6",
+      "target": "2.3.3.10"
+    },
+    "u092": {
+      "source_id": "D5JAJ1",
+      "target": "1.10.3.11"
+    },
+    "u093": {
+      "source_id": "E3PY95",
+      "target": "5.4.3.5"
+    },
+    "u094": {
+      "source_id": "E3PY96",
+      "target": "5.4.3.5"
+    },
+    "u095": {
+      "source_id": "E7DDH2",
+      "target": "4.4.1.3"
+    },
+    "u096": {
+      "source_id": "E8PLM2",
+      "target": "3.1.11.3"
+    },
+    "u097": {
+      "source_id": "E8WYN5",
+      "target": "4.1.2.10"
+    },
+    "u098": {
+      "source_id": "E9FCP7",
+      "target": "4.1.1.11"
+    },
+    "u099": {
+      "source_id": "F4K1R2",
+      "target": "3.6.2.1"
+    },
+    "u100": {
+      "source_id": "F4KU78",
+      "target": "1.21.1.1"
+    },
+    "u101": {
+      "source_id": "F5HB62",
+      "target": "2.7.1.21"
+    },
+    "u102": {
+      "source_id": "G2IQS8",
+      "target": "1.5.1.54"
+    },
+    "u103": {
+      "source_id": "G3F5K2",
+      "target": "1.14.99.63"
+    },
+    "u104": {
+      "source_id": "G3XCZ8",
+      "target": "1.14.99.58"
+    },
+    "u105": {
+      "source_id": "H6LC27",
+      "target": "7.2.1.2"
+    },
+    "u106": {
+      "source_id": "H6LC32",
+      "target": "7.2.1.2"
+    },
+    "u107": {
+      "source_id": "I1SB12",
+      "target": "1.1.3.5"
+    },
+    "u108": {
+      "source_id": "I3VE74",
+      "target": "5.4.99.64"
+    },
+    "u109": {
+      "source_id": "I7HD01",
+      "target": "1.16.3.1"
+    },
+    "u110": {
+      "source_id": "L0DSL2",
+      "target": "1.7.2.2"
+    },
+    "u111": {
+      "source_id": "O05156",
+      "target": "3.4.24.75"
+    },
+    "u112": {
+      "source_id": "O06291",
+      "target": "3.4.21.107"
+    },
+    "u113": {
+      "source_id": "O06335",
+      "target": "2.2.1.6"
+    },
+    "u114": {
+      "source_id": "O06728",
+      "target": "3.1.7.6"
+    },
+    "u115": {
+      "source_id": "O06927",
+      "target": "2.1.3.10"
+    },
+    "u116": {
+      "source_id": "O07587",
+      "target": "2.6.1.1"
+    },
+    "u117": {
+      "source_id": "O07717",
+      "target": "4.1.3.1"
+    },
+    "u118": {
+      "source_id": "O13629",
+      "target": "6.3.1.20"
+    },
+    "u119": {
+      "source_id": "O13737",
+      "target": "1.14.18.12"
+    },
+    "u120": {
+      "source_id": "O21280",
+      "target": "7.6.2.5"
+    },
+    "u121": {
+      "source_id": "O24926",
+      "target": "1.17.99.6"
+    },
+    "u122": {
+      "source_id": "O26801",
+      "target": "1.2.7.7"
+    },
+    "u123": {
+      "source_id": "O27397",
+      "target": "4.2.99.18"
+    },
+    "u124": {
+      "source_id": "O29537",
+      "target": "4.99.1.3"
+    },
+    "u125": {
+      "source_id": "O31534",
+      "target": "1.14.14.18"
+    },
+    "u126": {
+      "source_id": "O31852",
+      "target": "3.4.19.11"
+    },
+    "u127": {
+      "source_id": "O32144",
+      "target": "1.17.1.4"
+    },
+    "u128": {
+      "source_id": "O32178",
+      "target": "1.1.1.35"
+    },
+    "u129": {
+      "source_id": "O33732",
+      "target": "1.7.5.1"
+    },
+    "u130": {
+      "source_id": "O34206",
+      "target": "2.7.13.3"
+    },
+    "u131": {
+      "source_id": "O34214",
+      "target": "1.1.99.3"
+    },
+    "u132": {
+      "source_id": "O52214",
+      "target": "5.4.4.1"
+    },
+    "u133": {
+      "source_id": "O52216",
+      "target": "5.4.4.1"
+    },
+    "u134": {
+      "source_id": "O53076",
+      "target": "6.2.1.22"
+    },
+    "u135": {
+      "source_id": "O53182",
+      "target": "1.2.7.3"
+    },
+    "u136": {
+      "source_id": "O53388",
+      "target": "3.3.2.10"
+    },
+    "u137": {
+      "source_id": "O54029",
+      "target": "7.2.4.3"
+    },
+    "u138": {
+      "source_id": "O58010",
+      "target": "5.1.99.1"
+    },
+    "u139": {
+      "source_id": "O64876",
+      "target": "3.5.1.121"
+    },
+    "u140": {
+      "source_id": "O66663",
+      "target": "2.4.99.12"
+    },
+    "u141": {
+      "source_id": "O67475",
+      "target": "1.17.4.1"
+    },
+    "u142": {
+      "source_id": "O67879",
+      "target": "5.3.1.23"
+    },
+    "u143": {
+      "source_id": "O68252",
+      "target": "1.21.99.5"
+    },
+    "u144": {
+      "source_id": "O69721",
+      "target": "1.3.1.12"
+    },
+    "u145": {
+      "source_id": "O74038",
+      "target": "5.4.3.8"
+    },
+    "u146": {
+      "source_id": "O75521",
+      "target": "5.3.3.8"
+    },
+    "u147": {
+      "source_id": "O76454",
+      "target": "4.2.1.96"
+    },
+    "u148": {
+      "source_id": "O81027",
+      "target": "4.1.3.4"
+    },
+    "u149": {
+      "source_id": "O83641",
+      "target": "1.8.4.11"
+    },
+    "u150": {
+      "source_id": "O83759",
+      "target": "6.3.5.1"
+    },
+    "u151": {
+      "source_id": "O85304",
+      "target": "3.4.13.19"
+    },
+    "u152": {
+      "source_id": "O87876",
+      "target": "1.3.7.8"
+    },
+    "u153": {
+      "source_id": "O94235",
+      "target": "2.7.12.1"
+    },
+    "u154": {
+      "source_id": "O94603",
+      "target": "1.14.11.27"
+    },
+    "u155": {
+      "source_id": "O97240",
+      "target": "3.1.11.2"
+    },
+    "u156": {
+      "source_id": "P00801",
+      "target": "3.4.24.32"
+    },
+    "u157": {
+      "source_id": "P03631",
+      "target": "6.5.1.1"
+    },
+    "u158": {
+      "source_id": "P04069",
+      "target": "3.4.17.2"
+    },
+    "u159": {
+      "source_id": "P04390",
+      "target": "3.1.21.4"
+    },
+    "u160": {
+      "source_id": "P05707",
+      "target": "1.1.1.140"
+    },
+    "u161": {
+      "source_id": "P08066",
+      "target": "1.3.5.1"
+    },
+    "u162": {
+      "source_id": "P08988",
+      "target": "2.3.1.81"
+    },
+    "u163": {
+      "source_id": "P09053",
+      "target": "2.6.1.66"
+    },
+    "u164": {
+      "source_id": "P09368",
+      "target": "1.5.5.2"
+    },
+    "u165": {
+      "source_id": "P0AFV4",
+      "target": "3.4.17.13"
+    },
+    "u166": {
+      "source_id": "P0AGG4",
+      "target": "1.8.1.8"
+    },
+    "u167": {
+      "source_id": "P0C7B6",
+      "target": "6.3.1.2"
+    },
+    "u168": {
+      "source_id": "P0CF22",
+      "target": "4.3.1.17"
+    },
+    "u169": {
+      "source_id": "P0CZ24",
+      "target": "1.3.3.6"
+    },
+    "u170": {
+      "source_id": "P13650",
+      "target": "1.1.5.2"
+    },
+    "u171": {
+      "source_id": "P16218",
+      "target": "3.2.1.4"
+    },
+    "u172": {
+      "source_id": "P17296",
+      "target": "1.13.11.2"
+    },
+    "u173": {
+      "source_id": "P17489",
+      "target": "1.10.3.2"
+    },
+    "u174": {
+      "source_id": "P19409",
+      "target": "6.2.1.7"
+    },
+    "u175": {
+      "source_id": "P19968",
+      "target": "7.1.1.2"
+    },
+    "u176": {
+      "source_id": "P21147",
+      "target": "1.14.19.1"
+    },
+    "u177": {
+      "source_id": "P22318",
+      "target": "1.12.1.2"
+    },
+    "u178": {
+      "source_id": "P22320",
+      "target": "1.12.1.2"
+    },
+    "u179": {
+      "source_id": "P23857",
+      "target": "2.8.1.1"
+    },
+    "u180": {
+      "source_id": "P24546",
+      "target": "3.1.21.4"
+    },
+    "u181": {
+      "source_id": "P26174",
+      "target": "6.6.1.1"
+    },
+    "u182": {
+      "source_id": "P28607",
+      "target": "3.1.6.1"
+    },
+    "u183": {
+      "source_id": "P29898",
+      "target": "1.1.2.7"
+    },
+    "u184": {
+      "source_id": "P29933",
+      "target": "6.6.1.2"
+    },
+    "u185": {
+      "source_id": "P30289",
+      "target": "4.6.1.24"
+    },
+    "u186": {
+      "source_id": "P30314",
+      "target": "2.7.7.7"
+    },
+    "u187": {
+      "source_id": "P30636",
+      "target": "2.7.6.2"
+    },
+    "u188": {
+      "source_id": "P30663",
+      "target": "2.7.13.3"
+    },
+    "u189": {
+      "source_id": "P30815",
+      "target": "7.1.1.9"
+    },
+    "u190": {
+      "source_id": "P31742",
+      "target": "7.4.2.8"
+    },
+    "u191": {
+      "source_id": "P32785",
+      "target": "2.1.2.9"
+    },
+    "u192": {
+      "source_id": "P32791",
+      "target": "1.16.1.9"
+    },
+    "u193": {
+      "source_id": "P34275",
+      "target": "1.3.8.4"
+    },
+    "u194": {
+      "source_id": "P34629",
+      "target": "3.4.11.1"
+    },
+    "u195": {
+      "source_id": "P34808",
+      "target": "5.6.1.1"
+    },
+    "u196": {
+      "source_id": "P35202",
+      "target": "2.7.6.2"
+    },
+    "u197": {
+      "source_id": "P37024",
+      "target": "3.6.4.13"
+    },
+    "u198": {
+      "source_id": "P37112",
+      "target": "3.5.1.14"
+    },
+    "u199": {
+      "source_id": "P37646",
+      "target": "3.1.4.52"
+    },
+    "u200": {
+      "source_id": "P38049",
+      "target": "1.14.14.18"
+    },
+    "u201": {
+      "source_id": "P38254",
+      "target": "6.3.2.25"
+    },
+    "u202": {
+      "source_id": "P39042",
+      "target": "3.4.16.4"
+    },
+    "u203": {
+      "source_id": "P39730",
+      "target": "3.6.5.3"
+    },
+    "u204": {
+      "source_id": "P39840",
+      "target": "5.1.3.3"
+    },
+    "u205": {
+      "source_id": "P40384",
+      "target": "5.6.2.2"
+    },
+    "u206": {
+      "source_id": "P40526",
+      "target": "1.3.1.94"
+    },
+    "u207": {
+      "source_id": "P40580",
+      "target": "1.1.1.320"
+    },
+    "u208": {
+      "source_id": "P40601",
+      "target": "3.1.1.3"
+    },
+    "u209": {
+      "source_id": "P41469",
+      "target": "2.1.1.57"
+    },
+    "u210": {
+      "source_id": "P42106",
+      "target": "1.13.11.24"
+    },
+    "u211": {
+      "source_id": "P42380",
+      "target": "3.4.21.92"
+    },
+    "u212": {
+      "source_id": "P42436",
+      "target": "1.7.1.4"
+    },
+    "u213": {
+      "source_id": "P42593",
+      "target": "1.3.1.34"
+    },
+    "u214": {
+      "source_id": "P43524",
+      "target": "4.6.1.1"
+    },
+    "u215": {
+      "source_id": "P44721",
+      "target": "5.2.1.8"
+    },
+    "u216": {
+      "source_id": "P45573",
+      "target": "1.8.99.5"
+    },
+    "u217": {
+      "source_id": "P46904",
+      "target": "7.2.2.4"
+    },
+    "u218": {
+      "source_id": "P50264",
+      "target": "1.5.3.17"
+    },
+    "u219": {
+      "source_id": "P51599",
+      "target": "3.5.4.16"
+    },
+    "u220": {
+      "source_id": "P52073",
+      "target": "1.1.99.14"
+    },
+    "u221": {
+      "source_id": "P52422",
+      "target": "2.1.2.2"
+    },
+    "u222": {
+      "source_id": "P59807",
+      "target": "4.2.2.20"
+    },
+    "u223": {
+      "source_id": "P69741",
+      "target": "1.12.99.6"
+    },
+    "u224": {
+      "source_id": "P72449",
+      "target": "1.3.99.39"
+    },
+    "u225": {
+      "source_id": "P72736",
+      "target": "2.7.6.3"
+    },
+    "u226": {
+      "source_id": "P73270",
+      "target": "3.5.3.11"
+    },
+    "u227": {
+      "source_id": "P73735",
+      "target": "1.6.5.12"
+    },
+    "u228": {
+      "source_id": "P74268",
+      "target": "3.4.13.22"
+    },
+    "u229": {
+      "source_id": "P74312",
+      "target": "1.6.5.2"
+    },
+    "u230": {
+      "source_id": "P75820",
+      "target": "3.5.1.28"
+    },
+    "u231": {
+      "source_id": "P80563",
+      "target": "1.97.1.2"
+    },
+    "u232": {
+      "source_id": "P80564",
+      "target": "1.97.1.2"
+    },
+    "u233": {
+      "source_id": "P82678",
+      "target": "3.5.3.4"
+    },
+    "u234": {
+      "source_id": "P91247",
+      "target": "2.8.1.1"
+    },
+    "u235": {
+      "source_id": "P96590",
+      "target": "3.6.1.55"
+    },
+    "u236": {
+      "source_id": "P97207",
+      "target": "1.8.5.2"
+    },
+    "u237": {
+      "source_id": "P97224",
+      "target": "1.8.5.2"
+    },
+    "u238": {
+      "source_id": "P9WF02",
+      "target": "1.2.4.4"
+    },
+    "u239": {
+      "source_id": "P9WG39",
+      "target": "2.2.1.6"
+    },
+    "u240": {
+      "source_id": "P9WKE1",
+      "target": "2.7.4.9"
+    },
+    "u241": {
+      "source_id": "P9WM67",
+      "target": "3.1.2.2"
+    },
+    "u242": {
+      "source_id": "Q00246",
+      "target": "3.6.5.2"
+    },
+    "u243": {
+      "source_id": "Q01284",
+      "target": "1.13.12.16"
+    },
+    "u244": {
+      "source_id": "Q01551",
+      "target": "1.14.13.7"
+    },
+    "u245": {
+      "source_id": "Q02166",
+      "target": "2.4.2.18"
+    },
+    "u246": {
+      "source_id": "Q02854",
+      "target": "7.1.1.2"
+    },
+    "u247": {
+      "source_id": "Q03266",
+      "target": "4.1.3.38"
+    },
+    "u248": {
+      "source_id": "Q03415",
+      "target": "3.4.19.11"
+    },
+    "u249": {
+      "source_id": "Q04515",
+      "target": "1.5.1.3"
+    },
+    "u250": {
+      "source_id": "Q05183",
+      "target": "1.14.12.7"
+    },
+    "u251": {
+      "source_id": "Q05354",
+      "target": "5.3.3.10"
+    },
+    "u252": {
+      "source_id": "Q05631",
+      "target": "3.7.1.12"
+    },
+    "u253": {
+      "source_id": "Q06700",
+      "target": "7.2.4.5"
+    },
+    "u254": {
+      "source_id": "Q08210",
+      "target": "1.3.5.2"
+    },
+    "u255": {
+      "source_id": "Q09272",
+      "target": "2.8.2.5"
+    },
+    "u256": {
+      "source_id": "Q09595",
+      "target": "2.7.11.1"
+    },
+    "u257": {
+      "source_id": "Q09832",
+      "target": "2.5.1.114"
+    },
+    "u258": {
+      "source_id": "Q09878",
+      "target": "1.8.1.2"
+    },
+    "u259": {
+      "source_id": "Q0P887",
+      "target": "7.3.2.6"
+    },
+    "u260": {
+      "source_id": "Q0PKV7",
+      "target": "2.7.12.2"
+    },
+    "u261": {
+      "source_id": "Q0QLF2",
+      "target": "1.17.1.5"
+    },
+    "u262": {
+      "source_id": "Q0S8V5",
+      "target": "6.3.2.2"
+    },
+    "u263": {
+      "source_id": "Q0V147",
+      "target": "3.4.11.9"
+    },
+    "u264": {
+      "source_id": "Q0WUA3",
+      "target": "2.5.1.130"
+    },
+    "u265": {
+      "source_id": "Q10062",
+      "target": "1.3.3.4"
+    },
+    "u266": {
+      "source_id": "Q10325",
+      "target": "2.3.1.48"
+    },
+    "u267": {
+      "source_id": "Q11188",
+      "target": "3.1.26.5"
+    },
+    "u268": {
+      "source_id": "Q187N7",
+      "target": "2.7.2.1"
+    },
+    "u269": {
+      "source_id": "Q19238",
+      "target": "2.7.10.1"
+    },
+    "u270": {
+      "source_id": "Q196W4",
+      "target": "1.8.3.2"
+    },
+    "u271": {
+      "source_id": "Q1Q0T3",
+      "target": "1.7.2.7"
+    },
+    "u272": {
+      "source_id": "Q22XZ3",
+      "target": "2.3.1.108"
+    },
+    "u273": {
+      "source_id": "Q23122",
+      "target": "6.1.1.7"
+    },
+    "u274": {
+      "source_id": "Q2FV99",
+      "target": "3.4.22.70"
+    },
+    "u275": {
+      "source_id": "Q2IN45",
+      "target": "7.3.2.2"
+    },
+    "u276": {
+      "source_id": "Q2LTE1",
+      "target": "2.3.3.3"
+    },
+    "u277": {
+      "source_id": "Q2RI40",
+      "target": "1.2.7.10"
+    },
+    "u278": {
+      "source_id": "Q2W9Z8",
+      "target": "3.6.1.27"
+    },
+    "u279": {
+      "source_id": "Q338P6",
+      "target": "1.3.7.12"
+    },
+    "u280": {
+      "source_id": "Q38YM3",
+      "target": "1.18.1.2"
+    },
+    "u281": {
+      "source_id": "Q3EDG5",
+      "target": "2.8.2.20"
+    },
+    "u282": {
+      "source_id": "Q3IYX7",
+      "target": "2.7.8.5"
+    },
+    "u283": {
+      "source_id": "Q3IZP4",
+      "target": "5.1.99.1"
+    },
+    "u284": {
+      "source_id": "Q3JSI8",
+      "target": "7.5.2.7"
+    },
+    "u285": {
+      "source_id": "Q3ZE13",
+      "target": "3.1.26.5"
+    },
+    "u286": {
+      "source_id": "Q40784",
+      "target": "5.1.3.15"
+    },
+    "u287": {
+      "source_id": "Q46871",
+      "target": "1.16.1.9"
+    },
+    "u288": {
+      "source_id": "Q46DA4",
+      "target": "4.1.2.43"
+    },
+    "u289": {
+      "source_id": "Q47417",
+      "target": "5.4.99.26"
+    },
+    "u290": {
+      "source_id": "Q48677",
+      "target": "3.4.11.7"
+    },
+    "u291": {
+      "source_id": "Q4P0N0",
+      "target": "1.14.13.9"
+    },
+    "u292": {
+      "source_id": "Q4P7Y8",
+      "target": "1.6.2.2"
+    },
+    "u293": {
+      "source_id": "Q4PNI0",
+      "target": "1.13.11.63"
+    },
+    "u294": {
+      "source_id": "Q4QIU7",
+      "target": "1.3.5.3"
+    },
+    "u295": {
+      "source_id": "Q4WGU1",
+      "target": "3.4.14.10"
+    },
+    "u296": {
+      "source_id": "Q50925",
+      "target": "1.7.2.6"
+    },
+    "u297": {
+      "source_id": "Q52556",
+      "target": "3.1.6.21"
+    },
+    "u298": {
+      "source_id": "Q53692",
+      "target": "1.10.3.4"
+    },
+    "u299": {
+      "source_id": "Q54BW5",
+      "target": "3.6.1.23"
+    },
+    "u300": {
+      "source_id": "Q54KQ7",
+      "target": "5.6.1.1"
+    },
+    "u301": {
+      "source_id": "Q54QD9",
+      "target": "3.4.22.1"
+    },
+    "u302": {
+      "source_id": "Q54TH6",
+      "target": "2.7.11.1"
+    },
+    "u303": {
+      "source_id": "Q55368",
+      "target": "2.10.1.1"
+    },
+    "u304": {
+      "source_id": "Q554D8",
+      "target": "2.7.1.82"
+    },
+    "u305": {
+      "source_id": "Q55AX0",
+      "target": "3.6.5.5"
+    },
+    "u306": {
+      "source_id": "Q55E32",
+      "target": "5.3.3.5"
+    },
+    "u307": {
+      "source_id": "Q55E34",
+      "target": "1.5.1.2"
+    },
+    "u308": {
+      "source_id": "Q55EI0",
+      "target": "2.3.2.8"
+    },
+    "u309": {
+      "source_id": "Q56185",
+      "target": "1.11.1.23"
+    },
+    "u310": {
+      "source_id": "Q56210",
+      "target": "2.8.1.12"
+    },
+    "u311": {
+      "source_id": "Q56724",
+      "target": "7.2.4.3"
+    },
+    "u312": {
+      "source_id": "Q57399",
+      "target": "7.3.2.5"
+    },
+    "u313": {
+      "source_id": "Q57706",
+      "target": "6.4.1.9"
+    },
+    "u314": {
+      "source_id": "Q57822",
+      "target": "3.1.12.1"
+    },
+    "u315": {
+      "source_id": "Q57I19",
+      "target": "7.6.2.5"
+    },
+    "u316": {
+      "source_id": "Q58428",
+      "target": "2.6.1.97"
+    },
+    "u317": {
+      "source_id": "Q58516",
+      "target": "6.3.5.4"
+    },
+    "u318": {
+      "source_id": "Q58544",
+      "target": "3.7.1.12"
+    },
+    "u319": {
+      "source_id": "Q59514",
+      "target": "3.5.2.6"
+    },
+    "u320": {
+      "source_id": "Q59639",
+      "target": "4.2.2.3"
+    },
+    "u321": {
+      "source_id": "Q59727",
+      "target": "4.1.1.55"
+    },
+    "u322": {
+      "source_id": "Q59801",
+      "target": "4.2.2.1"
+    },
+    "u323": {
+      "source_id": "Q5B7I7",
+      "target": "3.4.25.1"
+    },
+    "u324": {
+      "source_id": "Q5HLM5",
+      "target": "2.7.8.12"
+    },
+    "u325": {
+      "source_id": "Q5I143",
+      "target": "3.1.3.48"
+    },
+    "u326": {
+      "source_id": "Q5JDJ7",
+      "target": "2.4.1.18"
+    },
+    "u327": {
+      "source_id": "Q5JIZ5",
+      "target": "3.4.21.62"
+    },
+    "u328": {
+      "source_id": "Q5LW89",
+      "target": "4.4.1.3"
+    },
+    "u329": {
+      "source_id": "Q5NAZ7",
+      "target": "6.3.2.52"
+    },
+    "u330": {
+      "source_id": "Q5P5G6",
+      "target": "6.4.1.8"
+    },
+    "u331": {
+      "source_id": "Q5UQD1",
+      "target": "3.6.4.13"
+    },
+    "u332": {
+      "source_id": "Q5UQI3",
+      "target": "1.14.14.154"
+    },
+    "u333": {
+      "source_id": "Q5UZH5",
+      "target": "3.4.23.52"
+    },
+    "u334": {
+      "source_id": "Q5WCL2",
+      "target": "7.5.2.4"
+    },
+    "u335": {
+      "source_id": "Q5ZU17",
+      "target": "3.3.2.2"
+    },
+    "u336": {
+      "source_id": "Q60099",
+      "target": "3.8.1.2"
+    },
+    "u337": {
+      "source_id": "Q609C2",
+      "target": "5.4.99.25"
+    },
+    "u338": {
+      "source_id": "Q66I06",
+      "target": "4.3.2.8"
+    },
+    "u339": {
+      "source_id": "Q69R21",
+      "target": "1.2.3.1"
+    },
+    "u340": {
+      "source_id": "Q6GZN7",
+      "target": "1.8.3.2"
+    },
+    "u341": {
+      "source_id": "Q6IWZ0",
+      "target": "1.4.3.2"
+    },
+    "u342": {
+      "source_id": "Q6MEC8",
+      "target": "1.2.1.70"
+    },
+    "u343": {
+      "source_id": "Q6MQU0",
+      "target": "2.1.1.33"
+    },
+    "u344": {
+      "source_id": "Q6QGP4",
+      "target": "2.7.4.13"
+    },
+    "u345": {
+      "source_id": "Q6U6H1",
+      "target": "1.21.99.4"
+    },
+    "u346": {
+      "source_id": "Q6ZUV0",
+      "target": "3.1.2.2"
+    },
+    "u347": {
+      "source_id": "Q79FW5",
+      "target": "5.4.2.12"
+    },
+    "u348": {
+      "source_id": "Q7N8B1",
+      "target": "2.4.2.31"
+    },
+    "u349": {
+      "source_id": "Q7NBE9",
+      "target": "1.18.1.2"
+    },
+    "u350": {
+      "source_id": "Q7SIG4",
+      "target": "3.1.8.2"
+    },
+    "u351": {
+      "source_id": "Q7T6Y9",
+      "target": "1.17.4.1"
+    },
+    "u352": {
+      "source_id": "Q7VSX3",
+      "target": "7.4.2.8"
+    },
+    "u353": {
+      "source_id": "Q7ZAG8",
+      "target": "1.8.5.4"
+    },
+    "u354": {
+      "source_id": "Q80TJ7",
+      "target": "1.14.11.27"
+    },
+    "u355": {
+      "source_id": "Q84JH7",
+      "target": "4.99.1.4"
+    },
+    "u356": {
+      "source_id": "Q84WV9",
+      "target": "2.3.2.5"
+    },
+    "u357": {
+      "source_id": "Q86B00",
+      "target": "6.3.1.2"
+    },
+    "u358": {
+      "source_id": "Q86H28",
+      "target": "1.5.5.2"
+    },
+    "u359": {
+      "source_id": "Q86I79",
+      "target": "3.4.16.4"
+    },
+    "u360": {
+      "source_id": "Q8EWY8",
+      "target": "7.1.2.2"
+    },
+    "u361": {
+      "source_id": "Q8EZ24",
+      "target": "4.3.99.3"
+    },
+    "u362": {
+      "source_id": "Q8FP91",
+      "target": "1.1.5.4"
+    },
+    "u363": {
+      "source_id": "Q8GUN2",
+      "target": "3.6.2.1"
+    },
+    "u364": {
+      "source_id": "Q8I0P7",
+      "target": "3.1.4.17"
+    },
+    "u365": {
+      "source_id": "Q8IIJ9",
+      "target": "3.4.14.1"
+    },
+    "u366": {
+      "source_id": "Q8J130",
+      "target": "1.14.18.1"
+    },
+    "u367": {
+      "source_id": "Q8KFK3",
+      "target": "1.3.99.39"
+    },
+    "u368": {
+      "source_id": "Q8KHS0",
+      "target": "1.4.3.23"
+    },
+    "u369": {
+      "source_id": "Q8KQN8",
+      "target": "3.4.15.6"
+    },
+    "u370": {
+      "source_id": "Q8L3A9",
+      "target": "1.2.1.58"
+    },
+    "u371": {
+      "source_id": "Q8L539",
+      "target": "6.3.3.2"
+    },
+    "u372": {
+      "source_id": "Q8MY85",
+      "target": "2.7.10.1"
+    },
+    "u373": {
+      "source_id": "Q8NM65",
+      "target": "2.7.4.1"
+    },
+    "u374": {
+      "source_id": "Q8P3K1",
+      "target": "5.1.3.29"
+    },
+    "u375": {
+      "source_id": "Q8RI52",
+      "target": "1.17.7.4"
+    },
+    "u376": {
+      "source_id": "Q8RM02",
+      "target": "6.4.1.6"
+    },
+    "u377": {
+      "source_id": "Q8TLB1",
+      "target": "1.8.7.3"
+    },
+    "u378": {
+      "source_id": "Q8U0Z7",
+      "target": "1.12.7.2"
+    },
+    "u379": {
+      "source_id": "Q8U0Z8",
+      "target": "1.12.7.2"
+    },
+    "u380": {
+      "source_id": "Q8V3T6",
+      "target": "2.7.7.48"
+    },
+    "u381": {
+      "source_id": "Q8VYJ1",
+      "target": "6.2.1.26"
+    },
+    "u382": {
+      "source_id": "Q8ZTF9",
+      "target": "2.7.7.6"
+    },
+    "u383": {
+      "source_id": "Q8ZW59",
+      "target": "4.2.1.10"
+    },
+    "u384": {
+      "source_id": "Q93NH4",
+      "target": "1.5.3.5"
+    },
+    "u385": {
+      "source_id": "Q93Z96",
+      "target": "1.3.3.3"
+    },
+    "u386": {
+      "source_id": "Q94AQ9",
+      "target": "4.99.1.10"
+    },
+    "u387": {
+      "source_id": "Q94JQ4",
+      "target": "3.5.99.10"
+    },
+    "u388": {
+      "source_id": "Q95ZE2",
+      "target": "2.7.8.8"
+    },
+    "u389": {
+      "source_id": "Q97ET8",
+      "target": "1.11.1.1"
+    },
+    "u390": {
+      "source_id": "Q981V0",
+      "target": "4.3.2.1"
+    },
+    "u391": {
+      "source_id": "Q98QW4",
+      "target": "2.7.2.3"
+    },
+    "u392": {
+      "source_id": "Q99316",
+      "target": "5.3.4.1"
+    },
+    "u393": {
+      "source_id": "Q9AJF7",
+      "target": "1.8.4.11"
+    },
+    "u394": {
+      "source_id": "Q9FD71",
+      "target": "2.3.3.10"
+    },
+    "u395": {
+      "source_id": "Q9FI13",
+      "target": "5.3.1.6"
+    },
+    "u396": {
+      "source_id": "Q9FM84",
+      "target": "1.1.3.8"
+    },
+    "u397": {
+      "source_id": "Q9FT69",
+      "target": "5.6.2.4"
+    },
+    "u398": {
+      "source_id": "Q9FT74",
+      "target": "5.6.2.4"
+    },
+    "u399": {
+      "source_id": "Q9FXG2",
+      "target": "6.1.1.14"
+    },
+    "u400": {
+      "source_id": "Q9GRT1",
+      "target": "2.7.12.2"
+    },
+    "u401": {
+      "source_id": "Q9I060",
+      "target": "3.4.24.33"
+    },
+    "u402": {
+      "source_id": "Q9KJF0",
+      "target": "2.8.3.15"
+    },
+    "u403": {
+      "source_id": "Q9KL41",
+      "target": "1.14.99.58"
+    },
+    "u404": {
+      "source_id": "Q9KWS2",
+      "target": "3.5.99.5"
+    },
+    "u405": {
+      "source_id": "Q9LES4",
+      "target": "1.1.99.2"
+    },
+    "u406": {
+      "source_id": "Q9LVQ8",
+      "target": "3.1.3.16"
+    },
+    "u407": {
+      "source_id": "Q9M8R4",
+      "target": "4.4.1.5"
+    },
+    "u408": {
+      "source_id": "Q9MTL3",
+      "target": "2.1.3.15"
+    },
+    "u409": {
+      "source_id": "Q9P903",
+      "target": "3.5.2.2"
+    },
+    "u410": {
+      "source_id": "Q9RBG4",
+      "target": "1.14.12.14"
+    },
+    "u411": {
+      "source_id": "Q9RW45",
+      "target": "3.5.4.40"
+    },
+    "u412": {
+      "source_id": "Q9S1G7",
+      "target": "1.97.1.9"
+    },
+    "u413": {
+      "source_id": "Q9S847",
+      "target": "3.5.4.5"
+    },
+    "u414": {
+      "source_id": "Q9SCY3",
+      "target": "5.2.1.8"
+    },
+    "u415": {
+      "source_id": "Q9SKT4",
+      "target": "2.1.2.5"
+    },
+    "u416": {
+      "source_id": "Q9T010",
+      "target": "3.1.3.16"
+    },
+    "u417": {
+      "source_id": "Q9T390",
+      "target": "6.3.4.19"
+    },
+    "u418": {
+      "source_id": "Q9TZI1",
+      "target": "2.7.1.138"
+    },
+    "u419": {
+      "source_id": "Q9U2Z2",
+      "target": "2.8.2.1"
+    },
+    "u420": {
+      "source_id": "Q9UAS6",
+      "target": "2.1.1.296"
+    },
+    "u421": {
+      "source_id": "Q9USX0",
+      "target": "2.4.1.134"
+    },
+    "u422": {
+      "source_id": "Q9W1L5",
+      "target": "4.3.2.5"
+    },
+    "u423": {
+      "source_id": "Q9X895",
+      "target": "6.1.1.6"
+    },
+    "u424": {
+      "source_id": "Q9XA14",
+      "target": "3.4.22.70"
+    },
+    "u425": {
+      "source_id": "Q9XJ38",
+      "target": "1.14.13.122"
+    },
+    "u426": {
+      "source_id": "Q9YCL9",
+      "target": "3.1.12.1"
+    },
+    "u427": {
+      "source_id": "Q9Z4P6",
+      "target": "1.21.4.1"
+    },
+    "u428": {
+      "source_id": "Q9Z4Q7",
+      "target": "1.21.4.1"
+    },
+    "u429": {
+      "source_id": "Q9Z5B6",
+      "target": "5.3.1.28"
+    },
+    "u430": {
+      "source_id": "Q9ZPY1",
+      "target": "1.4.3.5"
+    },
+    "u431": {
+      "source_id": "Q9ZQC6",
+      "target": "2.4.2.24"
+    },
+    "u432": {
+      "source_id": "Q9ZW86",
+      "target": "1.14.11.2"
+    }
+  },
+  "version": "2"
+}

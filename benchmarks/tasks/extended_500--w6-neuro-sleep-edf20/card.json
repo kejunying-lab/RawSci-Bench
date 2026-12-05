@@ -1,0 +1,811 @@
+{
+  "bars": {
+    "floor": {
+      "answers": {
+        "strategy": "constant",
+        "value": "N2"
+      },
+      "kind": "Always predict the majority stage N2",
+      "score": 0.425
+    },
+    "human": null,
+    "specialist": {
+      "locator": "Wang et al., arXiv:2607.25197v2, Table III, SleepEDF-20, ours, Acc. Table I and Section IV-A specify the cohort and subject-wise folds. Table IV confirms evaluation support by stage. Section IV-C reports the score.",
+      "name": "LGFNet",
+      "score": 0.897,
+      "snippet": "our method achieves an accuracy of 89.7%",
+      "url": "https://arxiv.org/html/2607.25197v2#S4.SS3"
+    }
+  },
+  "comparability": "LGFNet reports 89.7% pooled accuracy over 42,308 held-out epochs on the same 20 subject folds and matching stage counts. Its input is native 100 Hz Fpz-Cz EEG, with a 2-second STFT window and 1-second hop, and it predicts stages with neighboring epochs and sequence decoding. The direct prompt supplies only one 30-second epoch as lossless signed EDF counts and calibration endpoints. There is no filtering, resampling, or rounding in the adapter. The native scorer implements published Eq. 18 as the mean of correct epoch indicators, with abstentions counted as wrong. No downloadable LGFNet epoch predictions were located for a matched 40-unit score. The PhysioNet-derived prompts may be redistributed with the Sleep-EDF source attribution and ODC-By v1.0 notice.",
+  "context": "One Fpz-Cz EEG channel was sampled at 100 Hz. The 3,000 comma-separated signed digital counts are in chronological order. The four calibration values are the digital minimum and maximum followed by the corresponding microvolt minimum and maximum. Convert counts to microvolts by linear interpolation between those endpoints.",
+  "domain": "Signals and images",
+  "id": "w6-neuro-sleep-edf20",
+  "metric": {
+    "best": 1.0,
+    "direction": "higher",
+    "id": "native",
+    "missing": 0.0,
+    "name": "Epoch accuracy",
+    "scorer": {
+      "aggregation": "mean",
+      "argv": [
+        "python3",
+        "-B",
+        "scorer.py"
+      ]
+    }
+  },
+  "observations": [
+    {
+      "column": "calibration",
+      "kind": "value",
+      "name": "Calibration endpoints"
+    },
+    {
+      "column": "counts",
+      "kind": "text",
+      "name": "Fpz-Cz EEG digital counts"
+    }
+  ],
+  "question": "infer",
+  "question_text": "Which sleep stage best fits this EEG epoch?",
+  "record_type": "neural",
+  "source": {
+    "access": "public",
+    "data_url": "https://physionet.org/content/sleep-edfx/1.0.0/sleep-cassette/",
+    "files": [
+      {
+        "path": "source/RECORDS",
+        "sha256": "444cb5be68f22dfcc1a4114e6b8b8f99319e28ce7cdd130750d75109b1408286"
+      },
+      {
+        "path": "source/SC4001EC-Hypnogram.edf",
+        "sha256": "a4cf67694ade1b52a0ddd06d5817fd45d2d3e8bac5302f640f3e9cfbbf12a996"
+      },
+      {
+        "path": "source/SC4002EC-Hypnogram.edf",
+        "sha256": "76e8457a67eaaaa62c7f6cc6e098fbe1c0a9c3fa02fa90ea01460aa481d71e82"
+      },
+      {
+        "path": "source/SC4011E0-30180.fpz-cz.bin",
+        "sha256": "1493a8895726f781d4dae7d7b4da6cc8a8e1b91883a6577873b05795bdd3ef58"
+      },
+      {
+        "path": "source/SC4011E0-30180.fpz-cz.http",
+        "sha256": "f84a8c29d17227c52d43b852dcabc14e2f7a9a58166ab1348307a09a6c78be3d"
+      },
+      {
+        "path": "source/SC4011E0-51420.fpz-cz.bin",
+        "sha256": "b279d4673a1235106535e935d985dd466e3b493409818d50dd9971b6ee6d4b27"
+      },
+      {
+        "path": "source/SC4011E0-51420.fpz-cz.http",
+        "sha256": "805f0938f1e1219ee9691144d5460176151f31c34e5dee147be14e3d841ada47"
+      },
+      {
+        "path": "source/SC4011E0-PSG.header.bin",
+        "sha256": "76e12673bb08b008c1fb1a63f08cd37a9979ef237aae7b1a1771ddff4d417207"
+      },
+      {
+        "path": "source/SC4011E0-PSG.header.http",
+        "sha256": "49f7c7fc6b85d6bef0f0b15487aa2fa597d9e2c1cae6ee2b00550bedea788af2"
+      },
+      {
+        "path": "source/SC4011EH-Hypnogram.edf",
+        "sha256": "5bbf7b4ed8a95c8d20e4347b08c2ded2ee21e2dac4680dedf629795adc2edc83"
+      },
+      {
+        "path": "source/SC4012E0-33330.fpz-cz.bin",
+        "sha256": "8e470f989dc1b160278e38f233382dd6652e56127cd2fb71c7564b50661eaeb9"
+      },
+      {
+        "path": "source/SC4012E0-33330.fpz-cz.http",
+        "sha256": "7b13141648a4eb0735dfdec0b8ffb395b085af63a63f101b386e9dfcf3dc233b"
+      },
+      {
+        "path": "source/SC4012E0-43020.fpz-cz.bin",
+        "sha256": "8ed2de36fe21e6182345b66dfb4001bb3d2c13f4cb0586a4c2b7a893e7c4972f"
+      },
+      {
+        "path": "source/SC4012E0-43020.fpz-cz.http",
+        "sha256": "1fd7a652f823040ca63782bf02c1ae1ecb1850862f35c66c93b900334ce6f99d"
+      },
+      {
+        "path": "source/SC4012E0-46260.fpz-cz.bin",
+        "sha256": "2fd9dd669d10c4f2d463a563dfa2c02f0ff652f09154a47aa75b2b0560abe395"
+      },
+      {
+        "path": "source/SC4012E0-46260.fpz-cz.http",
+        "sha256": "65d6dac6f2988063c8725afbb7b922bac5657716131ba75b2f736a63c1309e34"
+      },
+      {
+        "path": "source/SC4012E0-PSG.header.bin",
+        "sha256": "8d4af2b7240266012d9f8a8060730d218454b94457c19aceffe80a738689ced6"
+      },
+      {
+        "path": "source/SC4012E0-PSG.header.http",
+        "sha256": "ccfcff0ebf12a508331c5f09c26d5118e0b13e03a8e500a937bf7d1c192ef4b8"
+      },
+      {
+        "path": "source/SC4012EC-Hypnogram.edf",
+        "sha256": "b6323df8b3867a5fdbd80f0cd8233b59659ac496fa48c8c7277f48bfbb1d9a0e"
+      },
+      {
+        "path": "source/SC4021E0-29520.fpz-cz.bin",
+        "sha256": "7bf9d4b3fb1452fb74ea01aea32f985dace1815777cd315f95f37679b62b8089"
+      },
+      {
+        "path": "source/SC4021E0-29520.fpz-cz.http",
+        "sha256": "46aad44c8aca97f0996725d8598ff6ca1102ab4cd53a4f1edeba3fde2ad4f14d"
+      },
+      {
+        "path": "source/SC4021E0-PSG.header.bin",
+        "sha256": "5db7e63d91be0aa55baa4bf1e9fe62a7ff200059f4f5e7fed20bc6360272e9c5"
+      },
+      {
+        "path": "source/SC4021E0-PSG.header.http",
+        "sha256": "eb372c388234a96865357fe9d84a987a85ce51fc02ad4edbf763982f592c6bc6"
+      },
+      {
+        "path": "source/SC4021EH-Hypnogram.edf",
+        "sha256": "62b49b26bf08941cb0e974cfeeb0a820bf7dd43fb0c66dd89b4c3a6c0ee45dd8"
+      },
+      {
+        "path": "source/SC4022EJ-Hypnogram.edf",
+        "sha256": "5289ca8a9417307cbbf8b2a4e511909ac742c69d45c17aee7f1731a2a98c49ce"
+      },
+      {
+        "path": "source/SC4031EC-Hypnogram.edf",
+        "sha256": "7ec3d3c8d8f1a89d48df4cc85be374fbdf70d4b5ec5ec321c03d586dd2cc1617"
+      },
+      {
+        "path": "source/SC4032E0-47940.fpz-cz.bin",
+        "sha256": "8e77188365771b4f3125f41d990337971e82bc42d21c361a03dcb2b9edabc31c"
+      },
+      {
+        "path": "source/SC4032E0-47940.fpz-cz.http",
+        "sha256": "8bbf01eaaef996c0af9e91fdfcc413bbfa1e43595c6cda928cd0519a8ba2b5c1"
+      },
+      {
+        "path": "source/SC4032E0-52860.fpz-cz.bin",
+        "sha256": "1c3c5a46697e355a1f8927e018ea28a5198bbe3962461cb2d352e67a9afca65f"
+      },
+      {
+        "path": "source/SC4032E0-52860.fpz-cz.http",
+        "sha256": "cb5dc35b7948e03666a5529a61bdb94bca4b57bff8c730509ce2d4b6c368cad3"
+      },
+      {
+        "path": "source/SC4032E0-PSG.header.bin",
+        "sha256": "ef7cb10cdda4365edfbe9c7b8e6c40c4dda9ca5a7135fc7a65f2e99a144a6e42"
+      },
+      {
+        "path": "source/SC4032E0-PSG.header.http",
+        "sha256": "245f904aca521b559e261f2e610b10677e8450f9bb6f4df35bd2f49849d7374e"
+      },
+      {
+        "path": "source/SC4032EP-Hypnogram.edf",
+        "sha256": "0ef073c5cfba31459732be96cc51e7106d5650c1db1b9669f10c0482844c5641"
+      },
+      {
+        "path": "source/SC4041E0-27780.fpz-cz.bin",
+        "sha256": "29820d7feba0875fd8d4a5119583505234288e96246608e4fb7b4565ce31ff02"
+      },
+      {
+        "path": "source/SC4041E0-27780.fpz-cz.http",
+        "sha256": "b9cf9c4e945bbccb2838243b9d0a16f26eab0e53832baa14c64a295097436c96"
+      },
+      {
+        "path": "source/SC4041E0-PSG.header.bin",
+        "sha256": "6d8d79dda8248da068bbdc57465f386ca82411b45da02374639c5d8ef2dafba3"
+      },
+      {
+        "path": "source/SC4041E0-PSG.header.http",
+        "sha256": "922e0e77f9281795849bd3f35d06eed1bc1f69bc5146b3c3fb4071bac8fdf10c"
+      },
+      {
+        "path": "source/SC4041EC-Hypnogram.edf",
+        "sha256": "da33d90216e031a6b04c9ebaddcdf7abc223f1e61fd5899093815c7aea65e39a"
+      },
+      {
+        "path": "source/SC4042E0-31500.fpz-cz.bin",
+        "sha256": "28592c7ea4c00c2484bdfea49b27c8b3ba1b86b48d2f3be97a7b6b94e0f7e6cd"
+      },
+      {
+        "path": "source/SC4042E0-31500.fpz-cz.http",
+        "sha256": "f672edfdcbfe8625da17b6b2df56714fbc06b5e99ced8a2932966dc5df88bc89"
+      },
+      {
+        "path": "source/SC4042E0-PSG.header.bin",
+        "sha256": "8ee588441be5dac19c2219608719cc87455db48d935a0c3b7beebd79b8f87e9b"
+      },
+      {
+        "path": "source/SC4042E0-PSG.header.http",
+        "sha256": "f66de3c13c3a588415c9a7833ebb5a8fc3586f60e2837925349d0745992974ae"
+      },
+      {
+        "path": "source/SC4042EC-Hypnogram.edf",
+        "sha256": "28ece9383d5c49f375a34d63c1226cd0eb8c5a4bb9f887eb80c18caccd3bc544"
+      },
+      {
+        "path": "source/SC4051E0-38340.fpz-cz.bin",
+        "sha256": "6622d7b1ba645167a94e13b7cb73c1a8d75e97c681fec18cc593ff96028e61d7"
+      },
+      {
+        "path": "source/SC4051E0-38340.fpz-cz.http",
+        "sha256": "a4f08488f7e4ff02a39cacf31a9cfd603d488cc3f5b92763d5d59a52fc5e98e5"
+      },
+      {
+        "path": "source/SC4051E0-PSG.header.bin",
+        "sha256": "6abd568949b3fe360c11342851ae6b1a4d427695c1d3022a9dbd72901b26e040"
+      },
+      {
+        "path": "source/SC4051E0-PSG.header.http",
+        "sha256": "5b2b73c0e8d6977e52ce78dffc4bb6913e892bac8b8cad7d2c01d4c492f8b7dc"
+      },
+      {
+        "path": "source/SC4051EC-Hypnogram.edf",
+        "sha256": "3551410c52b819efbe6297d333ee729e4f5c7ba11c0cae6d321feee79a39ed43"
+      },
+      {
+        "path": "source/SC4052EC-Hypnogram.edf",
+        "sha256": "4b3f236c98808407386c5c815ee0e2f68330e902dba3b744625981858cb668d9"
+      },
+      {
+        "path": "source/SC4061EC-Hypnogram.edf",
+        "sha256": "a99705c2b75462acb6d422681526265e476f0b01708eee2e845d0d89b5aa1ae8"
+      },
+      {
+        "path": "source/SC4062E0-47190.fpz-cz.bin",
+        "sha256": "39cc5c262eb31b93965f9498dbd90c048667275b3647af5a544927b6bf4576bf"
+      },
+      {
+        "path": "source/SC4062E0-47190.fpz-cz.http",
+        "sha256": "6b0c70904726b18c7804d6bcfb1815d4d28e3985c1f4cb03bd70185ad9fc731c"
+      },
+      {
+        "path": "source/SC4062E0-PSG.header.bin",
+        "sha256": "e88d0d6da3e64d8505abc3763ba231d2fec4f60a47fcd569e969034474ff98c2"
+      },
+      {
+        "path": "source/SC4062E0-PSG.header.http",
+        "sha256": "1247804044b8492b06ac685fc73f5c25027daac6ee5e1db0794d16330d0066eb"
+      },
+      {
+        "path": "source/SC4062EC-Hypnogram.edf",
+        "sha256": "2f22cf8744e481f3fcb08b22ed884a7b382f5a7d88fea5a13afb6f526ad55e40"
+      },
+      {
+        "path": "source/SC4071EC-Hypnogram.edf",
+        "sha256": "f81cfe51fa83a91096e4ba0538168ada9f604e8cb5f9c40849ebdd22c1cfeafd"
+      },
+      {
+        "path": "source/SC4072EH-Hypnogram.edf",
+        "sha256": "a87fa7816b6b5c82b2d4d1f9d4b7ff3984232ab2af2a54eeb4b705cfba446f5a"
+      },
+      {
+        "path": "source/SC4081E0-27150.fpz-cz.bin",
+        "sha256": "f37f1d68acae24ceb92042b47e4530cdf87a9ff3d1626a324e0082f4479cfb46"
+      },
+      {
+        "path": "source/SC4081E0-27150.fpz-cz.http",
+        "sha256": "2b6c414cea129fb01c8977562ec62f2470d7577eab29fa754ace3228cbaa1c55"
+      },
+      {
+        "path": "source/SC4081E0-PSG.header.bin",
+        "sha256": "6c1783769e1b886a0d349286bb8d42ea6bbafdd0bd8e676088ecfcc89e0241c5"
+      },
+      {
+        "path": "source/SC4081E0-PSG.header.http",
+        "sha256": "f2ce848d3df44043b5dbdc565a7118883c8f9e818d3986433dc8172486226432"
+      },
+      {
+        "path": "source/SC4081EC-Hypnogram.edf",
+        "sha256": "626b6c685079aa3d185f7af69098b973940733e0cbe9c5d7435495afafdcca2f"
+      },
+      {
+        "path": "source/SC4082E0-43470.fpz-cz.bin",
+        "sha256": "596697905c02eecbfc3d187964242430602879064285b01cb83dee1b47bfa456"
+      },
+      {
+        "path": "source/SC4082E0-43470.fpz-cz.http",
+        "sha256": "ca473dca6b1c711debdc6b16902f0b6c62200b70fbe7a844985298a0347adf88"
+      },
+      {
+        "path": "source/SC4082E0-PSG.header.bin",
+        "sha256": "e8e44e24d5af21656fcca483053f8d485ea7d0c410d60dd62e03ed3388b2ae6a"
+      },
+      {
+        "path": "source/SC4082E0-PSG.header.http",
+        "sha256": "fcc379493617b4dd4f1dc8a190bfb03cd5eaa66dbd63ba31c07899a749a4218d"
+      },
+      {
+        "path": "source/SC4082EP-Hypnogram.edf",
+        "sha256": "6e51f4ff704d9d0d82fdfd0faf32fa746c596a7f9647708ca5e7a3c0736ac841"
+      },
+      {
+        "path": "source/SC4091EC-Hypnogram.edf",
+        "sha256": "6200f80f2314fc7aefc05c1c7a745776d2631f20115d818b6dcecae663c590d9"
+      },
+      {
+        "path": "source/SC4092E0-34440.fpz-cz.bin",
+        "sha256": "0633c27ac74ee3b16b22539e84dda558ba585e66b5f3c85314b010abc7cc83ce"
+      },
+      {
+        "path": "source/SC4092E0-34440.fpz-cz.http",
+        "sha256": "ad39579396177bbd7e11229a26ee02d691646cdf314e05538ecaeb96848bc097"
+      },
+      {
+        "path": "source/SC4092E0-48000.fpz-cz.bin",
+        "sha256": "fd62117f53029f10efb00b254ec6836d720ef6906be3f6fe929989a9b0c809d0"
+      },
+      {
+        "path": "source/SC4092E0-48000.fpz-cz.http",
+        "sha256": "73eb651f2e274fb36bafafcfa51dc51c304ced7e7c9ad9b32a48bff1973e00fc"
+      },
+      {
+        "path": "source/SC4092E0-55590.fpz-cz.bin",
+        "sha256": "6d79b29f6ccfe81355a849ccdaddcbf9b45209a9532b380a7149b2ee150abf81"
+      },
+      {
+        "path": "source/SC4092E0-55590.fpz-cz.http",
+        "sha256": "e593cfbbc50c0e5d4a04d18ed7d605265a3f12f1460738a8dc278f43086d67b0"
+      },
+      {
+        "path": "source/SC4092E0-55710.fpz-cz.bin",
+        "sha256": "6ee1da2c304617708732da3d01a6d458c2db98f3a58fe800b2dfd088cfb5ae37"
+      },
+      {
+        "path": "source/SC4092E0-55710.fpz-cz.http",
+        "sha256": "5ceea02e862d601f71414448810af3ca368c85ab61174e199cc6ef029d8ef5b2"
+      },
+      {
+        "path": "source/SC4092E0-56370.fpz-cz.bin",
+        "sha256": "bcfe2cfb31cd24f2ecd8513d1f9757c914a17fd2f96ccdb9d01b1c91dc41f6bb"
+      },
+      {
+        "path": "source/SC4092E0-56370.fpz-cz.http",
+        "sha256": "f7287a7998a551f3eb05f88abbd26dc676fe5c658108122e6c71b1e01c98d875"
+      },
+      {
+        "path": "source/SC4092E0-PSG.header.bin",
+        "sha256": "6937c16cfea72b38f77ff037ab3af3db2178143e4ccbcd17486adf6d7c307ba6"
+      },
+      {
+        "path": "source/SC4092E0-PSG.header.http",
+        "sha256": "66d4f6fdb974cc43cf1b7b23f1adfc483c08be3e4d3a4416d4e14dbebf876d51"
+      },
+      {
+        "path": "source/SC4092EC-Hypnogram.edf",
+        "sha256": "d8798c39a56fafbfbb54b371308e4f87913582666fabb3e4b8d765bf0fc4eb21"
+      },
+      {
+        "path": "source/SC4101E0-35520.fpz-cz.bin",
+        "sha256": "e6b8906dc13f02fe048bf6d132e4f9f55ddbcf4e77e1ac76777c8bfbb985a231"
+      },
+      {
+        "path": "source/SC4101E0-35520.fpz-cz.http",
+        "sha256": "9d0f3e83c4292c0a612fa351047a452f142a2fefdac3e49a9805b21fcee9aa66"
+      },
+      {
+        "path": "source/SC4101E0-PSG.header.bin",
+        "sha256": "90876ff42dcc0997d34654acc7365d578a0efa35c7116844cee7a5c8384f748f"
+      },
+      {
+        "path": "source/SC4101E0-PSG.header.http",
+        "sha256": "842cefe642b6d9633a2e6898c9e1cab6e39f12586de41402b2f81d29ff1d115a"
+      },
+      {
+        "path": "source/SC4101EC-Hypnogram.edf",
+        "sha256": "1dc87ff1ee449fd66c3254df2073a66c4e1e902ec11143434a82db30eb1622d7"
+      },
+      {
+        "path": "source/SC4102EC-Hypnogram.edf",
+        "sha256": "b87e8a1e4068d0f6784bfd36c5c6fefbf852418941ed6491e50d1ba4e2376f8e"
+      },
+      {
+        "path": "source/SC4111E0-42030.fpz-cz.bin",
+        "sha256": "cc5e09a64e782e019478891cadc6cde4f476df78cddcf08cbc2c8267bcd50866"
+      },
+      {
+        "path": "source/SC4111E0-42030.fpz-cz.http",
+        "sha256": "d7d11e1b7847b92fb4c5d18a96fef7a65935c1dd59dacfde83c2fd149ac71a45"
+      },
+      {
+        "path": "source/SC4111E0-44730.fpz-cz.bin",
+        "sha256": "46e934b925ece0fe2f64da6ecb08a7c8fa6d8597eb8a3cbcdbd1c436238469c1"
+      },
+      {
+        "path": "source/SC4111E0-44730.fpz-cz.http",
+        "sha256": "5781401db85303a09fd19427adfd428f491df7484dcdb09a6ba7b7ff1cc47749"
+      },
+      {
+        "path": "source/SC4111E0-45900.fpz-cz.bin",
+        "sha256": "ce0117cb5b3ff0579546893081c04156f571c41790b6e139b9e63e10d6b71f45"
+      },
+      {
+        "path": "source/SC4111E0-45900.fpz-cz.http",
+        "sha256": "3c8c180e81c30a2d97b04840dd47dccc76629612664a3989bf220b7156898279"
+      },
+      {
+        "path": "source/SC4111E0-48870.fpz-cz.bin",
+        "sha256": "862f0a9ba64dfb91e44e04c8c4dcb35477ebb66fe83da407baeee1b5074588d2"
+      },
+      {
+        "path": "source/SC4111E0-48870.fpz-cz.http",
+        "sha256": "83eb76185491bc8e0e18f3617473f549ca58ffad2018210513a466dea39cfab7"
+      },
+      {
+        "path": "source/SC4111E0-52230.fpz-cz.bin",
+        "sha256": "0bdb40f551961e0fcf63b45372d7b3fbbca5748f2b2aca5ea87baa1b3368d972"
+      },
+      {
+        "path": "source/SC4111E0-52230.fpz-cz.http",
+        "sha256": "a957da8921d3319700f57d9544b7f8fbc040a7b043507af86ffc8c6479128b7b"
+      },
+      {
+        "path": "source/SC4111E0-PSG.header.bin",
+        "sha256": "fb5e47033fe79e14f273901a31d3afe9d48d8e5ec10a58b2221d07c187756748"
+      },
+      {
+        "path": "source/SC4111E0-PSG.header.http",
+        "sha256": "ce0e99039d3dc4a47ed8db72e93b4b2a9fd529445c8acab909345c72d77b757d"
+      },
+      {
+        "path": "source/SC4111EC-Hypnogram.edf",
+        "sha256": "da132682072ae2998ef82d3737a3220685e2483b90cf7042ae819cce675cd6d6"
+      },
+      {
+        "path": "source/SC4112E0-55080.fpz-cz.bin",
+        "sha256": "7b932c3da86a817844dd149c23696f8635f68ced8a86a53e70ef821d71ebb24e"
+      },
+      {
+        "path": "source/SC4112E0-55080.fpz-cz.http",
+        "sha256": "7a56b9d5bcc4f90be2f4158df376ec3e6373aa22833bb86fe2d82f5b56c2db8d"
+      },
+      {
+        "path": "source/SC4112E0-PSG.header.bin",
+        "sha256": "5ab857d28aabf354e63ee4fcd0fd3143fc2be9dcbbbb080f317d2bb817766d5f"
+      },
+      {
+        "path": "source/SC4112E0-PSG.header.http",
+        "sha256": "b4726c5c0437f29229f7f92376b986e8b38b5fc3f5a5ee3ffbadbdcd55d34225"
+      },
+      {
+        "path": "source/SC4112EC-Hypnogram.edf",
+        "sha256": "fbba528361798834f24b7476672ef4958cb695ff9d17c6ea48117c266491a3d3"
+      },
+      {
+        "path": "source/SC4121E0-34230.fpz-cz.bin",
+        "sha256": "858323b7c1180d6c335d4c7783d5f93437c38079224ec29e418936d9561b7778"
+      },
+      {
+        "path": "source/SC4121E0-34230.fpz-cz.http",
+        "sha256": "a38536f1c6e8d659ddea995471f65bdeb87f46937206231f3d508b0183e07584"
+      },
+      {
+        "path": "source/SC4121E0-44280.fpz-cz.bin",
+        "sha256": "aba7f9fd6d6246455048adfda49d9b70efcd916ff8c26f1fef6bcd037a6c5264"
+      },
+      {
+        "path": "source/SC4121E0-44280.fpz-cz.http",
+        "sha256": "33554852f7af46484bed14c85dfe073c611c288b4492c8fb955c28b3d6a9866b"
+      },
+      {
+        "path": "source/SC4121E0-PSG.header.bin",
+        "sha256": "7d6a34f304fdfaf7fd1879315d390236d5225224589df7e405e9efb622cef3e9"
+      },
+      {
+        "path": "source/SC4121E0-PSG.header.http",
+        "sha256": "7b582e5cb5e3ed803ca850c1a593ac6af7f732dee79c0d1a1e4a1ea910392588"
+      },
+      {
+        "path": "source/SC4121EC-Hypnogram.edf",
+        "sha256": "ad90e2e20a9ee3d61e8434f2c2efab49583b31c6ed8350157535a5cb085c88ad"
+      },
+      {
+        "path": "source/SC4122EV-Hypnogram.edf",
+        "sha256": "47a19bf81c9bb6d16afc8f3f7296324420d07bd144372abb97e7aac5637a093c"
+      },
+      {
+        "path": "source/SC4131E0-50520.fpz-cz.bin",
+        "sha256": "503366dda6336a3d6cd4261f29593be4c56a2e5547899a81c83867aa75c8ebad"
+      },
+      {
+        "path": "source/SC4131E0-50520.fpz-cz.http",
+        "sha256": "9bea3f1f1afd49eaffea3d7c6d9be67aa7598928533f3c18d516e6b493ed91e9"
+      },
+      {
+        "path": "source/SC4131E0-PSG.header.bin",
+        "sha256": "9a9b7a9b59529050500de54b62bb2bf65bfe92cea99caa79f77d7fb15881696f"
+      },
+      {
+        "path": "source/SC4131E0-PSG.header.http",
+        "sha256": "e420b27ba3ac6626da5794fb755380afa30e13a512b4f9bdb04cebe4e9ce910f"
+      },
+      {
+        "path": "source/SC4131EC-Hypnogram.edf",
+        "sha256": "d724153bfa0c4267ced28cc975025e5674e13e2ce4e1f751cad6a30e549f9232"
+      },
+      {
+        "path": "source/SC4141E0-48390.fpz-cz.bin",
+        "sha256": "21ae3e2a5495c8ff164de168b022824540464c071646f469769b805b24188415"
+      },
+      {
+        "path": "source/SC4141E0-48390.fpz-cz.http",
+        "sha256": "7468fbd5f6238a91add07543a59c7941073486b943a4093114213a8819f91963"
+      },
+      {
+        "path": "source/SC4141E0-PSG.header.bin",
+        "sha256": "7d64ab1d7b480604269319d7123f9ce411806a3b12fb1e433589c5b63da41176"
+      },
+      {
+        "path": "source/SC4141E0-PSG.header.http",
+        "sha256": "7174cdcb2dfaafe9056255fa81bd17fd73f8172c4ebf4a14c0b644735281931d"
+      },
+      {
+        "path": "source/SC4141EU-Hypnogram.edf",
+        "sha256": "1e8dc03d9a2159752db262cc5ef1b3140f147445de969b9820292eb3861e2b32"
+      },
+      {
+        "path": "source/SC4142EU-Hypnogram.edf",
+        "sha256": "a0e130492b73876fd7cb6a1607a9f83dea31428e14fbba6ebcf28a771aecf3bb"
+      },
+      {
+        "path": "source/SC4151EC-Hypnogram.edf",
+        "sha256": "72e8bf03e6400baac7af5980c340450ebe59a97fca1f5f7ddbe1c94464ddfbf9"
+      },
+      {
+        "path": "source/SC4152E0-54780.fpz-cz.bin",
+        "sha256": "775fd0ccfbba96c698997a919c40c63ccb319f36c458fa2f6f47d42e2d10c67f"
+      },
+      {
+        "path": "source/SC4152E0-54780.fpz-cz.http",
+        "sha256": "1242b631a7abfacc1acf498540eb628f010d1e10d6e00de61cd2481525eaca8d"
+      },
+      {
+        "path": "source/SC4152E0-PSG.header.bin",
+        "sha256": "914ecdc50f76a513d2f73faa53c8f83f794230b4971ed1bc77a25f5401532579"
+      },
+      {
+        "path": "source/SC4152E0-PSG.header.http",
+        "sha256": "d8470c0580ce62d0d1f9a0c89fc6874aefff94da7a7cac49974d50dd56bbb938"
+      },
+      {
+        "path": "source/SC4152EC-Hypnogram.edf",
+        "sha256": "299112b745b5caf02a95ea00c7cc0b007c0f6fe5ce317d2d52d77011bc16f095"
+      },
+      {
+        "path": "source/SC4161E0-20700.fpz-cz.bin",
+        "sha256": "a00ccc025c4e230eebcc9cc018f2ae3e200876b999f7786815a932c2afcfa37a"
+      },
+      {
+        "path": "source/SC4161E0-20700.fpz-cz.http",
+        "sha256": "99322229ce841f9d79376ed7c8dddd55075769da30440bd3435b8c54c3bcf5b4"
+      },
+      {
+        "path": "source/SC4161E0-54210.fpz-cz.bin",
+        "sha256": "229d4426ae3e1294413f459536fc92a05261f6212548ac44cd366c11c96401e8"
+      },
+      {
+        "path": "source/SC4161E0-54210.fpz-cz.http",
+        "sha256": "ee01b70f2aecb93e6853c42dcc88de0e6593ddd25b1373e0a206b0673a14e1a2"
+      },
+      {
+        "path": "source/SC4161E0-PSG.header.bin",
+        "sha256": "60f44915b52f554c52f869f3cc7577bacdc1c4b987adbf3d6e22bbf1f3b510c3"
+      },
+      {
+        "path": "source/SC4161E0-PSG.header.http",
+        "sha256": "0c85e3c08340865c939d8adb62cf6ef4ceaf3f1556ccaf7c38b051507a6a16fa"
+      },
+      {
+        "path": "source/SC4161EC-Hypnogram.edf",
+        "sha256": "407ff5ffa150e618c90ab27dc64e459312b6a05352fd7c39b98cc2d34fc7846f"
+      },
+      {
+        "path": "source/SC4162EC-Hypnogram.edf",
+        "sha256": "a2c9b668ff1a85d607e49ea092f8def51f9c139d4add01b0033dccdcf09c01ba"
+      },
+      {
+        "path": "source/SC4171E0-37230.fpz-cz.bin",
+        "sha256": "ee762382befd4d6c1b7b38d0f4e850dddac1aec66203d5345fd964adb4416aae"
+      },
+      {
+        "path": "source/SC4171E0-37230.fpz-cz.http",
+        "sha256": "318931a277055c613688a873d55747f79266590563c1b0b285c4b13c36921261"
+      },
+      {
+        "path": "source/SC4171E0-PSG.header.bin",
+        "sha256": "7a3d8111c93bdbe4e6159a626b5b1fe30281dee4ca50a3214011463ef0809f89"
+      },
+      {
+        "path": "source/SC4171E0-PSG.header.http",
+        "sha256": "b4c828d6bec5c00f7d76ab890683bbce87e8379e929966a85cae2af98b9737fa"
+      },
+      {
+        "path": "source/SC4171EU-Hypnogram.edf",
+        "sha256": "648653db6ced819f659c8cb3cbd3952a60cac1705b87209fd033268b6b38b749"
+      },
+      {
+        "path": "source/SC4172E0-16470.fpz-cz.bin",
+        "sha256": "e9164a6c018daae8203a82603306fc1088072ad6a309dc8ffc260ddb6d2bead8"
+      },
+      {
+        "path": "source/SC4172E0-16470.fpz-cz.http",
+        "sha256": "02eb90796da0892285933ae46bc4c385bfafb290ae890aa85372a628ed4fe4ba"
+      },
+      {
+        "path": "source/SC4172E0-21060.fpz-cz.bin",
+        "sha256": "d85efe05ea86396082488aea84ebd7005eca20368b4281e630fa781ed70c188a"
+      },
+      {
+        "path": "source/SC4172E0-21060.fpz-cz.http",
+        "sha256": "074020d9e424b59d5158ac534cb2eafeee04b339a56c14d87496c8b1edaa91c9"
+      },
+      {
+        "path": "source/SC4172E0-40590.fpz-cz.bin",
+        "sha256": "b48e1bcd08c0e39c8610d98fb281f4aad23009589d224a48e66469768d3c2199"
+      },
+      {
+        "path": "source/SC4172E0-40590.fpz-cz.http",
+        "sha256": "9d1c63cff5ba996737c9006d5365df1edbc42f2232ad86ec17dd3ad613f4f532"
+      },
+      {
+        "path": "source/SC4172E0-50040.fpz-cz.bin",
+        "sha256": "62530ac3828c312037b44e0649d8ad2ba55d8fefa7f226c351cce020f6aa0cec"
+      },
+      {
+        "path": "source/SC4172E0-50040.fpz-cz.http",
+        "sha256": "3acdf22955d44270962cb6bc54fbf9b5ffb833c63865d1a455371e64fa1afa19"
+      },
+      {
+        "path": "source/SC4172E0-51090.fpz-cz.bin",
+        "sha256": "e022c1e38317d91c8a345137e7b3352f42f009419f1ee731ec3c15e1d88d0bf9"
+      },
+      {
+        "path": "source/SC4172E0-51090.fpz-cz.http",
+        "sha256": "244c4d74105965520a57523f447d83bb1ced7f571cc385214438caad22032180"
+      },
+      {
+        "path": "source/SC4172E0-PSG.header.bin",
+        "sha256": "33e21506b277a6c07389c9f938c3e8a3bd25b9d424508303431ecb077230e18a"
+      },
+      {
+        "path": "source/SC4172E0-PSG.header.http",
+        "sha256": "a25335c469f9dc5c2ab18305ae87764f16deb03f63d414545b36c944d1ab8c8f"
+      },
+      {
+        "path": "source/SC4172EC-Hypnogram.edf",
+        "sha256": "77dd452951e38478a061d5c7f03528670e8eb943091856db3b86ac690229af5f"
+      },
+      {
+        "path": "source/SC4181EC-Hypnogram.edf",
+        "sha256": "9091676b473587c7ec9d35d64464cc0ad3890b6b010418b62aa00d8b6801c5c1"
+      },
+      {
+        "path": "source/SC4182E0-32190.fpz-cz.bin",
+        "sha256": "f840e0e0793ffbbe8e17c6d0bbf92c89d1328292ed596592d7b4b8b224354a24"
+      },
+      {
+        "path": "source/SC4182E0-32190.fpz-cz.http",
+        "sha256": "894ea7f90c04f646ac365ce91ff2a31dec78f3d09035db5b4e67ed8c14dbeb50"
+      },
+      {
+        "path": "source/SC4182E0-PSG.header.bin",
+        "sha256": "924ef37a5403392a44f4af0d56520b5483440eb4bf61beb825c501d236ccfeb5"
+      },
+      {
+        "path": "source/SC4182E0-PSG.header.http",
+        "sha256": "aa581ddcbf922798f9391277d599fd518983403ae5a2ae56d8b7525690d64f22"
+      },
+      {
+        "path": "source/SC4182EC-Hypnogram.edf",
+        "sha256": "07b098b1d478ff8352d0061cdd122e1b5ab0cecf55444a334e4b1c208c79d602"
+      },
+      {
+        "path": "source/SC4191EP-Hypnogram.edf",
+        "sha256": "bf48c5ddcb7a7e8eff489f273e9d3ffe38f693af0843b727df962572a47a3e24"
+      },
+      {
+        "path": "source/SC4192EV-Hypnogram.edf",
+        "sha256": "59bd5ea5c5a74356a284fab834e4e8130e7b95b37566419cc8de057594dc0474"
+      },
+      {
+        "path": "source/deepsleepnet-LICENSE",
+        "sha256": "d8183d8a7dd31a602208b1bf06a8395da730dc5a02dc0f00e97ce2cf2dfdaff2"
+      },
+      {
+        "path": "source/deepsleepnet-prepare.py",
+        "sha256": "b1ae90a4aa1f462b3fbf2d7343d03604a58ae17b41fea6d4e8c074ebb3285673"
+      },
+      {
+        "path": "source/lgfnet-paper.html",
+        "sha256": "2c4daa0b06bd487e03678314deb53073c9fccd683b75f98f1b1f9fa462174fda"
+      },
+      {
+        "path": "source/physionet-dataset.html",
+        "sha256": "cf45c94ba3324e212a757f5b5e31bd31fbfb896cb719e3a5092cd5dfd770f82f"
+      },
+      {
+        "path": "source/physionet-directory.html",
+        "sha256": "1cfacf9a7486dfa06902cb07f474a1b70c9a6f3976f5fd96e409ec8b3ec7bc76"
+      },
+      {
+        "path": "source/physionet-licence.html",
+        "sha256": "c5d2d661a24c5ea46e2afc4e9d537445f57a522376277a9898bd81037f200d01"
+      },
+      {
+        "path": "source/seriessleepnet-paper.html",
+        "sha256": "8fb4d821cd7fb7ef4d8d9e3d080d55eb6b4426a244f89c7a397e940e624e0365"
+      },
+      {
+        "path": "source/sleepfocalnet-README",
+        "sha256": "d193e09b235c85abae456a9fab0c629f220bd23081423a53681c7ed7ccad3ace"
+      },
+      {
+        "path": "source/sleepfocalnet-data_utils.py",
+        "sha256": "5ecc84a597e4538fd97eeab7900f3ff80feaddf2cffd489dcc01bf7e8ae925d2"
+      },
+      {
+        "path": "source/sleepfocalnet-helpers.py",
+        "sha256": "f04f762e4e832878a80e2032c5fc82fc8fdf072204a2b4eceee2e80b89f9c2f4"
+      },
+      {
+        "path": "source/sleepfocalnet-main.ipynb",
+        "sha256": "505ee36a9a782d5d29b102ae57c6697c8703272cc6c1dde31742822a48668a9d"
+      },
+      {
+        "path": "source/sleepfocalnet-paper.html",
+        "sha256": "b929655a732bd101ad3403ba7c7c51526446d02d7780f723ff027177dae7ade3"
+      },
+      {
+        "path": "source/sleepfocalnet-plot_cm.py",
+        "sha256": "099fa690c8872854ed4ecf1208abb633cacf2b3858b23301cc28304f5c58d1d3"
+      },
+      {
+        "path": "source/sleepfocalnet-repo.html",
+        "sha256": "962c23a3fd0843fa2336fcae514fb1fe8c365a3847f7c356721cc4933eaf1809"
+      },
+      {
+        "path": "source/manifest.csv",
+        "sha256": "44e344eb6eb062c2f38b1ceb22f862c6d7320f7ace3fa9cb22f9ad5867011ea7"
+      },
+      {
+        "path": "eligible_epochs.csv",
+        "sha256": "45d2ea80e67e5f7607ab3b1c18e61240633aaa5a79c5c05ba69c5be4415e75c8"
+      },
+      {
+        "path": "selected_units.csv",
+        "sha256": "9940ddd2203c9e52a2ac834711c474c0d890cfe96627cf8977cc7e99a2e139ed"
+      }
+    ],
+    "licence": "Open Data Commons Attribution License v1.0. Section 4.2(b) requires redistributors to “Include a copy of this License or its Uniform Resource Identifier (URI)”. https://physionet.org/content/sleep-edfx/view-license/1.0.0/",
+    "name": "PhysioNet Sleep-EDF Database Expanded 1.0.0",
+    "retrieved": "2026-11-25",
+    "url": "https://physionet.org/content/sleep-edfx/1.0.0/"
+  },
+  "split": {
+    "description": "The pooled outer test epochs of the published Sleep-EDF-20 leave-one-subject-out protocol. The 39 Sleep Cassette nights from subjects 00 through 19 are assigned to 20 test folds by subject. Exclude movement and unknown labels, merge R&K stages 3 and 4, and retain up to 60 scored epochs before first sleep and after last sleep in each night as in the released DeepSleepNet preprocessing.",
+    "kind": "official",
+    "sample": 40,
+    "seed": 20261123,
+    "strata": "stage",
+    "test_units_total": 42308
+  },
+  "target": {
+    "column": "stage",
+    "labels": {
+      "N1": "N1",
+      "N2": "N2",
+      "N3": "N3",
+      "REM": "REM",
+      "W": "Wake"
+    },
+    "type": "label"
+  },
+  "title": "Sleep staging from EEG",
+  "track": "direct",
+  "unit": "One 30-second EEG epoch",
+  "version": "1"
+}

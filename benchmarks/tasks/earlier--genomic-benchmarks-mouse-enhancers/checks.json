@@ -1,0 +1,93 @@
+{
+  "allow_missing_specialist": false,
+  "card_sha256": "d898815f5333cd27ac9f1c08e58f54205b1e344f733f9a151868ef30ad859450",
+  "gates": {
+    "floor_declared": {
+      "status": "pass"
+    },
+    "no_identifiers": {
+      "status": "pass"
+    },
+    "no_labelled_target": {
+      "status": "pass"
+    },
+    "observation_roundtrip": {
+      "status": "pass"
+    },
+    "records": {
+      "status": "pass"
+    },
+    "schema": {
+      "status": "pass"
+    },
+    "source_sha256": {
+      "status": "pass"
+    },
+    "specialist_evidence": {
+      "status": "pass"
+    },
+    "target_not_observed": {
+      "status": "pass"
+    },
+    "token_budget": {
+      "status": "pass"
+    }
+  },
+  "grading_sha256": "eda68ea7187dab1b5570f9e448d7a966f8a3ed11b3c523271b40351595a2e232",
+  "max_estimated_tokens": 1464.0,
+  "prompts_sha256": "d6028d00c984b2a7214eddaf260aef67a54c500d9b10d8545d62356091519d5c",
+  "records_sha256": "ee78d671a23a573366e4ec7fe84e0c9cbe0980698565a7f33cbc4ac18890a2da",
+  "seed": 20261123,
+  "source_files": [
+    {
+      "path": "dummy_mouse_enhancers_ensembl_v0.zip",
+      "sha256": "8b6a1fd2e943eae6ea7d05953ccfafe7843a9445397cb163ff9f499bab56b82a"
+    },
+    {
+      "path": "dummy_mouse_enhancers_ensembl_test.csv.gz",
+      "sha256": "98276934f9c3432788026655e526e1d6d7ec4eb9b17715d8a140fc4a608588f8"
+    }
+  ],
+  "units": [
+    "u001",
+    "u002",
+    "u003",
+    "u004",
+    "u005",
+    "u006",
+    "u007",
+    "u008",
+    "u009",
+    "u010",
+    "u011",
+    "u012",
+    "u013",
+    "u014",
+    "u015",
+    "u016",
+    "u017",
+    "u018",
+    "u019",
+    "u020",
+    "u021",
+    "u022",
+    "u023",
+    "u024",
+    "u025",
+    "u026",
+    "u027",
+    "u028",
+    "u029",
+    "u030",
+    "u031",
+    "u032",
+    "u033",
+    "u034",
+    "u035",
+    "u036",
+    "u037",
+    "u038",
+    "u039",
+    "u040"
+  ]
+}

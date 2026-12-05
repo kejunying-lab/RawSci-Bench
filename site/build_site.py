@@ -4,6 +4,7 @@
 Numbers come from the stored experiment tables, verified specialist lists, benchmark catalogue,
 and live run state under exp1/.
 """
+import os
 import csv
 import json
 import math
@@ -13,11 +14,11 @@ from datetime import date
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parent
+ROOT = Path(os.environ.get("RAWSCI_ROOT", Path(__file__).resolve().parents[1]))
 DATA = ROOT / "data"
-VERIFIED = ROOT / "workers" / "nature-2026-11-27" / "specialist-lists" / "output"
-ASSETS = Path("/Users/A.Y/Documents/Manual Library/Dendron/notes/assets/raw-data-benchmarks-2026-11-22")
-EXP = Path("/Users/A.Y/Documents/Manual Library/Dendron/.cache/raw-data-bench-2026-11-22/rawbench-work/exp1")
+VERIFIED = Path(os.environ.get("RAWSCI_SPECIALISTS", ROOT / "benchmarks/specialists"))
+ASSETS = (Path(os.environ.get("RAWSCI_CATALOGUE", Path(os.environ.get("RAWSCI_ROOT", Path(__file__).resolve().parents[1])) / "catalogue")))
+EXP = (Path(os.environ.get("RAWSCI_EXPERIMENT", Path(os.environ.get("RAWSCI_ROOT", Path(__file__).resolve().parents[1])) / "experiment/exp1")))
 
 NAMES = {
     "care-enzyme-class": "CARE enzyme class",
@@ -482,9 +483,9 @@ def specimens(tests):
     for cid, tab, kind in SPECIMENS:
         if cid not in tests:
             continue
-        path = EXP / "conversions" / cid / "prompts.jsonl"
+        path = ROOT / "benchmarks/tasks" / cid / "prompts.jsonl"
         if not path.is_file():
-            raise SystemExit(f"Cannot proceed - required data file not found: {path}")
+            continue
         try:
             with path.open() as fh:
                 row = next(r for r in (json.loads(l) for l in fh) if r.get("view") == "record")
@@ -513,6 +514,10 @@ def specimens(tests):
 
 def data():
     tests = {r["test"]: r for r in required_rows(DATA / "tests.csv")}
+    for row in required_rows(DATA / "standing.csv"):
+        TASK_REGIME[row["test"]] = row["regime"]
+        if row["channel_class"] == "dense":
+            DENSE_TASKS.add(row["test"])
     scores = required_rows(DATA / "scores.csv")
     pairs = rows("pairs_strict.csv")
     paired_spec = rows("paired_specialist.csv")

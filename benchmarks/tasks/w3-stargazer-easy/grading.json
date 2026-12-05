@@ -1,0 +1,147 @@
+{
+  "seed": 20261123,
+  "task_id": "w3-stargazer-easy",
+  "units": {
+    "u001": {
+      "meta": {
+        "source_task": "seed1108_diff2"
+      },
+      "source_id": "seed1108_diff2",
+      "target": "{\"planets\":[{\"P_days\":5.282604899978743,\"m_sin_i_mjup\":0.2165424305323419,\"e\":0.24063960113874278,\"inc_rad\":1.0033670380557702,\"Omega_rad\":0.0,\"omega_rad\":3.9677545382639727,\"l_rad\":6.235195228595941,\"m_true_mjup\":null}]}"
+    },
+    "u002": {
+      "meta": {
+        "source_task": "seed1206_diff2"
+      },
+      "source_id": "seed1206_diff2",
+      "target": "{\"planets\":[{\"P_days\":47.59328201435763,\"m_sin_i_mjup\":0.9524371717028225,\"e\":0.0083095703231757,\"inc_rad\":1.2978431147979057,\"Omega_rad\":0.0,\"omega_rad\":0.3003946593338256,\"l_rad\":4.763510088041291,\"m_true_mjup\":null}]}"
+    },
+    "u003": {
+      "meta": {
+        "source_task": "seed1457_diff2"
+      },
+      "source_id": "seed1457_diff2",
+      "target": "{\"planets\":[{\"P_days\":5.074878475651281,\"m_sin_i_mjup\":0.7407055107283638,\"e\":0.5278069478680909,\"inc_rad\":1.3555252195816456,\"Omega_rad\":0.0,\"omega_rad\":0.4340887995705267,\"l_rad\":5.962974287416833,\"m_true_mjup\":null}]}"
+    },
+    "u004": {
+      "meta": {
+        "source_task": "seed1508_diff2"
+      },
+      "source_id": "seed1508_diff2",
+      "target": "{\"planets\":[{\"P_days\":2.571700697479127,\"m_sin_i_mjup\":0.13399020306716108,\"e\":0.6610050555298865,\"inc_rad\":0.8839003198497812,\"Omega_rad\":0.0,\"omega_rad\":2.9233337031609197,\"l_rad\":5.021958865300891,\"m_true_mjup\":null}]}"
+    },
+    "u005": {
+      "meta": {
+        "source_task": "seed1560_diff2"
+      },
+      "source_id": "seed1560_diff2",
+      "target": "{\"planets\":[{\"P_days\":5.2037668249649,\"m_sin_i_mjup\":0.12483603408589389,\"e\":0.41164196995999536,\"inc_rad\":0.5390113486173187,\"Omega_rad\":0.0,\"omega_rad\":4.131863574837326,\"l_rad\":1.1263083900965407,\"m_true_mjup\":null}]}"
+    },
+    "u006": {
+      "meta": {
+        "source_task": "seed1665_diff2"
+      },
+      "source_id": "seed1665_diff2",
+      "target": "{\"planets\":[{\"P_days\":8.227823113521822,\"m_sin_i_mjup\":0.18856188737954052,\"e\":0.2380259638346572,\"inc_rad\":1.1759806463324751,\"Omega_rad\":0.0,\"omega_rad\":1.6583337151630537,\"l_rad\":0.42203080943331095,\"m_true_mjup\":null}]}"
+    },
+    "u007": {
+      "meta": {
+        "source_task": "seed1743_diff2"
+      },
+      "source_id": "seed1743_diff2",
+      "target": "{\"planets\":[{\"P_days\":11.08836531392206,\"m_sin_i_mjup\":0.05784418373795791,\"e\":0.3160095361085614,\"inc_rad\":0.33191781733861286,\"Omega_rad\":0.0,\"omega_rad\":1.6797639325319151,\"l_rad\":6.180653172520666,\"m_true_mjup\":null}]}"
+    },
+    "u008": {
+      "meta": {
+        "source_task": "seed210_diff2"
+      },
+      "source_id": "seed210_diff2",
+      "target": "{\"planets\":[{\"P_days\":15.997192445697292,\"m_sin_i_mjup\":0.13562812462439788,\"e\":0.16495413927323374,\"inc_rad\":1.2623832070452985,\"Omega_rad\":0.0,\"omega_rad\":5.791701526563831,\"l_rad\":5.862281094061956,\"m_true_mjup\":null},{\"P_days\":21.677879347852112,\"m_sin_i_mjup\":0.2577946463053301,\"e\":0.012055013816505361,\"inc_rad\":1.479193219804636,\"Omega_rad\":0.0,\"omega_rad\":3.010272251432373,\"l_rad\":1.3536210212206488,\"m_true_mjup\":null}]}"
+    },
+    "u009": {
+      "meta": {
+        "source_task": "seed300016_diff1"
+      },
+      "source_id": "seed300016_diff1",
+      "target": "{\"planets\":[{\"P_days\":3.52060017387746,\"m_sin_i_mjup\":0.5496362316701378,\"e\":0.06104776182218792,\"inc_rad\":1.3413013161058038,\"Omega_rad\":0.0,\"omega_rad\":6.224339606950003,\"l_rad\":2.04700816226782,\"m_true_mjup\":null}]}"
+    },
+    "u010": {
+      "meta": {
+        "source_task": "seed300025_diff1"
+      },
+      "source_id": "seed300025_diff1",
+      "target": "{\"planets\":[{\"P_days\":278.0081083866683,\"m_sin_i_mjup\":0.9464478666274545,\"e\":0.06451686083276106,\"inc_rad\":1.3691128192606699,\"Omega_rad\":0.0,\"omega_rad\":3.8739300807166526,\"l_rad\":5.097324045363264,\"m_true_mjup\":null}]}"
+    },
+    "u011": {
+      "meta": {
+        "source_task": "seed300042_diff1"
+      },
+      "source_id": "seed300042_diff1",
+      "target": "{\"planets\":[{\"P_days\":43.04768418119342,\"m_sin_i_mjup\":0.4676023617064692,\"e\":0.2978159648265125,\"inc_rad\":1.5518589480615974,\"Omega_rad\":0.0,\"omega_rad\":6.278753351086116,\"l_rad\":3.8501320704366115,\"m_true_mjup\":null}]}"
+    },
+    "u012": {
+      "meta": {
+        "source_task": "seed300060_diff1"
+      },
+      "source_id": "seed300060_diff1",
+      "target": "{\"planets\":[{\"P_days\":49.58199914248355,\"m_sin_i_mjup\":0.19251085089826125,\"e\":0.6640720140866377,\"inc_rad\":0.769388358025974,\"Omega_rad\":0.0,\"omega_rad\":5.709746281998794,\"l_rad\":0.9532099225523005,\"m_true_mjup\":null}]}"
+    },
+    "u013": {
+      "meta": {
+        "source_task": "seed300069_diff1"
+      },
+      "source_id": "seed300069_diff1",
+      "target": "{\"planets\":[{\"P_days\":3.0856885443784896,\"m_sin_i_mjup\":0.6129846210813422,\"e\":0.004164071107817944,\"inc_rad\":0.2986159269070725,\"Omega_rad\":0.0,\"omega_rad\":4.234445723314354,\"l_rad\":4.679230503609921,\"m_true_mjup\":null}]}"
+    },
+    "u014": {
+      "meta": {
+        "source_task": "seed300078_diff1"
+      },
+      "source_id": "seed300078_diff1",
+      "target": "{\"planets\":[{\"P_days\":9.93898008726128,\"m_sin_i_mjup\":0.3092907516917904,\"e\":0.446187184359091,\"inc_rad\":1.0394742819845848,\"Omega_rad\":0.0,\"omega_rad\":5.604421412146429,\"l_rad\":4.754598326084054,\"m_true_mjup\":null}]}"
+    },
+    "u015": {
+      "meta": {
+        "source_task": "seed300087_diff1"
+      },
+      "source_id": "seed300087_diff1",
+      "target": "{\"planets\":[{\"P_days\":142.76577307349913,\"m_sin_i_mjup\":0.11928720090082583,\"e\":0.14107938935777978,\"inc_rad\":1.324415030881254,\"Omega_rad\":0.0,\"omega_rad\":4.107689003110588,\"l_rad\":1.7162525599062537,\"m_true_mjup\":null}]}"
+    },
+    "u016": {
+      "meta": {
+        "source_task": "seed300092_diff1"
+      },
+      "source_id": "seed300092_diff1",
+      "target": "{\"planets\":[{\"P_days\":25.01150668939837,\"m_sin_i_mjup\":0.28647574224071987,\"e\":0.19650288481665334,\"inc_rad\":0.7629144886565744,\"Omega_rad\":0.0,\"omega_rad\":4.443646405006133,\"l_rad\":0.20679949841241374,\"m_true_mjup\":null}]}"
+    },
+    "u017": {
+      "meta": {
+        "source_task": "seed300116_diff1"
+      },
+      "source_id": "seed300116_diff1",
+      "target": "{\"planets\":[{\"P_days\":12.710080966899728,\"m_sin_i_mjup\":0.30217470515604083,\"e\":0.5939043759977897,\"inc_rad\":0.9447358522345215,\"Omega_rad\":0.0,\"omega_rad\":1.75725981007319,\"l_rad\":1.2881551570298226,\"m_true_mjup\":null}]}"
+    },
+    "u018": {
+      "meta": {
+        "source_task": "seed300119_diff1"
+      },
+      "source_id": "seed300119_diff1",
+      "target": "{\"planets\":[{\"P_days\":7.703042978401428,\"m_sin_i_mjup\":0.62987397847978,\"e\":0.33061328206195906,\"inc_rad\":1.4552515066812453,\"Omega_rad\":0.0,\"omega_rad\":1.0286604889110327,\"l_rad\":5.092615308662491,\"m_true_mjup\":null}]}"
+    },
+    "u019": {
+      "meta": {
+        "source_task": "seed44_diff2"
+      },
+      "source_id": "seed44_diff2",
+      "target": "{\"planets\":[{\"P_days\":15.276509330622872,\"m_sin_i_mjup\":0.8676966011628677,\"e\":0.08390489158250537,\"inc_rad\":0.9064632638554622,\"Omega_rad\":0.0,\"omega_rad\":2.584907341708092,\"l_rad\":6.187088058844208,\"m_true_mjup\":null}]}"
+    },
+    "u020": {
+      "meta": {
+        "source_task": "seed503_diff2"
+      },
+      "source_id": "seed503_diff2",
+      "target": "{\"planets\":[{\"P_days\":68.54561629263888,\"m_sin_i_mjup\":0.1068977207421565,\"e\":0.35518164664297874,\"inc_rad\":0.11869689828888878,\"Omega_rad\":0.0,\"omega_rad\":2.3188581842572766,\"l_rad\":0.13234271317278834,\"m_true_mjup\":null}]}"
+    }
+  },
+  "version": "1"
+}

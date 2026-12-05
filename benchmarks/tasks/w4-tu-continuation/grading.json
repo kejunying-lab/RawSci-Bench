@@ -1,0 +1,207 @@
+{
+  "seed": 20261123,
+  "task_id": "w4-tu-continuation",
+  "units": {
+    "u001": {
+      "meta": {},
+      "source_id": "A0A069D6R8-178",
+      "target": "IGLLIMFTGL"
+    },
+    "u002": {
+      "meta": {},
+      "source_id": "A0A081BAC4-125",
+      "target": "MVRALQNDVS"
+    },
+    "u003": {
+      "meta": {},
+      "source_id": "A0A0B4XKK2-459",
+      "target": "VALAWGHRPA"
+    },
+    "u004": {
+      "meta": {},
+      "source_id": "A0A0D7WBS9-185",
+      "target": "ADDYHHTMKI"
+    },
+    "u005": {
+      "meta": {},
+      "source_id": "A0A0H3J4F4-185",
+      "target": "DDLSGIYSAS"
+    },
+    "u006": {
+      "meta": {},
+      "source_id": "A0A0J7XKL3-157",
+      "target": "PYIGPLIIAG"
+    },
+    "u007": {
+      "meta": {},
+      "source_id": "A0A0K1NJ56-229",
+      "target": "YGILDKETNG"
+    },
+    "u008": {
+      "meta": {},
+      "source_id": "A0A1G5PXF8-096",
+      "target": "KLRPRGFQLV"
+    },
+    "u009": {
+      "meta": {},
+      "source_id": "A0A1H0WRT6-093",
+      "target": "QYQKGKAGEA"
+    },
+    "u010": {
+      "meta": {},
+      "source_id": "A0A1H8UI47-049",
+      "target": "FTGTSLLRGY"
+    },
+    "u011": {
+      "meta": {},
+      "source_id": "A0A1M7YWK9-256",
+      "target": "IRFFEQLGRT"
+    },
+    "u012": {
+      "meta": {},
+      "source_id": "A0A1S8TSI1-614",
+      "target": "SSIGETNINN"
+    },
+    "u013": {
+      "meta": {},
+      "source_id": "A0A1W0B1Q1-041",
+      "target": "GITPIDDPCF"
+    },
+    "u014": {
+      "meta": {},
+      "source_id": "A0A1W0B1Q1-108",
+      "target": "SEMPAVENNL"
+    },
+    "u015": {
+      "meta": {},
+      "source_id": "A0A255Z4G2-318",
+      "target": "LKNVQVIDFE"
+    },
+    "u016": {
+      "meta": {},
+      "source_id": "A0A286RKE4-115",
+      "target": "DRRHAERCLN"
+    },
+    "u017": {
+      "meta": {},
+      "source_id": "A0A2M8RV61-055",
+      "target": "EIITIVAKSL"
+    },
+    "u018": {
+      "meta": {},
+      "source_id": "A0A2M9R479-213",
+      "target": "PDRFIHLIYW"
+    },
+    "u019": {
+      "meta": {},
+      "source_id": "A0A2S7XTW7-076",
+      "target": "ERLSRESVVI"
+    },
+    "u020": {
+      "meta": {},
+      "source_id": "A0A345YJ50-266",
+      "target": "HIPSDYVNDE"
+    },
+    "u021": {
+      "meta": {},
+      "source_id": "A0A368LGX1-032",
+      "target": "LALSETVGDA"
+    },
+    "u022": {
+      "meta": {},
+      "source_id": "A0A370X8F7-062",
+      "target": "VGYQHCQQLA"
+    },
+    "u023": {
+      "meta": {},
+      "source_id": "A0A399FD46-072",
+      "target": "LESAPGSGAS"
+    },
+    "u024": {
+      "meta": {},
+      "source_id": "A0A495IV12-067",
+      "target": "KRKNFCAIGW"
+    },
+    "u025": {
+      "meta": {},
+      "source_id": "A0A4R6P1C6-309",
+      "target": "TVGPYGEAQS"
+    },
+    "u026": {
+      "meta": {},
+      "source_id": "A0A4Y9SYL9-223",
+      "target": "EIHHGGKAWN"
+    },
+    "u027": {
+      "meta": {},
+      "source_id": "A0A5S4H833-405",
+      "target": "TCEWRTAQYG"
+    },
+    "u028": {
+      "meta": {},
+      "source_id": "A0A6M7TRN6-389",
+      "target": "RFGRHTLVPA"
+    },
+    "u029": {
+      "meta": {},
+      "source_id": "A0A7W9AGE9-152",
+      "target": "FDYYIKNISH"
+    },
+    "u030": {
+      "meta": {},
+      "source_id": "A0A839G8G4-193",
+      "target": "LKIKALQAEY"
+    },
+    "u031": {
+      "meta": {},
+      "source_id": "A0A841ANZ0-077",
+      "target": "GGNEIYLEIA"
+    },
+    "u032": {
+      "meta": {},
+      "source_id": "A0A851HRE9-182",
+      "target": "WLLSISRVPA"
+    },
+    "u033": {
+      "meta": {},
+      "source_id": "A0AA41WC66-050",
+      "target": "NAEIRLRDIY"
+    },
+    "u034": {
+      "meta": {},
+      "source_id": "A0ABN1N915-031",
+      "target": "NPQQPPLRFS"
+    },
+    "u035": {
+      "meta": {},
+      "source_id": "A0ABU5U469-051",
+      "target": "VLIKARTVIS"
+    },
+    "u036": {
+      "meta": {},
+      "source_id": "A0ABV3J498-116",
+      "target": "ATRETGLPHD"
+    },
+    "u037": {
+      "meta": {},
+      "source_id": "A0ABV5WPB7-050",
+      "target": "AFNASQLIPP"
+    },
+    "u038": {
+      "meta": {},
+      "source_id": "A0ABX6V2J1-085",
+      "target": "AKRLSVSDLS"
+    },
+    "u039": {
+      "meta": {},
+      "source_id": "A0ABX9E086-290",
+      "target": "GKVQLIKPAD"
+    },
+    "u040": {
+      "meta": {},
+      "source_id": "A0ABZ0WPM0-083",
+      "target": "RLQRGERIWL"
+    }
+  },
+  "version": "1"
+}

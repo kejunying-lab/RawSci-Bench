@@ -1,0 +1,134 @@
+{
+  "bars": {
+    "floor": {
+      "answers": {
+        "strategy": "constant",
+        "value": "cortical layer 2-3 excitatory neuron B"
+      },
+      "kind": "Majority class of the complete eligible query split"
+    },
+    "human": null,
+    "specialist": {
+      "locator": "scGPT results table on slide 29, Multiple Sclerosis fine-tuned Accuracy",
+      "name": "scGPT",
+      "score": 0.856,
+      "snippet": "Multiple Sclerosis | scGPT | 0.856",
+      "url": "https://www.cs.cmu.edu/~jianma/talks/LLM-CGSI-slides-public.pdf#page=30"
+    }
+  },
+  "comparability": "The scGPT score is from its complete released reference/query evaluation. The verified matching ScDiVa release reports 84.4%. Higher nominal scores from scMMGPT and the SC-MAMBA2 figure lack independently verified query membership. The prompt preserves all nonzero float32 values in the released 3,000-gene panel at round-trip precision. The direct score will use the sampled query cells, with the full reference/query label vocabulary. Invalid answers and abstentions count as wrong. Majority and matched replacement use the same sampled cells and keys. Classification accuracy is exploratory. Upstream dataset: https://www.ebi.ac.uk/gxa/sc/experiments/E-HCAD-35",
+  "context": "Each line contains a gene symbol followed by its stored expression value, separated by a tab. All nonzero values from the supplied gene panel are listed in alphabetical gene order. Unlisted genes in the panel have zero measured expression.",
+  "domain": "Cells and omics",
+  "id": "w8-scgpt-ms",
+  "metric": {
+    "best": 1.0,
+    "direction": "higher",
+    "id": "native",
+    "missing": 0.0,
+    "name": "Accuracy",
+    "scorer": {
+      "aggregation": "mean",
+      "argv": [
+        ".venv/bin/python",
+        "-B",
+        "scorer.py"
+      ]
+    }
+  },
+  "observations": [
+    {
+      "column": "profile",
+      "kind": "text",
+      "name": "Gene expression"
+    }
+  ],
+  "question": "infer",
+  "question_text": "What is the cell type?",
+  "record_type": "sc_omics",
+  "source": {
+    "access": "public",
+    "data_url": "https://drive.usercontent.google.com/download?export=download&confirm=t&id=1casFhq4InuBNhJLMnGebzkRXM2UTTeQG",
+    "files": [
+      {
+        "path": "source/c_data.h5ad",
+        "sha256": "ff081db156e6faa6956618e67694ed1beab111075759963e7a24a5d98c735f3a"
+      },
+      {
+        "path": "source/filtered_ms_adata.h5ad",
+        "sha256": "b7134372c16764b650cc90171471a9125a6100a9f71d0bf091ea2f33430a54cb"
+      },
+      {
+        "path": "source/ms_processed.h5ad",
+        "sha256": "f998389449c1e85dae003d17ae9e0bfca711cd193ea446b61821a9e6c868cd0e"
+      },
+      {
+        "path": "source/origins.json",
+        "sha256": "aefe445da4fcfec53ed51f07442cc21bc2a19d632221e24a7b73f9b744581fa5"
+      },
+      {
+        "path": "source/scdiva-model-readme.md",
+        "sha256": "536257c95ce06c05c1170d02642b28a34d5d21a0954ba32a0b365a59bff34130"
+      },
+      {
+        "path": "source/scdiva-paper.html",
+        "sha256": "36d06ccfc0968ad1f93a00c0bae804e4b0c6bebc3873115481bcec3d8d22fb11"
+      },
+      {
+        "path": "source/scdiva-readme.md",
+        "sha256": "2665ca8053463d44aeb3911f75193a583de8c8efe2f4dfb8b0adc0fe64717591"
+      },
+      {
+        "path": "source/scgpt-annotation.html",
+        "sha256": "1bcd6d3fa6a1663b185aea0d31f04961ac2d2a6b29c84466df891addb64c6dff"
+      },
+      {
+        "path": "source/scgpt-data.md",
+        "sha256": "17a8fe579ffabbc1365b977838291995a358e40eed942f78bdfb89f32020c0a2"
+      },
+      {
+        "path": "source/scgpt-score-table.pdf",
+        "sha256": "830754d5ab0d84f839d85eee79f8ae1603c75c9699040d45d3c014dd9f53ff3a"
+      }
+    ],
+    "licence": "The equivalent ScDiVa data release declares “license: apache-2.0”. The scGPT Drive files do not specify separate terms. Retain attribution to the original source and verify upstream terms before distributing the derived prompts.",
+    "name": "scGPT ms fixed cell type annotation evaluation",
+    "retrieved": "2026-11-25",
+    "url": "https://www.nature.com/articles/s41592-024-02201-0"
+  },
+  "split": {
+    "description": "All cells in the released multiple sclerosis query matrix; cells in the separately released reference matrix are excluded.",
+    "kind": "official",
+    "sample": 40,
+    "seed": 20261123,
+    "strata": "celltype",
+    "test_units_total": 13468
+  },
+  "target": {
+    "column": "celltype",
+    "labels": {
+      "PVALB-expressing interneuron": "PVALB-expressing interneuron",
+      "SST-expressing interneuron": "SST-expressing interneuron",
+      "SV2C-expressing interneuron": "SV2C-expressing interneuron",
+      "VIP-expressing interneuron": "VIP-expressing interneuron",
+      "astrocyte": "astrocyte",
+      "cortical layer 2-3 excitatory neuron A": "cortical layer 2-3 excitatory neuron A",
+      "cortical layer 2-3 excitatory neuron B": "cortical layer 2-3 excitatory neuron B",
+      "cortical layer 4 excitatory neuron": "cortical layer 4 excitatory neuron",
+      "cortical layer 5-6 excitatory neuron": "cortical layer 5-6 excitatory neuron",
+      "endothelial cell": "endothelial cell",
+      "microglial cell": "microglial cell",
+      "mixed excitatory neuron": "mixed excitatory neuron",
+      "mixed glial cell?": "mixed glial cell?",
+      "oligodendrocyte A": "oligodendrocyte A",
+      "oligodendrocyte C": "oligodendrocyte C",
+      "oligodendrocyte precursor cell": "oligodendrocyte precursor cell",
+      "phagocyte": "phagocyte",
+      "pyramidal neuron?": "pyramidal neuron?"
+    },
+    "type": "label"
+  },
+  "title": "Multiple sclerosis cell type annotation",
+  "track": "direct",
+  "unit": "One cell with single-cell RNA sequencing measurements",
+  "version": "1"
+}

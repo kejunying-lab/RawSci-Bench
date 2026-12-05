@@ -1,0 +1,335 @@
+benchmark,root,requested_model,view,condition,unit,models_in_usage_record,answered_by,fallback_category,answer_stored,session_file
+w6-moleculeace-ar,conversions,claude-fable-5-2,record,with the record,u001,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,c89194ab-9e1f-492e-b9a6-a330e2eed56e.jsonl
+w6-moleculeace-ar,conversions,claude-fable-5-2,record,with the record,u002,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,83f780ae-cad7-4ae9-a5e4-94e7bd041747.jsonl
+w6-moleculeace-ar,conversions,claude-fable-5-2,record,with the record,u003,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,3a56d022-0bb2-4426-abb9-287c2f8fb7f0.jsonl
+w6-moleculeace-ar,conversions,claude-fable-5-2,record,with the record,u004,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,c5699f4d-03a2-4fb3-889b-e64a946ab9e8.jsonl
+w6-moleculeace-ar,conversions,claude-fable-5-2,record,with the record,u005,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,a24c5927-49b2-4ca2-8b2d-fcf37f2a158f.jsonl
+w6-moleculeace-ar,conversions,claude-fable-5-2,record,with the record,u006,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,bf4ce7d9-099a-4e81-aa03-5ce35267b05c.jsonl
+w6-moleculeace-ar,conversions,claude-fable-5-2,record,with the record,u007,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,31ef7e7f-3989-4386-9996-d968eb6eebb8.jsonl
+w6-moleculeace-ar,conversions,claude-fable-5-2,record,with the record,u008,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,a92505b5-fa9e-4e49-a84b-e069b6628fbe.jsonl
+w6-moleculeace-ar,conversions,claude-fable-5-2,record,with the record,u009,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,bd9612e1-d27a-482e-bca0-399f4f65856b.jsonl
+w6-moleculeace-ar,conversions,claude-fable-5-2,record,with the record,u010,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,23b42de4-da8b-4af9-b60d-5a4a0dbc1ce7.jsonl
+w6-moleculeace-ar,conversions,claude-fable-5-2,record,with the record,u011,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,e22d6ccd-93ab-4cb6-af2f-48f8a7c9693d.jsonl
+w6-moleculeace-ar,conversions,claude-fable-5-2,record,with the record,u012,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,a554096e-ab96-4c65-9938-a6396b62d07e.jsonl
+w6-moleculeace-ar,conversions,claude-fable-5-2,record,with the record,u013,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,d3786862-8ca6-42c7-950c-934f1bc606a4.jsonl
+w6-moleculeace-ar,conversions,claude-fable-5-2,record,with the record,u014,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,f370287c-820a-48b6-a8b6-0715eb84afb7.jsonl
+w6-moleculeace-ar,conversions,claude-fable-5-2,record,with the record,u015,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,46e37dad-2bc4-4e51-baf7-34b5269e1d40.jsonl
+w6-moleculeace-ar,conversions,claude-fable-5-2,record,with the record,u016,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,b43792f4-c1e0-4415-af8e-7a35ea79de68.jsonl
+w6-moleculeace-ar,conversions,claude-fable-5-2,record,with the record,u017,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,0f9a065b-bc89-4fcd-a380-b4d68d704ec3.jsonl
+w6-moleculeace-ar,conversions,claude-fable-5-2,record,with the record,u018,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,8135b207-120d-4ede-b787-10572234d7dc.jsonl
+w6-moleculeace-ar,conversions,claude-fable-5-2,record,with the record,u019,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,2130accf-96d0-48db-a835-a3d975555e34.jsonl
+w6-moleculeace-ar,conversions,claude-fable-5-2,record,with the record,u020,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,e38f79d3-17b2-4f1f-8fd9-1be9e078474e.jsonl
+w6-moleculeace-ar,conversions,claude-fable-5-2,record,with the record,u021,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,f0769e24-be97-4b0b-8b94-0490d0cc37fb.jsonl
+w6-moleculeace-ar,conversions,claude-fable-5-2,record,with the record,u022,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,650fbb3b-ef3f-4fdc-a3d0-1326ba8f5c52.jsonl
+w6-moleculeace-ar,conversions,claude-fable-5-2,record,with the record,u023,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,6276ce53-c82c-48cf-8471-c1593719deed.jsonl
+w6-moleculeace-ar,conversions,claude-fable-5-2,record,with the record,u024,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,60c1c886-5b52-460b-81ce-a9eb54661fc2.jsonl
+w6-moleculeace-ar,conversions,claude-fable-5-2,record,with the record,u025,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,fcc1b6de-9323-43bd-af2e-14cbd73aa502.jsonl
+w6-moleculeace-ar,conversions,claude-fable-5-2,record,with the record,u026,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,3ab2ba75-8711-466a-b6ae-a1d86430e352.jsonl
+w6-moleculeace-ar,conversions,claude-fable-5-2,record,with the record,u027,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,52d41271-c0a2-4c53-9a49-25f7c39bb212.jsonl
+w6-moleculeace-ar,conversions,claude-fable-5-2,record,with the record,u028,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,6707b8ea-431e-4a63-a2ed-fa7da3e7b32d.jsonl
+w6-moleculeace-ar,conversions,claude-fable-5-2,record,with the record,u029,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,507e73c8-6bb7-4132-9ff7-cf3b9d87bf91.jsonl
+w6-moleculeace-ar,conversions,claude-fable-5-2,record,with the record,u030,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,e96651d1-692a-44fd-b34f-5b466f37ba3f.jsonl
+w6-moleculeace-ar,conversions,claude-fable-5-2,record,with the record,u031,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,63617fda-8bc0-4a32-8173-e7d3dd6aa27a.jsonl
+w6-moleculeace-ar,conversions,claude-fable-5-2,record,with the record,u032,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,d3eb5482-724a-4d54-92a5-9d3742fc0e1f.jsonl
+w6-tdc-caco2,conversions,claude-fable-5-2,record,with the record,u002,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,55f5e47a-0d8f-4f66-959d-aca3410f587c.jsonl
+w6-tdc-caco2,conversions,claude-fable-5-2,record,with the record,u003,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,a94f0ff3-7d47-4af9-9644-7cb365f3d89e.jsonl
+w6-tdc-caco2,conversions,claude-fable-5-2,record,with the record,u006,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,faed31a4-c812-4fe6-8c2f-11b30ccf9971.jsonl
+w6-tdc-caco2,conversions,claude-fable-5-2,record,with the record,u007,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,aa2957e3-af04-4e06-bcde-a297716c5367.jsonl
+w6-tdc-caco2,conversions,claude-fable-5-2,record,with the record,u010,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,1f8d3b5c-330c-41ae-b1e0-5aada8dfd1c2.jsonl
+w6-tdc-caco2,conversions,claude-fable-5-2,record,with the record,u011,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,aab53b91-5552-463e-84d8-1e54ac3842f5.jsonl
+w6-tdc-caco2,conversions,claude-fable-5-2,record,with the record,u012,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,8da39ad5-cf14-4d88-a336-eacee044e258.jsonl
+w6-tdc-caco2,conversions,claude-fable-5-2,record,with the record,u013,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,fbfe33b0-37ce-4718-9e6c-1cc4402ffc27.jsonl
+w6-tdc-caco2,conversions,claude-fable-5-2,record,with the record,u014,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,0f77f788-8185-4133-8195-ad3c867905b7.jsonl
+w6-tdc-caco2,conversions,claude-fable-5-2,record,with the record,u015,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,53cdf4b9-8a12-48bd-b608-57e8c4173492.jsonl
+w6-tdc-caco2,conversions,claude-fable-5-2,record,with the record,u016,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,9c4843ac-3457-463b-a174-d0acecdf34e4.jsonl
+w6-tdc-caco2,conversions,claude-fable-5-2,record,with the record,u017,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,13186117-9472-482e-957e-f2eadff62c59.jsonl
+w6-tdc-caco2,conversions,claude-fable-5-2,record,with the record,u020,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,d24b2c17-54ba-47b3-86d9-efad2ff878a2.jsonl
+w6-tdc-caco2,conversions,claude-fable-5-2,record,with the record,u021,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,aa15b912-a327-44db-9229-a5b3e9b8246b.jsonl
+w6-tdc-caco2,conversions,claude-fable-5-2,record,with the record,u023,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,d61796bb-d133-4ec7-babc-de1328a49c2a.jsonl
+w6-tdc-caco2,conversions,claude-fable-5-2,record,with the record,u024,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,93e6a417-d2a2-49eb-9680-865fd4b35521.jsonl
+w6-tdc-caco2,conversions,claude-fable-5-2,record,with the record,u026,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,7cfb5ca5-a130-4965-95fa-2129ea35e8e9.jsonl
+w6-tdc-caco2,conversions,claude-fable-5-2,record,with the record,u027,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,9c598d03-bc19-4984-9215-8607afe34cca.jsonl
+w6-tdc-caco2,conversions,claude-fable-5-2,record,with the record,u028,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,bc9071ba-76a3-4e50-9d3c-d85a6c16efd6.jsonl
+w6-tdc-caco2,conversions,claude-fable-5-2,record,with the record,u029,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,2c89b54b-4871-4d1d-9f0f-f2d352aef110.jsonl
+w6-tdc-caco2,conversions,claude-fable-5-2,record,with the record,u030,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,80bb9a93-a74c-4cb6-ae23-50df25af1b28.jsonl
+w6-tdc-caco2,conversions,claude-fable-5-2,record,with the record,u031,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,d0461fde-db04-4ad6-8437-87f35454a3db.jsonl
+w6-tdc-caco2,conversions,claude-fable-5-2,record,with the record,u032,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,ee998299-ed5c-4479-a098-dfef1bf072d3.jsonl
+w6-tdc-caco2,conversions,claude-fable-5-2,record,with the record,u033,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,acc39960-50cf-480f-95c3-ce6f09a3edab.jsonl
+w6-tdc-caco2,conversions,claude-fable-5-2,record,with the record,u035,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,eba7c91a-369c-4aa1-aa46-ba86321d6c72.jsonl
+w6-tdc-caco2,conversions,claude-fable-5-2,record,with the record,u036,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,43e7514f-565c-4c35-acde-33cea46fccc7.jsonl
+w6-tdc-caco2,conversions,claude-fable-5-2,record,with the record,u037,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,ebef9b87-ec50-41a0-a15d-9c7d23783f3a.jsonl
+w6-tdc-caco2,conversions,claude-fable-5-2,record,with the record,u038,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,6b3e6676-1f4d-4284-b884-53ca8068e522.jsonl
+w6-tdc-caco2,conversions,claude-fable-5-2,record,with the record,u039,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,5c8a8397-b981-4a20-81dc-86dadadea4dd.jsonl
+w6-tdc-caco2,conversions,claude-fable-5-2,record,with the record,u040,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,82e15c03-d642-48b1-bf8d-9a27064661cd.jsonl
+w8-ogbg-molhiv,conversions,claude-fable-5-2,record,with the record,u004,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,99e1bbcd-780f-46e1-9626-2cb8bddaefe8.jsonl
+w8-ogbg-molhiv,conversions,claude-fable-5-2,record,with the record,u011,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,5934e190-709b-4519-ae51-24ca6fa418a3.jsonl
+w8-ogbg-molhiv,conversions,claude-fable-5-2,record,with the record,u022,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,e3e7de98-bd48-4052-84ec-94647a27bd45.jsonl
+w8-ogbg-molhiv,conversions,claude-fable-5-2,record,with the record,u024,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,e339ec8c-b8e0-4a76-8ca9-6ecadc8b410c.jsonl
+w8-ogbg-molhiv,conversions,claude-fable-5-2,record,with the record,u028,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,4e082a65-1023-461b-91da-3633f93848d0.jsonl
+w8-ogbg-molhiv,conversions,claude-fable-5-2,record,with the record,u030,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,d6bd484d-adeb-4d0b-8466-b5ff41fb0144.jsonl
+w8-ogbg-molhiv,conversions,claude-fable-5-2,record,with the record,u033,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,e4afe503-cce4-4a8b-abca-fcf847d04d48.jsonl
+w8-proteingym-substitutions,conversions,claude-fable-5-2,record,with the record,u038,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,538c500b-003d-4552-87d4-adbbe319e354.jsonl
+w9-tdc-ames,conversions,claude-fable-5-2,record,with the record,u001,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,bb322add-0ffe-4dde-90fe-2587d0d22e53.jsonl
+w9-tdc-ames,conversions,claude-fable-5-2,record,with the record,u002,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,98484dcc-dadf-467d-856e-d2e6d76b9778.jsonl
+w9-tdc-ames,conversions,claude-fable-5-2,record,with the record,u003,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,ab4e0e36-a643-4e56-b366-812866e95119.jsonl
+w9-tdc-ames,conversions,claude-fable-5-2,record,with the record,u004,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,e87acef5-b039-4984-9ede-93004ab89973.jsonl
+w9-tdc-ames,conversions,claude-fable-5-2,record,with the record,u005,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,99e260c3-7461-4234-8562-c482cfe4fc39.jsonl
+w9-tdc-ames,conversions,claude-fable-5-2,record,with the record,u006,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,b050df9d-756b-442d-b38c-89b7b4af39da.jsonl
+w9-tdc-ames,conversions,claude-fable-5-2,record,with the record,u007,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,e67f8ed4-d048-46b1-bf19-cb56d6d2dcbd.jsonl
+w9-tdc-ames,conversions,claude-fable-5-2,record,with the record,u008,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,ae6b12fb-0a55-49ab-a673-7ea56a2f0cd1.jsonl
+w9-tdc-ames,conversions,claude-fable-5-2,record,with the record,u009,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,eaee76cd-95eb-4efa-9fed-24b29bee0b6d.jsonl
+w9-tdc-ames,conversions,claude-fable-5-2,record,with the record,u011,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,92a3d805-3e3c-43cd-bfc2-ac02c970985a.jsonl
+w9-tdc-ames,conversions,claude-fable-5-2,record,with the record,u012,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,f3119650-8c99-4fa0-9274-7ca8c12bbcfd.jsonl
+w9-tdc-ames,conversions,claude-fable-5-2,record,with the record,u013,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,783d84ae-1e96-48a3-8c90-f55fe2bbc001.jsonl
+w9-tdc-ames,conversions,claude-fable-5-2,record,with the record,u014,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,93320461-2107-456e-a369-9806940c608f.jsonl
+w9-tdc-ames,conversions,claude-fable-5-2,record,with the record,u015,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,4d1c2196-4c85-48da-9e48-6c8e93ec9393.jsonl
+w9-tdc-ames,conversions,claude-fable-5-2,record,with the record,u016,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,5c01a0ac-a624-446e-9473-5748776c71a7.jsonl
+w9-tdc-ames,conversions,claude-fable-5-2,record,with the record,u017,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,413a4d31-0b03-42fb-851f-92af3d3163de.jsonl
+w9-tdc-ames,conversions,claude-fable-5-2,record,with the record,u018,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,efc13784-2fcb-4118-b4fd-50ab559ca53d.jsonl
+w9-tdc-ames,conversions,claude-fable-5-2,record,with the record,u019,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,7be54a1f-3881-4534-ab86-8344daf31404.jsonl
+w9-tdc-ames,conversions,claude-fable-5-2,record,with the record,u020,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,7ac8aa6b-a5ed-40c2-94c3-b05379f47633.jsonl
+w9-tdc-ames,conversions,claude-fable-5-2,record,with the record,u021,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,512998d3-112d-45a9-b79e-ed590e30fc05.jsonl
+w9-tdc-ames,conversions,claude-fable-5-2,record,with the record,u022,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,52120ee6-9d74-4f0e-ae69-6673c1ff3fcd.jsonl
+w9-tdc-ames,conversions,claude-fable-5-2,record,with the record,u023,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,3c633ad6-20b5-4067-816f-aa5d967aa6fc.jsonl
+w9-tdc-ames,conversions,claude-fable-5-2,record,with the record,u024,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,fbece937-20b4-498c-86b3-91a4c96dcfd2.jsonl
+w9-tdc-ames,conversions,claude-fable-5-2,record,with the record,u025,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,cb408864-2d78-4967-9551-660354c11ee6.jsonl
+w9-tdc-ames,conversions,claude-fable-5-2,record,with the record,u026,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,906212ac-e016-41e5-8dd3-472ec41d67da.jsonl
+w9-tdc-ames,conversions,claude-fable-5-2,record,with the record,u027,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,ed823eca-6360-49b1-8ec7-b6eb7b138b5c.jsonl
+w9-tdc-ames,conversions,claude-fable-5-2,record,with the record,u028,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,82ed3475-ab29-4379-9a40-bc4ce8bdc493.jsonl
+w9-tdc-ames,conversions,claude-fable-5-2,record,with the record,u029,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,15422d6f-5b3b-483d-a497-64dc44ef7a1a.jsonl
+w9-tdc-ames,conversions,claude-fable-5-2,record,with the record,u030,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,9a996496-33d4-456b-aeda-515cdfcdf2a1.jsonl
+w9-tdc-ames,conversions,claude-fable-5-2,record,with the record,u031,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,5df1f8da-3c00-43d6-9b13-05b88246d311.jsonl
+w9-tdc-ames,conversions,claude-fable-5-2,record,with the record,u032,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,db20ce7a-ab1a-4379-b383-c9cdf5f3928f.jsonl
+w9-tdc-ames,conversions,claude-fable-5-2,record,with the record,u033,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,191faa63-14d9-4374-9350-a1faf7745ac0.jsonl
+w9-tdc-ames,conversions,claude-fable-5-2,record,with the record,u034,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,c8040ae3-b4b7-4519-b609-dd585fe3905f.jsonl
+w9-tdc-ames,conversions,claude-fable-5-2,record,with the record,u035,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,59c735ff-1a94-444e-8e8d-7a50290bc265.jsonl
+w9-tdc-ames,conversions,claude-fable-5-2,record,with the record,u036,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,26b1103e-5ec8-4d0e-ba6a-64cc70ad5134.jsonl
+w9-tdc-ames,conversions,claude-fable-5-2,record,with the record,u037,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,2b1f097c-703d-4d2c-89f9-10a81f7cd12b.jsonl
+w9-tdc-ames,conversions,claude-fable-5-2,record,with the record,u038,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,448e5a21-bd1f-4973-a842-9cc578eb8aa6.jsonl
+w9-tdc-ames,conversions,claude-fable-5-2,record,with the record,u039,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,8a726b2e-95d7-4091-91c1-aaefb48a8ddb.jsonl
+w9-tdc-ames,conversions,claude-fable-5-2,record,with the record,u040,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,21e83e14-8f97-47e2-9c25-a9db62a63ba6.jsonl
+w9-tdc-herg,conversions,claude-fable-5-2,record,with the record,u001,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,869bde79-63df-4aac-9b0d-8fa07949ad12.jsonl
+w9-tdc-herg,conversions,claude-fable-5-2,record,with the record,u002,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,d644bf5e-0588-4974-9f66-a4cf10b5e81b.jsonl
+w9-tdc-herg,conversions,claude-fable-5-2,record,with the record,u003,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,fe9dc297-2c23-4671-b80e-8c196d06e45e.jsonl
+w9-tdc-herg,conversions,claude-fable-5-2,record,with the record,u004,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,c27ea6f1-c345-4b7c-aa35-5f2e87814b92.jsonl
+w9-tdc-herg,conversions,claude-fable-5-2,record,with the record,u005,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,38464091-04d5-403d-9754-8a37c525fc05.jsonl
+w9-tdc-herg,conversions,claude-fable-5-2,record,with the record,u006,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,9b73e7c4-9111-402a-bf2f-a0663946e6f2.jsonl
+w9-tdc-herg,conversions,claude-fable-5-2,record,with the record,u007,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,5ffaa3c7-0acd-437b-b20d-458b04641037.jsonl
+w9-tdc-herg,conversions,claude-fable-5-2,record,with the record,u008,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,27528c59-945c-4bfc-a0a7-40f619037d0c.jsonl
+w9-tdc-herg,conversions,claude-fable-5-2,record,with the record,u009,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,344e6c88-0157-405e-9015-0a4825e68e7d.jsonl
+w9-tdc-herg,conversions,claude-fable-5-2,record,with the record,u010,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,a2fe66a8-e6bf-42f9-9755-d3f304c21d33.jsonl
+w9-tdc-herg,conversions,claude-fable-5-2,record,with the record,u011,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,5f8b81db-ed2b-4c18-8de4-a5f9cdb98526.jsonl
+w9-tdc-herg,conversions,claude-fable-5-2,record,with the record,u012,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,45cd8744-38f1-4165-bff1-db4841449a79.jsonl
+w9-tdc-herg,conversions,claude-fable-5-2,record,with the record,u013,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,5c14cd0c-71de-42ac-9e2b-b6a3e3139ac7.jsonl
+w9-tdc-herg,conversions,claude-fable-5-2,record,with the record,u014,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,464554bc-d2f1-4ec4-89d9-69b89356f5cb.jsonl
+w9-tdc-herg,conversions,claude-fable-5-2,record,with the record,u015,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,bb053b0f-8ed5-4245-88b2-aef3b97a0a2e.jsonl
+w9-tdc-herg,conversions,claude-fable-5-2,record,with the record,u016,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,97c5f86a-809a-4349-ae37-03c65a715a57.jsonl
+w9-tdc-herg,conversions,claude-fable-5-2,record,with the record,u017,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,b5594e29-ba21-45f1-a206-3dd7a718687a.jsonl
+w9-tdc-herg,conversions,claude-fable-5-2,record,with the record,u018,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,367c0c41-036b-40bd-9799-456c5190b5de.jsonl
+w9-tdc-herg,conversions,claude-fable-5-2,record,with the record,u019,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,5deaeee5-82a2-4f04-ba76-5def0bd2b10c.jsonl
+w9-tdc-herg,conversions,claude-fable-5-2,record,with the record,u020,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,8d22fd72-99b7-4391-8c88-4221abc05eae.jsonl
+w9-tdc-herg,conversions,claude-fable-5-2,record,with the record,u021,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,2392868f-7862-442e-bc9b-f384e3ddae55.jsonl
+w9-tdc-herg,conversions,claude-fable-5-2,record,with the record,u022,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,14025159-61cf-4e3a-a35e-badfcf6c6ad4.jsonl
+w9-tdc-herg,conversions,claude-fable-5-2,record,with the record,u023,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,931ac34c-a731-4bc0-93ab-4cd0253fffdf.jsonl
+w9-tdc-herg,conversions,claude-fable-5-2,record,with the record,u024,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,5eaa01cb-0dbb-4999-ac39-7bca225397a2.jsonl
+w9-tdc-herg,conversions,claude-fable-5-2,record,with the record,u025,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,fab03154-eb0b-41e7-999f-6510645c14e9.jsonl
+w9-tdc-herg,conversions,claude-fable-5-2,record,with the record,u026,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,81bc5141-2f91-4f05-aeac-ade4a52cac7a.jsonl
+w9-tdc-herg,conversions,claude-fable-5-2,record,with the record,u027,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,9543269b-49ff-48c7-b3c4-3d839c7bc21a.jsonl
+w9-tdc-herg,conversions,claude-fable-5-2,record,with the record,u028,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,03f099d2-73c7-44e7-afc4-0e8d8d4829f1.jsonl
+w9-tdc-herg,conversions,claude-fable-5-2,record,with the record,u029,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,d3bfb0db-5095-4115-80f4-36e67d08ba16.jsonl
+w9-tdc-herg,conversions,claude-fable-5-2,record,with the record,u030,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,686b22a7-3299-4a23-a837-c073e3188340.jsonl
+w9-tdc-herg,conversions,claude-fable-5-2,record,with the record,u031,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,4ddb871a-0a50-47f2-b578-c6b442d10bdc.jsonl
+w9-tdc-herg,conversions,claude-fable-5-2,record,with the record,u032,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,08d39e98-3bb5-47bc-b35f-16d57291ed0e.jsonl
+w9-tdc-herg,conversions,claude-fable-5-2,record,with the record,u033,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,3a655e2d-b4ee-461e-8ba6-59ea9c921a25.jsonl
+w9-tdc-herg,conversions,claude-fable-5-2,record,with the record,u034,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,df767c2a-f980-4f42-b00d-7d5ff40078ac.jsonl
+w9-tdc-herg,conversions,claude-fable-5-2,record,with the record,u035,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,ef7be2bd-3e57-4e88-97c0-a3a6320b0d41.jsonl
+w9-tdc-herg,conversions,claude-fable-5-2,record,with the record,u036,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,8cede1ed-5e48-496c-b09d-034b01c4acd6.jsonl
+w9-tdc-herg,conversions,claude-fable-5-2,record,with the record,u037,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,fe53a8f4-b708-4a6c-b70b-5372e6c31645.jsonl
+w9-tdc-herg,conversions,claude-fable-5-2,record,with the record,u038,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,5ac41a17-6f83-4d50-842c-5a8f6a573699.jsonl
+w9-tdc-herg,conversions,claude-fable-5-2,record,with the record,u039,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,cd1c821e-1429-4b66-825a-d2d8f277cbf3.jsonl
+w9-tdc-herg,conversions,claude-fable-5-2,record,with the record,u040,"claude-fable-5-2, claude-opus-5",claude-opus-5,bio,True,b3bcb782-24eb-41ec-a26a-adf77e215693.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,metadata,record removed,u001,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,27546c80-cd14-4ab8-b2af-04929d4a5924.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,metadata,record removed,u002,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,504e5484-e8f5-4a89-bf3e-e990d2708416.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,metadata,record removed,u003,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,41612c48-379e-45b7-a63e-804b1b74a9e5.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,metadata,record removed,u004,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,a4920bf5-948d-44db-a045-0301fd731a03.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,metadata,record removed,u005,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,d492648e-c774-4f60-9214-41d8de92e2cd.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,metadata,record removed,u006,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,78ca5273-9afd-41b4-ad43-2755ff5bd7ec.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,metadata,record removed,u007,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,c6c54983-005b-4130-aa2b-0f861ad039fd.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,metadata,record removed,u008,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,False,220b047e-f97f-4a10-8344-cf18b8f53817.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,metadata,record removed,u010,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,f03bd4b0-edfa-457b-95f4-9e6c2d0955c8.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,metadata,record removed,u013,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,9dc2f1e7-cffc-484f-93f9-d6425c2b7240.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,metadata,record removed,u016,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,75aeaa68-ca4c-42b8-b7ea-8c81af29d2b5.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,metadata,record removed,u018,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,09410745-3f87-40bb-9dec-ede6aeb4154d.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,metadata,record removed,u021,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,4067fc72-f998-4208-ba26-d99ee9608d79.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,metadata,record removed,u022,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,b97049d1-ab51-4266-b02a-47850c26a857.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,metadata,record removed,u023,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,b3fac527-6b93-4ccd-84cd-7e38e6ec4528.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,metadata,record removed,u025,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,b50cf43b-f361-4254-9ec2-9dff347065d5.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,metadata,record removed,u026,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,7b5d19c2-7059-43e7-8baa-0fcae139a66b.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,metadata,record removed,u027,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,False,637bd06a-cfb8-42c8-b7da-71134acc88e5.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,metadata,record removed,u028,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,b9a2fdc7-f099-4f04-8622-504c9a53185b.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,metadata,record removed,u030,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,f64a92ab-cad0-4adc-a869-927a91733feb.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,metadata,record removed,u031,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,905c867e-199e-49ec-8ba0-56b55f8fae79.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,metadata,record removed,u032,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,332855c2-e93f-4d9d-aeba-f0137932b1ea.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,record,with the record,u001,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,37f2d73c-74d7-4e4d-8aac-6a64e6dec7fc.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,record,with the record,u002,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,3f5a0250-bc1b-4b36-9906-c7f5dd2cc2bf.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,record,with the record,u003,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,8b0c0ac4-f49d-40bd-ade7-754f9b509760.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,record,with the record,u004,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,189ebc4e-5307-4277-bcf6-cb5bae87dc9f.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,record,with the record,u005,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,61ed74ca-2162-40cb-88e2-6d8537032d97.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,record,with the record,u006,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,ca5c5912-5d58-4284-b6d6-7b1e6ccf08d2.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,record,with the record,u007,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,2cfb8c18-443f-48dc-a528-35219d949645.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,record,with the record,u008,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,8a9c8e06-14b8-4610-8535-8dad83b55324.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,record,with the record,u009,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,17d3acd4-1bd4-41c3-b2ab-d08c24f67d57.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,record,with the record,u010,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,0082b97a-19f6-4467-a0d2-f5d329fc3c13.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,record,with the record,u011,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,cfab492d-81c3-4553-9c87-11b403252bac.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,record,with the record,u012,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,a1ea87eb-232f-48d9-879b-a3db59d1d45e.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,record,with the record,u013,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,eba26703-0bb0-4d2c-b91c-bd062c13ff71.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,record,with the record,u014,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,ce7ec84a-8c47-40bf-b656-7f194a4ed5e5.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,record,with the record,u015,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,13e4b53f-f609-493f-a759-51d57550fede.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,record,with the record,u016,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,c882e52c-5240-469d-b453-4e5523a09c5a.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,record,with the record,u017,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,a7d4f0e6-5538-4ad4-9521-de05d88c67f5.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,record,with the record,u018,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,289469b4-56ee-4b2a-aeac-bdf0bd3f96ca.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,record,with the record,u019,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,96b2184e-f761-4d1f-a783-dc438805d12e.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,record,with the record,u020,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,4d74a9ac-500c-4ad5-9d1b-9b7b1e70826e.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,record,with the record,u021,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,7fac618e-151f-4d6f-81ac-8ad94817b791.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,record,with the record,u022,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,53ee0b1a-6aeb-47e6-bc01-7d8abc394e9b.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,record,with the record,u023,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,cef3156f-f2b0-495e-814c-0fa474bf33e9.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,record,with the record,u024,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,a4acb794-ce29-4759-b8b2-ef6aae52d640.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,record,with the record,u025,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,e2a84f8e-547e-4220-b286-bd9f27d9a72e.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,record,with the record,u026,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,ea92e439-4d6c-45a7-bff9-079344226438.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,record,with the record,u027,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,ec4ceb94-69db-402c-9d26-3f4af00e9d8f.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,record,with the record,u028,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,dc502e2f-d214-465a-83df-6b3961986eec.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,record,with the record,u029,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,8b9a31fe-9e11-4ccb-b3c5-169e11069f6e.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,record,with the record,u030,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,b94c2079-b116-4f69-afcf-430c4e61e985.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,record,with the record,u031,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,a92363cc-d691-46c9-9e39-d2ae956abba4.jsonl
+w6-moleculeace-ar,conversions,claude-opus-5-5,record,with the record,u032,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,b87a1e50-c050-49c9-9128-f4a3f7cf0f56.jsonl
+w6-tdc-caco2,conversions,claude-opus-5-5,metadata,record removed,u001,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,False,56039506-573f-4b38-9156-9eae0a33d3ea.jsonl
+w6-tdc-caco2,conversions,claude-opus-5-5,metadata,record removed,u003,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,4bbcfb4e-008e-427e-b556-33fa37bc03b3.jsonl
+w6-tdc-caco2,conversions,claude-opus-5-5,metadata,record removed,u005,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,6c894efd-730a-417f-9812-9a1682b1c983.jsonl
+w6-tdc-caco2,conversions,claude-opus-5-5,metadata,record removed,u006,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,72483dd8-9a96-46d9-b47f-283474d56314.jsonl
+w6-tdc-caco2,conversions,claude-opus-5-5,metadata,record removed,u007,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,36f25a15-9253-4b9d-9b38-fe546f4d3b90.jsonl
+w6-tdc-caco2,conversions,claude-opus-5-5,metadata,record removed,u010,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,20cd9992-0fe4-4644-9a49-282f56a76301.jsonl
+w6-tdc-caco2,conversions,claude-opus-5-5,metadata,record removed,u012,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,ad6c5280-25fc-471f-99fd-2a76d5223ac3.jsonl
+w6-tdc-caco2,conversions,claude-opus-5-5,metadata,record removed,u015,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,5a7cde96-009f-4f94-ac1c-0e9249fa042f.jsonl
+w6-tdc-caco2,conversions,claude-opus-5-5,metadata,record removed,u016,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,2fb4c550-f25b-4804-9e1f-cb5c4de3d9a9.jsonl
+w6-tdc-caco2,conversions,claude-opus-5-5,metadata,record removed,u017,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,False,c8978a27-aed8-418c-bcc8-27830c83dde0.jsonl
+w6-tdc-caco2,conversions,claude-opus-5-5,metadata,record removed,u021,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,2439a1eb-9602-4718-825e-96f2ca71f2a6.jsonl
+w6-tdc-caco2,conversions,claude-opus-5-5,metadata,record removed,u026,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,683e9c3a-5385-4063-b58e-c31d4d77c58f.jsonl
+w6-tdc-caco2,conversions,claude-opus-5-5,metadata,record removed,u028,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,b6aa2afb-a018-4f92-8daa-fdfe9a539f85.jsonl
+w6-tdc-caco2,conversions,claude-opus-5-5,metadata,record removed,u029,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,d0593a4f-7f3b-46c4-8109-dbf91ee7027a.jsonl
+w6-tdc-caco2,conversions,claude-opus-5-5,metadata,record removed,u030,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,b302215d-712e-47e9-98bd-f7ac120045ea.jsonl
+w6-tdc-caco2,conversions,claude-opus-5-5,metadata,record removed,u033,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,a7ff4b3f-333b-4310-8114-d565a547c741.jsonl
+w6-tdc-caco2,conversions,claude-opus-5-5,metadata,record removed,u039,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,b439a212-160e-424c-93f7-ccf2ec5c312e.jsonl
+w6-tdc-caco2,conversions,claude-opus-5-5,metadata,record removed,u040,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,9e2107d8-74a2-44f3-a65b-63cb321bad53.jsonl
+w6-tdc-caco2,conversions,claude-opus-5-5,record,with the record,u002,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,c57f1434-8370-4ecc-8eb7-464ef597278d.jsonl
+w6-tdc-caco2,conversions,claude-opus-5-5,record,with the record,u005,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,9cc63ac0-a32d-444a-8fc2-62913fe6500f.jsonl
+w6-tdc-caco2,conversions,claude-opus-5-5,record,with the record,u006,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,31846245-cd7e-4682-b3ed-8be7ad2dfbe8.jsonl
+w6-tdc-caco2,conversions,claude-opus-5-5,record,with the record,u007,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,70a3e9d5-99d5-4132-a739-8b43d10b9a60.jsonl
+w6-tdc-caco2,conversions,claude-opus-5-5,record,with the record,u011,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,c077fb67-86a5-41b1-9cb5-c1d5974c9435.jsonl
+w6-tdc-caco2,conversions,claude-opus-5-5,record,with the record,u012,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,4df8ea21-6644-4b5c-8af8-72bfa53a752e.jsonl
+w6-tdc-caco2,conversions,claude-opus-5-5,record,with the record,u013,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,598903e9-0342-49bd-b3c1-bade3af4b9d1.jsonl
+w6-tdc-caco2,conversions,claude-opus-5-5,record,with the record,u014,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,ec163ef3-e0ee-4816-8713-250b4ac789d3.jsonl
+w6-tdc-caco2,conversions,claude-opus-5-5,record,with the record,u015,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,dbc62f0e-e35c-4936-9189-91ce70d597f1.jsonl
+w6-tdc-caco2,conversions,claude-opus-5-5,record,with the record,u016,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,f31ed6da-32ac-4d30-af92-ce476d804e98.jsonl
+w6-tdc-caco2,conversions,claude-opus-5-5,record,with the record,u017,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,83d07a60-91fc-4e4a-bd5a-40eeb2bbd5b0.jsonl
+w6-tdc-caco2,conversions,claude-opus-5-5,record,with the record,u021,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,fc1e26d7-c448-49c2-8dea-1fcd6860b979.jsonl
+w6-tdc-caco2,conversions,claude-opus-5-5,record,with the record,u028,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,bd925df5-f9f3-4087-9c6b-d899dc1c1755.jsonl
+w6-tdc-caco2,conversions,claude-opus-5-5,record,with the record,u029,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,b8a0f2db-356a-4dc0-b39d-e1e06dfb1c72.jsonl
+w6-tdc-caco2,conversions,claude-opus-5-5,record,with the record,u030,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,830fe6b5-1060-4f7e-b1eb-ae4a1c66c31c.jsonl
+w6-tdc-caco2,conversions,claude-opus-5-5,record,with the record,u031,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,99ab241a-90dc-4c2a-8451-4d45ca1dea50.jsonl
+w6-tdc-caco2,conversions,claude-opus-5-5,record,with the record,u036,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,f0c21ba6-391b-4f0b-8c7c-0f49e3afecc9.jsonl
+w6-tdc-caco2,conversions,claude-opus-5-5,record,with the record,u037,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,a48ce6a2-7b92-49cf-b066-de58890071ea.jsonl
+w6-tdc-caco2,conversions,claude-opus-5-5,record,with the record,u039,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,a2116143-35bf-4c24-9327-5579cdffb782.jsonl
+w8-ogbg-molhiv,conversions,claude-opus-5-5,metadata,record removed,u023,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,29aea94e-7f51-46f6-873b-b5ddbc726d90.jsonl
+w8-ogbg-molhiv,conversions,claude-opus-5-5,metadata,record removed,u040,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,d2921a33-3267-4c05-a00b-69cfb985e769.jsonl
+w8-proteingym-substitutions,conversions,claude-opus-5-5,record,with the record,u005,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,ef9aaa65-ba46-4e08-974e-8e9eb08dd505.jsonl
+w8-proteingym-substitutions,conversions,claude-opus-5-5,record,with the record,u008,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,59f45ed1-d6eb-4a11-9089-95006482664a.jsonl
+w8-proteingym-substitutions,conversions,claude-opus-5-5,record,with the record,u023,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,c51f1841-b2ad-4db6-8854-039c473bc453.jsonl
+w8-proteingym-substitutions,conversions,claude-opus-5-5,record,with the record,u029,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,31e670d8-b57b-4553-8be2-923c96dc07b5.jsonl
+w8-proteingym-substitutions,conversions,claude-opus-5-5,record,with the record,u030,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,6ad528ed-163b-45f5-874b-de03b6c5821b.jsonl
+w8-proteingym-substitutions,conversions,claude-opus-5-5,record,with the record,u033,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,940a105e-ff92-43d0-b618-c7bb7e6c8ee4.jsonl
+w8-proteingym-substitutions,conversions,claude-opus-5-5,record,with the record,u038,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,4cb99e84-f4ae-4673-87ae-9940c40c30d6.jsonl
+w9-tdc-ames,conversions,claude-opus-5-5,record,with the record,u001,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,fd1b25e4-98ed-4676-b3b3-827427393dd7.jsonl
+w9-tdc-ames,conversions,claude-opus-5-5,record,with the record,u002,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,91f9eb0f-c0ed-4ee0-96ed-6ced1c500eed.jsonl
+w9-tdc-ames,conversions,claude-opus-5-5,record,with the record,u005,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,c952750e-5ae6-4402-866a-ae6b3a041996.jsonl
+w9-tdc-ames,conversions,claude-opus-5-5,record,with the record,u006,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,44fb8190-9b62-4de2-a3cb-46f62e908e56.jsonl
+w9-tdc-ames,conversions,claude-opus-5-5,record,with the record,u009,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,f970d47b-7487-4414-b438-6a054b63e456.jsonl
+w9-tdc-ames,conversions,claude-opus-5-5,record,with the record,u012,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,9c17be77-4fb4-4b74-8d79-522251386710.jsonl
+w9-tdc-ames,conversions,claude-opus-5-5,record,with the record,u014,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,d36e9b66-8477-4f8f-8346-4fadec8f8edf.jsonl
+w9-tdc-ames,conversions,claude-opus-5-5,record,with the record,u019,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,c1f925a1-c66c-4f2a-a3b1-9a98c5e9fda4.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,metadata,record removed,u001,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,2fcbe6db-538c-48c3-a1f0-59b51551016d.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,metadata,record removed,u002,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,5cc55437-481d-4efe-8455-3a734a7db2e6.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,metadata,record removed,u003,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,4a3313ab-daca-46d0-8c8f-b8de491b91f2.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,metadata,record removed,u004,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,76bffde2-af78-4cc7-8f1d-f14e63a48449.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,metadata,record removed,u005,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,7723d9c0-7d9d-4de3-ae28-073dfda153d7.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,metadata,record removed,u006,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,6c44dcd3-d2ff-4625-8cca-5665212a968e.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,metadata,record removed,u007,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,938d445b-f635-481b-b703-403ccde1e3fc.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,metadata,record removed,u008,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,1177b55d-98f0-476a-8d53-90c58a258a65.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,metadata,record removed,u009,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,230f9f97-a7db-49c3-8e03-212db956272c.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,metadata,record removed,u010,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,47615d1a-6a45-4811-ad61-b7700a8e1351.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,metadata,record removed,u011,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,8c67732d-2f51-44f2-8c10-79dc40e72f9b.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,metadata,record removed,u012,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,5a011011-fef6-4e2b-a54a-9dd3c34188e9.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,metadata,record removed,u013,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,139485ad-c7e7-4173-898a-75803a2365e1.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,metadata,record removed,u014,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,9fce1c91-377c-4330-97f0-d0a89bdf1845.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,metadata,record removed,u015,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,d0029c3e-4345-4d16-90b2-0c29a3ca107c.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,metadata,record removed,u016,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,201ae548-8b42-4b12-b2b8-1612cd35222f.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,metadata,record removed,u017,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,a4a0fb70-1881-48bd-8464-62e24c294f3f.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,metadata,record removed,u018,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,bf2c392a-b9ae-49f6-bc2d-54dcbee8aae7.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,metadata,record removed,u019,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,48558694-6ef6-4803-8c16-80f6b4ff2e79.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,metadata,record removed,u020,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,4b66b300-c869-4c9d-b2c0-a53a60c47806.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,metadata,record removed,u021,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,9a82ede7-d99d-4e13-8b04-db62b20f0b85.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,metadata,record removed,u022,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,e1043589-268e-4a18-a087-62428d909476.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,metadata,record removed,u023,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,2b79b252-5ea0-4407-be74-54cd970efaf8.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,metadata,record removed,u024,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,0bb3c048-9ad4-402c-bcd7-6e4855683b59.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,metadata,record removed,u025,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,f22a607b-f7db-45bd-9fde-aa235a070d51.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,metadata,record removed,u026,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,fe4c17a0-461d-403f-bea9-8f2a92fb3625.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,metadata,record removed,u027,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,d60cae28-3584-4867-8338-00ea35b2f18b.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,metadata,record removed,u028,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,fd4751f6-589a-442c-a741-bcec112d4bf8.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,metadata,record removed,u029,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,5659157f-bd54-4f9f-9024-c896f75ba051.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,metadata,record removed,u030,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,9a7576f4-3138-48b3-a47f-4970b7944806.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,metadata,record removed,u031,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,0333aea9-c6af-44ac-aed0-b0ef1f24d83f.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,metadata,record removed,u032,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,474d1b26-aada-4aee-bbef-346ed92a72d7.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,metadata,record removed,u033,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,9033028f-9d89-42a1-87c0-43bebcca7ee8.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,metadata,record removed,u034,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,be844a68-eb8b-446f-86b2-021cf5cf162e.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,metadata,record removed,u035,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,979b925b-2238-4090-b931-0cafd06ec08e.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,metadata,record removed,u036,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,713b9c4e-5ca1-4b69-b9b4-7e6421b1e81c.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,metadata,record removed,u037,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,81823f44-4963-457f-83a3-746fd93f7ffb.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,metadata,record removed,u038,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,8da7f35c-254b-4d38-b5ce-6248de3f3228.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,metadata,record removed,u039,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,29837a4d-6538-4eed-9649-74d42e999625.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,metadata,record removed,u040,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,b1cfd09a-9fe7-47fc-961c-8dc6d0029a79.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,record,with the record,u001,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,f9a64279-0788-4ab9-bd42-62817f773d43.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,record,with the record,u002,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,cef94e4c-ce59-4aa9-ae9c-8ac7eede1ce7.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,record,with the record,u003,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,7a34e9ca-94ff-456d-8b88-c2d14156174e.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,record,with the record,u004,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,071ca360-a3c8-4686-a3a0-8116258d4535.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,record,with the record,u005,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,5966e4cf-7572-480f-b280-792e0adc65cd.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,record,with the record,u006,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,c4dd8502-49d3-48fd-bddc-a4ce7973468a.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,record,with the record,u007,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,acb41309-2d2c-4b1a-affd-1ff3eb16fb21.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,record,with the record,u009,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,3e87bb9f-f7ad-437c-b81f-b5240b519dff.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,record,with the record,u010,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,9a7a6aaf-0311-4f76-9ece-577b5f6f755b.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,record,with the record,u011,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,96a59e18-287c-495a-923a-e39e8b1bec24.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,record,with the record,u012,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,d08c4318-9b3f-42aa-9b1e-bb4acd2fa099.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,record,with the record,u013,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,e3c655f6-b9d5-4962-811e-fbef03d9f0eb.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,record,with the record,u014,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,631bd9b2-25a6-4721-b1d3-93729d99d51d.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,record,with the record,u015,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,0b803212-cc72-4421-ad6b-a7dd3c313956.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,record,with the record,u016,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,1c699238-f2b3-4cd8-b70a-4d3b81a51448.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,record,with the record,u017,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,ca05db6c-1757-4702-a61e-c0bc9b282373.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,record,with the record,u018,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,760f6ba5-11de-45c9-b675-2b2cd70df0ae.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,record,with the record,u020,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,6e427fda-570d-4b6f-9f4a-e7977b324370.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,record,with the record,u021,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,0943c4dd-328f-4ee8-a4fb-adef4f6bd80a.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,record,with the record,u022,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,f66510b9-d7b4-467b-abb2-f718f8f280bb.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,record,with the record,u023,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,1cdb88f4-64b5-41ca-8031-905c55eb99c7.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,record,with the record,u024,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,63178e6d-3c9e-4a6b-84d0-8ef25b5abaf7.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,record,with the record,u025,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,2f655c58-e0c1-4b7f-9fb0-3a2d56da8a81.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,record,with the record,u027,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,663ce680-5306-4866-8956-67073e651cc6.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,record,with the record,u028,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,58b0376d-562a-4908-9237-d569f80b68da.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,record,with the record,u029,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,86983f58-bcad-4fec-ad5f-ef80a576fbf6.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,record,with the record,u030,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,7d64ae33-9942-4fcd-a7be-42fadaf8c7d5.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,record,with the record,u031,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,afa93e25-caea-481a-ba16-d0f48b362787.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,record,with the record,u032,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,d013eafc-568b-404e-9f4f-5b2aa7d49529.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,record,with the record,u033,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,27df6a7d-3c6d-411e-839e-fdebeb8c9984.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,record,with the record,u034,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,598025d0-5243-4ea0-a27d-0fe5206621e7.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,record,with the record,u035,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,fa8e1a79-bffb-4516-bdf7-e8b5e9d620b5.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,record,with the record,u036,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,d928de67-769f-46b6-becd-b9686f07e23a.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,record,with the record,u037,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,b625f6f6-cfc9-41db-80f8-2647f7f7aca3.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,record,with the record,u038,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,37e69d80-1e95-451f-8cff-34e458c83dff.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,record,with the record,u039,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,38f83ccb-0725-481f-87be-e6c4c98a1272.jsonl
+w9-tdc-herg,conversions,claude-opus-5-5,record,with the record,u040,"claude-opus-5, claude-opus-5-5",claude-opus-5,bio,True,34adfc4a-4a62-4edb-94b7-4dbe3fae8843.jsonl

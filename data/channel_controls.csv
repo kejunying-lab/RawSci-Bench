@@ -2,7 +2,7 @@ control,test,description,model,metric,direction,control_score,full_score,full_mi
 proteinshake_coords_vs_seq,w5-protein-proteinshake,Coordinates + identities vs residue identities only,claude-opus-5-5,accuracy,higher,0.9,0.9,0.0,0.0,0.0,no difference
 proteinshake_coords_vs_seq,w5-protein-proteinshake,Coordinates + identities vs residue identities only,gpt-6.2-sol,accuracy,higher,0.8,0.825,0.025,-0.1,0.15,no difference
 proteinshake_coords_vs_seq,w5-protein-proteinshake,Coordinates + identities vs residue identities only,gemini-4-neon,accuracy,higher,0.875,0.9,0.025,0.0,0.075,no difference
-microbench_image_vs_choices,w3-micro-bench,Image + choices vs text choices only,claude-opus-5-5,Coarse perception accuracy,higher,0.6429,0.8896,0.2468,0.1399,0.3664,better
+microbench_image_vs_choices,w3-micro-bench,Image + choices vs text choices only,claude-opus-5-5,Coarse perception accuracy,higher,0.6429,0.9156,0.2727,0.1699,0.4013,better
 microbench_image_vs_choices,w3-micro-bench,Image + choices vs text choices only,gpt-6.2-sol,Coarse perception accuracy,higher,0.4026,0.8571,0.4545,0.3025,0.5929,better
 dnam_full_vs_donor,w3-longevity-dnam,Full methylation + annotations vs donor header only,claude-opus-5-5,Balanced accuracy,higher,0.2679,0.3078,0.0399,-0.0451,0.1179,no difference
 dnam_full_vs_donor,w3-longevity-dnam,Full methylation + annotations vs donor header only,gpt-6.2-sol,Balanced accuracy,higher,0.3917,0.4345,0.0429,-0.1667,0.1253,no difference
@@ -13,3 +13,14 @@ hpancreas_full_vs_nomarker,w6-scgpt-hpancreas,Top-100 genes vs 4 canonical hormo
 uspto_mit_canonical_vs_rand,w8-uspto-mit,Canonical patent SMILES vs randomized atom-order + shuffled-component SMILES,claude-opus-5-5,Top-1 exact canonical SMILES accuracy,higher,0.95,0.975,0.025,0.0,0.075,no difference
 uspto_mit_canonical_vs_rand,w8-uspto-mit,Canonical patent SMILES vs randomized atom-order + shuffled-component SMILES,gpt-6.2-sol,Top-1 exact canonical SMILES accuracy,higher,0.925,0.95,0.025,-0.075,0.125,no difference
 uspto_mit_canonical_vs_rand,w8-uspto-mit,Canonical patent SMILES vs randomized atom-order + shuffled-component SMILES,gemini-4-neon,Top-1 exact canonical SMILES accuracy,higher,0.95,0.975,0.025,0.0,0.0756,no difference
+pancreas_matched,w6-scgpt-hpancreas-allgenes,All expressed genes with their measured values versus matched replacement values,claude-fable-5-2,Accuracy,higher,0.0,1.0,1.0,1.0,1.0,better
+pancreas_matched,w6-scgpt-hpancreas-allgenes,All expressed genes with their measured values versus matched replacement values,claude-opus-5-5,Accuracy,higher,0.0,0.95,0.95,0.875,1.0,better
+pancreas_matched,w6-scgpt-hpancreas-allgenes,All expressed genes with their measured values versus matched replacement values,gpt-6.2-astra,Accuracy,higher,0.0,1.0,1.0,1.0,1.0,better
+pancreas_matched,w6-scgpt-hpancreas-allgenes,All expressed genes with their measured values versus matched replacement values,gemini-4-neon,Accuracy,higher,0.0,1.0,1.0,1.0,1.0,better
+pancreas_matched,w6-scgpt-hpancreas-allgenes,All expressed genes with their measured values versus matched replacement values,gemini-4-hydrogen,Accuracy,higher,0.0,1.0,1.0,1.0,1.0,better
+casmi_matched,w8-casmi-2016-cat1-resumed,Original spectrum versus a matched replacement spectrum,claude-fable-5-2,Rank-one connectivity accuracy,higher,0.05555555555555555,0.8888888888888888,0.8333333333333334,0.6097222222222223,1.0,better
+casmi_matched,w8-casmi-2016-cat1-resumed,Original spectrum versus a matched replacement spectrum,claude-opus-5-5,Rank-one connectivity accuracy,higher,0.0,0.6666666666666666,0.6666666666666666,0.4444444444444444,0.8888888888888888,better
+casmi_matched,w8-casmi-2016-cat1-resumed,Original spectrum versus a matched replacement spectrum,gpt-6.2-astra,Rank-one connectivity accuracy,higher,0.0,0.6666666666666666,0.6666666666666666,0.4444444444444444,0.8888888888888888,better
+casmi_matched,w8-casmi-2016-cat1-resumed,Original spectrum versus a matched replacement spectrum,gpt-6.2-sol,Rank-one connectivity accuracy,higher,0.05555555555555555,0.7222222222222222,0.6666666666666666,0.4430555555555556,0.8888888888888888,better
+casmi_matched,w8-casmi-2016-cat1-resumed,Original spectrum versus a matched replacement spectrum,gemini-4-neon,Rank-one connectivity accuracy,higher,0.0,0.9444444444444444,0.9444444444444444,0.7777777777777778,1.0,better
+casmi_matched,w8-casmi-2016-cat1-resumed,Original spectrum versus a matched replacement spectrum,gemini-4-hydrogen,Rank-one connectivity accuracy,higher,0.0,0.7777777777777778,0.7777777777777778,0.5555555555555556,0.9444444444444444,better

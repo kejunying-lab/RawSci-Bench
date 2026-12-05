@@ -1,0 +1,2007 @@
+{
+  "seed": 20261126,
+  "task_id": "w10-brain-tumor-mri",
+  "units": {
+    "u001": {
+      "source_id": "mri_001",
+      "target": "pituitary tumor"
+    },
+    "u002": {
+      "source_id": "mri_002",
+      "target": "glioma"
+    },
+    "u003": {
+      "source_id": "mri_003",
+      "target": "glioma"
+    },
+    "u004": {
+      "source_id": "mri_004",
+      "target": "glioma"
+    },
+    "u005": {
+      "source_id": "mri_005",
+      "target": "glioma"
+    },
+    "u006": {
+      "source_id": "mri_006",
+      "target": "meningioma"
+    },
+    "u007": {
+      "source_id": "mri_007",
+      "target": "glioma"
+    },
+    "u008": {
+      "source_id": "mri_008",
+      "target": "pituitary tumor"
+    },
+    "u009": {
+      "source_id": "mri_009",
+      "target": "glioma"
+    },
+    "u010": {
+      "source_id": "mri_010",
+      "target": "glioma"
+    },
+    "u011": {
+      "source_id": "mri_011",
+      "target": "glioma"
+    },
+    "u012": {
+      "source_id": "mri_012",
+      "target": "glioma"
+    },
+    "u013": {
+      "source_id": "mri_013",
+      "target": "pituitary tumor"
+    },
+    "u014": {
+      "source_id": "mri_014",
+      "target": "meningioma"
+    },
+    "u015": {
+      "source_id": "mri_015",
+      "target": "pituitary tumor"
+    },
+    "u016": {
+      "source_id": "mri_016",
+      "target": "pituitary tumor"
+    },
+    "u017": {
+      "source_id": "mri_017",
+      "target": "pituitary tumor"
+    },
+    "u018": {
+      "source_id": "mri_018",
+      "target": "glioma"
+    },
+    "u019": {
+      "source_id": "mri_019",
+      "target": "glioma"
+    },
+    "u020": {
+      "source_id": "mri_020",
+      "target": "meningioma"
+    },
+    "u021": {
+      "source_id": "mri_021",
+      "target": "pituitary tumor"
+    },
+    "u022": {
+      "source_id": "mri_022",
+      "target": "glioma"
+    },
+    "u023": {
+      "source_id": "mri_023",
+      "target": "pituitary tumor"
+    },
+    "u024": {
+      "source_id": "mri_024",
+      "target": "glioma"
+    },
+    "u025": {
+      "source_id": "mri_025",
+      "target": "pituitary tumor"
+    },
+    "u026": {
+      "source_id": "mri_026",
+      "target": "meningioma"
+    },
+    "u027": {
+      "source_id": "mri_027",
+      "target": "pituitary tumor"
+    },
+    "u028": {
+      "source_id": "mri_028",
+      "target": "pituitary tumor"
+    },
+    "u029": {
+      "source_id": "mri_029",
+      "target": "glioma"
+    },
+    "u030": {
+      "source_id": "mri_030",
+      "target": "pituitary tumor"
+    },
+    "u031": {
+      "source_id": "mri_031",
+      "target": "glioma"
+    },
+    "u032": {
+      "source_id": "mri_032",
+      "target": "glioma"
+    },
+    "u033": {
+      "source_id": "mri_033",
+      "target": "glioma"
+    },
+    "u034": {
+      "source_id": "mri_034",
+      "target": "pituitary tumor"
+    },
+    "u035": {
+      "source_id": "mri_035",
+      "target": "meningioma"
+    },
+    "u036": {
+      "source_id": "mri_036",
+      "target": "meningioma"
+    },
+    "u037": {
+      "source_id": "mri_037",
+      "target": "meningioma"
+    },
+    "u038": {
+      "source_id": "mri_038",
+      "target": "meningioma"
+    },
+    "u039": {
+      "source_id": "mri_039",
+      "target": "glioma"
+    },
+    "u040": {
+      "source_id": "mri_040",
+      "target": "pituitary tumor"
+    },
+    "u041": {
+      "source_id": "mri-source-0025",
+      "target": "meningioma"
+    },
+    "u042": {
+      "source_id": "mri-source-0027",
+      "target": "meningioma"
+    },
+    "u043": {
+      "source_id": "mri-source-0034",
+      "target": "meningioma"
+    },
+    "u044": {
+      "source_id": "mri-source-0060",
+      "target": "meningioma"
+    },
+    "u045": {
+      "source_id": "mri-source-0067",
+      "target": "meningioma"
+    },
+    "u046": {
+      "source_id": "mri-source-0069",
+      "target": "meningioma"
+    },
+    "u047": {
+      "source_id": "mri-source-0070",
+      "target": "meningioma"
+    },
+    "u048": {
+      "source_id": "mri-source-0080",
+      "target": "meningioma"
+    },
+    "u049": {
+      "source_id": "mri-source-0081",
+      "target": "meningioma"
+    },
+    "u050": {
+      "source_id": "mri-source-0082",
+      "target": "meningioma"
+    },
+    "u051": {
+      "source_id": "mri-source-0083",
+      "target": "meningioma"
+    },
+    "u052": {
+      "source_id": "mri-source-0084",
+      "target": "meningioma"
+    },
+    "u053": {
+      "source_id": "mri-source-0085",
+      "target": "meningioma"
+    },
+    "u054": {
+      "source_id": "mri-source-0086",
+      "target": "meningioma"
+    },
+    "u055": {
+      "source_id": "mri-source-0133",
+      "target": "meningioma"
+    },
+    "u056": {
+      "source_id": "mri-source-0134",
+      "target": "meningioma"
+    },
+    "u057": {
+      "source_id": "mri-source-0142",
+      "target": "meningioma"
+    },
+    "u058": {
+      "source_id": "mri-source-0143",
+      "target": "meningioma"
+    },
+    "u059": {
+      "source_id": "mri-source-0176",
+      "target": "meningioma"
+    },
+    "u060": {
+      "source_id": "mri-source-0177",
+      "target": "meningioma"
+    },
+    "u061": {
+      "source_id": "mri-source-0178",
+      "target": "meningioma"
+    },
+    "u062": {
+      "source_id": "mri-source-0179",
+      "target": "meningioma"
+    },
+    "u063": {
+      "source_id": "mri-source-0180",
+      "target": "meningioma"
+    },
+    "u064": {
+      "source_id": "mri-source-0181",
+      "target": "meningioma"
+    },
+    "u065": {
+      "source_id": "mri-source-0182",
+      "target": "meningioma"
+    },
+    "u066": {
+      "source_id": "mri-source-0198",
+      "target": "meningioma"
+    },
+    "u067": {
+      "source_id": "mri-source-0236",
+      "target": "meningioma"
+    },
+    "u068": {
+      "source_id": "mri-source-0237",
+      "target": "meningioma"
+    },
+    "u069": {
+      "source_id": "mri-source-0238",
+      "target": "meningioma"
+    },
+    "u070": {
+      "source_id": "mri-source-0240",
+      "target": "meningioma"
+    },
+    "u071": {
+      "source_id": "mri-source-0241",
+      "target": "meningioma"
+    },
+    "u072": {
+      "source_id": "mri-source-0252",
+      "target": "meningioma"
+    },
+    "u073": {
+      "source_id": "mri-source-0286",
+      "target": "meningioma"
+    },
+    "u074": {
+      "source_id": "mri-source-0287",
+      "target": "meningioma"
+    },
+    "u075": {
+      "source_id": "mri-source-0288",
+      "target": "meningioma"
+    },
+    "u076": {
+      "source_id": "mri-source-0289",
+      "target": "meningioma"
+    },
+    "u077": {
+      "source_id": "mri-source-0294",
+      "target": "meningioma"
+    },
+    "u078": {
+      "source_id": "mri-source-0295",
+      "target": "meningioma"
+    },
+    "u079": {
+      "source_id": "mri-source-0296",
+      "target": "meningioma"
+    },
+    "u080": {
+      "source_id": "mri-source-0304",
+      "target": "meningioma"
+    },
+    "u081": {
+      "source_id": "mri-source-0305",
+      "target": "meningioma"
+    },
+    "u082": {
+      "source_id": "mri-source-0306",
+      "target": "meningioma"
+    },
+    "u083": {
+      "source_id": "mri-source-0307",
+      "target": "meningioma"
+    },
+    "u084": {
+      "source_id": "mri-source-0309",
+      "target": "meningioma"
+    },
+    "u085": {
+      "source_id": "mri-source-0310",
+      "target": "meningioma"
+    },
+    "u086": {
+      "source_id": "mri-source-0357",
+      "target": "meningioma"
+    },
+    "u087": {
+      "source_id": "mri-source-0358",
+      "target": "meningioma"
+    },
+    "u088": {
+      "source_id": "mri-source-0359",
+      "target": "meningioma"
+    },
+    "u089": {
+      "source_id": "mri-source-0360",
+      "target": "meningioma"
+    },
+    "u090": {
+      "source_id": "mri-source-0361",
+      "target": "meningioma"
+    },
+    "u091": {
+      "source_id": "mri-source-0370",
+      "target": "meningioma"
+    },
+    "u092": {
+      "source_id": "mri-source-0405",
+      "target": "meningioma"
+    },
+    "u093": {
+      "source_id": "mri-source-0406",
+      "target": "meningioma"
+    },
+    "u094": {
+      "source_id": "mri-source-0407",
+      "target": "meningioma"
+    },
+    "u095": {
+      "source_id": "mri-source-0408",
+      "target": "meningioma"
+    },
+    "u096": {
+      "source_id": "mri-source-0409",
+      "target": "meningioma"
+    },
+    "u097": {
+      "source_id": "mri-source-0410",
+      "target": "meningioma"
+    },
+    "u098": {
+      "source_id": "mri-source-0411",
+      "target": "meningioma"
+    },
+    "u099": {
+      "source_id": "mri-source-0412",
+      "target": "meningioma"
+    },
+    "u100": {
+      "source_id": "mri-source-0413",
+      "target": "meningioma"
+    },
+    "u101": {
+      "source_id": "mri-source-0430",
+      "target": "meningioma"
+    },
+    "u102": {
+      "source_id": "mri-source-0431",
+      "target": "meningioma"
+    },
+    "u103": {
+      "source_id": "mri-source-0474",
+      "target": "meningioma"
+    },
+    "u104": {
+      "source_id": "mri-source-0475",
+      "target": "meningioma"
+    },
+    "u105": {
+      "source_id": "mri-source-0478",
+      "target": "meningioma"
+    },
+    "u106": {
+      "source_id": "mri-source-0479",
+      "target": "meningioma"
+    },
+    "u107": {
+      "source_id": "mri-source-0489",
+      "target": "meningioma"
+    },
+    "u108": {
+      "source_id": "mri-source-0520",
+      "target": "meningioma"
+    },
+    "u109": {
+      "source_id": "mri-source-0521",
+      "target": "meningioma"
+    },
+    "u110": {
+      "source_id": "mri-source-0527",
+      "target": "meningioma"
+    },
+    "u111": {
+      "source_id": "mri-source-0528",
+      "target": "meningioma"
+    },
+    "u112": {
+      "source_id": "mri-source-0529",
+      "target": "meningioma"
+    },
+    "u113": {
+      "source_id": "mri-source-0540",
+      "target": "meningioma"
+    },
+    "u114": {
+      "source_id": "mri-source-0541",
+      "target": "meningioma"
+    },
+    "u115": {
+      "source_id": "mri-source-0542",
+      "target": "meningioma"
+    },
+    "u116": {
+      "source_id": "mri-source-0584",
+      "target": "meningioma"
+    },
+    "u117": {
+      "source_id": "mri-source-0585",
+      "target": "meningioma"
+    },
+    "u118": {
+      "source_id": "mri-source-0594",
+      "target": "meningioma"
+    },
+    "u119": {
+      "source_id": "mri-source-0595",
+      "target": "meningioma"
+    },
+    "u120": {
+      "source_id": "mri-source-0606",
+      "target": "meningioma"
+    },
+    "u121": {
+      "source_id": "mri-source-0607",
+      "target": "meningioma"
+    },
+    "u122": {
+      "source_id": "mri-source-0621",
+      "target": "meningioma"
+    },
+    "u123": {
+      "source_id": "mri-source-0623",
+      "target": "meningioma"
+    },
+    "u124": {
+      "source_id": "mri-source-0665",
+      "target": "meningioma"
+    },
+    "u125": {
+      "source_id": "mri-source-0666",
+      "target": "meningioma"
+    },
+    "u126": {
+      "source_id": "mri-source-0668",
+      "target": "meningioma"
+    },
+    "u127": {
+      "source_id": "mri-source-0669",
+      "target": "meningioma"
+    },
+    "u128": {
+      "source_id": "mri-source-0670",
+      "target": "meningioma"
+    },
+    "u129": {
+      "source_id": "mri-source-0671",
+      "target": "meningioma"
+    },
+    "u130": {
+      "source_id": "mri-source-0672",
+      "target": "meningioma"
+    },
+    "u131": {
+      "source_id": "mri-source-0686",
+      "target": "meningioma"
+    },
+    "u132": {
+      "source_id": "mri-source-0687",
+      "target": "meningioma"
+    },
+    "u133": {
+      "source_id": "mri-source-0693",
+      "target": "meningioma"
+    },
+    "u134": {
+      "source_id": "mri-source-0694",
+      "target": "meningioma"
+    },
+    "u135": {
+      "source_id": "mri-source-0725",
+      "target": "glioma"
+    },
+    "u136": {
+      "source_id": "mri-source-0726",
+      "target": "glioma"
+    },
+    "u137": {
+      "source_id": "mri-source-0727",
+      "target": "glioma"
+    },
+    "u138": {
+      "source_id": "mri-source-0728",
+      "target": "glioma"
+    },
+    "u139": {
+      "source_id": "mri-source-0764",
+      "target": "glioma"
+    },
+    "u140": {
+      "source_id": "mri-source-0765",
+      "target": "glioma"
+    },
+    "u141": {
+      "source_id": "mri-source-0766",
+      "target": "glioma"
+    },
+    "u142": {
+      "source_id": "mri-source-0767",
+      "target": "glioma"
+    },
+    "u143": {
+      "source_id": "mri-source-0809",
+      "target": "glioma"
+    },
+    "u144": {
+      "source_id": "mri-source-0810",
+      "target": "glioma"
+    },
+    "u145": {
+      "source_id": "mri-source-0811",
+      "target": "glioma"
+    },
+    "u146": {
+      "source_id": "mri-source-0834",
+      "target": "glioma"
+    },
+    "u147": {
+      "source_id": "mri-source-0836",
+      "target": "glioma"
+    },
+    "u148": {
+      "source_id": "mri-source-0840",
+      "target": "glioma"
+    },
+    "u149": {
+      "source_id": "mri-source-0842",
+      "target": "glioma"
+    },
+    "u150": {
+      "source_id": "mri-source-0843",
+      "target": "glioma"
+    },
+    "u151": {
+      "source_id": "mri-source-0857",
+      "target": "glioma"
+    },
+    "u152": {
+      "source_id": "mri-source-0889",
+      "target": "glioma"
+    },
+    "u153": {
+      "source_id": "mri-source-0891",
+      "target": "glioma"
+    },
+    "u154": {
+      "source_id": "mri-source-0933",
+      "target": "pituitary tumor"
+    },
+    "u155": {
+      "source_id": "mri-source-0934",
+      "target": "pituitary tumor"
+    },
+    "u156": {
+      "source_id": "mri-source-0935",
+      "target": "pituitary tumor"
+    },
+    "u157": {
+      "source_id": "mri-source-0937",
+      "target": "pituitary tumor"
+    },
+    "u158": {
+      "source_id": "mri-source-0950",
+      "target": "pituitary tumor"
+    },
+    "u159": {
+      "source_id": "mri-source-0951",
+      "target": "pituitary tumor"
+    },
+    "u160": {
+      "source_id": "mri-source-0953",
+      "target": "pituitary tumor"
+    },
+    "u161": {
+      "source_id": "mri-source-0954",
+      "target": "pituitary tumor"
+    },
+    "u162": {
+      "source_id": "mri-source-0994",
+      "target": "pituitary tumor"
+    },
+    "u163": {
+      "source_id": "mri-source-0996",
+      "target": "pituitary tumor"
+    },
+    "u164": {
+      "source_id": "mri-source-0997",
+      "target": "pituitary tumor"
+    },
+    "u165": {
+      "source_id": "mri-source-1021",
+      "target": "pituitary tumor"
+    },
+    "u166": {
+      "source_id": "mri-source-1023",
+      "target": "pituitary tumor"
+    },
+    "u167": {
+      "source_id": "mri-source-1030",
+      "target": "pituitary tumor"
+    },
+    "u168": {
+      "source_id": "mri-source-1031",
+      "target": "pituitary tumor"
+    },
+    "u169": {
+      "source_id": "mri-source-1032",
+      "target": "pituitary tumor"
+    },
+    "u170": {
+      "source_id": "mri-source-1033",
+      "target": "pituitary tumor"
+    },
+    "u171": {
+      "source_id": "mri-source-1047",
+      "target": "pituitary tumor"
+    },
+    "u172": {
+      "source_id": "mri-source-1048",
+      "target": "pituitary tumor"
+    },
+    "u173": {
+      "source_id": "mri-source-1049",
+      "target": "pituitary tumor"
+    },
+    "u174": {
+      "source_id": "mri-source-1050",
+      "target": "pituitary tumor"
+    },
+    "u175": {
+      "source_id": "mri-source-1052",
+      "target": "pituitary tumor"
+    },
+    "u176": {
+      "source_id": "mri-source-1053",
+      "target": "pituitary tumor"
+    },
+    "u177": {
+      "source_id": "mri-source-1065",
+      "target": "pituitary tumor"
+    },
+    "u178": {
+      "source_id": "mri-source-1066",
+      "target": "pituitary tumor"
+    },
+    "u179": {
+      "source_id": "mri-source-1068",
+      "target": "pituitary tumor"
+    },
+    "u180": {
+      "source_id": "mri-source-1129",
+      "target": "pituitary tumor"
+    },
+    "u181": {
+      "source_id": "mri-source-1130",
+      "target": "pituitary tumor"
+    },
+    "u182": {
+      "source_id": "mri-source-1131",
+      "target": "pituitary tumor"
+    },
+    "u183": {
+      "source_id": "mri-source-1132",
+      "target": "pituitary tumor"
+    },
+    "u184": {
+      "source_id": "mri-source-1133",
+      "target": "pituitary tumor"
+    },
+    "u185": {
+      "source_id": "mri-source-1140",
+      "target": "pituitary tumor"
+    },
+    "u186": {
+      "source_id": "mri-source-1141",
+      "target": "pituitary tumor"
+    },
+    "u187": {
+      "source_id": "mri-source-1142",
+      "target": "pituitary tumor"
+    },
+    "u188": {
+      "source_id": "mri-source-1143",
+      "target": "pituitary tumor"
+    },
+    "u189": {
+      "source_id": "mri-source-1161",
+      "target": "pituitary tumor"
+    },
+    "u190": {
+      "source_id": "mri-source-1162",
+      "target": "pituitary tumor"
+    },
+    "u191": {
+      "source_id": "mri-source-1163",
+      "target": "pituitary tumor"
+    },
+    "u192": {
+      "source_id": "mri-source-1164",
+      "target": "pituitary tumor"
+    },
+    "u193": {
+      "source_id": "mri-source-1165",
+      "target": "pituitary tumor"
+    },
+    "u194": {
+      "source_id": "mri-source-1182",
+      "target": "pituitary tumor"
+    },
+    "u195": {
+      "source_id": "mri-source-1183",
+      "target": "pituitary tumor"
+    },
+    "u196": {
+      "source_id": "mri-source-1184",
+      "target": "pituitary tumor"
+    },
+    "u197": {
+      "source_id": "mri-source-1185",
+      "target": "pituitary tumor"
+    },
+    "u198": {
+      "source_id": "mri-source-1186",
+      "target": "pituitary tumor"
+    },
+    "u199": {
+      "source_id": "mri-source-1187",
+      "target": "pituitary tumor"
+    },
+    "u200": {
+      "source_id": "mri-source-1188",
+      "target": "pituitary tumor"
+    },
+    "u201": {
+      "source_id": "mri-source-1198",
+      "target": "pituitary tumor"
+    },
+    "u202": {
+      "source_id": "mri-source-1199",
+      "target": "pituitary tumor"
+    },
+    "u203": {
+      "source_id": "mri-source-1200",
+      "target": "pituitary tumor"
+    },
+    "u204": {
+      "source_id": "mri-source-1201",
+      "target": "pituitary tumor"
+    },
+    "u205": {
+      "source_id": "mri-source-1202",
+      "target": "pituitary tumor"
+    },
+    "u206": {
+      "source_id": "mri-source-1247",
+      "target": "pituitary tumor"
+    },
+    "u207": {
+      "source_id": "mri-source-1248",
+      "target": "pituitary tumor"
+    },
+    "u208": {
+      "source_id": "mri-source-1249",
+      "target": "pituitary tumor"
+    },
+    "u209": {
+      "source_id": "mri-source-1250",
+      "target": "pituitary tumor"
+    },
+    "u210": {
+      "source_id": "mri-source-1256",
+      "target": "pituitary tumor"
+    },
+    "u211": {
+      "source_id": "mri-source-1257",
+      "target": "pituitary tumor"
+    },
+    "u212": {
+      "source_id": "mri-source-1258",
+      "target": "pituitary tumor"
+    },
+    "u213": {
+      "source_id": "mri-source-1259",
+      "target": "pituitary tumor"
+    },
+    "u214": {
+      "source_id": "mri-source-1260",
+      "target": "pituitary tumor"
+    },
+    "u215": {
+      "source_id": "mri-source-1279",
+      "target": "pituitary tumor"
+    },
+    "u216": {
+      "source_id": "mri-source-1280",
+      "target": "pituitary tumor"
+    },
+    "u217": {
+      "source_id": "mri-source-1282",
+      "target": "pituitary tumor"
+    },
+    "u218": {
+      "source_id": "mri-source-1283",
+      "target": "pituitary tumor"
+    },
+    "u219": {
+      "source_id": "mri-source-1284",
+      "target": "pituitary tumor"
+    },
+    "u220": {
+      "source_id": "mri-source-1326",
+      "target": "pituitary tumor"
+    },
+    "u221": {
+      "source_id": "mri-source-1327",
+      "target": "pituitary tumor"
+    },
+    "u222": {
+      "source_id": "mri-source-1328",
+      "target": "pituitary tumor"
+    },
+    "u223": {
+      "source_id": "mri-source-1329",
+      "target": "pituitary tumor"
+    },
+    "u224": {
+      "source_id": "mri-source-1374",
+      "target": "pituitary tumor"
+    },
+    "u225": {
+      "source_id": "mri-source-1376",
+      "target": "pituitary tumor"
+    },
+    "u226": {
+      "source_id": "mri-source-1378",
+      "target": "pituitary tumor"
+    },
+    "u227": {
+      "source_id": "mri-source-1379",
+      "target": "pituitary tumor"
+    },
+    "u228": {
+      "source_id": "mri-source-1410",
+      "target": "pituitary tumor"
+    },
+    "u229": {
+      "source_id": "mri-source-1411",
+      "target": "pituitary tumor"
+    },
+    "u230": {
+      "source_id": "mri-source-1412",
+      "target": "pituitary tumor"
+    },
+    "u231": {
+      "source_id": "mri-source-1413",
+      "target": "pituitary tumor"
+    },
+    "u232": {
+      "source_id": "mri-source-1430",
+      "target": "pituitary tumor"
+    },
+    "u233": {
+      "source_id": "mri-source-1431",
+      "target": "pituitary tumor"
+    },
+    "u234": {
+      "source_id": "mri-source-1432",
+      "target": "pituitary tumor"
+    },
+    "u235": {
+      "source_id": "mri-source-1433",
+      "target": "pituitary tumor"
+    },
+    "u236": {
+      "source_id": "mri-source-1434",
+      "target": "pituitary tumor"
+    },
+    "u237": {
+      "source_id": "mri-source-1448",
+      "target": "pituitary tumor"
+    },
+    "u238": {
+      "source_id": "mri-source-1449",
+      "target": "pituitary tumor"
+    },
+    "u239": {
+      "source_id": "mri-source-1450",
+      "target": "pituitary tumor"
+    },
+    "u240": {
+      "source_id": "mri-source-1452",
+      "target": "pituitary tumor"
+    },
+    "u241": {
+      "source_id": "mri-source-1453",
+      "target": "pituitary tumor"
+    },
+    "u242": {
+      "source_id": "mri-source-1454",
+      "target": "pituitary tumor"
+    },
+    "u243": {
+      "source_id": "mri-source-1455",
+      "target": "pituitary tumor"
+    },
+    "u244": {
+      "source_id": "mri-source-1462",
+      "target": "pituitary tumor"
+    },
+    "u245": {
+      "source_id": "mri-source-1463",
+      "target": "pituitary tumor"
+    },
+    "u246": {
+      "source_id": "mri-source-1464",
+      "target": "pituitary tumor"
+    },
+    "u247": {
+      "source_id": "mri-source-1465",
+      "target": "pituitary tumor"
+    },
+    "u248": {
+      "source_id": "mri-source-1466",
+      "target": "pituitary tumor"
+    },
+    "u249": {
+      "source_id": "mri-source-1467",
+      "target": "pituitary tumor"
+    },
+    "u250": {
+      "source_id": "mri-source-1515",
+      "target": "pituitary tumor"
+    },
+    "u251": {
+      "source_id": "mri-source-1516",
+      "target": "pituitary tumor"
+    },
+    "u252": {
+      "source_id": "mri-source-1519",
+      "target": "pituitary tumor"
+    },
+    "u253": {
+      "source_id": "mri-source-1520",
+      "target": "pituitary tumor"
+    },
+    "u254": {
+      "source_id": "mri-source-1557",
+      "target": "pituitary tumor"
+    },
+    "u255": {
+      "source_id": "mri-source-1558",
+      "target": "pituitary tumor"
+    },
+    "u256": {
+      "source_id": "mri-source-1560",
+      "target": "pituitary tumor"
+    },
+    "u257": {
+      "source_id": "mri-source-1561",
+      "target": "pituitary tumor"
+    },
+    "u258": {
+      "source_id": "mri-source-1562",
+      "target": "pituitary tumor"
+    },
+    "u259": {
+      "source_id": "mri-source-1563",
+      "target": "pituitary tumor"
+    },
+    "u260": {
+      "source_id": "mri-source-1564",
+      "target": "pituitary tumor"
+    },
+    "u261": {
+      "source_id": "mri-source-1565",
+      "target": "pituitary tumor"
+    },
+    "u262": {
+      "source_id": "mri-source-1596",
+      "target": "pituitary tumor"
+    },
+    "u263": {
+      "source_id": "mri-source-1597",
+      "target": "pituitary tumor"
+    },
+    "u264": {
+      "source_id": "mri-source-1598",
+      "target": "pituitary tumor"
+    },
+    "u265": {
+      "source_id": "mri-source-1599",
+      "target": "pituitary tumor"
+    },
+    "u266": {
+      "source_id": "mri-source-1616",
+      "target": "pituitary tumor"
+    },
+    "u267": {
+      "source_id": "mri-source-1617",
+      "target": "pituitary tumor"
+    },
+    "u268": {
+      "source_id": "mri-source-1618",
+      "target": "pituitary tumor"
+    },
+    "u269": {
+      "source_id": "mri-source-1619",
+      "target": "pituitary tumor"
+    },
+    "u270": {
+      "source_id": "mri-source-1620",
+      "target": "pituitary tumor"
+    },
+    "u271": {
+      "source_id": "mri-source-1634",
+      "target": "pituitary tumor"
+    },
+    "u272": {
+      "source_id": "mri-source-1635",
+      "target": "pituitary tumor"
+    },
+    "u273": {
+      "source_id": "mri-source-1636",
+      "target": "pituitary tumor"
+    },
+    "u274": {
+      "source_id": "mri-source-1637",
+      "target": "pituitary tumor"
+    },
+    "u275": {
+      "source_id": "mri-source-1638",
+      "target": "pituitary tumor"
+    },
+    "u276": {
+      "source_id": "mri-source-1644",
+      "target": "pituitary tumor"
+    },
+    "u277": {
+      "source_id": "mri-source-1645",
+      "target": "pituitary tumor"
+    },
+    "u278": {
+      "source_id": "mri-source-1646",
+      "target": "pituitary tumor"
+    },
+    "u279": {
+      "source_id": "mri-source-1647",
+      "target": "pituitary tumor"
+    },
+    "u280": {
+      "source_id": "mri-source-1648",
+      "target": "pituitary tumor"
+    },
+    "u281": {
+      "source_id": "mri-source-1649",
+      "target": "pituitary tumor"
+    },
+    "u282": {
+      "source_id": "mri-source-1705",
+      "target": "pituitary tumor"
+    },
+    "u283": {
+      "source_id": "mri-source-1706",
+      "target": "pituitary tumor"
+    },
+    "u284": {
+      "source_id": "mri-source-1707",
+      "target": "pituitary tumor"
+    },
+    "u285": {
+      "source_id": "mri-source-1708",
+      "target": "pituitary tumor"
+    },
+    "u286": {
+      "source_id": "mri-source-1748",
+      "target": "pituitary tumor"
+    },
+    "u287": {
+      "source_id": "mri-source-1749",
+      "target": "pituitary tumor"
+    },
+    "u288": {
+      "source_id": "mri-source-1750",
+      "target": "pituitary tumor"
+    },
+    "u289": {
+      "source_id": "mri-source-1752",
+      "target": "pituitary tumor"
+    },
+    "u290": {
+      "source_id": "mri-source-1753",
+      "target": "pituitary tumor"
+    },
+    "u291": {
+      "source_id": "mri-source-1754",
+      "target": "pituitary tumor"
+    },
+    "u292": {
+      "source_id": "mri-source-1755",
+      "target": "pituitary tumor"
+    },
+    "u293": {
+      "source_id": "mri-source-1756",
+      "target": "pituitary tumor"
+    },
+    "u294": {
+      "source_id": "mri-source-1758",
+      "target": "pituitary tumor"
+    },
+    "u295": {
+      "source_id": "mri-source-1789",
+      "target": "pituitary tumor"
+    },
+    "u296": {
+      "source_id": "mri-source-1790",
+      "target": "pituitary tumor"
+    },
+    "u297": {
+      "source_id": "mri-source-1792",
+      "target": "pituitary tumor"
+    },
+    "u298": {
+      "source_id": "mri-source-1793",
+      "target": "pituitary tumor"
+    },
+    "u299": {
+      "source_id": "mri-source-1794",
+      "target": "pituitary tumor"
+    },
+    "u300": {
+      "source_id": "mri-source-1813",
+      "target": "pituitary tumor"
+    },
+    "u301": {
+      "source_id": "mri-source-1814",
+      "target": "pituitary tumor"
+    },
+    "u302": {
+      "source_id": "mri-source-1815",
+      "target": "pituitary tumor"
+    },
+    "u303": {
+      "source_id": "mri-source-1816",
+      "target": "pituitary tumor"
+    },
+    "u304": {
+      "source_id": "mri-source-1817",
+      "target": "pituitary tumor"
+    },
+    "u305": {
+      "source_id": "mri-source-1835",
+      "target": "pituitary tumor"
+    },
+    "u306": {
+      "source_id": "mri-source-1836",
+      "target": "pituitary tumor"
+    },
+    "u307": {
+      "source_id": "mri-source-1837",
+      "target": "pituitary tumor"
+    },
+    "u308": {
+      "source_id": "mri-source-1838",
+      "target": "pituitary tumor"
+    },
+    "u309": {
+      "source_id": "mri-source-1839",
+      "target": "pituitary tumor"
+    },
+    "u310": {
+      "source_id": "mri-source-1840",
+      "target": "pituitary tumor"
+    },
+    "u311": {
+      "source_id": "mri-source-1841",
+      "target": "glioma"
+    },
+    "u312": {
+      "source_id": "mri-source-1842",
+      "target": "glioma"
+    },
+    "u313": {
+      "source_id": "mri-source-1843",
+      "target": "glioma"
+    },
+    "u314": {
+      "source_id": "mri-source-1844",
+      "target": "glioma"
+    },
+    "u315": {
+      "source_id": "mri-source-1846",
+      "target": "glioma"
+    },
+    "u316": {
+      "source_id": "mri-source-1847",
+      "target": "glioma"
+    },
+    "u317": {
+      "source_id": "mri-source-1848",
+      "target": "glioma"
+    },
+    "u318": {
+      "source_id": "mri-source-1850",
+      "target": "glioma"
+    },
+    "u319": {
+      "source_id": "mri-source-1851",
+      "target": "glioma"
+    },
+    "u320": {
+      "source_id": "mri-source-1852",
+      "target": "glioma"
+    },
+    "u321": {
+      "source_id": "mri-source-1879",
+      "target": "glioma"
+    },
+    "u322": {
+      "source_id": "mri-source-1921",
+      "target": "glioma"
+    },
+    "u323": {
+      "source_id": "mri-source-1923",
+      "target": "glioma"
+    },
+    "u324": {
+      "source_id": "mri-source-1925",
+      "target": "glioma"
+    },
+    "u325": {
+      "source_id": "mri-source-1926",
+      "target": "glioma"
+    },
+    "u326": {
+      "source_id": "mri-source-1927",
+      "target": "glioma"
+    },
+    "u327": {
+      "source_id": "mri-source-1928",
+      "target": "glioma"
+    },
+    "u328": {
+      "source_id": "mri-source-1929",
+      "target": "glioma"
+    },
+    "u329": {
+      "source_id": "mri-source-1930",
+      "target": "glioma"
+    },
+    "u330": {
+      "source_id": "mri-source-1931",
+      "target": "glioma"
+    },
+    "u331": {
+      "source_id": "mri-source-1932",
+      "target": "glioma"
+    },
+    "u332": {
+      "source_id": "mri-source-1933",
+      "target": "glioma"
+    },
+    "u333": {
+      "source_id": "mri-source-1934",
+      "target": "glioma"
+    },
+    "u334": {
+      "source_id": "mri-source-1935",
+      "target": "glioma"
+    },
+    "u335": {
+      "source_id": "mri-source-1936",
+      "target": "glioma"
+    },
+    "u336": {
+      "source_id": "mri-source-1937",
+      "target": "glioma"
+    },
+    "u337": {
+      "source_id": "mri-source-1938",
+      "target": "glioma"
+    },
+    "u338": {
+      "source_id": "mri-source-1939",
+      "target": "glioma"
+    },
+    "u339": {
+      "source_id": "mri-source-1940",
+      "target": "glioma"
+    },
+    "u340": {
+      "source_id": "mri-source-1941",
+      "target": "glioma"
+    },
+    "u341": {
+      "source_id": "mri-source-1943",
+      "target": "glioma"
+    },
+    "u342": {
+      "source_id": "mri-source-1964",
+      "target": "glioma"
+    },
+    "u343": {
+      "source_id": "mri-source-1965",
+      "target": "glioma"
+    },
+    "u344": {
+      "source_id": "mri-source-1967",
+      "target": "glioma"
+    },
+    "u345": {
+      "source_id": "mri-source-1968",
+      "target": "glioma"
+    },
+    "u346": {
+      "source_id": "mri-source-1969",
+      "target": "glioma"
+    },
+    "u347": {
+      "source_id": "mri-source-1970",
+      "target": "glioma"
+    },
+    "u348": {
+      "source_id": "mri-source-1971",
+      "target": "glioma"
+    },
+    "u349": {
+      "source_id": "mri-source-1973",
+      "target": "glioma"
+    },
+    "u350": {
+      "source_id": "mri-source-2032",
+      "target": "glioma"
+    },
+    "u351": {
+      "source_id": "mri-source-2033",
+      "target": "glioma"
+    },
+    "u352": {
+      "source_id": "mri-source-2034",
+      "target": "glioma"
+    },
+    "u353": {
+      "source_id": "mri-source-2035",
+      "target": "glioma"
+    },
+    "u354": {
+      "source_id": "mri-source-2036",
+      "target": "glioma"
+    },
+    "u355": {
+      "source_id": "mri-source-2037",
+      "target": "glioma"
+    },
+    "u356": {
+      "source_id": "mri-source-2061",
+      "target": "glioma"
+    },
+    "u357": {
+      "source_id": "mri-source-2062",
+      "target": "glioma"
+    },
+    "u358": {
+      "source_id": "mri-source-2063",
+      "target": "glioma"
+    },
+    "u359": {
+      "source_id": "mri-source-2064",
+      "target": "glioma"
+    },
+    "u360": {
+      "source_id": "mri-source-2087",
+      "target": "glioma"
+    },
+    "u361": {
+      "source_id": "mri-source-2088",
+      "target": "glioma"
+    },
+    "u362": {
+      "source_id": "mri-source-2089",
+      "target": "glioma"
+    },
+    "u363": {
+      "source_id": "mri-source-2090",
+      "target": "glioma"
+    },
+    "u364": {
+      "source_id": "mri-source-2091",
+      "target": "glioma"
+    },
+    "u365": {
+      "source_id": "mri-source-2092",
+      "target": "glioma"
+    },
+    "u366": {
+      "source_id": "mri-source-2100",
+      "target": "glioma"
+    },
+    "u367": {
+      "source_id": "mri-source-2101",
+      "target": "glioma"
+    },
+    "u368": {
+      "source_id": "mri-source-2128",
+      "target": "glioma"
+    },
+    "u369": {
+      "source_id": "mri-source-2130",
+      "target": "glioma"
+    },
+    "u370": {
+      "source_id": "mri-source-2131",
+      "target": "glioma"
+    },
+    "u371": {
+      "source_id": "mri-source-2132",
+      "target": "glioma"
+    },
+    "u372": {
+      "source_id": "mri-source-2133",
+      "target": "glioma"
+    },
+    "u373": {
+      "source_id": "mri-source-2144",
+      "target": "glioma"
+    },
+    "u374": {
+      "source_id": "mri-source-2145",
+      "target": "glioma"
+    },
+    "u375": {
+      "source_id": "mri-source-2237",
+      "target": "glioma"
+    },
+    "u376": {
+      "source_id": "mri-source-2239",
+      "target": "glioma"
+    },
+    "u377": {
+      "source_id": "mri-source-2240",
+      "target": "glioma"
+    },
+    "u378": {
+      "source_id": "mri-source-2244",
+      "target": "glioma"
+    },
+    "u379": {
+      "source_id": "mri-source-2245",
+      "target": "glioma"
+    },
+    "u380": {
+      "source_id": "mri-source-2246",
+      "target": "glioma"
+    },
+    "u381": {
+      "source_id": "mri-source-2279",
+      "target": "glioma"
+    },
+    "u382": {
+      "source_id": "mri-source-2280",
+      "target": "glioma"
+    },
+    "u383": {
+      "source_id": "mri-source-2281",
+      "target": "glioma"
+    },
+    "u384": {
+      "source_id": "mri-source-2282",
+      "target": "glioma"
+    },
+    "u385": {
+      "source_id": "mri-source-2284",
+      "target": "glioma"
+    },
+    "u386": {
+      "source_id": "mri-source-2285",
+      "target": "glioma"
+    },
+    "u387": {
+      "source_id": "mri-source-2286",
+      "target": "glioma"
+    },
+    "u388": {
+      "source_id": "mri-source-2287",
+      "target": "glioma"
+    },
+    "u389": {
+      "source_id": "mri-source-2288",
+      "target": "glioma"
+    },
+    "u390": {
+      "source_id": "mri-source-2289",
+      "target": "glioma"
+    },
+    "u391": {
+      "source_id": "mri-source-2290",
+      "target": "glioma"
+    },
+    "u392": {
+      "source_id": "mri-source-2291",
+      "target": "glioma"
+    },
+    "u393": {
+      "source_id": "mri-source-2292",
+      "target": "glioma"
+    },
+    "u394": {
+      "source_id": "mri-source-2293",
+      "target": "glioma"
+    },
+    "u395": {
+      "source_id": "mri-source-2294",
+      "target": "glioma"
+    },
+    "u396": {
+      "source_id": "mri-source-2295",
+      "target": "glioma"
+    },
+    "u397": {
+      "source_id": "mri-source-2296",
+      "target": "glioma"
+    },
+    "u398": {
+      "source_id": "mri-source-2297",
+      "target": "glioma"
+    },
+    "u399": {
+      "source_id": "mri-source-2298",
+      "target": "glioma"
+    },
+    "u400": {
+      "source_id": "mri-source-2299",
+      "target": "glioma"
+    },
+    "u401": {
+      "source_id": "mri-source-2311",
+      "target": "glioma"
+    },
+    "u402": {
+      "source_id": "mri-source-2312",
+      "target": "glioma"
+    },
+    "u403": {
+      "source_id": "mri-source-2314",
+      "target": "glioma"
+    },
+    "u404": {
+      "source_id": "mri-source-2315",
+      "target": "glioma"
+    },
+    "u405": {
+      "source_id": "mri-source-2316",
+      "target": "glioma"
+    },
+    "u406": {
+      "source_id": "mri-source-2403",
+      "target": "glioma"
+    },
+    "u407": {
+      "source_id": "mri-source-2404",
+      "target": "glioma"
+    },
+    "u408": {
+      "source_id": "mri-source-2405",
+      "target": "glioma"
+    },
+    "u409": {
+      "source_id": "mri-source-2406",
+      "target": "glioma"
+    },
+    "u410": {
+      "source_id": "mri-source-2407",
+      "target": "glioma"
+    },
+    "u411": {
+      "source_id": "mri-source-2408",
+      "target": "glioma"
+    },
+    "u412": {
+      "source_id": "mri-source-2409",
+      "target": "glioma"
+    },
+    "u413": {
+      "source_id": "mri-source-2410",
+      "target": "glioma"
+    },
+    "u414": {
+      "source_id": "mri-source-2411",
+      "target": "glioma"
+    },
+    "u415": {
+      "source_id": "mri-source-2412",
+      "target": "glioma"
+    },
+    "u416": {
+      "source_id": "mri-source-2413",
+      "target": "glioma"
+    },
+    "u417": {
+      "source_id": "mri-source-2414",
+      "target": "glioma"
+    },
+    "u418": {
+      "source_id": "mri-source-2540",
+      "target": "glioma"
+    },
+    "u419": {
+      "source_id": "mri-source-2541",
+      "target": "glioma"
+    },
+    "u420": {
+      "source_id": "mri-source-2542",
+      "target": "glioma"
+    },
+    "u421": {
+      "source_id": "mri-source-2544",
+      "target": "glioma"
+    },
+    "u422": {
+      "source_id": "mri-source-2545",
+      "target": "glioma"
+    },
+    "u423": {
+      "source_id": "mri-source-2567",
+      "target": "glioma"
+    },
+    "u424": {
+      "source_id": "mri-source-2568",
+      "target": "glioma"
+    },
+    "u425": {
+      "source_id": "mri-source-2570",
+      "target": "glioma"
+    },
+    "u426": {
+      "source_id": "mri-source-2572",
+      "target": "glioma"
+    },
+    "u427": {
+      "source_id": "mri-source-2589",
+      "target": "glioma"
+    },
+    "u428": {
+      "source_id": "mri-source-2590",
+      "target": "glioma"
+    },
+    "u429": {
+      "source_id": "mri-source-2594",
+      "target": "glioma"
+    },
+    "u430": {
+      "source_id": "mri-source-2617",
+      "target": "glioma"
+    },
+    "u431": {
+      "source_id": "mri-source-2618",
+      "target": "glioma"
+    },
+    "u432": {
+      "source_id": "mri-source-2619",
+      "target": "glioma"
+    },
+    "u433": {
+      "source_id": "mri-source-2620",
+      "target": "glioma"
+    },
+    "u434": {
+      "source_id": "mri-source-2621",
+      "target": "glioma"
+    },
+    "u435": {
+      "source_id": "mri-source-2622",
+      "target": "glioma"
+    },
+    "u436": {
+      "source_id": "mri-source-2664",
+      "target": "glioma"
+    },
+    "u437": {
+      "source_id": "mri-source-2665",
+      "target": "glioma"
+    },
+    "u438": {
+      "source_id": "mri-source-2667",
+      "target": "glioma"
+    },
+    "u439": {
+      "source_id": "mri-source-2668",
+      "target": "glioma"
+    },
+    "u440": {
+      "source_id": "mri-source-2669",
+      "target": "glioma"
+    },
+    "u441": {
+      "source_id": "mri-source-2670",
+      "target": "glioma"
+    },
+    "u442": {
+      "source_id": "mri-source-2671",
+      "target": "glioma"
+    },
+    "u443": {
+      "source_id": "mri-source-2672",
+      "target": "glioma"
+    },
+    "u444": {
+      "source_id": "mri-source-2673",
+      "target": "glioma"
+    },
+    "u445": {
+      "source_id": "mri-source-2674",
+      "target": "glioma"
+    },
+    "u446": {
+      "source_id": "mri-source-2680",
+      "target": "glioma"
+    },
+    "u447": {
+      "source_id": "mri-source-2681",
+      "target": "glioma"
+    },
+    "u448": {
+      "source_id": "mri-source-2738",
+      "target": "glioma"
+    },
+    "u449": {
+      "source_id": "mri-source-2739",
+      "target": "glioma"
+    },
+    "u450": {
+      "source_id": "mri-source-2740",
+      "target": "glioma"
+    },
+    "u451": {
+      "source_id": "mri-source-2741",
+      "target": "glioma"
+    },
+    "u452": {
+      "source_id": "mri-source-2742",
+      "target": "glioma"
+    },
+    "u453": {
+      "source_id": "mri-source-2750",
+      "target": "glioma"
+    },
+    "u454": {
+      "source_id": "mri-source-2751",
+      "target": "glioma"
+    },
+    "u455": {
+      "source_id": "mri-source-2818",
+      "target": "glioma"
+    },
+    "u456": {
+      "source_id": "mri-source-2819",
+      "target": "glioma"
+    },
+    "u457": {
+      "source_id": "mri-source-2820",
+      "target": "glioma"
+    },
+    "u458": {
+      "source_id": "mri-source-2822",
+      "target": "glioma"
+    },
+    "u459": {
+      "source_id": "mri-source-2823",
+      "target": "glioma"
+    },
+    "u460": {
+      "source_id": "mri-source-2824",
+      "target": "glioma"
+    },
+    "u461": {
+      "source_id": "mri-source-2826",
+      "target": "glioma"
+    },
+    "u462": {
+      "source_id": "mri-source-2827",
+      "target": "glioma"
+    },
+    "u463": {
+      "source_id": "mri-source-2828",
+      "target": "glioma"
+    },
+    "u464": {
+      "source_id": "mri-source-2829",
+      "target": "glioma"
+    },
+    "u465": {
+      "source_id": "mri-source-2830",
+      "target": "glioma"
+    },
+    "u466": {
+      "source_id": "mri-source-2854",
+      "target": "glioma"
+    },
+    "u467": {
+      "source_id": "mri-source-2855",
+      "target": "glioma"
+    },
+    "u468": {
+      "source_id": "mri-source-2856",
+      "target": "glioma"
+    },
+    "u469": {
+      "source_id": "mri-source-2857",
+      "target": "glioma"
+    },
+    "u470": {
+      "source_id": "mri-source-2885",
+      "target": "glioma"
+    },
+    "u471": {
+      "source_id": "mri-source-2887",
+      "target": "glioma"
+    },
+    "u472": {
+      "source_id": "mri-source-2888",
+      "target": "glioma"
+    },
+    "u473": {
+      "source_id": "mri-source-2889",
+      "target": "glioma"
+    },
+    "u474": {
+      "source_id": "mri-source-2890",
+      "target": "glioma"
+    },
+    "u475": {
+      "source_id": "mri-source-2900",
+      "target": "glioma"
+    },
+    "u476": {
+      "source_id": "mri-source-2901",
+      "target": "glioma"
+    },
+    "u477": {
+      "source_id": "mri-source-2902",
+      "target": "glioma"
+    },
+    "u478": {
+      "source_id": "mri-source-2903",
+      "target": "glioma"
+    },
+    "u479": {
+      "source_id": "mri-source-2904",
+      "target": "glioma"
+    },
+    "u480": {
+      "source_id": "mri-source-2944",
+      "target": "glioma"
+    },
+    "u481": {
+      "source_id": "mri-source-2945",
+      "target": "glioma"
+    },
+    "u482": {
+      "source_id": "mri-source-2946",
+      "target": "glioma"
+    },
+    "u483": {
+      "source_id": "mri-source-2947",
+      "target": "glioma"
+    },
+    "u484": {
+      "source_id": "mri-source-2975",
+      "target": "glioma"
+    },
+    "u485": {
+      "source_id": "mri-source-2976",
+      "target": "glioma"
+    },
+    "u486": {
+      "source_id": "mri-source-2977",
+      "target": "glioma"
+    },
+    "u487": {
+      "source_id": "mri-source-2978",
+      "target": "glioma"
+    },
+    "u488": {
+      "source_id": "mri-source-2979",
+      "target": "glioma"
+    },
+    "u489": {
+      "source_id": "mri-source-2980",
+      "target": "glioma"
+    },
+    "u490": {
+      "source_id": "mri-source-2999",
+      "target": "glioma"
+    },
+    "u491": {
+      "source_id": "mri-source-3000",
+      "target": "glioma"
+    },
+    "u492": {
+      "source_id": "mri-source-3001",
+      "target": "glioma"
+    },
+    "u493": {
+      "source_id": "mri-source-3002",
+      "target": "glioma"
+    },
+    "u494": {
+      "source_id": "mri-source-3003",
+      "target": "glioma"
+    },
+    "u495": {
+      "source_id": "mri-source-3004",
+      "target": "glioma"
+    },
+    "u496": {
+      "source_id": "mri-source-3009",
+      "target": "glioma"
+    },
+    "u497": {
+      "source_id": "mri-source-3011",
+      "target": "glioma"
+    },
+    "u498": {
+      "source_id": "mri-source-3012",
+      "target": "glioma"
+    },
+    "u499": {
+      "source_id": "mri-source-3013",
+      "target": "glioma"
+    },
+    "u500": {
+      "source_id": "mri-source-3064",
+      "target": "meningioma"
+    }
+  },
+  "version": "1"
+}

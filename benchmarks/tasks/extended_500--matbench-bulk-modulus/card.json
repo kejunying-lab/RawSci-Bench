@@ -1,0 +1,77 @@
+{
+  "bars": {
+    "floor": {
+      "kind": "Published Dummy mean of outer-fold MAEs using its training-set mean per fold",
+      "score": 0.2897
+    },
+    "human": null,
+    "specialist": {
+      "locator": "matbench_log_kvrh, Fold score stats, MAE mean",
+      "name": "coNGN",
+      "predictions_column": "congn_prediction",
+      "score": 0.0491,
+      "snippet": "mae | 0.0491 | 0.0536 | 0.0458 | 0.0026",
+      "url": "https://github.com/materialsproject/matbench/blob/main/docs_src/Full%20Benchmark%20Data/matbench_v0.1_coNGN.md#matbench_log_kvrh"
+    }
+  },
+  "comparability": "The published 0.0491 is the equally weighted mean MAE across the five official outer folds and 10,987 materials. The conversion scorer gives 0.049095762 across the full folds and 0.046024730 across the five folds represented by the 40 frozen materials.",
+  "context": "The first three rows give the lattice vectors in ångströms. Each site row gives element occupancies, then three fractional coordinates.",
+  "domain": "Molecules and materials",
+  "id": "matbench-bulk-modulus",
+  "metric": {
+    "direction": "lower",
+    "group_by": "outer_fold",
+    "id": "mae"
+  },
+  "observations": [
+    {
+      "column": "lattice",
+      "kind": "text",
+      "name": "Lattice vectors"
+    },
+    {
+      "column": "sites",
+      "kind": "text",
+      "name": "Atomic sites"
+    }
+  ],
+  "question": "infer",
+  "question_text": "What is the base-10 logarithm of this crystal’s Voigt–Reuss–Hill average bulk modulus in gigapascals?",
+  "record_type": "materials",
+  "source": {
+    "access": "public",
+    "data_url": "https://ml.materialsproject.org/projects/matbench_log_kvrh.json.gz",
+    "files": [
+      {
+        "path": "matbench_log_kvrh.json.gz",
+        "sha256": "44b113ddb7e23aa18731a62c74afa7e5aa654199e0db5f951c8248a00955c9cd"
+      },
+      {
+        "path": "matbench_v0.1_validation.json",
+        "sha256": "94c17bc3dac32c67d33d69289927a5fec174497e74bbc47293e23d3d147e9a6d"
+      },
+      {
+        "path": "specialist-results.json.gz",
+        "sha256": "d45202a32f723d61b744f9a6525cdcd165c5d0ce2191a7cf25045d09f16eb1a3"
+      }
+    ],
+    "licence": "CC BY 4.0 (Materials Project elastic properties data)",
+    "name": "Matbench v0.1",
+    "retrieved": "2026-11-23",
+    "url": "https://doi.org/10.1038/s41524-020-00406-3"
+  },
+  "split": {
+    "description": "The five official outer test folds, a seed-20261123 sample of 5,000 pooled units, then a 40-unit sample stratified by fold.",
+    "sample": 40,
+    "seed": 20261123,
+    "strata": "outer_fold",
+    "test_units_total": 10987
+  },
+  "target": {
+    "column": "log_bulk_modulus",
+    "type": "number"
+  },
+  "title": "Matbench crystal bulk modulus",
+  "unit": "One inorganic crystal structure",
+  "version": "2"
+}

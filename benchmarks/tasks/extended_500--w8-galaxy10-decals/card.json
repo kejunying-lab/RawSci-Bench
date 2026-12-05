@@ -1,0 +1,142 @@
+{
+  "bars": {
+    "floor": {
+      "answers": {
+        "strategy": "constant",
+        "value": "2"
+      },
+      "kind": "Majority label from published training partition with ties resolved by lowest code",
+      "score": 0.15
+    },
+    "human": null,
+    "specialist": {
+      "locator": "zoobot_seeds.csv, ConvNeXt Base row, zoobot_seed42 and epoch_zoobot_seed42 columns. Seed 42 results.json, minimum validation loss epoch 6 and eval_test_accuracy.",
+      "name": "Zoobot-pretrained ConvNeXt Base with full fine-tuning and seed 42",
+      "predictions_column": "zoobot_42",
+      "score": 0.8968432919954904,
+      "snippet": "\"eval_test_accuracy\": 0.8968432919954904",
+      "url": "https://huggingface.co/datasets/matthieulel/vision-foundation-models-benchmark-runs/resolve/main/runs/pretraining_strategy_galaxy10/zoobot-encoder-convnext_base__full__seed42/results.json"
+    }
+  },
+  "comparability": "Same held-out image split and ten-way top-1 task. The fixed seed-42 specialist bar is scored on exactly the same 40 images. Its full-split score and the three-seed family headline are verified independently from released logits. Other Galaxy10 splits and combined catalogs differ. CC BY 4.0 permits redistribution with attribution.",
+  "context": "The galaxy near the centre is the target. The image combines three optical bands from the DESI Legacy Imaging Surveys.",
+  "domain": "Earth, space and physical systems",
+  "id": "w8-galaxy10-decals",
+  "metric": {
+    "direction": "higher",
+    "id": "accuracy"
+  },
+  "observations": [
+    {
+      "column": "image",
+      "describe": "The distributed 256-by-256-pixel colour image.",
+      "kind": "image",
+      "name": "Optical image"
+    }
+  ],
+  "question": "infer",
+  "question_text": "Which of the ten morphology classes best matches the central galaxy?",
+  "record_type": "astronomy",
+  "source": {
+    "access": "public",
+    "data_url": "https://huggingface.co/datasets/matthieulel/galaxy10_decals/resolve/main/data/test-00000-of-00001-cef82967b9d8e57e.parquet",
+    "files": [
+      {
+        "path": "source/galaxy-test.parquet",
+        "sha256": "9b750f4bb9074b0dfa19d7194d01c5b42fb693ad6a10ad0a76086e805c11f5cc"
+      },
+      {
+        "path": "source/galaxy-dataset-readme",
+        "sha256": "9708d5e020ed69531be12d3cc0be5627e7dcb6794fa6cce6b46ca5e7310d30e1"
+      },
+      {
+        "path": "source/galaxy-results-readme",
+        "sha256": "7e792d6b1f1df611a2ec4c56ffc57f9d146201a842878d6f146e8e6d179b74fa"
+      },
+      {
+        "path": "source/galaxy-split.json",
+        "sha256": "b0bf44598e98ea5dbbe2cfb6bc9acf135df85e2f1438319a6baa01ed578a74e7"
+      },
+      {
+        "path": "source/galaxy-aggregate.csv",
+        "sha256": "a8d15b03e3b393a0db8cee2ab3affaefa79b2a96e7420a71ce6f9458cd53b7fc"
+      },
+      {
+        "path": "source/galaxy-zoobot.csv",
+        "sha256": "f00ce5edd77d6743d76defd7166355c0b1fea40becb3340204168e1e8fd3ee04"
+      },
+      {
+        "path": "source/galaxy-release.json",
+        "sha256": "ce6fd1b1f04f2c774c77ec15fb66c602c14e11ed8bf362c1c8bf9daee9e44e48"
+      },
+      {
+        "path": "source/galaxy-42-results.json",
+        "sha256": "4d6838f70babb821e409f359556bba7de7f8757774cf806f58478f55201bafc3"
+      },
+      {
+        "path": "source/galaxy-42-labels.npy",
+        "sha256": "e02b2bb57c011daf4f3c9ef28ef556cc2c60506ec672d65474f263774f16c380"
+      },
+      {
+        "path": "source/galaxy-42-logits.npy",
+        "sha256": "d841e7adcfcff46322e7e3d0bef6b0d7567e4531c43af1fc649a599df65c6f52"
+      },
+      {
+        "path": "source/galaxy-1-results.json",
+        "sha256": "5a4dbc4b32c4bd200839d281ddf1fb712fcbcbec730d982a499f44d53d584a3a"
+      },
+      {
+        "path": "source/galaxy-1-labels.npy",
+        "sha256": "e02b2bb57c011daf4f3c9ef28ef556cc2c60506ec672d65474f263774f16c380"
+      },
+      {
+        "path": "source/galaxy-1-logits.npy",
+        "sha256": "c94c5534ec68728fd2207f4db47b3ded9e9904a7b3e9e55a94cf5da3733ab68f"
+      },
+      {
+        "path": "source/galaxy-2-results.json",
+        "sha256": "813731529b507c90d0b2a6831a03ec35685fb52a69a3b9f4843fd95dfbc1d28e"
+      },
+      {
+        "path": "source/galaxy-2-labels.npy",
+        "sha256": "e02b2bb57c011daf4f3c9ef28ef556cc2c60506ec672d65474f263774f16c380"
+      },
+      {
+        "path": "source/galaxy-2-logits.npy",
+        "sha256": "6d42666fe8eb96f617657aec343a0e09422d774f4263600fa711905b8130373d"
+      }
+    ],
+    "licence": "Creative Commons Attribution 4.0 for the images and labels from Galaxy10 DECaLS on Zenodo and for the public prediction archive.",
+    "name": "Galaxy10 DECaLS held-out split used by Le Lain and Lefèvre",
+    "retrieved": "2026-11-25",
+    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6911300"
+  },
+  "split": {
+    "description": "The published DECaLS holdout of 1774 images used unchanged in the specialist study.",
+    "kind": "official",
+    "sample": 40,
+    "seed": 20261123,
+    "strata": "label",
+    "test_units_total": 1774
+  },
+  "target": {
+    "column": "label",
+    "labels": {
+      "0": "Disturbed",
+      "1": "Merging",
+      "2": "Round Smooth",
+      "3": "Intermediate Round Smooth",
+      "4": "Cigar-Shaped Smooth",
+      "5": "Barred Spiral",
+      "6": "Unbarred Tight Spiral",
+      "7": "Unbarred Loose Spiral",
+      "8": "Edge-on Without Bulge",
+      "9": "Edge-on With Bulge"
+    },
+    "type": "label"
+  },
+  "title": "Galaxy morphology from optical imagery",
+  "track": "direct",
+  "unit": "One optical image of a galaxy",
+  "version": "1"
+}

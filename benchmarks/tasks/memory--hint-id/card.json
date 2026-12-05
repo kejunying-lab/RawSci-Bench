@@ -1,0 +1,76 @@
+{
+ "id": "g3-w2-hint-phase-i",
+ "title": "HINT phase I trial outcomes",
+ "version": "2",
+ "domain": "Health records and society",
+ "record_type": "trial",
+ "question": "intervene",
+ "source": {
+  "name": "HINT Trial Outcome Prediction",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9024011/",
+  "data_url": "https://raw.githubusercontent.com/futianfan/clinical-trial-outcome-prediction/8dc0497f23fdb84e2905da7655924a91e6e79798/data/phase_I_test.csv",
+  "licence": "Noncommercial use only (paper data availability)",
+  "access": "public",
+  "retrieved": "2026-11-23",
+  "files": [
+   {
+    "path": "phase_I_test.csv",
+    "sha256": "85f614499bda8a8190152d99ff2799d06f8919cdd700572cd3f42bd86375d0f7"
+   },
+   {
+    "path": "phase_I_train.csv",
+    "sha256": "4db18b0f1469f215ed828c814acd6ed18ca3b7b49ae13483252553767f1a057a"
+   }
+  ]
+ },
+ "unit": "One phase I clinical trial",
+ "context": "The record gives the candidate drugs, the target disease codes, and the trial's inclusion and exclusion criteria.",
+ "question_text": "What is the probability that this trial met its primary endpoints?",
+ "observations": [
+  {
+   "name": "Drug structures in SMILES notation",
+   "kind": "text",
+   "column": "smiless"
+  },
+  {
+   "name": "Disease codes in ICD-10 notation",
+   "kind": "text",
+   "column": "icdcodes"
+  },
+  {
+   "name": "Eligibility criteria",
+   "kind": "text",
+   "column": "criteria"
+  }
+ ],
+ "target": {
+  "column": "outcome",
+  "type": "probability"
+ },
+ "metric": {
+  "id": "auroc",
+  "direction": "higher"
+ },
+ "split": {
+  "description": "The released phase I test split in phase_I_test.csv.",
+  "test_units_total": 627,
+  "sample": 40,
+  "seed": 20261123,
+  "strata": "outcome"
+ },
+ "bars": {
+  "specialist": {
+   "name": "HINT",
+   "score": 0.576,
+   "locator": "Table 2, Phase I trials, HINT row, ROC-AUC column",
+   "snippet": "0.576 \u00b1 0.008",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9024011/#tbl2"
+  },
+  "floor": {
+   "kind": "Majority class on phase_I_train.csv (class 1, met primary endpoints), evaluated on the full test split",
+   "score": 0.5
+  },
+  "human": null
+ },
+ "comparability": "The specialist ROC-AUC uses the full phase I test split. Rawbench uses a stratified sample of 40 from that split and preserves the three input fields read by the released trial data loader."
+}

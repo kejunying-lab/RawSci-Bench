@@ -1,0 +1,153 @@
+{
+  "allow_missing_specialist": false,
+  "attachments_searched": [],
+  "card_sha256": "fd30e0183d416ff029dca7e3b5a1ad8cf6e28405acb976873e4bc373bfbe398c",
+  "floor": {
+    "score": 0.0
+  },
+  "gates": {
+    "attachments": {
+      "status": "pass"
+    },
+    "floor": {
+      "status": "pass"
+    },
+    "no_attachment_leaks": {
+      "status": "pass"
+    },
+    "no_identifiers": {
+      "status": "pass"
+    },
+    "no_labelled_target": {
+      "status": "pass"
+    },
+    "observation_roundtrip": {
+      "status": "pass"
+    },
+    "oracle": {
+      "status": "pass"
+    },
+    "records": {
+      "status": "pass"
+    },
+    "schema": {
+      "status": "pass"
+    },
+    "source_sha256": {
+      "status": "pass"
+    },
+    "specialist_evidence": {
+      "status": "pass"
+    },
+    "target_not_observed": {
+      "status": "pass"
+    },
+    "token_budget": {
+      "status": "pass"
+    }
+  },
+  "grading_sha256": "8e2d305f20c0ca2f870313cac6671d0e597138e166102c98a3ea2b7a1cea433f",
+  "max_estimated_tokens": 504.857,
+  "oracle": {
+    "score": 1.0
+  },
+  "prompts_sha256": "32cc0a63a85edccb3302d26ef43c068ed202adc3e7a8f1f4150bcb29f59f7f4e",
+  "records_sha256": "cbdca2ef8e79f6ae8a5ac022dc84256261c5863708777ef0f4098630f0c0e5db",
+  "seed": 20261123,
+  "source_files": [
+    {
+      "path": "source/band_stats.json",
+      "sha256": "785cbf59eda69f2ef5e2bfddda3a740e3bd7ebfc2b550a97c15a7a2d6d3168f7"
+    },
+    {
+      "path": "source/baseline_classification_results.csv",
+      "sha256": "3d8d3231dff1caca67e809006ba95a01e1b7540b443622587bb6a152e51aa9ee"
+    },
+    {
+      "path": "source/baseline_results.ipynb",
+      "sha256": "52642b08eb5bca9760e94e370ed219e6cde072aea0d9a81ede52ad0a83eff081"
+    },
+    {
+      "path": "source/dataset-1.00x_train_partition.json",
+      "sha256": "30a8502944e552d24d6286d75b91fc567a7b87a399f5cd7bde894eb92df2d6cc"
+    },
+    {
+      "path": "source/dataset-LICENSE",
+      "sha256": "52aa39b7c72a3712b1e1ab0b2d6b9d790f443f985407672b9df8edab9eb64712"
+    },
+    {
+      "path": "source/dataset-README",
+      "sha256": "9399c325274973512f5e471637e2a55c90bb3eecbd26d9c130abf337d2abb868"
+    },
+    {
+      "path": "source/dataset-tree.json",
+      "sha256": "69ff96c435bbdfdbe456fbd9676326678a2912673835eef6e626b14230725bc5"
+    },
+    {
+      "path": "source/default_partition.json",
+      "sha256": "06c254f020107ae07a31be23cd5b28bfef3a691c754cf2eb8558255fa7573724"
+    },
+    {
+      "path": "source/geobench_exp__torch_toolbox__model.py",
+      "sha256": "c7f1ffa8be819f17e0172bfb93b8e9a66101c57e405fe7ca7ae18531fe8c43ab"
+    },
+    {
+      "path": "source/label_stats.json",
+      "sha256": "b4b473faeb217b902c240a46ebd88aab0b90e19ad5b327cd7649e94eca70ab07"
+    },
+    {
+      "path": "source/paper.html",
+      "sha256": "03f91f5162274464ca85cced2d130370d729708f1f0190492d653cc5c3ca2c49"
+    },
+    {
+      "path": "source/source_manifest.json",
+      "sha256": "408b88864f8dc8b87d27e8eebcc2dc80f067964471f095fcf17ddf2544526490"
+    },
+    {
+      "path": "source/task_specs.pkl",
+      "sha256": "a3340324e4b9fcf22f613f1a04c1941ffd30d0185a15e58837e092b8376c1efb"
+    }
+  ],
+  "units": [
+    "u001",
+    "u002",
+    "u003",
+    "u004",
+    "u005",
+    "u006",
+    "u007",
+    "u008",
+    "u009",
+    "u010",
+    "u011",
+    "u012",
+    "u013",
+    "u014",
+    "u015",
+    "u016",
+    "u017",
+    "u018",
+    "u019",
+    "u020",
+    "u021",
+    "u022",
+    "u023",
+    "u024",
+    "u025",
+    "u026",
+    "u027",
+    "u028",
+    "u029",
+    "u030",
+    "u031",
+    "u032",
+    "u033",
+    "u034",
+    "u035",
+    "u036",
+    "u037",
+    "u038",
+    "u039",
+    "u040"
+  ]
+}

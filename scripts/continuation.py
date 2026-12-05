@@ -10,9 +10,9 @@ Writes exp1/continuation.json. Calls no model.
 import json, os, random, statistics, sys
 from pathlib import Path
 
-X = Path(__file__).resolve().parent
+X = Path(os.environ.get("RAWSCI_EXPERIMENT", Path(os.environ.get("RAWSCI_ROOT", Path(__file__).resolve().parents[2])) / "experiment/exp1"))
 os.environ["RAWBENCH_WORK"] = str(X.parent)
-sys.path.insert(0, str(X))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 import compare_pairs as cp  # noqa: E402
 
 rb = cp.rb

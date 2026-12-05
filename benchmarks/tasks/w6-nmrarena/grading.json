@@ -1,0 +1,207 @@
+{
+  "seed": 20261123,
+  "task_id": "w6-nmrarena",
+  "units": {
+    "u001": {
+      "meta": {},
+      "source_id": "042d7f2f-8396-42dc-88c3-2eb416516ce0",
+      "target": "Cc1ccc(S(=O)(=O)NC(C(c2ccccc2)C(F)=C)c2ccc(C(OC)=O)cc2)cc1"
+    },
+    "u002": {
+      "meta": {},
+      "source_id": "056fabd8-a3c1-4aa5-b845-c50df3081ec4",
+      "target": "c1cc2C(=O)c3c(C(=O)c2cc1)cc(C=O)cc3"
+    },
+    "u003": {
+      "meta": {},
+      "source_id": "089a74d1-2754-4148-9a12-ea28a1991d94",
+      "target": "C[C@H](O)c1[n](Cc2[n]oc(c2)C#Cc2ccc(OC3CN(C3)CCO)cc2)cc[n]1"
+    },
+    "u004": {
+      "meta": {},
+      "source_id": "091c51ea-4bad-4b6b-9617-4d7bd0855053",
+      "target": "CCOC(=O)C1C(C(OC)=O)(c2ccc(C(C)(C)C)cc2)C/C(=C(/c2ccccc2)\\c2ccccc2)/C=1"
+    },
+    "u005": {
+      "meta": {},
+      "source_id": "0d3bd551-3b06-4eda-8b42-a56c7c303833",
+      "target": "Cc1cc(C[n]2c3c(cc(-c4c5[n](c([n]c4)NCc4occc4)c[n][n]5)cc3)cc2)ccc1"
+    },
+    "u006": {
+      "meta": {},
+      "source_id": "0f9dbf8c-0394-4d5b-84b0-87e8e8a754cb",
+      "target": "COc1ccc(P(=O)(c2ccc(-c3[s]c4c([n]3)cccc4)cc2)c2ccccc2)cc1"
+    },
+    "u007": {
+      "meta": {},
+      "source_id": "1bb7a00d-8bd2-4c90-bfb0-049b8cc9aa31",
+      "target": "CC1(N(/C=C/C(=O)c2c(O)cccc2)CCC1)C"
+    },
+    "u008": {
+      "meta": {},
+      "source_id": "26735968-ab60-42a7-9f22-5d58875bba80",
+      "target": "Cc1c(C(=O)N(C#N)Cc2ccccc2)cccc1"
+    },
+    "u009": {
+      "meta": {},
+      "source_id": "314519b6-b5d0-486c-92a1-dc966123ee70",
+      "target": "N(CC1N(c2ccccc2)N=C(c2[s]ccc2)C1(C)C)=[N+]=[N-]"
+    },
+    "u010": {
+      "meta": {},
+      "source_id": "34c7e83c-657a-41f3-8cdd-9651f4bbe5bf",
+      "target": "COC(=O)c1c2c([n](C3OC(=O)c4c(C=3)cccc4)c1)cccc2"
+    },
+    "u011": {
+      "meta": {},
+      "source_id": "3679f156-d99c-4e32-b1e7-afa212f02a47",
+      "target": "COc1ccc2c(-c3[n]c4ccccc4[n]3C3CCCCN32)c1"
+    },
+    "u012": {
+      "meta": {},
+      "source_id": "3c3a941f-a104-400a-9d47-4418663d5bfd",
+      "target": "C1C(=O)N(C(=O)C=1)CCOCCOCCOCCO"
+    },
+    "u013": {
+      "meta": {},
+      "source_id": "4feb14ef-d100-49d7-9010-f6ac61ff50d3",
+      "target": "c1ccc(C2=CC(=O)[C@]3(C(=O)N(N=C3c3ccccc3)c3ccccc3)C(c3ccc(Br)cc3)=C2)cc1"
+    },
+    "u014": {
+      "meta": {},
+      "source_id": "5c1d24fb-ec9f-40f9-a006-32da6277f998",
+      "target": "CC1([C@H](C(OC)=O)[C@@H]1CN1CCCC1)C"
+    },
+    "u015": {
+      "meta": {},
+      "source_id": "5ec2ebb4-ec9f-4c8d-983a-ec4e1d9957ef",
+      "target": "C#CCN1C(=O)c2c(N=C1c1[n](Cc3ccccc3)ccc1)cccc2"
+    },
+    "u016": {
+      "meta": {},
+      "source_id": "6c2f80c8-37d0-43da-936c-4e2166516f52",
+      "target": "CC[C@H]1OC(O[C@H](C1)C[C@H](O)C[C@H](O)C(C)(C)C)(C)C"
+    },
+    "u017": {
+      "meta": {},
+      "source_id": "73c7a2bf-addf-4357-9bde-225f8632bc63",
+      "target": "CC(c1cc(c(C(=O)N(OC)C)cc1)/C=C/S(=O)(=O)N1CCCC1)(C)C"
+    },
+    "u018": {
+      "meta": {},
+      "source_id": "7905c418-11ab-4de1-b164-13e3bce1c4aa",
+      "target": "CCc1c(O)c(CN(Cc2ccccc2)C)ccc1"
+    },
+    "u019": {
+      "meta": {},
+      "source_id": "79b6dc89-eb91-4681-ab20-9f4b2935c26d",
+      "target": "c1ccc(C(=O)Nc2c3[n]cccc3c(P(=O)(c3ccccc3)c3ccccc3)cc2)cc1"
+    },
+    "u020": {
+      "meta": {},
+      "source_id": "79ec2028-872c-4698-8f7a-3b3c62885342",
+      "target": "C=CCP(=S)(c1ccccc1)c1c(C)cccc1OC"
+    },
+    "u021": {
+      "meta": {},
+      "source_id": "876ae02c-9945-489c-9931-4fde15be9ede",
+      "target": "N(CCC(C1CCCCC1)=O)=[N+]=[N-]"
+    },
+    "u022": {
+      "meta": {},
+      "source_id": "8a9b85c2-2773-4fec-9cfb-9e991331ee8c",
+      "target": "CC([Si](OCC#C[C@@H](O)C(Cl)(Cl)CCCCO[Si](C(C)(C)C)(c1ccccc1)c1ccccc1)(C)C)(C)C"
+    },
+    "u023": {
+      "meta": {},
+      "source_id": "996fd63f-65bd-4916-b8c2-2a804259063c",
+      "target": "Brc1ccc2c([C@@H]3CC(c4ccco4)=C[C@@H]3c3ccccc3OCCCO2)c1"
+    },
+    "u024": {
+      "meta": {},
+      "source_id": "9f72c002-f8bb-4f1f-8969-147a88afc4ae",
+      "target": "CC(=O)NC1(C(OC)=O)CC(=O)CC1"
+    },
+    "u025": {
+      "meta": {},
+      "source_id": "a0217bfa-bb11-44c2-a232-5f150985e217",
+      "target": "CC(C)(C)S(=O)/N=C/c1cc(Cl)cc(Br)c1O"
+    },
+    "u026": {
+      "meta": {},
+      "source_id": "a923380e-3546-43f2-bd99-c9a6ad98612f",
+      "target": "CC(c1c(NC(=O)C2CCCC2)cccc1)(C)C"
+    },
+    "u027": {
+      "meta": {},
+      "source_id": "ac3a50b2-fd51-4609-af8e-310b6dee27c1",
+      "target": "CCOC(=O)/C=C1/N(S(=O)(=O)C(C)(C)C)[C@@]2(C(=O)N(c3c2cc(OC)cc3)Cc2ccccc2)C/1"
+    },
+    "u028": {
+      "meta": {},
+      "source_id": "af2f8cb5-33ff-46e1-9111-9a872c100eda",
+      "target": "CCC12C(OC/C(/C1)=C\\c1ccccc1)(O)CCC2=O"
+    },
+    "u029": {
+      "meta": {},
+      "source_id": "b2ebc112-19de-4d34-8d80-9cf1cda620e1",
+      "target": "CC(=O)N[C@H](C(O)=O)CSCc1c(O)c2C(=O)C(=C(OC)C(=O)c2cc1OC)CSC[C@H](NC(=O)C)C(O)=O"
+    },
+    "u030": {
+      "meta": {},
+      "source_id": "b44ccbe6-c983-4b47-b0a0-e7862f545084",
+      "target": "CCOC(=O)[C@@H]1N(NC(=O)c2ccc(Br)cc2)C(=O)C[C@H]1c1ccccc1"
+    },
+    "u031": {
+      "meta": {},
+      "source_id": "b61d2465-2cc2-46b9-8ca6-a0f3b312de39",
+      "target": "CC(c1[n][n](c([n]1)CCCC(O)=O)-c1ccccc1)(C)C"
+    },
+    "u032": {
+      "meta": {},
+      "source_id": "b9e5e7b8-3d1f-4805-85cf-4ff9de67531d",
+      "target": "CCCCCCC[C@@H]1N(S(=O)(=O)c2ccc(cc2)C)C(=C(c2ccccc2)C1)c1ccccc1"
+    },
+    "u033": {
+      "meta": {},
+      "source_id": "c70c1367-7a48-4c59-a729-06128247a7c3",
+      "target": "OC(C1[C@@H](C2(C)OCCO2)C[C@@H]2N(CCc3c4c(cccc4)[n](C(OC(C)(C)C)=O)c32)C1=O)C"
+    },
+    "u034": {
+      "meta": {},
+      "source_id": "d3dc602d-d505-4d63-bf22-b9e20680450b",
+      "target": "CC(CCI)C"
+    },
+    "u035": {
+      "meta": {},
+      "source_id": "d3ec5719-d9d6-4521-976b-843959ff24e3",
+      "target": "CCOC(=O)c1[n][n](-c2[s]cc([n]2)-c2ccccc2)c(-c2c(Cl)cc(Cl)cc2)c1C"
+    },
+    "u036": {
+      "meta": {},
+      "source_id": "d90c1bf5-0bf2-4937-b32e-dd4f7bab24a5",
+      "target": "c1ccc(COc2ccc([C@H]3N(C(=O)[C@@H]3CCC(=O)C3CCCCC3)c3ccc(F)cc3)cc2)cc1"
+    },
+    "u037": {
+      "meta": {},
+      "source_id": "ddb4ef8b-b36f-4e1f-a7cc-aaa044adc60e",
+      "target": "COc1cccc([C@H]2NC(=O)CC[C@@H]2O[Si](C)(C)C(C)(C)C)c1"
+    },
+    "u038": {
+      "meta": {},
+      "source_id": "e3483523-a8ab-4504-844f-610df9b27854",
+      "target": "N(c1ccccc1C#Cc1ccc2c(cccc2)c1O)=[N+]=[N-]"
+    },
+    "u039": {
+      "meta": {},
+      "source_id": "eb7d9507-b791-4937-a883-728479de3331",
+      "target": "CC(CCCC(CCCBr)CCCC(C)C)C"
+    },
+    "u040": {
+      "meta": {},
+      "source_id": "fc1194d7-e544-4b89-9a86-f3037c3fac04",
+      "target": "Cc1c2N(C(=O)[C@@](c2ccc1)(c1c2c(c(O)cc1)cccc2)CO)Cc1ccccc1"
+    }
+  },
+  "version": "1"
+}

@@ -1,0 +1,167 @@
+{
+  "seed": 20261123,
+  "task_id": "w5-protein-proteinshake-seq",
+  "units": {
+    "u001": {
+      "source_id": "1b7p",
+      "target": "3"
+    },
+    "u002": {
+      "source_id": "1cuq",
+      "target": "3"
+    },
+    "u003": {
+      "source_id": "1eya",
+      "target": "3"
+    },
+    "u004": {
+      "source_id": "1fgq",
+      "target": "1"
+    },
+    "u005": {
+      "source_id": "1fgr",
+      "target": "1"
+    },
+    "u006": {
+      "source_id": "1gfv",
+      "target": "3"
+    },
+    "u007": {
+      "source_id": "1hb0",
+      "target": "3"
+    },
+    "u008": {
+      "source_id": "1hqt",
+      "target": "1"
+    },
+    "u009": {
+      "source_id": "1ngc",
+      "target": "3"
+    },
+    "u010": {
+      "source_id": "1qir",
+      "target": "2"
+    },
+    "u011": {
+      "source_id": "1zhp",
+      "target": "3"
+    },
+    "u012": {
+      "source_id": "2acy",
+      "target": "3"
+    },
+    "u013": {
+      "source_id": "2i1m",
+      "target": "2"
+    },
+    "u014": {
+      "source_id": "2iaq",
+      "target": "3"
+    },
+    "u015": {
+      "source_id": "2l6k",
+      "target": "3"
+    },
+    "u016": {
+      "source_id": "2qok",
+      "target": "2"
+    },
+    "u017": {
+      "source_id": "2v20",
+      "target": "3"
+    },
+    "u018": {
+      "source_id": "2zk9",
+      "target": "3"
+    },
+    "u019": {
+      "source_id": "3f6m",
+      "target": "4"
+    },
+    "u020": {
+      "source_id": "3fg2",
+      "target": "1"
+    },
+    "u021": {
+      "source_id": "3ge9",
+      "target": "2"
+    },
+    "u022": {
+      "source_id": "3i78",
+      "target": "3"
+    },
+    "u023": {
+      "source_id": "3ri8",
+      "target": "3"
+    },
+    "u024": {
+      "source_id": "3ssj",
+      "target": "4"
+    },
+    "u025": {
+      "source_id": "4i03",
+      "target": "3"
+    },
+    "u026": {
+      "source_id": "4oca",
+      "target": "2"
+    },
+    "u027": {
+      "source_id": "5ka7",
+      "target": "3"
+    },
+    "u028": {
+      "source_id": "5kee",
+      "target": "3"
+    },
+    "u029": {
+      "source_id": "5lzm",
+      "target": "3"
+    },
+    "u030": {
+      "source_id": "5mrd",
+      "target": "2"
+    },
+    "u031": {
+      "source_id": "5oi8",
+      "target": "3"
+    },
+    "u032": {
+      "source_id": "6bqq",
+      "target": "2"
+    },
+    "u033": {
+      "source_id": "6ld2",
+      "target": "3"
+    },
+    "u034": {
+      "source_id": "6p5w",
+      "target": "3"
+    },
+    "u035": {
+      "source_id": "6x7r",
+      "target": "2"
+    },
+    "u036": {
+      "source_id": "6yfw",
+      "target": "2"
+    },
+    "u037": {
+      "source_id": "7o6r",
+      "target": "3"
+    },
+    "u038": {
+      "source_id": "7tqr",
+      "target": "4"
+    },
+    "u039": {
+      "source_id": "7uy3",
+      "target": "2"
+    },
+    "u040": {
+      "source_id": "8ddi",
+      "target": "2"
+    }
+  },
+  "version": "1"
+}

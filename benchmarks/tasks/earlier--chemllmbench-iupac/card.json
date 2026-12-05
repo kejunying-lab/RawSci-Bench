@@ -1,0 +1,62 @@
+{
+  "id": "chemllmbench-iupac",
+  "title": "ChemLLMBench molecular naming",
+  "version": "2",
+  "domain": "Molecules and materials",
+  "record_type": "small_molecule",
+  "question": "infer",
+  "source": {
+    "name": "ChemLLMBench and NCBI PubChem",
+    "url": "https://arxiv.org/html/2305.18365",
+    "data_url": "https://raw.githubusercontent.com/ChemFoundationModels/ChemLLMBench/main/data/name_prediction/llm_test.csv",
+    "licence": "Public domain for NCBI-computed compound fields under NCBI data-use policy",
+    "access": "public",
+    "retrieved": "2026-11-23",
+    "files": [
+      {
+        "path": "llm_test.csv",
+        "sha256": "39efd9d1d70706bb0337303617eee5a37074e1225b389190e9b59901110d30b4"
+      }
+    ]
+  },
+  "unit": "One molecule represented as a SMILES string",
+  "context": "The SMILES string specifies the atoms, bonds, connectivity and any stated stereochemistry for one molecule.",
+  "question_text": "What is the IUPAC name of this molecule?",
+  "observations": [
+    {
+      "name": "SMILES",
+      "kind": "text",
+      "column": "smiles"
+    }
+  ],
+  "target": {
+    "type": "text_exact",
+    "column": "iupac_name",
+    "normalize": "none"
+  },
+  "metric": {
+    "id": "accuracy",
+    "direction": "higher"
+  },
+  "split": {
+    "description": "The 100 author-designated held-out rows in the molecular naming release. The 500 in-context example rows provide the training counts for the floor.",
+    "test_units_total": 100,
+    "sample": 40,
+    "seed": 20261123
+  },
+  "bars": {
+    "specialist": {
+      "name": "STOUT",
+      "score": 0.55,
+      "locator": "Appendix A, Table 4, STOUT, smiles2iupac",
+      "snippet": "STOUT | 0.55 | 0.7",
+      "url": "https://arxiv.org/html/2305.18365#A1.T4"
+    },
+    "floor": {
+      "kind": "Most frequent exact IUPAC name in the 500 official in-context examples with lexical tie-breaking, scored on the full test split",
+      "score": 0.0
+    },
+    "human": null
+  },
+  "comparability": "Same author-designated held-out split and string-exact IUPAC-name accuracy. The paper scores all 100 test units and rawbench samples 40."
+}

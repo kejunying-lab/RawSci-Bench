@@ -1,0 +1,165 @@
+{
+  "bootstrap": {
+    "level": 0.95,
+    "method": "percentile by unit",
+    "replicates": 200,
+    "seed": 20261123
+  },
+  "metric": {
+    "best": 1,
+    "direction": "higher",
+    "id": "native",
+    "missing": 0.0,
+    "name": "First-residue accuracy",
+    "scorer": {
+      "aggregation": "mean",
+      "argv": [
+        "python3",
+        "scorer.py"
+      ]
+    }
+  },
+  "models": {
+    "claude-opus-5-5": {
+      "predictions_sha256": "a78120a57cfefc9514620e777420051928040c1e4eab48532fe0332b1dcb0697",
+      "record_minus_metadata": {
+        "bootstrap_defined": 0,
+        "interval": null,
+        "units": 0,
+        "value": null
+      },
+      "run_fingerprint": "c13845afa4b1dbb86ba826625bdb7303194552d4101d350036781210fe98dc73",
+      "state": "completed",
+      "tool_flagged": 0,
+      "track": "direct",
+      "views": {
+        "metadata": {
+          "answered": 0,
+          "bootstrap_defined": 0,
+          "interval": null,
+          "parse_coverage": null,
+          "parsed": 0,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 0.0,
+          "tool_flagged": 0,
+          "units": 0,
+          "unparseable": 0,
+          "value": null
+        },
+        "record": {
+          "answered": 40,
+          "bootstrap_defined": 200,
+          "interval": [
+            0.075,
+            0.35
+          ],
+          "parse_coverage": 1.0,
+          "parsed": 40,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 0,
+          "value": 0.2
+        }
+      }
+    },
+    "gemini-4-neon": {
+      "predictions_sha256": "874e5e9ddf0e58147b833f9bc4e4630dde9b4fd8f99e1ae13616769ac8dc0c89",
+      "record_minus_metadata": {
+        "bootstrap_defined": 0,
+        "interval": null,
+        "units": 0,
+        "value": null
+      },
+      "run_fingerprint": "bf2d057255f4d0837dd0a8a6b1aecff43152f139353bf254cc4a18654e8205fd",
+      "state": "completed",
+      "tool_flagged": 0,
+      "track": "direct",
+      "views": {
+        "metadata": {
+          "answered": 0,
+          "bootstrap_defined": 0,
+          "interval": null,
+          "parse_coverage": null,
+          "parsed": 0,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 0.0,
+          "tool_flagged": 0,
+          "units": 0,
+          "unparseable": 0,
+          "value": null
+        },
+        "record": {
+          "answered": 40,
+          "bootstrap_defined": 200,
+          "interval": [
+            0.0,
+            0.15
+          ],
+          "parse_coverage": 1.0,
+          "parsed": 40,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 0,
+          "value": 0.075
+        }
+      }
+    },
+    "gpt-6.2-sol": {
+      "predictions_sha256": "6686bf37f711810d8d4bf580c789c53f33f61153d52b7d3d0fcf7eb46cb96864",
+      "record_minus_metadata": {
+        "bootstrap_defined": 0,
+        "interval": null,
+        "units": 0,
+        "value": null
+      },
+      "run_fingerprint": "91413d451c3e984a0544019680d680a2ee532fb7410e7b37e3f0c158f6b5d118",
+      "state": "completed",
+      "tool_flagged": 0,
+      "track": "direct",
+      "views": {
+        "metadata": {
+          "answered": 0,
+          "bootstrap_defined": 0,
+          "interval": null,
+          "parse_coverage": null,
+          "parsed": 0,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 0.0,
+          "tool_flagged": 0,
+          "units": 0,
+          "unparseable": 0,
+          "value": null
+        },
+        "record": {
+          "answered": 40,
+          "bootstrap_defined": 200,
+          "interval": [
+            0.025,
+            0.15
+          ],
+          "parse_coverage": 1.0,
+          "parsed": 40,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 0,
+          "value": 0.075
+        }
+      }
+    }
+  },
+  "task_id": "w4-tu-continuation",
+  "track": "direct",
+  "version": "1"
+}

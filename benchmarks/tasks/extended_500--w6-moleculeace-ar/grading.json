@@ -1,0 +1,167 @@
+{
+  "seed": 20261123,
+  "task_id": "w6-moleculeace-ar",
+  "units": {
+    "u001": {
+      "meta": {},
+      "source_id": "ar-source-row-100",
+      "target": "6.058488567365597"
+    },
+    "u002": {
+      "meta": {},
+      "source_id": "ar-source-row-108",
+      "target": "6.187086643357144"
+    },
+    "u003": {
+      "meta": {},
+      "source_id": "ar-source-row-133",
+      "target": "8.096910013008056"
+    },
+    "u004": {
+      "meta": {},
+      "source_id": "ar-source-row-14",
+      "target": "5.609064892896621"
+    },
+    "u005": {
+      "meta": {},
+      "source_id": "ar-source-row-175",
+      "target": "9.1249387366083"
+    },
+    "u006": {
+      "meta": {},
+      "source_id": "ar-source-row-187",
+      "target": "6.920818753952375"
+    },
+    "u007": {
+      "meta": {},
+      "source_id": "ar-source-row-19",
+      "target": "8.045757490560675"
+    },
+    "u008": {
+      "meta": {},
+      "source_id": "ar-source-row-200",
+      "target": "8.337242168318426"
+    },
+    "u009": {
+      "meta": {},
+      "source_id": "ar-source-row-241",
+      "target": "8.920818753952375"
+    },
+    "u010": {
+      "meta": {},
+      "source_id": "ar-source-row-255",
+      "target": "7.698970004336019"
+    },
+    "u011": {
+      "meta": {},
+      "source_id": "ar-source-row-256",
+      "target": "7.522878745280337"
+    },
+    "u012": {
+      "meta": {},
+      "source_id": "ar-source-row-260",
+      "target": "6.118615343229427"
+    },
+    "u013": {
+      "meta": {},
+      "source_id": "ar-source-row-265",
+      "target": "6.0"
+    },
+    "u014": {
+      "meta": {},
+      "source_id": "ar-source-row-273",
+      "target": "7.5376020021010435"
+    },
+    "u015": {
+      "meta": {},
+      "source_id": "ar-source-row-276",
+      "target": "7.431798275933005"
+    },
+    "u016": {
+      "meta": {},
+      "source_id": "ar-source-row-310",
+      "target": "5.769551078621726"
+    },
+    "u017": {
+      "meta": {},
+      "source_id": "ar-source-row-340",
+      "target": "8.537602002101044"
+    },
+    "u018": {
+      "meta": {},
+      "source_id": "ar-source-row-350",
+      "target": "9.602059991327963"
+    },
+    "u019": {
+      "meta": {},
+      "source_id": "ar-source-row-367",
+      "target": "9.0"
+    },
+    "u020": {
+      "meta": {},
+      "source_id": "ar-source-row-406",
+      "target": "7.552841968657781"
+    },
+    "u021": {
+      "meta": {},
+      "source_id": "ar-source-row-408",
+      "target": "7.2441251443275085"
+    },
+    "u022": {
+      "meta": {},
+      "source_id": "ar-source-row-450",
+      "target": "7.982966660701219"
+    },
+    "u023": {
+      "meta": {},
+      "source_id": "ar-source-row-451",
+      "target": "8.638272163982407"
+    },
+    "u024": {
+      "meta": {},
+      "source_id": "ar-source-row-491",
+      "target": "8.431798275933005"
+    },
+    "u025": {
+      "meta": {},
+      "source_id": "ar-source-row-554",
+      "target": "6.698970004336019"
+    },
+    "u026": {
+      "meta": {},
+      "source_id": "ar-source-row-556",
+      "target": "4.920818753952375"
+    },
+    "u027": {
+      "meta": {},
+      "source_id": "ar-source-row-561",
+      "target": "4.251811972993799"
+    },
+    "u028": {
+      "meta": {},
+      "source_id": "ar-source-row-565",
+      "target": "5.443697499232712"
+    },
+    "u029": {
+      "meta": {},
+      "source_id": "ar-source-row-571",
+      "target": "5.721246399047171"
+    },
+    "u030": {
+      "meta": {},
+      "source_id": "ar-source-row-579",
+      "target": "7.363512103646634"
+    },
+    "u031": {
+      "meta": {},
+      "source_id": "ar-source-row-611",
+      "target": "8.769551078621726"
+    },
+    "u032": {
+      "meta": {},
+      "source_id": "ar-source-row-627",
+      "target": "7.958607314841775"
+    }
+  },
+  "version": "1"
+}

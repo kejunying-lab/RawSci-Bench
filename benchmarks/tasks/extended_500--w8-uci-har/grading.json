@@ -1,0 +1,2007 @@
+{
+  "seed": 20261123,
+  "task_id": "w8-uci-har",
+  "units": {
+    "u001": {
+      "source_id": "har-window-0095",
+      "target": "1"
+    },
+    "u002": {
+      "source_id": "har-window-0157",
+      "target": "2"
+    },
+    "u003": {
+      "source_id": "har-window-0185",
+      "target": "4"
+    },
+    "u004": {
+      "source_id": "har-window-0270",
+      "target": "3"
+    },
+    "u005": {
+      "source_id": "har-window-0286",
+      "target": "2"
+    },
+    "u006": {
+      "source_id": "har-window-0341",
+      "target": "4"
+    },
+    "u007": {
+      "source_id": "har-window-0358",
+      "target": "6"
+    },
+    "u008": {
+      "source_id": "har-window-0420",
+      "target": "3"
+    },
+    "u009": {
+      "source_id": "har-window-0550",
+      "target": "1"
+    },
+    "u010": {
+      "source_id": "har-window-0681",
+      "target": "6"
+    },
+    "u011": {
+      "source_id": "har-window-0810",
+      "target": "4"
+    },
+    "u012": {
+      "source_id": "har-window-1008",
+      "target": "1"
+    },
+    "u013": {
+      "source_id": "har-window-1018",
+      "target": "3"
+    },
+    "u014": {
+      "source_id": "har-window-1050",
+      "target": "2"
+    },
+    "u015": {
+      "source_id": "har-window-1081",
+      "target": "4"
+    },
+    "u016": {
+      "source_id": "har-window-1123",
+      "target": "6"
+    },
+    "u017": {
+      "source_id": "har-window-1133",
+      "target": "1"
+    },
+    "u018": {
+      "source_id": "har-window-1423",
+      "target": "6"
+    },
+    "u019": {
+      "source_id": "har-window-1496",
+      "target": "3"
+    },
+    "u020": {
+      "source_id": "har-window-1512",
+      "target": "2"
+    },
+    "u021": {
+      "source_id": "har-window-1581",
+      "target": "6"
+    },
+    "u022": {
+      "source_id": "har-window-1608",
+      "target": "1"
+    },
+    "u023": {
+      "source_id": "har-window-1861",
+      "target": "5"
+    },
+    "u024": {
+      "source_id": "har-window-2058",
+      "target": "5"
+    },
+    "u025": {
+      "source_id": "har-window-2085",
+      "target": "4"
+    },
+    "u026": {
+      "source_id": "har-window-2146",
+      "target": "1"
+    },
+    "u027": {
+      "source_id": "har-window-2181",
+      "target": "2"
+    },
+    "u028": {
+      "source_id": "har-window-2225",
+      "target": "5"
+    },
+    "u029": {
+      "source_id": "har-window-2237",
+      "target": "5"
+    },
+    "u030": {
+      "source_id": "har-window-2242",
+      "target": "5"
+    },
+    "u031": {
+      "source_id": "har-window-2266",
+      "target": "4"
+    },
+    "u032": {
+      "source_id": "har-window-2359",
+      "target": "3"
+    },
+    "u033": {
+      "source_id": "har-window-2360",
+      "target": "3"
+    },
+    "u034": {
+      "source_id": "har-window-2394",
+      "target": "5"
+    },
+    "u035": {
+      "source_id": "har-window-2446",
+      "target": "4"
+    },
+    "u036": {
+      "source_id": "har-window-2517",
+      "target": "1"
+    },
+    "u037": {
+      "source_id": "har-window-2543",
+      "target": "2"
+    },
+    "u038": {
+      "source_id": "har-window-2651",
+      "target": "6"
+    },
+    "u039": {
+      "source_id": "har-window-2657",
+      "target": "6"
+    },
+    "u040": {
+      "source_id": "har-window-2789",
+      "target": "5"
+    },
+    "u041": {
+      "source_id": "har-window-0004",
+      "target": "5"
+    },
+    "u042": {
+      "source_id": "har-window-0023",
+      "target": "5"
+    },
+    "u043": {
+      "source_id": "har-window-0024",
+      "target": "5"
+    },
+    "u044": {
+      "source_id": "har-window-0026",
+      "target": "5"
+    },
+    "u045": {
+      "source_id": "har-window-0029",
+      "target": "5"
+    },
+    "u046": {
+      "source_id": "har-window-0041",
+      "target": "4"
+    },
+    "u047": {
+      "source_id": "har-window-0047",
+      "target": "4"
+    },
+    "u048": {
+      "source_id": "har-window-0049",
+      "target": "4"
+    },
+    "u049": {
+      "source_id": "har-window-0054",
+      "target": "4"
+    },
+    "u050": {
+      "source_id": "har-window-0057",
+      "target": "6"
+    },
+    "u051": {
+      "source_id": "har-window-0062",
+      "target": "6"
+    },
+    "u052": {
+      "source_id": "har-window-0071",
+      "target": "6"
+    },
+    "u053": {
+      "source_id": "har-window-0077",
+      "target": "6"
+    },
+    "u054": {
+      "source_id": "har-window-0089",
+      "target": "1"
+    },
+    "u055": {
+      "source_id": "har-window-0096",
+      "target": "1"
+    },
+    "u056": {
+      "source_id": "har-window-0098",
+      "target": "1"
+    },
+    "u057": {
+      "source_id": "har-window-0104",
+      "target": "1"
+    },
+    "u058": {
+      "source_id": "har-window-0105",
+      "target": "1"
+    },
+    "u059": {
+      "source_id": "har-window-0126",
+      "target": "3"
+    },
+    "u060": {
+      "source_id": "har-window-0132",
+      "target": "3"
+    },
+    "u061": {
+      "source_id": "har-window-0141",
+      "target": "2"
+    },
+    "u062": {
+      "source_id": "har-window-0149",
+      "target": "2"
+    },
+    "u063": {
+      "source_id": "har-window-0158",
+      "target": "2"
+    },
+    "u064": {
+      "source_id": "har-window-0163",
+      "target": "5"
+    },
+    "u065": {
+      "source_id": "har-window-0172",
+      "target": "5"
+    },
+    "u066": {
+      "source_id": "har-window-0189",
+      "target": "4"
+    },
+    "u067": {
+      "source_id": "har-window-0195",
+      "target": "4"
+    },
+    "u068": {
+      "source_id": "har-window-0206",
+      "target": "6"
+    },
+    "u069": {
+      "source_id": "har-window-0208",
+      "target": "6"
+    },
+    "u070": {
+      "source_id": "har-window-0210",
+      "target": "6"
+    },
+    "u071": {
+      "source_id": "har-window-0217",
+      "target": "6"
+    },
+    "u072": {
+      "source_id": "har-window-0220",
+      "target": "6"
+    },
+    "u073": {
+      "source_id": "har-window-0226",
+      "target": "6"
+    },
+    "u074": {
+      "source_id": "har-window-0228",
+      "target": "1"
+    },
+    "u075": {
+      "source_id": "har-window-0230",
+      "target": "1"
+    },
+    "u076": {
+      "source_id": "har-window-0231",
+      "target": "1"
+    },
+    "u077": {
+      "source_id": "har-window-0236",
+      "target": "1"
+    },
+    "u078": {
+      "source_id": "har-window-0242",
+      "target": "1"
+    },
+    "u079": {
+      "source_id": "har-window-0248",
+      "target": "1"
+    },
+    "u080": {
+      "source_id": "har-window-0252",
+      "target": "1"
+    },
+    "u081": {
+      "source_id": "har-window-0257",
+      "target": "3"
+    },
+    "u082": {
+      "source_id": "har-window-0259",
+      "target": "3"
+    },
+    "u083": {
+      "source_id": "har-window-0261",
+      "target": "3"
+    },
+    "u084": {
+      "source_id": "har-window-0275",
+      "target": "3"
+    },
+    "u085": {
+      "source_id": "har-window-0276",
+      "target": "3"
+    },
+    "u086": {
+      "source_id": "har-window-0280",
+      "target": "2"
+    },
+    "u087": {
+      "source_id": "har-window-0281",
+      "target": "2"
+    },
+    "u088": {
+      "source_id": "har-window-0283",
+      "target": "2"
+    },
+    "u089": {
+      "source_id": "har-window-0284",
+      "target": "2"
+    },
+    "u090": {
+      "source_id": "har-window-0288",
+      "target": "2"
+    },
+    "u091": {
+      "source_id": "har-window-0294",
+      "target": "2"
+    },
+    "u092": {
+      "source_id": "har-window-0307",
+      "target": "5"
+    },
+    "u093": {
+      "source_id": "har-window-0334",
+      "target": "4"
+    },
+    "u094": {
+      "source_id": "har-window-0349",
+      "target": "4"
+    },
+    "u095": {
+      "source_id": "har-window-0351",
+      "target": "4"
+    },
+    "u096": {
+      "source_id": "har-window-0362",
+      "target": "6"
+    },
+    "u097": {
+      "source_id": "har-window-0368",
+      "target": "6"
+    },
+    "u098": {
+      "source_id": "har-window-0373",
+      "target": "6"
+    },
+    "u099": {
+      "source_id": "har-window-0389",
+      "target": "1"
+    },
+    "u100": {
+      "source_id": "har-window-0394",
+      "target": "1"
+    },
+    "u101": {
+      "source_id": "har-window-0397",
+      "target": "1"
+    },
+    "u102": {
+      "source_id": "har-window-0408",
+      "target": "1"
+    },
+    "u103": {
+      "source_id": "har-window-0413",
+      "target": "1"
+    },
+    "u104": {
+      "source_id": "har-window-0421",
+      "target": "3"
+    },
+    "u105": {
+      "source_id": "har-window-0429",
+      "target": "3"
+    },
+    "u106": {
+      "source_id": "har-window-0431",
+      "target": "3"
+    },
+    "u107": {
+      "source_id": "har-window-0437",
+      "target": "3"
+    },
+    "u108": {
+      "source_id": "har-window-0444",
+      "target": "2"
+    },
+    "u109": {
+      "source_id": "har-window-0449",
+      "target": "2"
+    },
+    "u110": {
+      "source_id": "har-window-0451",
+      "target": "2"
+    },
+    "u111": {
+      "source_id": "har-window-0457",
+      "target": "2"
+    },
+    "u112": {
+      "source_id": "har-window-0470",
+      "target": "5"
+    },
+    "u113": {
+      "source_id": "har-window-0476",
+      "target": "5"
+    },
+    "u114": {
+      "source_id": "har-window-0478",
+      "target": "5"
+    },
+    "u115": {
+      "source_id": "har-window-0480",
+      "target": "5"
+    },
+    "u116": {
+      "source_id": "har-window-0482",
+      "target": "5"
+    },
+    "u117": {
+      "source_id": "har-window-0488",
+      "target": "5"
+    },
+    "u118": {
+      "source_id": "har-window-0510",
+      "target": "4"
+    },
+    "u119": {
+      "source_id": "har-window-0514",
+      "target": "4"
+    },
+    "u120": {
+      "source_id": "har-window-0533",
+      "target": "6"
+    },
+    "u121": {
+      "source_id": "har-window-0538",
+      "target": "6"
+    },
+    "u122": {
+      "source_id": "har-window-0542",
+      "target": "6"
+    },
+    "u123": {
+      "source_id": "har-window-0543",
+      "target": "6"
+    },
+    "u124": {
+      "source_id": "har-window-0544",
+      "target": "6"
+    },
+    "u125": {
+      "source_id": "har-window-0560",
+      "target": "1"
+    },
+    "u126": {
+      "source_id": "har-window-0565",
+      "target": "1"
+    },
+    "u127": {
+      "source_id": "har-window-0577",
+      "target": "3"
+    },
+    "u128": {
+      "source_id": "har-window-0584",
+      "target": "3"
+    },
+    "u129": {
+      "source_id": "har-window-0587",
+      "target": "3"
+    },
+    "u130": {
+      "source_id": "har-window-0592",
+      "target": "3"
+    },
+    "u131": {
+      "source_id": "har-window-0617",
+      "target": "2"
+    },
+    "u132": {
+      "source_id": "har-window-0623",
+      "target": "5"
+    },
+    "u133": {
+      "source_id": "har-window-0631",
+      "target": "5"
+    },
+    "u134": {
+      "source_id": "har-window-0632",
+      "target": "5"
+    },
+    "u135": {
+      "source_id": "har-window-0640",
+      "target": "5"
+    },
+    "u136": {
+      "source_id": "har-window-0643",
+      "target": "4"
+    },
+    "u137": {
+      "source_id": "har-window-0644",
+      "target": "4"
+    },
+    "u138": {
+      "source_id": "har-window-0649",
+      "target": "4"
+    },
+    "u139": {
+      "source_id": "har-window-0651",
+      "target": "4"
+    },
+    "u140": {
+      "source_id": "har-window-0655",
+      "target": "4"
+    },
+    "u141": {
+      "source_id": "har-window-0662",
+      "target": "4"
+    },
+    "u142": {
+      "source_id": "har-window-0671",
+      "target": "6"
+    },
+    "u143": {
+      "source_id": "har-window-0676",
+      "target": "6"
+    },
+    "u144": {
+      "source_id": "har-window-0698",
+      "target": "1"
+    },
+    "u145": {
+      "source_id": "har-window-0711",
+      "target": "1"
+    },
+    "u146": {
+      "source_id": "har-window-0715",
+      "target": "1"
+    },
+    "u147": {
+      "source_id": "har-window-0720",
+      "target": "3"
+    },
+    "u148": {
+      "source_id": "har-window-0726",
+      "target": "2"
+    },
+    "u149": {
+      "source_id": "har-window-0745",
+      "target": "2"
+    },
+    "u150": {
+      "source_id": "har-window-0760",
+      "target": "2"
+    },
+    "u151": {
+      "source_id": "har-window-0771",
+      "target": "5"
+    },
+    "u152": {
+      "source_id": "har-window-0781",
+      "target": "5"
+    },
+    "u153": {
+      "source_id": "har-window-0785",
+      "target": "5"
+    },
+    "u154": {
+      "source_id": "har-window-0788",
+      "target": "4"
+    },
+    "u155": {
+      "source_id": "har-window-0789",
+      "target": "4"
+    },
+    "u156": {
+      "source_id": "har-window-0795",
+      "target": "4"
+    },
+    "u157": {
+      "source_id": "har-window-0796",
+      "target": "4"
+    },
+    "u158": {
+      "source_id": "har-window-0800",
+      "target": "4"
+    },
+    "u159": {
+      "source_id": "har-window-0801",
+      "target": "4"
+    },
+    "u160": {
+      "source_id": "har-window-0818",
+      "target": "6"
+    },
+    "u161": {
+      "source_id": "har-window-0822",
+      "target": "6"
+    },
+    "u162": {
+      "source_id": "har-window-0830",
+      "target": "6"
+    },
+    "u163": {
+      "source_id": "har-window-0841",
+      "target": "1"
+    },
+    "u164": {
+      "source_id": "har-window-0842",
+      "target": "1"
+    },
+    "u165": {
+      "source_id": "har-window-0844",
+      "target": "1"
+    },
+    "u166": {
+      "source_id": "har-window-0847",
+      "target": "1"
+    },
+    "u167": {
+      "source_id": "har-window-0849",
+      "target": "1"
+    },
+    "u168": {
+      "source_id": "har-window-0851",
+      "target": "1"
+    },
+    "u169": {
+      "source_id": "har-window-0857",
+      "target": "1"
+    },
+    "u170": {
+      "source_id": "har-window-0870",
+      "target": "3"
+    },
+    "u171": {
+      "source_id": "har-window-0872",
+      "target": "3"
+    },
+    "u172": {
+      "source_id": "har-window-0888",
+      "target": "2"
+    },
+    "u173": {
+      "source_id": "har-window-0891",
+      "target": "2"
+    },
+    "u174": {
+      "source_id": "har-window-0893",
+      "target": "2"
+    },
+    "u175": {
+      "source_id": "har-window-0898",
+      "target": "2"
+    },
+    "u176": {
+      "source_id": "har-window-0911",
+      "target": "5"
+    },
+    "u177": {
+      "source_id": "har-window-0917",
+      "target": "5"
+    },
+    "u178": {
+      "source_id": "har-window-0922",
+      "target": "5"
+    },
+    "u179": {
+      "source_id": "har-window-0927",
+      "target": "5"
+    },
+    "u180": {
+      "source_id": "har-window-0938",
+      "target": "4"
+    },
+    "u181": {
+      "source_id": "har-window-0941",
+      "target": "4"
+    },
+    "u182": {
+      "source_id": "har-window-0945",
+      "target": "4"
+    },
+    "u183": {
+      "source_id": "har-window-0971",
+      "target": "6"
+    },
+    "u184": {
+      "source_id": "har-window-0973",
+      "target": "6"
+    },
+    "u185": {
+      "source_id": "har-window-0976",
+      "target": "6"
+    },
+    "u186": {
+      "source_id": "har-window-0984",
+      "target": "6"
+    },
+    "u187": {
+      "source_id": "har-window-0999",
+      "target": "1"
+    },
+    "u188": {
+      "source_id": "har-window-1002",
+      "target": "1"
+    },
+    "u189": {
+      "source_id": "har-window-1014",
+      "target": "3"
+    },
+    "u190": {
+      "source_id": "har-window-1027",
+      "target": "3"
+    },
+    "u191": {
+      "source_id": "har-window-1030",
+      "target": "3"
+    },
+    "u192": {
+      "source_id": "har-window-1038",
+      "target": "2"
+    },
+    "u193": {
+      "source_id": "har-window-1043",
+      "target": "2"
+    },
+    "u194": {
+      "source_id": "har-window-1049",
+      "target": "2"
+    },
+    "u195": {
+      "source_id": "har-window-1053",
+      "target": "2"
+    },
+    "u196": {
+      "source_id": "har-window-1054",
+      "target": "2"
+    },
+    "u197": {
+      "source_id": "har-window-1060",
+      "target": "5"
+    },
+    "u198": {
+      "source_id": "har-window-1067",
+      "target": "5"
+    },
+    "u199": {
+      "source_id": "har-window-1069",
+      "target": "5"
+    },
+    "u200": {
+      "source_id": "har-window-1074",
+      "target": "5"
+    },
+    "u201": {
+      "source_id": "har-window-1079",
+      "target": "4"
+    },
+    "u202": {
+      "source_id": "har-window-1080",
+      "target": "4"
+    },
+    "u203": {
+      "source_id": "har-window-1083",
+      "target": "4"
+    },
+    "u204": {
+      "source_id": "har-window-1110",
+      "target": "6"
+    },
+    "u205": {
+      "source_id": "har-window-1114",
+      "target": "6"
+    },
+    "u206": {
+      "source_id": "har-window-1115",
+      "target": "6"
+    },
+    "u207": {
+      "source_id": "har-window-1116",
+      "target": "6"
+    },
+    "u208": {
+      "source_id": "har-window-1119",
+      "target": "6"
+    },
+    "u209": {
+      "source_id": "har-window-1125",
+      "target": "6"
+    },
+    "u210": {
+      "source_id": "har-window-1126",
+      "target": "6"
+    },
+    "u211": {
+      "source_id": "har-window-1130",
+      "target": "6"
+    },
+    "u212": {
+      "source_id": "har-window-1134",
+      "target": "1"
+    },
+    "u213": {
+      "source_id": "har-window-1135",
+      "target": "1"
+    },
+    "u214": {
+      "source_id": "har-window-1137",
+      "target": "1"
+    },
+    "u215": {
+      "source_id": "har-window-1156",
+      "target": "1"
+    },
+    "u216": {
+      "source_id": "har-window-1163",
+      "target": "3"
+    },
+    "u217": {
+      "source_id": "har-window-1177",
+      "target": "3"
+    },
+    "u218": {
+      "source_id": "har-window-1184",
+      "target": "2"
+    },
+    "u219": {
+      "source_id": "har-window-1198",
+      "target": "2"
+    },
+    "u220": {
+      "source_id": "har-window-1206",
+      "target": "5"
+    },
+    "u221": {
+      "source_id": "har-window-1217",
+      "target": "5"
+    },
+    "u222": {
+      "source_id": "har-window-1222",
+      "target": "5"
+    },
+    "u223": {
+      "source_id": "har-window-1223",
+      "target": "5"
+    },
+    "u224": {
+      "source_id": "har-window-1234",
+      "target": "4"
+    },
+    "u225": {
+      "source_id": "har-window-1238",
+      "target": "4"
+    },
+    "u226": {
+      "source_id": "har-window-1239",
+      "target": "4"
+    },
+    "u227": {
+      "source_id": "har-window-1241",
+      "target": "4"
+    },
+    "u228": {
+      "source_id": "har-window-1252",
+      "target": "4"
+    },
+    "u229": {
+      "source_id": "har-window-1256",
+      "target": "4"
+    },
+    "u230": {
+      "source_id": "har-window-1258",
+      "target": "6"
+    },
+    "u231": {
+      "source_id": "har-window-1262",
+      "target": "6"
+    },
+    "u232": {
+      "source_id": "har-window-1276",
+      "target": "6"
+    },
+    "u233": {
+      "source_id": "har-window-1277",
+      "target": "6"
+    },
+    "u234": {
+      "source_id": "har-window-1300",
+      "target": "1"
+    },
+    "u235": {
+      "source_id": "har-window-1305",
+      "target": "1"
+    },
+    "u236": {
+      "source_id": "har-window-1314",
+      "target": "3"
+    },
+    "u237": {
+      "source_id": "har-window-1322",
+      "target": "3"
+    },
+    "u238": {
+      "source_id": "har-window-1323",
+      "target": "3"
+    },
+    "u239": {
+      "source_id": "har-window-1330",
+      "target": "3"
+    },
+    "u240": {
+      "source_id": "har-window-1335",
+      "target": "3"
+    },
+    "u241": {
+      "source_id": "har-window-1336",
+      "target": "2"
+    },
+    "u242": {
+      "source_id": "har-window-1341",
+      "target": "2"
+    },
+    "u243": {
+      "source_id": "har-window-1344",
+      "target": "2"
+    },
+    "u244": {
+      "source_id": "har-window-1345",
+      "target": "2"
+    },
+    "u245": {
+      "source_id": "har-window-1350",
+      "target": "2"
+    },
+    "u246": {
+      "source_id": "har-window-1352",
+      "target": "2"
+    },
+    "u247": {
+      "source_id": "har-window-1357",
+      "target": "2"
+    },
+    "u248": {
+      "source_id": "har-window-1359",
+      "target": "2"
+    },
+    "u249": {
+      "source_id": "har-window-1360",
+      "target": "2"
+    },
+    "u250": {
+      "source_id": "har-window-1365",
+      "target": "5"
+    },
+    "u251": {
+      "source_id": "har-window-1369",
+      "target": "5"
+    },
+    "u252": {
+      "source_id": "har-window-1384",
+      "target": "5"
+    },
+    "u253": {
+      "source_id": "har-window-1388",
+      "target": "5"
+    },
+    "u254": {
+      "source_id": "har-window-1391",
+      "target": "5"
+    },
+    "u255": {
+      "source_id": "har-window-1392",
+      "target": "5"
+    },
+    "u256": {
+      "source_id": "har-window-1396",
+      "target": "5"
+    },
+    "u257": {
+      "source_id": "har-window-1402",
+      "target": "4"
+    },
+    "u258": {
+      "source_id": "har-window-1410",
+      "target": "4"
+    },
+    "u259": {
+      "source_id": "har-window-1412",
+      "target": "4"
+    },
+    "u260": {
+      "source_id": "har-window-1414",
+      "target": "4"
+    },
+    "u261": {
+      "source_id": "har-window-1424",
+      "target": "6"
+    },
+    "u262": {
+      "source_id": "har-window-1430",
+      "target": "6"
+    },
+    "u263": {
+      "source_id": "har-window-1436",
+      "target": "6"
+    },
+    "u264": {
+      "source_id": "har-window-1438",
+      "target": "6"
+    },
+    "u265": {
+      "source_id": "har-window-1440",
+      "target": "6"
+    },
+    "u266": {
+      "source_id": "har-window-1446",
+      "target": "6"
+    },
+    "u267": {
+      "source_id": "har-window-1452",
+      "target": "6"
+    },
+    "u268": {
+      "source_id": "har-window-1467",
+      "target": "1"
+    },
+    "u269": {
+      "source_id": "har-window-1479",
+      "target": "3"
+    },
+    "u270": {
+      "source_id": "har-window-1481",
+      "target": "3"
+    },
+    "u271": {
+      "source_id": "har-window-1483",
+      "target": "3"
+    },
+    "u272": {
+      "source_id": "har-window-1488",
+      "target": "3"
+    },
+    "u273": {
+      "source_id": "har-window-1493",
+      "target": "3"
+    },
+    "u274": {
+      "source_id": "har-window-1516",
+      "target": "2"
+    },
+    "u275": {
+      "source_id": "har-window-1519",
+      "target": "2"
+    },
+    "u276": {
+      "source_id": "har-window-1532",
+      "target": "5"
+    },
+    "u277": {
+      "source_id": "har-window-1533",
+      "target": "5"
+    },
+    "u278": {
+      "source_id": "har-window-1538",
+      "target": "5"
+    },
+    "u279": {
+      "source_id": "har-window-1539",
+      "target": "5"
+    },
+    "u280": {
+      "source_id": "har-window-1540",
+      "target": "5"
+    },
+    "u281": {
+      "source_id": "har-window-1550",
+      "target": "4"
+    },
+    "u282": {
+      "source_id": "har-window-1556",
+      "target": "4"
+    },
+    "u283": {
+      "source_id": "har-window-1559",
+      "target": "4"
+    },
+    "u284": {
+      "source_id": "har-window-1567",
+      "target": "4"
+    },
+    "u285": {
+      "source_id": "har-window-1572",
+      "target": "4"
+    },
+    "u286": {
+      "source_id": "har-window-1592",
+      "target": "6"
+    },
+    "u287": {
+      "source_id": "har-window-1593",
+      "target": "6"
+    },
+    "u288": {
+      "source_id": "har-window-1598",
+      "target": "6"
+    },
+    "u289": {
+      "source_id": "har-window-1602",
+      "target": "6"
+    },
+    "u290": {
+      "source_id": "har-window-1615",
+      "target": "1"
+    },
+    "u291": {
+      "source_id": "har-window-1629",
+      "target": "1"
+    },
+    "u292": {
+      "source_id": "har-window-1637",
+      "target": "3"
+    },
+    "u293": {
+      "source_id": "har-window-1645",
+      "target": "3"
+    },
+    "u294": {
+      "source_id": "har-window-1647",
+      "target": "3"
+    },
+    "u295": {
+      "source_id": "har-window-1651",
+      "target": "3"
+    },
+    "u296": {
+      "source_id": "har-window-1663",
+      "target": "2"
+    },
+    "u297": {
+      "source_id": "har-window-1672",
+      "target": "2"
+    },
+    "u298": {
+      "source_id": "har-window-1681",
+      "target": "2"
+    },
+    "u299": {
+      "source_id": "har-window-1684",
+      "target": "2"
+    },
+    "u300": {
+      "source_id": "har-window-1695",
+      "target": "5"
+    },
+    "u301": {
+      "source_id": "har-window-1701",
+      "target": "5"
+    },
+    "u302": {
+      "source_id": "har-window-1704",
+      "target": "5"
+    },
+    "u303": {
+      "source_id": "har-window-1717",
+      "target": "5"
+    },
+    "u304": {
+      "source_id": "har-window-1720",
+      "target": "5"
+    },
+    "u305": {
+      "source_id": "har-window-1721",
+      "target": "5"
+    },
+    "u306": {
+      "source_id": "har-window-1729",
+      "target": "4"
+    },
+    "u307": {
+      "source_id": "har-window-1732",
+      "target": "4"
+    },
+    "u308": {
+      "source_id": "har-window-1739",
+      "target": "4"
+    },
+    "u309": {
+      "source_id": "har-window-1754",
+      "target": "6"
+    },
+    "u310": {
+      "source_id": "har-window-1757",
+      "target": "6"
+    },
+    "u311": {
+      "source_id": "har-window-1758",
+      "target": "6"
+    },
+    "u312": {
+      "source_id": "har-window-1774",
+      "target": "6"
+    },
+    "u313": {
+      "source_id": "har-window-1776",
+      "target": "6"
+    },
+    "u314": {
+      "source_id": "har-window-1780",
+      "target": "1"
+    },
+    "u315": {
+      "source_id": "har-window-1783",
+      "target": "1"
+    },
+    "u316": {
+      "source_id": "har-window-1789",
+      "target": "1"
+    },
+    "u317": {
+      "source_id": "har-window-1794",
+      "target": "1"
+    },
+    "u318": {
+      "source_id": "har-window-1795",
+      "target": "1"
+    },
+    "u319": {
+      "source_id": "har-window-1796",
+      "target": "1"
+    },
+    "u320": {
+      "source_id": "har-window-1802",
+      "target": "1"
+    },
+    "u321": {
+      "source_id": "har-window-1804",
+      "target": "1"
+    },
+    "u322": {
+      "source_id": "har-window-1813",
+      "target": "3"
+    },
+    "u323": {
+      "source_id": "har-window-1816",
+      "target": "3"
+    },
+    "u324": {
+      "source_id": "har-window-1825",
+      "target": "2"
+    },
+    "u325": {
+      "source_id": "har-window-1826",
+      "target": "2"
+    },
+    "u326": {
+      "source_id": "har-window-1839",
+      "target": "2"
+    },
+    "u327": {
+      "source_id": "har-window-1848",
+      "target": "2"
+    },
+    "u328": {
+      "source_id": "har-window-1853",
+      "target": "5"
+    },
+    "u329": {
+      "source_id": "har-window-1856",
+      "target": "5"
+    },
+    "u330": {
+      "source_id": "har-window-1857",
+      "target": "5"
+    },
+    "u331": {
+      "source_id": "har-window-1864",
+      "target": "5"
+    },
+    "u332": {
+      "source_id": "har-window-1865",
+      "target": "5"
+    },
+    "u333": {
+      "source_id": "har-window-1871",
+      "target": "5"
+    },
+    "u334": {
+      "source_id": "har-window-1875",
+      "target": "5"
+    },
+    "u335": {
+      "source_id": "har-window-1903",
+      "target": "4"
+    },
+    "u336": {
+      "source_id": "har-window-1908",
+      "target": "4"
+    },
+    "u337": {
+      "source_id": "har-window-1915",
+      "target": "4"
+    },
+    "u338": {
+      "source_id": "har-window-1917",
+      "target": "4"
+    },
+    "u339": {
+      "source_id": "har-window-1918",
+      "target": "4"
+    },
+    "u340": {
+      "source_id": "har-window-1920",
+      "target": "6"
+    },
+    "u341": {
+      "source_id": "har-window-1932",
+      "target": "6"
+    },
+    "u342": {
+      "source_id": "har-window-1935",
+      "target": "6"
+    },
+    "u343": {
+      "source_id": "har-window-1946",
+      "target": "6"
+    },
+    "u344": {
+      "source_id": "har-window-1957",
+      "target": "1"
+    },
+    "u345": {
+      "source_id": "har-window-1962",
+      "target": "1"
+    },
+    "u346": {
+      "source_id": "har-window-1968",
+      "target": "1"
+    },
+    "u347": {
+      "source_id": "har-window-1975",
+      "target": "1"
+    },
+    "u348": {
+      "source_id": "har-window-1983",
+      "target": "3"
+    },
+    "u349": {
+      "source_id": "har-window-1992",
+      "target": "2"
+    },
+    "u350": {
+      "source_id": "har-window-2002",
+      "target": "3"
+    },
+    "u351": {
+      "source_id": "har-window-2008",
+      "target": "3"
+    },
+    "u352": {
+      "source_id": "har-window-2019",
+      "target": "3"
+    },
+    "u353": {
+      "source_id": "har-window-2021",
+      "target": "3"
+    },
+    "u354": {
+      "source_id": "har-window-2022",
+      "target": "3"
+    },
+    "u355": {
+      "source_id": "har-window-2035",
+      "target": "2"
+    },
+    "u356": {
+      "source_id": "har-window-2036",
+      "target": "2"
+    },
+    "u357": {
+      "source_id": "har-window-2040",
+      "target": "5"
+    },
+    "u358": {
+      "source_id": "har-window-2043",
+      "target": "5"
+    },
+    "u359": {
+      "source_id": "har-window-2049",
+      "target": "5"
+    },
+    "u360": {
+      "source_id": "har-window-2050",
+      "target": "5"
+    },
+    "u361": {
+      "source_id": "har-window-2051",
+      "target": "5"
+    },
+    "u362": {
+      "source_id": "har-window-2079",
+      "target": "4"
+    },
+    "u363": {
+      "source_id": "har-window-2081",
+      "target": "4"
+    },
+    "u364": {
+      "source_id": "har-window-2084",
+      "target": "4"
+    },
+    "u365": {
+      "source_id": "har-window-2090",
+      "target": "4"
+    },
+    "u366": {
+      "source_id": "har-window-2092",
+      "target": "4"
+    },
+    "u367": {
+      "source_id": "har-window-2100",
+      "target": "6"
+    },
+    "u368": {
+      "source_id": "har-window-2112",
+      "target": "6"
+    },
+    "u369": {
+      "source_id": "har-window-2114",
+      "target": "6"
+    },
+    "u370": {
+      "source_id": "har-window-2115",
+      "target": "6"
+    },
+    "u371": {
+      "source_id": "har-window-2116",
+      "target": "6"
+    },
+    "u372": {
+      "source_id": "har-window-2122",
+      "target": "6"
+    },
+    "u373": {
+      "source_id": "har-window-2123",
+      "target": "6"
+    },
+    "u374": {
+      "source_id": "har-window-2136",
+      "target": "1"
+    },
+    "u375": {
+      "source_id": "har-window-2137",
+      "target": "1"
+    },
+    "u376": {
+      "source_id": "har-window-2160",
+      "target": "3"
+    },
+    "u377": {
+      "source_id": "har-window-2161",
+      "target": "3"
+    },
+    "u378": {
+      "source_id": "har-window-2180",
+      "target": "2"
+    },
+    "u379": {
+      "source_id": "har-window-2182",
+      "target": "2"
+    },
+    "u380": {
+      "source_id": "har-window-2183",
+      "target": "2"
+    },
+    "u381": {
+      "source_id": "har-window-2186",
+      "target": "2"
+    },
+    "u382": {
+      "source_id": "har-window-2192",
+      "target": "2"
+    },
+    "u383": {
+      "source_id": "har-window-2193",
+      "target": "2"
+    },
+    "u384": {
+      "source_id": "har-window-2204",
+      "target": "3"
+    },
+    "u385": {
+      "source_id": "har-window-2212",
+      "target": "3"
+    },
+    "u386": {
+      "source_id": "har-window-2216",
+      "target": "5"
+    },
+    "u387": {
+      "source_id": "har-window-2222",
+      "target": "5"
+    },
+    "u388": {
+      "source_id": "har-window-2224",
+      "target": "5"
+    },
+    "u389": {
+      "source_id": "har-window-2231",
+      "target": "5"
+    },
+    "u390": {
+      "source_id": "har-window-2239",
+      "target": "5"
+    },
+    "u391": {
+      "source_id": "har-window-2246",
+      "target": "5"
+    },
+    "u392": {
+      "source_id": "har-window-2254",
+      "target": "4"
+    },
+    "u393": {
+      "source_id": "har-window-2255",
+      "target": "4"
+    },
+    "u394": {
+      "source_id": "har-window-2257",
+      "target": "4"
+    },
+    "u395": {
+      "source_id": "har-window-2265",
+      "target": "4"
+    },
+    "u396": {
+      "source_id": "har-window-2270",
+      "target": "4"
+    },
+    "u397": {
+      "source_id": "har-window-2274",
+      "target": "4"
+    },
+    "u398": {
+      "source_id": "har-window-2291",
+      "target": "6"
+    },
+    "u399": {
+      "source_id": "har-window-2293",
+      "target": "6"
+    },
+    "u400": {
+      "source_id": "har-window-2298",
+      "target": "6"
+    },
+    "u401": {
+      "source_id": "har-window-2300",
+      "target": "6"
+    },
+    "u402": {
+      "source_id": "har-window-2302",
+      "target": "6"
+    },
+    "u403": {
+      "source_id": "har-window-2305",
+      "target": "6"
+    },
+    "u404": {
+      "source_id": "har-window-2311",
+      "target": "6"
+    },
+    "u405": {
+      "source_id": "har-window-2323",
+      "target": "1"
+    },
+    "u406": {
+      "source_id": "har-window-2326",
+      "target": "1"
+    },
+    "u407": {
+      "source_id": "har-window-2336",
+      "target": "1"
+    },
+    "u408": {
+      "source_id": "har-window-2342",
+      "target": "1"
+    },
+    "u409": {
+      "source_id": "har-window-2344",
+      "target": "1"
+    },
+    "u410": {
+      "source_id": "har-window-2356",
+      "target": "3"
+    },
+    "u411": {
+      "source_id": "har-window-2362",
+      "target": "3"
+    },
+    "u412": {
+      "source_id": "har-window-2371",
+      "target": "2"
+    },
+    "u413": {
+      "source_id": "har-window-2381",
+      "target": "2"
+    },
+    "u414": {
+      "source_id": "har-window-2382",
+      "target": "2"
+    },
+    "u415": {
+      "source_id": "har-window-2383",
+      "target": "2"
+    },
+    "u416": {
+      "source_id": "har-window-2386",
+      "target": "2"
+    },
+    "u417": {
+      "source_id": "har-window-2387",
+      "target": "2"
+    },
+    "u418": {
+      "source_id": "har-window-2395",
+      "target": "5"
+    },
+    "u419": {
+      "source_id": "har-window-2399",
+      "target": "5"
+    },
+    "u420": {
+      "source_id": "har-window-2400",
+      "target": "5"
+    },
+    "u421": {
+      "source_id": "har-window-2413",
+      "target": "5"
+    },
+    "u422": {
+      "source_id": "har-window-2414",
+      "target": "5"
+    },
+    "u423": {
+      "source_id": "har-window-2422",
+      "target": "5"
+    },
+    "u424": {
+      "source_id": "har-window-2432",
+      "target": "4"
+    },
+    "u425": {
+      "source_id": "har-window-2441",
+      "target": "4"
+    },
+    "u426": {
+      "source_id": "har-window-2471",
+      "target": "6"
+    },
+    "u427": {
+      "source_id": "har-window-2477",
+      "target": "6"
+    },
+    "u428": {
+      "source_id": "har-window-2479",
+      "target": "6"
+    },
+    "u429": {
+      "source_id": "har-window-2490",
+      "target": "6"
+    },
+    "u430": {
+      "source_id": "har-window-2495",
+      "target": "1"
+    },
+    "u431": {
+      "source_id": "har-window-2497",
+      "target": "1"
+    },
+    "u432": {
+      "source_id": "har-window-2500",
+      "target": "1"
+    },
+    "u433": {
+      "source_id": "har-window-2512",
+      "target": "1"
+    },
+    "u434": {
+      "source_id": "har-window-2513",
+      "target": "1"
+    },
+    "u435": {
+      "source_id": "har-window-2514",
+      "target": "1"
+    },
+    "u436": {
+      "source_id": "har-window-2515",
+      "target": "1"
+    },
+    "u437": {
+      "source_id": "har-window-2516",
+      "target": "1"
+    },
+    "u438": {
+      "source_id": "har-window-2522",
+      "target": "3"
+    },
+    "u439": {
+      "source_id": "har-window-2526",
+      "target": "3"
+    },
+    "u440": {
+      "source_id": "har-window-2531",
+      "target": "3"
+    },
+    "u441": {
+      "source_id": "har-window-2538",
+      "target": "3"
+    },
+    "u442": {
+      "source_id": "har-window-2540",
+      "target": "3"
+    },
+    "u443": {
+      "source_id": "har-window-2548",
+      "target": "2"
+    },
+    "u444": {
+      "source_id": "har-window-2549",
+      "target": "2"
+    },
+    "u445": {
+      "source_id": "har-window-2565",
+      "target": "2"
+    },
+    "u446": {
+      "source_id": "har-window-2568",
+      "target": "5"
+    },
+    "u447": {
+      "source_id": "har-window-2577",
+      "target": "5"
+    },
+    "u448": {
+      "source_id": "har-window-2600",
+      "target": "4"
+    },
+    "u449": {
+      "source_id": "har-window-2604",
+      "target": "4"
+    },
+    "u450": {
+      "source_id": "har-window-2609",
+      "target": "4"
+    },
+    "u451": {
+      "source_id": "har-window-2631",
+      "target": "4"
+    },
+    "u452": {
+      "source_id": "har-window-2639",
+      "target": "6"
+    },
+    "u453": {
+      "source_id": "har-window-2654",
+      "target": "6"
+    },
+    "u454": {
+      "source_id": "har-window-2668",
+      "target": "6"
+    },
+    "u455": {
+      "source_id": "har-window-2670",
+      "target": "1"
+    },
+    "u456": {
+      "source_id": "har-window-2671",
+      "target": "1"
+    },
+    "u457": {
+      "source_id": "har-window-2683",
+      "target": "1"
+    },
+    "u458": {
+      "source_id": "har-window-2689",
+      "target": "1"
+    },
+    "u459": {
+      "source_id": "har-window-2694",
+      "target": "1"
+    },
+    "u460": {
+      "source_id": "har-window-2712",
+      "target": "3"
+    },
+    "u461": {
+      "source_id": "har-window-2716",
+      "target": "3"
+    },
+    "u462": {
+      "source_id": "har-window-2728",
+      "target": "2"
+    },
+    "u463": {
+      "source_id": "har-window-2730",
+      "target": "2"
+    },
+    "u464": {
+      "source_id": "har-window-2740",
+      "target": "2"
+    },
+    "u465": {
+      "source_id": "har-window-2743",
+      "target": "2"
+    },
+    "u466": {
+      "source_id": "har-window-2765",
+      "target": "5"
+    },
+    "u467": {
+      "source_id": "har-window-2772",
+      "target": "5"
+    },
+    "u468": {
+      "source_id": "har-window-2779",
+      "target": "5"
+    },
+    "u469": {
+      "source_id": "har-window-2780",
+      "target": "5"
+    },
+    "u470": {
+      "source_id": "har-window-2781",
+      "target": "5"
+    },
+    "u471": {
+      "source_id": "har-window-2782",
+      "target": "5"
+    },
+    "u472": {
+      "source_id": "har-window-2796",
+      "target": "4"
+    },
+    "u473": {
+      "source_id": "har-window-2799",
+      "target": "4"
+    },
+    "u474": {
+      "source_id": "har-window-2800",
+      "target": "4"
+    },
+    "u475": {
+      "source_id": "har-window-2804",
+      "target": "4"
+    },
+    "u476": {
+      "source_id": "har-window-2808",
+      "target": "4"
+    },
+    "u477": {
+      "source_id": "har-window-2813",
+      "target": "4"
+    },
+    "u478": {
+      "source_id": "har-window-2821",
+      "target": "4"
+    },
+    "u479": {
+      "source_id": "har-window-2823",
+      "target": "4"
+    },
+    "u480": {
+      "source_id": "har-window-2830",
+      "target": "6"
+    },
+    "u481": {
+      "source_id": "har-window-2832",
+      "target": "6"
+    },
+    "u482": {
+      "source_id": "har-window-2855",
+      "target": "6"
+    },
+    "u483": {
+      "source_id": "har-window-2859",
+      "target": "6"
+    },
+    "u484": {
+      "source_id": "har-window-2864",
+      "target": "1"
+    },
+    "u485": {
+      "source_id": "har-window-2868",
+      "target": "1"
+    },
+    "u486": {
+      "source_id": "har-window-2869",
+      "target": "1"
+    },
+    "u487": {
+      "source_id": "har-window-2874",
+      "target": "1"
+    },
+    "u488": {
+      "source_id": "har-window-2884",
+      "target": "1"
+    },
+    "u489": {
+      "source_id": "har-window-2890",
+      "target": "3"
+    },
+    "u490": {
+      "source_id": "har-window-2898",
+      "target": "3"
+    },
+    "u491": {
+      "source_id": "har-window-2902",
+      "target": "3"
+    },
+    "u492": {
+      "source_id": "har-window-2905",
+      "target": "3"
+    },
+    "u493": {
+      "source_id": "har-window-2908",
+      "target": "3"
+    },
+    "u494": {
+      "source_id": "har-window-2910",
+      "target": "2"
+    },
+    "u495": {
+      "source_id": "har-window-2916",
+      "target": "2"
+    },
+    "u496": {
+      "source_id": "har-window-2924",
+      "target": "2"
+    },
+    "u497": {
+      "source_id": "har-window-2927",
+      "target": "2"
+    },
+    "u498": {
+      "source_id": "har-window-2932",
+      "target": "3"
+    },
+    "u499": {
+      "source_id": "har-window-2934",
+      "target": "3"
+    },
+    "u500": {
+      "source_id": "har-window-2939",
+      "target": "2"
+    }
+  },
+  "version": "1"
+}

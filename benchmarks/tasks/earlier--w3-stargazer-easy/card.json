@@ -1,0 +1,165 @@
+{
+  "id": "w3-stargazer-easy",
+  "title": "Stargazer Easy radial velocity inference",
+  "version": "1",
+  "domain": "Earth, space and physical systems",
+  "track": "direct",
+  "record_type": "astronomy",
+  "question": "infer",
+  "source": {
+    "name": "Stargazer",
+    "url": "https://arxiv.org/html/2604.15664",
+    "data_url": "https://huggingface.co/datasets/liuxinge/Stargazer/resolve/main/data/default/train.jsonl",
+    "licence": "CC BY 4.0 data and MIT evaluator code",
+    "access": "public",
+    "retrieved": "2026-11-23",
+    "files": [
+      {
+        "path": "source/README.md",
+        "sha256": "19a944edee852b0710e109dc9320cb0255d9d8d7e8958975d41033884fc439dc"
+      },
+      {
+        "path": "source/benchmark.jsonl",
+        "sha256": "164743831dabd27ef9fabef132eb32953915c6b85f05b879b2b8516abbc8ee77"
+      },
+      {
+        "path": "source/classical.py",
+        "sha256": "4aaacf8f6f0d3781642fd19a46f40750e4291531caf9b80c08971e40aceab115"
+      },
+      {
+        "path": "source/paper.html",
+        "sha256": "9155a682ac2788d4e75d8687bc1c64e2596b548a03abf97923fc5465ed13ec69"
+      },
+      {
+        "path": "source/results.html",
+        "sha256": "c776270cc670fec4b20aeeb20164b1ff8002088709b1cdb291d9f63f870808ac"
+      },
+      {
+        "path": "stargazer/LICENSE",
+        "sha256": "dd587bb5c7056a0070b5d211bb57de1ec9270fbd7fd5ce7cae35d7500cce77a1"
+      },
+      {
+        "path": "stargazer/bank.py",
+        "sha256": "d630342fe2dc6771d6fbc196e6c3739d8ddf0ad50efbde20c0c6c4dbf84c2c15"
+      },
+      {
+        "path": "stargazer/config.py",
+        "sha256": "2e7aa9675d4a5d91177d51cdd0a16c7441da671168aae23771731773761b67c2"
+      },
+      {
+        "path": "stargazer/engine_rebound.py",
+        "sha256": "5c4372c076cddde9c11ff42e280ec3a23b49a9d79c969354b9d98b2033a26a53"
+      },
+      {
+        "path": "stargazer/env.py",
+        "sha256": "8dcee9496501974beb7a6921b330b30316d90bacf355c574d2dafd7c6f905a8f"
+      },
+      {
+        "path": "stargazer/evaluator.py",
+        "sha256": "8a69ac5d7548a73a14d63a6cadb265bef6dbd0335f746c678a5be63d2bd29de8"
+      },
+      {
+        "path": "stargazer/forward_keplerian.py",
+        "sha256": "ecbc43b0205ae87b370db9bb7b4108a33eac2a475b9c13398f3fb52fff93cf31"
+      },
+      {
+        "path": "stargazer/matching.py",
+        "sha256": "7a2839fd3e56ab69831ced8973b98cbd8e18129d317d07988bd9d0ce1c3dbc1c"
+      },
+      {
+        "path": "stargazer/noise.py",
+        "sha256": "2ecd952b1d5e797c84a0fea3bbcc2ebe36543e73be3b1a7d60c88bf19622acc5"
+      },
+      {
+        "path": "stargazer/priors.py",
+        "sha256": "375466907a9503a21a39bfe9d6769ec676a4047c802f859ef8158e2d53cf3b5e"
+      },
+      {
+        "path": "stargazer/schedule.py",
+        "sha256": "a902943c649508610e975c122a3f7f95bc87302ba2cc645690429d033dcef0e0"
+      },
+      {
+        "path": "stargazer/seed_utils.py",
+        "sha256": "8c7d7a372aff4e99081e999971192b73f2be25d4dc77ab5806ca876ff1caf80c"
+      },
+      {
+        "path": "stargazer/task_factory.py",
+        "sha256": "355da0fd009109ceb73829430862b90f9c68a98060bc4b03d849747cab37038e"
+      },
+      {
+        "path": "stargazer/utils_time.py",
+        "sha256": "86126f2b9081950ba66a26b4c8d4b06370fac184ff358e797d7c5f2065b07f36"
+      },
+      {
+        "path": "stargazer/utils_units.py",
+        "sha256": "2d979b4a1d76ee8c6aae18e065d1b913c802285aae689b99cdf1c336ec61162e"
+      }
+    ]
+  },
+  "unit": "A simulated stellar radial-velocity series",
+  "context": "The time column is days from the orbital reference epoch. Radial velocities and their measurement uncertainties are in meters per second. Each instrument may have its own constant velocity offset.",
+  "question_text": "How many planets orbit this star, and what orbital parameters best account for the measured radial velocities?",
+  "observations": [
+    {
+      "name": "Stellar mass in solar masses",
+      "kind": "value",
+      "column": "star_mass"
+    },
+    {
+      "name": "Radial velocity measurements",
+      "kind": "text",
+      "column": "radial_velocities"
+    }
+  ],
+  "target": {
+    "column": "submission",
+    "type": "structured",
+    "format": "json",
+    "max_chars": 20000,
+    "instructions": "Return a JSON object with a planets array. Each planet has P_days (orbital period in days), m_sin_i_mjup (minimum mass in Jupiter masses), e (eccentricity), omega_rad (argument of periastron in radians), and l_rad (mean longitude at time zero in radians). Use an empty array if your fit has no planets. You may include a noise object with sigma_jitter_ms in meters per second."
+  },
+  "metric": {
+    "id": "native",
+    "name": "Stargazer pass rate",
+    "direction": "higher",
+    "best": 1,
+    "missing": 0,
+    "scorer": {
+      "argv": [
+        ".venv/bin/python",
+        "scorer.py"
+      ],
+      "aggregation": "mean",
+      "columns": [
+        "source_task"
+      ]
+    }
+  },
+  "split": {
+    "kind": "official",
+    "description": "Published Easy synthetic tier in Table 1",
+    "test_units_total": 20,
+    "sample": 20,
+    "seed": 20261123
+  },
+  "bars": {
+    "specialist": {
+      "name": "Classical Pipeline",
+      "score": 0.95,
+      "locator": "Table 1 and the Baselines without LLMs paragraph",
+      "snippet": "Both achieve 95.0% on Easy",
+      "url": "https://arxiv.org/html/2604.15664"
+    },
+    "floor": {
+      "kind": "zero-planet model",
+      "answers": {
+        "strategy": "constant",
+        "value": {
+          "planets": []
+        }
+      }
+    },
+    "human": null
+  },
+  "comparability": "All 20 published Easy-tier simulated tasks. Uses the official environment’s RV-only conversion and the same one-submission pass criterion as the Classical Pipeline. The direct adapter presents the complete numeric record and skips interactive evaluator feedback used by the paper’s language-model agents. No archived per-task Classical Pipeline submissions were found."
+}

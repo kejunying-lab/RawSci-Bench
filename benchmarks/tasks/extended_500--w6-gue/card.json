@@ -1,0 +1,111 @@
+{
+  "bars": {
+    "floor": {
+      "answers": {
+        "strategy": "constant",
+        "value": "0"
+      },
+      "kind": "Training majority class",
+      "score": 0.0
+    },
+    "human": null,
+    "specialist": {
+      "locator": "Table 5, EDEN row, H-CPD MCC column, dataset from Table 2",
+      "name": "EDEN",
+      "score": 0.7365,
+      "snippet": "H-CPD (MCC %) | EDEN 73.65% ± 0.39",
+      "url": "https://link.springer.com/article/10.1186/s12859-026-06367-6#Tab5"
+    }
+  },
+  "comparability": "The abstract introduces GUE as a whole. Table 1 leads with core promoter detection and Table 6 leads with its all subset. The author archive test CSV matches both public mirrors byte for byte. EDEN reports its mean on the predefined split. HyenaMoE reports a higher value in a public submission, with exact test membership unverified. Specialist predictions were not found. The benchmark includes computationally generated negative sequences. Local use only pending confirmation of the GUE archive terms for prompt redistribution.",
+  "context": "A core promoter is the region around a transcription start site where transcription initiates.",
+  "domain": "Sequences",
+  "id": "w6-gue",
+  "metric": {
+    "best": 1.0,
+    "direction": "higher",
+    "id": "native",
+    "missing": 0.0,
+    "name": "Matthews correlation coefficient",
+    "scorer": {
+      "aggregation": "pooled",
+      "argv": [
+        ".venv/bin/python",
+        "-B",
+        "scorer.py"
+      ]
+    }
+  },
+  "observations": [
+    {
+      "column": "sequence",
+      "kind": "text",
+      "name": "DNA sequence"
+    }
+  ],
+  "question": "infer",
+  "question_text": "Does this DNA sequence contain a core promoter?",
+  "record_type": "dna",
+  "source": {
+    "access": "public",
+    "data_url": "https://drive.usercontent.google.com/download?id=1uOrwlf07qGQuruXqGXWMpPn8avBoW7T-&export=download&confirm=t",
+    "files": [
+      {
+        "path": "source/official-test.csv",
+        "sha256": "c8948bbae0f45411ab19f340d79288f2fe564465ae21336524a63e5912ae43b4"
+      },
+      {
+        "path": "source/official-train.csv",
+        "sha256": "74bfa02bdf23995915b13500112ee92c241a688c4a04b16a9c7ee9aba4c26fd6"
+      },
+      {
+        "path": "source/paper.html",
+        "sha256": "49e7859ad97ca9910ac98c0c9a1fd9d990a7b70913690802fc9c85ffc9276f85"
+      },
+      {
+        "path": "source/README.md",
+        "sha256": "734a8cec5f667d74d421bf3b273ad7e256216109636da45aa7ceba21cd34de16"
+      },
+      {
+        "path": "source/LICENSE",
+        "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+      },
+      {
+        "path": "source/train.py",
+        "sha256": "c5c46b01f9b38fb503443394751167ce79ca46b58291b3de9cba90669dcd42e7"
+      },
+      {
+        "path": "source/EPD.html",
+        "sha256": "277e09e828914b04302524a2725116a77f4e562c0bbfc6973d3339733a9f4c31"
+      },
+      {
+        "path": "source/eden.html",
+        "sha256": "b011b057e9595b89dca779784e44673d5235f7f26d28a6494a14cdcb0792c688"
+      }
+    ],
+    "licence": "Upstream EPD: “Attribution 4.0 International (CC BY 4.0)”. GUE code: “Apache License Version 2.0”. The GUE data archive carries no separate licence.",
+    "name": "Genome Understanding Evaluation",
+    "retrieved": "2026-11-25",
+    "url": "https://arxiv.org/html/2306.15006"
+  },
+  "split": {
+    "description": "Author GUE v2 archive core promoter all test CSV.",
+    "kind": "official",
+    "sample": 40,
+    "seed": 20261123,
+    "strata": "label",
+    "test_units_total": 5920
+  },
+  "target": {
+    "column": "label",
+    "labels": {
+      "0": "no",
+      "1": "yes"
+    },
+    "type": "label"
+  },
+  "title": "Human core promoter detection",
+  "track": "direct",
+  "unit": "One 70-base human DNA sequence",
+  "version": "1"
+}

@@ -26,9 +26,9 @@ import argparse, concurrent.futures, copy, csv, json, os, random, re, sys, threa
 import importlib.util
 from pathlib import Path
 
-X = Path(__file__).resolve().parent
+X = Path(os.environ.get("RAWSCI_EXPERIMENT", Path(os.environ.get("RAWSCI_ROOT", Path(__file__).resolve().parents[2])) / "experiment/exp1"))
 os.environ["RAWBENCH_WORK"] = str(X.parent)
-spec = importlib.util.spec_from_file_location("rb", X / "tool" / "rawbench.py")
+spec = importlib.util.spec_from_file_location("rb", Path(os.environ.get("RAWSCI_TOOL", Path(os.environ.get("RAWSCI_ROOT", Path(__file__).resolve().parents[2])) / "rawbench")) / "rawbench.py")
 rb = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(rb)
 csv.field_size_limit(10**9)
@@ -193,8 +193,9 @@ def original_answers(conv, card, model):
         return None
     out = {}
     for (view, unit), row in rows.items():
-        if view == "record" and not row["tool_use"]:
-            out[unit] = rb.parse_prediction(row, card["target"], card["metric"])
+        if view == "record" and not row["tool_use"] and not row.get("excluded"):
+            out[unit] = rb.parse_prediction(row, card["target"], card["metric"],
+                                            grading["units"][unit].get("candidates", ()))
     return out
 
 

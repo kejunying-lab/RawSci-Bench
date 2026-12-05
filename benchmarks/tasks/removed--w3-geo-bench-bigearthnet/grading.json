@@ -1,0 +1,207 @@
+{
+  "seed": 20261123,
+  "task_id": "w3-geo-bench-bigearthnet",
+  "units": {
+    "u001": {
+      "meta": {},
+      "source_id": "id_396301",
+      "target": "[26, 28]"
+    },
+    "u002": {
+      "meta": {},
+      "source_id": "id_400916",
+      "target": "[5, 24, 26, 37]"
+    },
+    "u003": {
+      "meta": {},
+      "source_id": "id_401205",
+      "target": "[8]"
+    },
+    "u004": {
+      "meta": {},
+      "source_id": "id_401356",
+      "target": "[2, 9, 11, 26, 28]"
+    },
+    "u005": {
+      "meta": {},
+      "source_id": "id_408676",
+      "target": "[10, 22, 23, 26]"
+    },
+    "u006": {
+      "meta": {},
+      "source_id": "id_415367",
+      "target": "[31, 37]"
+    },
+    "u007": {
+      "meta": {},
+      "source_id": "id_417533",
+      "target": "[10, 23, 40, 42]"
+    },
+    "u008": {
+      "meta": {},
+      "source_id": "id_419532",
+      "target": "[10, 23, 42]"
+    },
+    "u009": {
+      "meta": {},
+      "source_id": "id_427675",
+      "target": "[26]"
+    },
+    "u010": {
+      "meta": {},
+      "source_id": "id_429134",
+      "target": "[13, 14, 18, 24]"
+    },
+    "u011": {
+      "meta": {},
+      "source_id": "id_431441",
+      "target": "[4, 23, 37]"
+    },
+    "u012": {
+      "meta": {},
+      "source_id": "id_433434",
+      "target": "[37]"
+    },
+    "u013": {
+      "meta": {},
+      "source_id": "id_433688",
+      "target": "[4, 37]"
+    },
+    "u014": {
+      "meta": {},
+      "source_id": "id_437553",
+      "target": "[4, 6, 37]"
+    },
+    "u015": {
+      "meta": {},
+      "source_id": "id_449634",
+      "target": "[6, 25, 40]"
+    },
+    "u016": {
+      "meta": {},
+      "source_id": "id_451027",
+      "target": "[6, 9, 21]"
+    },
+    "u017": {
+      "meta": {},
+      "source_id": "id_454931",
+      "target": "[20, 37]"
+    },
+    "u018": {
+      "meta": {},
+      "source_id": "id_462865",
+      "target": "[13, 18, 26]"
+    },
+    "u019": {
+      "meta": {},
+      "source_id": "id_463584",
+      "target": "[6, 9, 21, 40]"
+    },
+    "u020": {
+      "meta": {},
+      "source_id": "id_463754",
+      "target": "[9, 13, 21, 26]"
+    },
+    "u021": {
+      "meta": {},
+      "source_id": "id_470843",
+      "target": "[29, 38]"
+    },
+    "u022": {
+      "meta": {},
+      "source_id": "id_473643",
+      "target": "[12]"
+    },
+    "u023": {
+      "meta": {},
+      "source_id": "id_477477",
+      "target": "[10, 40]"
+    },
+    "u024": {
+      "meta": {},
+      "source_id": "id_478127",
+      "target": "[10, 29, 40]"
+    },
+    "u025": {
+      "meta": {},
+      "source_id": "id_479584",
+      "target": "[10, 23]"
+    },
+    "u026": {
+      "meta": {},
+      "source_id": "id_482299",
+      "target": "[10, 23, 29, 40]"
+    },
+    "u027": {
+      "meta": {},
+      "source_id": "id_486016",
+      "target": "[10, 23, 26]"
+    },
+    "u028": {
+      "meta": {},
+      "source_id": "id_488306",
+      "target": "[6, 21, 40]"
+    },
+    "u029": {
+      "meta": {},
+      "source_id": "id_488848",
+      "target": "[5, 15, 34, 35]"
+    },
+    "u030": {
+      "meta": {},
+      "source_id": "id_492526",
+      "target": "[15]"
+    },
+    "u031": {
+      "meta": {},
+      "source_id": "id_497095",
+      "target": "[3, 12, 13, 18, 26, 31, 35]"
+    },
+    "u032": {
+      "meta": {},
+      "source_id": "id_498052",
+      "target": "[1, 26, 40]"
+    },
+    "u033": {
+      "meta": {},
+      "source_id": "id_501559",
+      "target": "[6, 21, 36, 40]"
+    },
+    "u034": {
+      "meta": {},
+      "source_id": "id_501902",
+      "target": "[9, 16]"
+    },
+    "u035": {
+      "meta": {},
+      "source_id": "id_504341",
+      "target": "[2, 8, 34, 35]"
+    },
+    "u036": {
+      "meta": {},
+      "source_id": "id_504412",
+      "target": "[8, 12, 18, 34, 35]"
+    },
+    "u037": {
+      "meta": {},
+      "source_id": "id_507170",
+      "target": "[10, 23, 40]"
+    },
+    "u038": {
+      "meta": {},
+      "source_id": "id_508405",
+      "target": "[10, 29]"
+    },
+    "u039": {
+      "meta": {},
+      "source_id": "id_509286",
+      "target": "[10, 23, 26, 40]"
+    },
+    "u040": {
+      "meta": {},
+      "source_id": "id_518245",
+      "target": "[3, 7, 21, 23, 27, 36, 40]"
+    }
+  },
+  "version": "1"
+}

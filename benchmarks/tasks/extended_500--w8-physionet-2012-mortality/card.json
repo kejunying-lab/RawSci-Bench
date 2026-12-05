@@ -1,0 +1,107 @@
+{
+  "bars": {
+    "floor": {
+      "answers": {
+        "strategy": "constant",
+        "value": "0"
+      },
+      "kind": "Training set A majority: survival",
+      "score": 0.0
+    },
+    "human": null,
+    "specialist": {
+      "locator": "Official top scores, Event 1, first participant row, held-out set C",
+      "name": "Johnson et al. Bayesian ensemble",
+      "score": 0.5353,
+      "snippet": "Alistair Johnson, Nic Dunkley, Louis Mayaud, Athanasios Tsanas, Andrew Kramer, Gari Clifford | 0.5353",
+      "url": "https://archive.physionet.org/challenge/2012/top-scores.shtml"
+    }
+  },
+  "comparability": "Same official split, sampled. Event 1 is the first challenge task. The specialist score is for all 4,000 set C stays and no public per-stay predictions from the winning entry were located. The published pooled Event 1 formula is implemented for arbitrary sample sizes because the reference C program requires exactly 4,000 rows. With no positive denominator, the score is zero. Unparseable or missing answers count as errors on the same eligible units. Redistribution of the observations requires attribution under ODC-BY 1.0.",
+  "context": "The table gives measurements and admission descriptors from the first 48 hours in intensive care. Times are hours and minutes after ICU admission. For Gender, 0 means female and 1 means male. ICUType codes 1–4 mean coronary, cardiac surgery recovery, medical, and surgical intensive care. A value of -1 indicates missing or unknown data. Some rows in the source have blank parameter names.",
+  "domain": "Health records and society",
+  "id": "w8-physionet-2012-mortality",
+  "metric": {
+    "best": 1.0,
+    "direction": "higher",
+    "id": "native",
+    "missing": 0.0,
+    "name": "Event 1 minimum of sensitivity and positive predictive value",
+    "scorer": {
+      "aggregation": "pooled",
+      "argv": [
+        "python3",
+        "-B",
+        "scorer.py"
+      ]
+    }
+  },
+  "observations": [
+    {
+      "column": "icu_observations",
+      "kind": "text",
+      "name": "Time-stamped ICU observations"
+    }
+  ],
+  "question": "forecast",
+  "question_text": "Did the patient die during this hospitalization or survive to hospital discharge?",
+  "record_type": "ehr",
+  "source": {
+    "access": "public",
+    "data_url": "https://physionet.org/files/challenge-2012/1.0.0/set-c.tar.gz",
+    "files": [
+      {
+        "path": "source/set-c.tar.gz",
+        "sha256": "a4a56b95bcee4d50a3874fe298bf2998f2ed0dd98a676579573dc10419329ee1"
+      },
+      {
+        "path": "source/Outcomes-c.txt",
+        "sha256": "0b32dcb7753c0f18f2f5fde498a28618b8879c5e527ce0dae8ad120dd7e205c9"
+      },
+      {
+        "path": "source/Outcomes-a.txt",
+        "sha256": "2613ea60ccda29f87571a7d6b09ad130858a8ccd66325bd073365925026883c2"
+      },
+      {
+        "path": "source/score.c",
+        "sha256": "fccf12d83f8e20e9ae7c33c9382226a5f2891f6a81e85458bb119484155d04fa"
+      },
+      {
+        "path": "source/challenge.html",
+        "sha256": "cbc2a8a6c35594b430577a7a43542d2a98904faf884928e6651d62901b0f108d"
+      },
+      {
+        "path": "source/top-scores.html",
+        "sha256": "6954400e2cf158a3d94fdadfc0d831eaceb4d6f8c53965f430ec87a08ffd75c0"
+      },
+      {
+        "path": "source/odc-by.html",
+        "sha256": "7d7e622bbb4b5f21b1c5cb2dd7ce8b1b747ee2c3ab9fc8309c19082e12d13b2d"
+      }
+    ],
+    "licence": "Open Data Commons Attribution License v1.0",
+    "name": "PhysioNet/CinC Challenge 2012 Event 1",
+    "retrieved": "2026-11-25",
+    "url": "https://physionet.org/content/challenge-2012/1.0.0/"
+  },
+  "split": {
+    "description": "The original challenge's final ranking on set C, released as set-c.tar.gz and Outcomes-c.txt.",
+    "kind": "official",
+    "sample": 40,
+    "seed": 20261123,
+    "strata": "in_hospital_death",
+    "test_units_total": 4000
+  },
+  "target": {
+    "column": "in_hospital_death",
+    "labels": {
+      "0": "survived",
+      "1": "died"
+    },
+    "type": "label"
+  },
+  "title": "In-hospital mortality from the first 48 hours of ICU observations",
+  "track": "direct",
+  "unit": "One adult intensive care stay",
+  "version": "1"
+}

@@ -1,0 +1,2507 @@
+{
+  "seed": 20261123,
+  "task_id": "w6-completerxn",
+  "units": {
+    "u001": {
+      "meta": {},
+      "source_id": "USPTO_US04447434_63855",
+      "target": "CCOP(OCC)OCC.O=C1Nc2ccccc2N(C(=O)CBr)c2ccccc21>>CCBr.CCOP(=O)(CC(=O)N1c2ccccc2NC(=O)c2ccccc21)OCC"
+    },
+    "u002": {
+      "meta": {},
+      "source_id": "USPTO_US04721788_92796",
+      "target": "CCO.NC(=O)C1CCNCC1.O=C([O-])[O-].OCCCl.[I-].[K+].[K+].[Na+]>>CCO.NC(=O)C1CCN(CCO)CC1.O=C([O-])O.[Cl-].[I-].[K+].[K+].[Na+]"
+    },
+    "u003": {
+      "meta": {},
+      "source_id": "USPTO_US04772600_98394",
+      "target": "C1CCOC1.CCCNCCC.COc1ccc(-c2nc3cccnc3n2CC(=O)O)cc1.O=C(n1ccnc1)n1ccnc1>>C1CCOC1.CCCN(CCC)C(=O)Cn1c(-c2ccc(OC)cc2)nc2cccnc21.O=C=O.c1c[nH]cn1.c1c[nH]cn1"
+    },
+    "u004": {
+      "meta": {},
+      "source_id": "USPTO_US04820817_103856",
+      "target": "CC(C)S.CC(O)C1C(=O)N2C(C(=O)OCc3ccccc3)=C(Cl)CC12.CCOC(C)=O.CN(C)C=O.[H-].[Na+]>>CC(C)SC1=C(C(=O)OCc2ccccc2)N2C(=O)C(C(C)O)C2C1.CCOC(C)=O.CN(C)C=O.[Cl-].[H][H].[Na+]"
+    },
+    "u005": {
+      "meta": {},
+      "source_id": "USPTO_US04863942_108679",
+      "target": "CCCc1c(OCCCOc2cc(N)c(Cl)cc2C)ccc(C(C)=O)c1O.CCN(CC)CC.COC(=O)C(=O)Cl.ClCCl>>CCCc1c(OCCCOc2cc(NC(=O)C(=O)OC)c(Cl)cc2C)ccc(C(C)=O)c1O.CC[NH+](CC)CC.ClCCl.[Cl-]"
+    },
+    "u006": {
+      "meta": {},
+      "source_id": "USPTO_US04981847_123268",
+      "target": "ClCCl.O.O=C(Br)CBr.O=C(c1ccccc1)c1cccc2c1NCCO2.c1ccncc1>>ClCCl.O.O=C(c1ccccc1)c1cccc2c1N(C(=O)CBr)CCO2.[Br-].c1cc[nH+]cc1"
+    },
+    "u007": {
+      "meta": {},
+      "source_id": "USPTO_US05185446_147641",
+      "target": "CC(C)(C)OC(=O)NC1CCc2[nH]c(=O)n3cc(-c4ccccc4F)nc3c2C1.O=C(O)C(F)(F)F>>C=C(C)C.NC1CCc2[nH]c(=O)n3cc(-c4ccccc4F)nc3c2C1.O=C(O)C(F)(F)F.O=C=O"
+    },
+    "u008": {
+      "meta": {},
+      "source_id": "USPTO_US05403816_173050",
+      "target": "CCC(C)=O.COC(=O)c1nc(N)ccc1Oc1nc(OC)cc(OC)n1.Cl.O.O=C(Cl)c1ccccn1.O=C([O-])[O-].[K+].[K+]>>CCC(C)=O.COC(=O)c1nc(NC(=O)c2ccccn2)ccc1Oc1nc(OC)cc(OC)n1.Cl.O.O=C([O-])O.[Cl-].[K+].[K+]"
+    },
+    "u009": {
+      "meta": {},
+      "source_id": "USPTO_US05580986_194093",
+      "target": "Cc1c(C(=O)O)cnn1-c1cc(OC(F)F)n(C)n1.ClCCCl.O=S(Cl)Cl>>Cc1c(C(=O)Cl)cnn1-c1cc(OC(F)F)n(C)n1.Cl.ClCCCl.O=S=O"
+    },
+    "u010": {
+      "meta": {},
+      "source_id": "USPTO_US05712299_211870",
+      "target": "CC(=O)Cl.Cc1ncsc1C(O)c1ccccc1.ClCCl.c1ccncc1>>CC(=O)OC(c1ccccc1)c1scnc1C.ClCCl.[Cl-].c1cc[nH+]cc1"
+    },
+    "u011": {
+      "meta": {},
+      "source_id": "USPTO_US05763437_218817",
+      "target": "CN(C)C=O.Cc1cccnc1CCl.O=C1Nc2ccccc2C(c2ccccc2F)=NC1N1C(=O)c2ccccc2C1=O.[H-].[I-].[Na+].[Na+]>>CN(C)C=O.Cc1cccnc1CN1C(=O)C(N2C(=O)c3ccccc3C2=O)N=C(c2ccccc2F)c2ccccc21.[Cl-].[H][H].[I-].[Na+].[Na+]"
+    },
+    "u012": {
+      "meta": {},
+      "source_id": "USPTO_US06413991B1_297949",
+      "target": "CCO.CCOC(=O)c1ccc(Oc2ccc(N(CC(C)C)C[C@H](O)COc3cccc4[nH]c5ccccc5c34)cc2)c(I)c1.O.[K+].[OH-]>>CC(C)CN(C[C@H](O)COc1cccc2[nH]c3ccccc3c12)c1ccc(Oc2ccc(C(=O)O)cc2I)cc1.CCO.CC[O-].O.[K+]"
+    },
+    "u013": {
+      "meta": {},
+      "source_id": "USPTO_US06589967B1_324465",
+      "target": "CCN(C(C)C)C(C)C.CCOCC.COCOc1c(CO)cccc1OC.O=S(Cl)Cl>>CCN(C(C)C)C(C)C.CC[OH+]CC.COCOc1c(CCl)cccc1OC.O=S=O.[Cl-]"
+    },
+    "u014": {
+      "meta": {},
+      "source_id": "USPTO_US06756378B2_346087",
+      "target": "COC(=O)c1ccc(OCC2CC(F)(F)CN2C(=O)OC(C)(C)C)cc1.ClCCl.O=C(O)C(F)(F)F.O=C([O-])O.[Na+]>>C=C(C)C.COC(=O)c1ccc(OCC2CC(F)(F)CN2)cc1.ClCCl.O=C(O)C(F)(F)F.O=C([O-])O.O=C=O.[Na+]"
+    },
+    "u015": {
+      "meta": {},
+      "source_id": "USPTO_US06914062B2_366277",
+      "target": "C1CCOC1.CCOC(=O)N=NC(=O)OCC.CCOC(=O)N=NC(=O)OCC.Cc1ccccc1.O=C1NC(=O)c2c1cccc2[N+](=O)[O-].OC1CCCC1.OC1CCCC1.c1ccc(P(c2ccccc2)c2ccccc2)cc1>>C1CCOC1.CCOC(=O)N=NC(=O)OCC.CCOC(=O)NNC(=O)OCC.Cc1ccccc1.O=C1c2cccc([N+](=O)[O-])c2C(=O)N1C1CCCC1.O=P(c1ccccc1)(c1ccccc1)c1ccccc1.OC1CCCC1"
+    },
+    "u016": {
+      "meta": {},
+      "source_id": "USPTO_US07253180B2_433444",
+      "target": "CCN(CC)CC.CCN=C=NCCCN(C)C.CN(C)C=O.Cl.NCc1ccccn1.O.O=C(O)c1c2c(c(OC(c3ccccc3)c3ccccc3)c3ncccc13)C(=O)N(Cc1ccc(F)cc1)C2.On1nnc2ccccc21>>CCN(CC)CC.CCNC(=O)NCCCN(C)C.CN(C)C=O.Cl.O.O=C(NCc1ccccn1)c1c2c(c(OC(c3ccccc3)c3ccccc3)c3ncccc13)C(=O)N(Cc1ccc(F)cc1)C2.On1nnc2ccccc21"
+    },
+    "u017": {
+      "meta": {},
+      "source_id": "USPTO_US07531542B2_492274",
+      "target": "C1CCOC1.CN(C)C=O.NC(=O)CBr.O=Cc1c[nH]cn1.[H-].[Na+]>>C1CCOC1.CN(C)C=O.NC(=O)Cn1cnc(C=O)c1.[Br-].[H][H].[Na+]"
+    },
+    "u018": {
+      "meta": {},
+      "source_id": "USPTO_US07534894B2_493430",
+      "target": "CC(C)(C)OC(=O)NCc1ccc(-c2ccc(O)cc2)cc1.CN(C)C=O.COC(=O)CBr.O=C([O-])[O-].[K+].[K+]>>COC(=O)COc1ccc(-c2ccc(CNC(=O)OC(C)(C)C)cc2)cc1.C[NH+](C)C=O.O=C([O-])[O-].[Br-].[K+].[K+]"
+    },
+    "u019": {
+      "meta": {},
+      "source_id": "USPTO_US07592453B2_510327",
+      "target": "C1CCOC1.CO.COC(=O)c1ccc(C(=O)N[C@@H]2CCCC[C@@H]2C(=O)N2CC[C@@H]3[C@H](c4ccccc4)Nc4ccccc4[C@@H]32)cc1.Cl.[Na+].[OH-]>>C1CCOC1.CO.C[O-].Cl.O=C(O)c1ccc(C(=O)N[C@@H]2CCCC[C@@H]2C(=O)N2CC[C@@H]3[C@H](c4ccccc4)Nc4ccccc4[C@@H]32)cc1.[Na+]"
+    },
+    "u020": {
+      "meta": {},
+      "source_id": "USPTO_US07842685B2_576214",
+      "target": "C1CCOC1.COC(=O)COCc1ccc(-c2nc3ccc(C4(c5ccccc5)CC4)nc3s2)c(F)c1.O.[Li+].[OH-]>>C1CCOC1.C[O-].O.O=C(O)COCc1ccc(-c2nc3ccc(C4(c5ccccc5)CC4)nc3s2)c(F)c1.[Li+]"
+    },
+    "u021": {
+      "meta": {},
+      "source_id": "USPTO_US07868036B2_583306",
+      "target": "C1CCOC1.CC(C)(C)[O-].COCCOc1cccc2ccc(CC(CC(C=O)NC(=O)OC(C)(C)C)C(C)C)cc12.CS(C)=O.C[S+](C)(C)=O.[I-].[K+]>>C1CCOC1.CC(C)(C)O.COCCOc1cccc2ccc(CC(CC(NC(=O)OC(C)(C)C)C3CO3)C(C)C)cc12.CS(C)=O.CS(C)=O.[I-].[K+]"
+    },
+    "u022": {
+      "meta": {},
+      "source_id": "USPTO_US07960552B2_607670",
+      "target": "C1CCOC1.CO.COC(=O)c1cc2ccc(-c3ccc(OCc4c(-c5c(Cl)cncc5Cl)noc4C4CCC4)cc3)cc2cn1.Cl.[Na+].[OH-]>>C1CCOC1.CO.C[O-].Cl.O=C(O)c1cc2ccc(-c3ccc(OCc4c(-c5c(Cl)cncc5Cl)noc4C4CCC4)cc3)cc2cn1.[Na+]"
+    },
+    "u023": {
+      "meta": {},
+      "source_id": "USPTO_US08129417B2_655106",
+      "target": "CC(C)(C)OC(=O)N[C@H]1CC[C@@H]2CNC[C@@H]21.CCN(CC)CC.CCN(CC)CC.CCO.CCO.FC(F)(F)c1ccc(Br)nc1.O>>CC(C)(C)OC(=O)N[C@H]1CC[C@@H]2CN(c3ccc(C(F)(F)F)cn3)C[C@@H]21.CCN(CC)CC.CCO.CCO.CC[NH+](CC)CC.O.[Br-]"
+    },
+    "u024": {
+      "meta": {},
+      "source_id": "USPTO_US08173638B2_669338",
+      "target": "C1CCOC1.CC(C)c1ccc(N=C=S)cc1.CO.O=C(CC1CCCC1)N1CCCNCC1>>C1CC[OH+]C1.CC(C)c1ccc(NC(=S)N2CCCN(C(=O)CC3CCCC3)CC2)cc1.C[O-]"
+    },
+    "u025": {
+      "meta": {},
+      "source_id": "USPTO_US08242159B2_687330",
+      "target": "CCN(CC)CC.COc1ccc(C2(CCCO)OCc3cc(C#N)ccc32)cc1.CS(=O)(=O)Cl.ClCCl>>CC[NH+](CC)CC.COc1ccc(C2(CCCOS(C)(=O)=O)OCc3cc(C#N)ccc32)cc1.ClCCl.[Cl-]"
+    },
+    "u026": {
+      "meta": {},
+      "source_id": "USPTO_US08273766B2_696202",
+      "target": "CC(C)(C)OC(=O)Nc1cc(CNCCN2Cc3ccc(F)cc3CC2Cc2ccc(F)cc2)cc(NC(=O)OC(C)(C)C)c1.CCN(CC)CC.ClC(Cl)Cl.ClCCl.O=C(Cl)OCc1ccccc1.O=C([O-])O.[Na+]>>CC(C)(C)OC(=O)Nc1cc(CN(CCN2Cc3ccc(F)cc3CC2Cc2ccc(F)cc2)C(=O)OCc2ccccc2)cc(NC(=O)OC(C)(C)C)c1.CCN(CC)CC.ClC(Cl)Cl.ClCCl.O=C(O)O.[Cl-].[Na+]"
+    },
+    "u027": {
+      "meta": {},
+      "source_id": "USPTO_US08343944B2_715021",
+      "target": "C1CCOC1.CCOC(=O)CC1OB(O)c2cc(Oc3cnccn3)cc(Cl)c21.Cl.O.[Li+].[OH-]>>C1CCOC1.CC[O-].Cl.O.O=C(O)CC1OB(O)c2cc(Oc3cnccn3)cc(Cl)c21.[Li+]"
+    },
+    "u028": {
+      "meta": {},
+      "source_id": "USPTO_US08362048B2_721617",
+      "target": "CC(=O)OCCN[C@@H]1CCc2c(-c3noc(-c4ccc(OC(C)C)c(C#N)c4)n3)cccc21.CCN(CC)CC.CS(=O)(=O)Cl.ClCCl>>CC(=O)OCCN([C@@H]1CCc2c(-c3noc(-c4ccc(OC(C)C)c(C#N)c4)n3)cccc21)S(C)(=O)=O.CC[NH+](CC)CC.ClCCl.[Cl-]"
+    },
+    "u029": {
+      "meta": {},
+      "source_id": "USPTO_US08415486B2_737068",
+      "target": "CC(C)(C)OC(=O)N1CC(O)C2C1CCN2C(=O)OCc1ccccc1.CN(C)C=O.Fc1ccc(CBr)cc1.[H-].[Na+]>>CC(C)(C)OC(=O)N1CC(OCc2ccc(F)cc2)C2C1CCN2C(=O)OCc1ccccc1.C[NH+](C)C=O.[Br-].[H-].[Na+]"
+    },
+    "u030": {
+      "meta": {},
+      "source_id": "USPTO_US08445509B2_746107",
+      "target": "CC(=O)N(C)C.CCN(C(C)C)C(C)C.CN(C)C(On1nnc2cccnc21)=[N+](C)C.Cc1ccc(C(=O)O)c(=O)n1-c1ccc(F)c(F)c1.F[P-](F)(F)(F)(F)F.Nc1ccc(Oc2ccc3nc(NC(=O)C4CC4)cn3c2)c(F)c1>>CC(=O)N(C)C.CCN(C(C)C)C(C)C.CN(C)C(=O)N(C)C.Cc1ccc(C(=O)Nc2ccc(Oc3ccc4nc(NC(=O)C5CC5)cn4c3)c(F)c2)c(=O)n1-c1ccc(F)c(F)c1.F[P-](F)(F)(F)(F)F.On1nnc2ccc[nH+]c21"
+    },
+    "u031": {
+      "meta": {},
+      "source_id": "USPTO_US08710008B2_816615",
+      "target": "C=CCOC[C@H](N)C(=O)N[C@H](C(=O)N[C@H](C(=O)OC)C(C)C)C(C)C.CC(C)(C)OC(=O)N1CCC[C@H]1C(=O)N1CCC[C@H]1C(=O)O.CCN=C=NCCCN(C)C.CN(C)C=O.Cl.O.On1nnc2ccccc21>>C=CCOC[C@H](NC(=O)[C@@H]1CCCN1C(=O)[C@@H]1CCCN1C(=O)OC(C)(C)C)C(=O)N[C@H](C(=O)N[C@H](C(=O)OC)C(C)C)C(C)C.CCNC(=O)NCCCN(C)C.CN(C)C=O.Cl.O.On1nnc2ccccc21"
+    },
+    "u032": {
+      "meta": {},
+      "source_id": "USPTO_US08754079B2_825820",
+      "target": "CN(C)C(On1nnc2cccnc21)=[N+](C)C.CN(C)C=O.Cc1c(C(=O)O)sc2ncnc(Nc3ccc(F)cc3OC3CC4OCOC4C3)c12.F[P-](F)(F)(F)(F)F.NCCCN1CCCC1>>CN(C)C(=O)N(C)C.CN(C)C=O.Cc1c(C(=O)NCCCN2CCCC2)sc2ncnc(Nc3ccc(F)cc3OC3CC4OCOC4C3)c12.F[P-](F)(F)(F)(F)F.On1nnc2ccc[nH+]c21"
+    },
+    "u033": {
+      "meta": {},
+      "source_id": "USPTO_US08785445B2_834278",
+      "target": "C1CCOC1.C1COCCO1.COC(=O)C1CCOc2cc(Oc3ccc(C(=O)Nc4cccc(-c5ccc(C)c(C)c5)n4)cc3)c(C#N)cc21.Cl.O.O.[Li+].[OH-]>>C1CCOC1.C1COCCO1.C[O-].Cc1ccc(-c2cccc(NC(=O)c3ccc(Oc4cc5c(cc4C#N)C(C(=O)O)CCO5)cc3)n2)cc1C.Cl.O.O.[Li+]"
+    },
+    "u034": {
+      "meta": {},
+      "source_id": "USPTO_US08877759B2_859740",
+      "target": "CC(C)(C)OC(=O)NC(CF)c1ccc(C=O)cc1.CCO.NO>>CC(C)(C)OC(=O)NC(CF)c1ccc(C=NO)cc1.CCO.O"
+    },
+    "u035": {
+      "meta": {},
+      "source_id": "USPTO_US09018381B2_899622",
+      "target": "Br.Br.CC(=O)O.O=C(N[C@@H](CSc1ccccc1)CC(=O)N1CCOCC1)OCc1ccccc1>>Br.BrCc1ccccc1.CC(=O)O.N[C@@H](CSc1ccccc1)CC(=O)N1CCOCC1.O=C=O"
+    },
+    "u036": {
+      "meta": {},
+      "source_id": "USPTO_US09139548B2_930291",
+      "target": "CCN(CC)CC.COC(=O)C[C@@H]1COc2cc(OCc3cccc(-c4c(C)cc(OC5CNC5)cc4C)c3)ccc21.ClCCl.N#CCC(=O)Cl.O.O=C(O)C(F)(F)F>>CC[NH+](CC)CC.COC(=O)C[C@@H]1COc2cc(OCc3cccc(-c4c(C)cc(OC5CN(C(=O)CC#N)C5)cc4C)c3)ccc21.ClCCl.O.O=C(O)C(F)(F)F.[Cl-]"
+    },
+    "u037": {
+      "meta": {},
+      "source_id": "USPTO_US09150556B2_932891",
+      "target": "CC(C)(C)OC(=O)C(C)(C)N.CCN(CC)CC.CCN(CC)CC.CCOC(C)=O.CN(C)C=O.Cl.O=[N+]([O-])c1ccccc1F>>CC(C)(C)OC(=O)C(C)(C)Nc1ccccc1[N+](=O)[O-].CCN(CC)CC.CCOC(C)=O.CC[NH+](CC)CC.CN(C)C=O.Cl.[F-]"
+    },
+    "u038": {
+      "meta": {},
+      "source_id": "USPTO_US09290496B2_967436",
+      "target": "CC(C)O.CCN(C(C)C)C(C)C.CCN(C(C)C)C(C)C.NC1CCC1.O=[N+]([O-])c1c(Cl)nc(Cl)nc1Cl>>CC(C)O.CCN(C(C)C)C(C)C.CC[NH+](C(C)C)C(C)C.O=[N+]([O-])c1c(Cl)nc(Cl)nc1NC1CCC1.[Cl-]"
+    },
+    "u039": {
+      "meta": {},
+      "source_id": "USPTO_US09326985B2_975548",
+      "target": "C1CCOC1.CC(=O)OCc1c(-c2cc(N)c(=O)n(C)c2)ccnc1N1CCn2c(cc3c2CC(C)(C)C3)C1=O.CC(C)O.O.[Li+].[OH-]>>C1CCOC1.CC(=O)O.CC(C)[O-].Cn1cc(-c2ccnc(N3CCn4c(cc5c4CC(C)(C)C5)C3=O)c2CO)cc(N)c1=O.O.[Li+]"
+    },
+    "u040": {
+      "meta": {},
+      "source_id": "USPTO_US09403801B2_992849",
+      "target": "CCCCO.CCN(C(C)C)C(C)C.CCN(C(C)C)C(C)C.CN(c1ccnc(Cl)n1)C1CN(C(=O)OC(C)(C)C)CC12CCCC2.Cl.Cn1cc(N)cn1>>CCCCO.CCN(C(C)C)C(C)C.CC[NH+](C(C)C)C(C)C.CN(c1ccnc(Nc2cnn(C)c2)n1)C1CN(C(=O)OC(C)(C)C)CC12CCCC2.Cl.[Cl-]"
+    },
+    "u041": {
+      "meta": {},
+      "source_id": "USPTO_US03948854_3361",
+      "target": "CC(=O)N(C)C.CCCCCCCCCCCCCCCCCCOC(=O)Cl.CCN(CC)CC.NNC(=O)c1cc(O)ccc1O.O>>CC(=O)N(C)C.CCCCCCCCCCCCCCCCCCOC(=O)N(N)C(=O)c1cc(O)ccc1O.CC[NH+](CC)CC.O.[Cl-]"
+    },
+    "u042": {
+      "meta": {},
+      "source_id": "USPTO_US03965151_7186",
+      "target": "CN(C)C=O.COCCl.C[O-].O=C1CN2CCOC2(c2ccccc2Cl)c2cc(Cl)ccc2N1.[Na+]>>CN(C)C=O.CO.COCN1C(=O)CN2CCOC2(c2ccccc2Cl)c2cc(Cl)ccc21.[Cl-].[Na+]"
+    },
+    "u043": {
+      "meta": {},
+      "source_id": "USPTO_US04003908_13400",
+      "target": "CC(C)CCO.CCOC(=O)c1c(C)nc2c(ncn2C)c1Cl.[H-].[Na+].c1ccccc1>>CCOC(=O)c1c(C)nc2c(ncn2C)c1OCCC(C)C.[Cl-].[H][H].[Na+].c1ccccc1"
+    },
+    "u044": {
+      "meta": {},
+      "source_id": "USPTO_US04004912_13547",
+      "target": "CCN(CC)CC.CN1CCC(O)N(c2nnc(C3CC3)s2)C1=O.O=C(Cl)c1ccc(C(F)(F)F)cc1.c1ccccc1>>CC[NH+](CC)CC.CN1CCC(OC(=O)c2ccc(C(F)(F)F)cc2)N(c2nnc(C3CC3)s2)C1=O.[Cl-].c1ccccc1"
+    },
+    "u045": {
+      "meta": {},
+      "source_id": "USPTO_US04025630_1006118",
+      "target": "C#CCN1CCC2=C(C1)c1c(O)cc(C(C)(CCC)c3ccc(F)cc3)cc1OC2(C)C.C(=NC1CCCCC1)=NC1CCCCC1.CCOCC.Cl.Cl.Cl.Cl.ClCCl.Nc1c(F)c(N)c(F)c(F)c1F.O=C(O)CCCN1CCOCC1>>C#CCN1CCC2=C(C1)c1c(OC(=O)CCCN3CCOCC3)cc(C(C)(CCC)c3ccc(F)cc3)cc1OC2(C)C.CCOCC.Cl.Cl.Cl.Cl.ClCCl.Nc1c(F)c(N)c(F)c(F)c1F.O=C(NC1CCCCC1)NC1CCCCC1"
+    },
+    "u046": {
+      "meta": {},
+      "source_id": "USPTO_US04080453_23623",
+      "target": "Br.CC(=O)O.COc1cccc(CC(c2ccccc2)N2CCN(C3CCCCC3)CC2)c1.Cl.Cl>>Br.CC(=O)O.CCl.Cl.Oc1cccc(CC(c2ccccc2)N2CCN(C3CCCCC3)CC2)c1"
+    },
+    "u047": {
+      "meta": {},
+      "source_id": "USPTO_US04103089_1007763",
+      "target": "C=CC(N)(Cc1cnc[nH]1)C(=O)O.CO.Cl>>C=CC(N)(Cc1cnc[nH]1)C(=O)OC.Cl.O"
+    },
+    "u048": {
+      "meta": {},
+      "source_id": "USPTO_US04161608_32513",
+      "target": "CC(=O)O.CCCCCC(=O)/C=C/C1CC1(C(=O)OC)C(=O)OC.CCO.O.[BH4-].[Na+]>>B.CC(=O)O.CCCCCC(O)/C=C/C1CC1(C(=O)OC)C(=O)OC.CC[O-].O.[Na+]"
+    },
+    "u049": {
+      "meta": {},
+      "source_id": "USPTO_US04167567_33110",
+      "target": "O=C(c1ccc(Nc2ccnc3cc(Cl)ccc23)cc1)N1CCNCC1.O=C=Nc1cccc(Cl)c1>>O=C(Nc1cccc(Cl)c1)N1CCN(C(=O)c2ccc(Nc3ccnc4cc(Cl)ccc34)cc2)CC1"
+    },
+    "u050": {
+      "meta": {},
+      "source_id": "USPTO_US04226775_39558",
+      "target": "C/C(=C/C(=O)O)C(=O)c1ccc(Br)cc1.C1CCOC1.CCC(=O)c1ccc(Br)cc1.CCO.O.O.O=C(O)[C@@H]1CCCN1.O=C(n1ccnc1)n1ccnc1.O=CC(=O)O.[Na+].[OH-]>>C/C(=C/C(=O)N1CCC[C@H]1C(=O)O)C(=O)c1ccc(Br)cc1.C1CCOC1.CCC(=O)c1ccc(Br)cc1.CCO.O.O.O=C=O.O=CC(=O)O.[Na+].[OH-].c1c[nH]cn1.c1c[nH]cn1"
+    },
+    "u051": {
+      "meta": {},
+      "source_id": "USPTO_US04254127_42987",
+      "target": "CC(=O)OC(C)=O.Cc1ccccc1.O.O=C(CC1CCN(CCn2c(=O)[nH]c3ccccc32)CC1)c1ccc(F)cc1.[NH4+].[OH-]>>CC(=O)[O-].CC(=O)n1c(=O)n(CCN2CCC(CC(=O)c3ccc(F)cc3)CC2)c2ccccc21.Cc1ccccc1.O.O.[NH4+]"
+    },
+    "u052": {
+      "meta": {},
+      "source_id": "USPTO_US04285858_47125",
+      "target": "CCN(CC)CC.CCO.Cc1ccc(CBr)cc1.O.O=C(O)CCS>>CCO.CC[NH+](CC)CC.Cc1ccc(CSCCC(=O)O)cc1.O.[Br-]"
+    },
+    "u053": {
+      "meta": {},
+      "source_id": "USPTO_US04304788_49100",
+      "target": "B.B.B.C1CCOC1.CCOC(C)=O.O.O=C(O)Cc1ccc(-c2ccc(Cl)cc2)cc1.O=C([O-])O.[Na+]>>BOB.BOC(=O)[O-].C1CCOC1.CCOC(C)=O.O.OCCc1ccc(-c2ccc(Cl)cc2)cc1.[H][H].[Na+]"
+    },
+    "u054": {
+      "meta": {},
+      "source_id": "USPTO_US04316907_50312",
+      "target": "Br.BrBr.CC(=O)O.CC(=O)c1cc(C(N)=O)cs1.ClC(Cl)Cl>>Br.Br.CC(=O)O.ClC(Cl)Cl.NC(=O)c1csc(C(=O)CBr)c1"
+    },
+    "u055": {
+      "meta": {},
+      "source_id": "USPTO_US04349684_53947",
+      "target": "CN(C)C=O.COC(=O)CCCCCCCBr.O=c1[nH]cc(-c2ccccc2)n1-c1ccc(Cl)cc1.[H-].[Na+]>>CN(C)C=O.COC(=O)CCCCCCCn1cc(-c2ccccc2)n(-c2ccc(Cl)cc2)c1=O.[Br-].[H][H].[Na+]"
+    },
+    "u056": {
+      "meta": {},
+      "source_id": "USPTO_US04369321_55799",
+      "target": "CCCCNC1CC(C)(C)NC(C)(C)C1.CCOC(=O)Cl.Cc1ccccc1.O=C([O-])[O-].[K+].[K+]>>CCCCN(C(=O)OCC)C1CC(C)(C)NC(C)(C)C1.Cc1ccccc1.O=C([O-])O.[Cl-].[K+].[K+]"
+    },
+    "u057": {
+      "meta": {},
+      "source_id": "USPTO_US04382942_57320",
+      "target": "CCN1CCC=C(c2cccc(OC)c2)C1.Cl.O.[NH4+].[OH-].c1cc[nH+]cc1>>CCN1CCC=C(c2cccc(O)c2)C1.CCl.O.[NH4+].[OH-].c1cc[nH+]cc1"
+    },
+    "u058": {
+      "meta": {},
+      "source_id": "USPTO_US04423241_61288",
+      "target": "CCN(CC)CC.CNOC.CO.Cc1ccccc1.Cl.O=C(Cl)C(Cl)ON=Cc1ccccc1Cl>>CC[NH+](CC)CC.CO.CON(C)C(=O)C(Cl)ON=Cc1ccccc1Cl.Cc1ccccc1.Cl.[Cl-]"
+    },
+    "u059": {
+      "meta": {},
+      "source_id": "USPTO_US04428949_61745",
+      "target": "CC(C)=O.CC(CF)(CF)C(=O)C(Br)Oc1cccc(C(F)(F)F)c1.O=C([O-])[O-].[K+].[K+].c1c[nH]cn1>>CC(C)=O.CC(CF)(CF)C(=O)C(Oc1cccc(C(F)(F)F)c1)n1ccnc1.O=C([O-])O.[Br-].[K+].[K+]"
+    },
+    "u060": {
+      "meta": {},
+      "source_id": "USPTO_US04431263_61931",
+      "target": "C#CCN.CC(C)=O.O.O=C([O-])[O-].O=C([O-])[O-].O=[N+]([O-])c1ccc(F)c([N+](=O)[O-])c1.[K+].[K+]>>C#CCNc1ccc([N+](=O)[O-])cc1[N+](=O)[O-].CC(C)=O.O.O=C([O-])O.O=C([O-])[O-].[F-].[K+].[K+]"
+    },
+    "u061": {
+      "meta": {},
+      "source_id": "USPTO_US04435397_62404",
+      "target": "ClCC1CO1.Oc1cccc2c1CCC=C2.[Na+].[OH-]>>C1=Cc2cccc(OCC3CO3)c2CC1.O.[Cl-].[Na+]"
+    },
+    "u062": {
+      "meta": {},
+      "source_id": "USPTO_US04447361_63799",
+      "target": "CN(C)C=O.CN(C)CCCCl.Cl.Nc1cccnc1Nc1ccccc1C(=O)c1ccccc1.[H-].[Na+]>>CN(C)C=O.CN(C)CCCN(c1ccccc1C(=O)c1ccccc1)c1ncccc1N.Cl.[Cl-].[H][H].[Na+]"
+    },
+    "u063": {
+      "meta": {},
+      "source_id": "USPTO_US04447439_1013385",
+      "target": "CC(C)=O.CI.CN1CCC(OC(=O)C(c2noc3ccccc23)N2CCCCC2)CC1>>CC(C)=O.C[N+]1(C)CCC(OC(=O)C(c2noc3ccccc23)N2CCCCC2)CC1.[I-]"
+    },
+    "u064": {
+      "meta": {},
+      "source_id": "USPTO_US04457931_64910",
+      "target": "CC(Cl)C(=O)Cl.ClC(Cl)Cl.Nc1ccc2c(c1)OCO2.[Na+].[OH-]>>CC(Cl)C(=O)Nc1ccc2c(c1)OCO2.ClC(Cl)Cl.O.[Cl-].[Na+]"
+    },
+    "u065": {
+      "meta": {},
+      "source_id": "USPTO_US04479000_67212",
+      "target": "COc1cc(N)ccc1NC(=O)OCc1ccccc1.ClCCl.O=P(Cl)(Cl)Cl.c1ccncc1>>COc1cc(NP(=O)(Cl)Cl)ccc1NC(=O)OCc1ccccc1.ClCCl.[Cl-].c1cc[nH+]cc1"
+    },
+    "u066": {
+      "meta": {},
+      "source_id": "USPTO_US04504415_69826",
+      "target": "CC(=O)N[C@@H](COC(C)(C)C)C(=O)N[C@@H](CC(=O)OC(C)(C)C)C(=O)N[C@@H](C)C(=O)N[C@@H](C)C(=O)N[C@H](C(=O)N[C@@H](CC(=O)OC(C)(C)C)C(=O)N[C@H](C(=O)N[C@@H](COC(C)(C)C)C(=O)N[C@@H](COC(C)(C)C)C(=O)N[C@@H](CCC(=O)OC(C)(C)C)C(=O)Oc1ccccc1)[C@@H](C)OC(C)(C)C)C(C)C.Cl.O.OO.[Na+].[OH-]>>CC(=O)N[C@@H](COC(C)(C)C)C(=O)N[C@@H](CC(=O)OC(C)(C)C)C(=O)N[C@@H](C)C(=O)N[C@@H](C)C(=O)N[C@H](C(=O)N[C@@H](CC(=O)OC(C)(C)C)C(=O)N[C@H](C(=O)N[C@@H](COC(C)(C)C)C(=O)N[C@@H](COC(C)(C)C)C(=O)N[C@@H](CCC(=O)OC(C)(C)C)C(=O)O)[C@@H](C)OC(C)(C)C)C(C)C.Cl.O.OO.[Na+].[O-]c1ccccc1"
+    },
+    "u067": {
+      "meta": {},
+      "source_id": "USPTO_US04518607_71502",
+      "target": "C1CCOC1.CN=C=O.Nc1ccc(SC(CCc2ccc(Cl)cc2)Cn2ccnc2)cc1>>C1CCOC1.CNC(=O)Nc1ccc(SC(CCc2ccc(Cl)cc2)Cn2ccnc2)cc1"
+    },
+    "u068": {
+      "meta": {},
+      "source_id": "USPTO_US04532269_72567",
+      "target": "C=C(C)C(=O)Cl.CCN(CC)CC.O=[N+]([O-])c1ccc(CO)cc1>>C=C(C)C(=O)OCc1ccc([N+](=O)[O-])cc1.CC[NH+](CC)CC.[Cl-]"
+    },
+    "u069": {
+      "meta": {},
+      "source_id": "USPTO_US04545811_74002",
+      "target": "C1COCCO1.COc1nc(N)nc(Cl)n1.O=C=NS(=O)(=O)c1ccccc1OC(F)F>>C1COCCO1.COc1nc(Cl)nc(NC(=O)NS(=O)(=O)c2ccccc2OC(F)F)n1"
+    },
+    "u070": {
+      "meta": {},
+      "source_id": "USPTO_US04551171_74755",
+      "target": "CC(=O)[O-].CCO.Cl.NO.O.O=Cc1cc(Oc2ccc(C(F)(F)F)cc2Cl)ccc1[N+](=O)[O-].[Na+]>>CC(=O)O.CC[O-].Cl.O.O.O=[N+]([O-])c1ccc(Oc2ccc(C(F)(F)F)cc2Cl)cc1C=NO.[Na+]"
+    },
+    "u071": {
+      "meta": {},
+      "source_id": "USPTO_US04563306_76238",
+      "target": "C(=NC1CCCCC1)=NC1CCCCC1.CCN(CC)CC.CN(C)C=O.CN1C(=O)c2ccccc2C[C@@H]1C(=O)O.NC(=O)[C@@H]1CCCN1C(=O)[C@@H](N)Cc1c[nH]cn1>>CCN(CC)CC.CN(C)C=O.CN1C(=O)c2ccccc2C[C@H]1C(=O)N[C@@H](Cc1c[nH]cn1)C(=O)N1CCC[C@H]1C(N)=O.O=C(NC1CCCCC1)NC1CCCCC1"
+    },
+    "u072": {
+      "meta": {},
+      "source_id": "USPTO_US04618617_81969",
+      "target": "C1CCOC1.CC(Br)C(=O)Br.CC(c1ccc(-c2ccccc2)c(F)c1)c1nc(CN)no1.CCN(CC)CC.O>>C1CCOC1.CC(Br)C(=O)NCc1noc(C(C)c2ccc(-c3ccccc3)c(F)c2)n1.CC[NH+](CC)CC.O.[Br-]"
+    },
+    "u073": {
+      "meta": {},
+      "source_id": "USPTO_US04619917_82118",
+      "target": "CCCCCCCCCCCCCCCCCCOCCC(O)COCc1ccccc1.CCN(CC)CC.CCOCC.CS(C)=O.ClCCl.O=C(Cl)C(=O)Cl>>CCCCCCCCCCCCCCCCCCOCCC(=O)COCc1ccccc1.CCN(CC)CC.CCOCC.CSC.Cl.Cl.ClCCl.O=C=O.[C-]#[O+]"
+    },
+    "u074": {
+      "meta": {},
+      "source_id": "USPTO_US04621125_82319",
+      "target": "CN(C)[S+](N(C)C)N(C)C.COS(=O)(=O)C(F)(F)F.N#Cc1ccccc1.[O-]C(F)(F)C(F)(OC(F)(F)F)C(F)(F)F>>CN(C)[S+](N(C)C)N(C)C.COC(F)(F)C(F)(OC(F)(F)F)C(F)(F)F.N#Cc1ccccc1.O=S(=O)([O-])C(F)(F)F"
+    },
+    "u075": {
+      "meta": {},
+      "source_id": "USPTO_US04695574_90169",
+      "target": "CCN1CCCC1CN.Cl.ClC(Cl)Cl.O=C([O-])[O-].O=S(=O)(Cl)c1ccc(Nc2ccnc3cc(C(F)(F)F)ccc23)cc1.[Na+].[Na+]>>CCN1CCCC1CNS(=O)(=O)c1ccc(Nc2ccnc3cc(C(F)(F)F)ccc23)cc1.Cl.ClC(Cl)Cl.O=C([O-])O.[Cl-].[Na+].[Na+]"
+    },
+    "u076": {
+      "meta": {},
+      "source_id": "USPTO_US04698093_90561",
+      "target": "CCN(CC)CC.CCN(CC)CC.CCOC(=O)c1c(C(F)(F)F)nc(C(F)(F)Cl)c(C(=O)OC)c1Cl.CN(C)C=O.Nc1ccccc1.Nc1ccccc1>>CCN(CC)CC.CCOC(=O)c1c(C(F)(F)F)nc(C(F)(F)Cl)c(C(=O)OC)c1Nc1ccccc1.CC[NH+](CC)CC.CN(C)C=O.Nc1ccccc1.[Cl-]"
+    },
+    "u077": {
+      "meta": {},
+      "source_id": "USPTO_US04699905_90990",
+      "target": "CCOC(=O)C(CCc1ccccc1)NC1CSC(c2ccco2)CN(CC(=O)O)C1=O.[Na+].[OH-]>>CC[O-].O=C(O)CN1CC(c2ccco2)SCC(NC(CCc2ccccc2)C(=O)O)C1=O.[Na+]"
+    },
+    "u078": {
+      "meta": {},
+      "source_id": "USPTO_US04721809_92849",
+      "target": "CC(C)NCCN.CCN(CC)CC.CS(=O)(=O)Nc1ccc(S(=O)(=O)Cl)cc1.ClCCl>>CC(C)NCCNS(=O)(=O)c1ccc(NS(C)(=O)=O)cc1.CC[NH+](CC)CC.ClCCl.[Cl-]"
+    },
+    "u079": {
+      "meta": {},
+      "source_id": "USPTO_US04722935_92868",
+      "target": "CS(C)=O.Cl.Nc1cccc2c1OC(F)(F)O2.Nc1cccc2c1OC(F)(F)O2.O.O.O=[N+]([O-])c1cc([N+](=O)[O-])c(Cl)c(C(F)(F)F)c1.[Li][OH].[Li][OH]>>CS(C)=O.Cl.Nc1cccc2c1OC(F)(F)O2.O.O.O.O=[N+]([O-])c1cc([N+](=O)[O-])c(Nc2cccc3c2OC(F)(F)O3)c(C(F)(F)F)c1.[Cl-].[Li+].[Li][OH]"
+    },
+    "u080": {
+      "meta": {},
+      "source_id": "USPTO_US04728355_93375",
+      "target": "C1CCOC1.NC1CCCC1.O=C(Nc1ccnnc1)Oc1ccccc1>>C1CCOC1.O=C(Nc1ccnnc1)NC1CCCC1.Oc1ccccc1"
+    },
+    "u081": {
+      "meta": {},
+      "source_id": "USPTO_US04729784_93578",
+      "target": "CC(=O)O.CCCN1C(=O)COc2ccc(N3C(=O)C(C)=C(C)C3=O)cc21.CO.[BH4-].[Na+]>>B.CC(=O)O.CCCN1C(=O)COc2ccc(N3C(=O)C(C)=C(C)C3O)cc21.C[O-].[Na+]"
+    },
+    "u082": {
+      "meta": {},
+      "source_id": "USPTO_US04731452_93868",
+      "target": "CC(C)(CCOc1ccc(Cl)cc1Cl)C(=O)CCl.CC(C)=O.O=C([O-])[O-].[K+].[K+].c1nc[nH]n1>>CC(C)(CCOc1ccc(Cl)cc1Cl)C(=O)Cn1cncn1.CC(C)=O.O=C([O-])O.[Cl-].[K+].[K+]"
+    },
+    "u083": {
+      "meta": {},
+      "source_id": "USPTO_US04744812_95477",
+      "target": "Cc1ccccc1.O=S(Cl)Cl.O=[N+]([O-])c1ccc(Oc2ccc(C(F)(F)F)cc2Cl)cc1CO.c1ccncc1>>Cc1ccccc1.O=S=O.O=[N+]([O-])c1ccc(Oc2ccc(C(F)(F)F)cc2Cl)cc1CCl.[Cl-].c1cc[nH+]cc1"
+    },
+    "u084": {
+      "meta": {},
+      "source_id": "USPTO_US04764624_97472",
+      "target": "CCOC(=O)c1cnc(SCc2ccccc2)n1-c1c(CC)cccc1CC.Cl.[Na+].[OH-]>>CC[O-].CCc1cccc(CC)c1-n1c(C(=O)O)cnc1SCc1ccccc1.Cl.[Na+]"
+    },
+    "u085": {
+      "meta": {},
+      "source_id": "USPTO_US04767780_97805",
+      "target": "CN(C)c1ccccc1.CN(C)c1ccncc1.ClC(Cl)Cl.Cn1ncc2c1-c1cc(Cl)ccc1NC2.O=C(Cl)C1CC1>>CN(C)c1cc[nH+]cc1.CN(C)c1ccccc1.ClC(Cl)Cl.Cn1ncc2c1-c1cc(Cl)ccc1N(C(=O)C1CC1)C2.[Cl-]"
+    },
+    "u086": {
+      "meta": {},
+      "source_id": "USPTO_US04772600_98436",
+      "target": "C1CCOC1.CC(C)O.CC(C)OC(C)C.CNC.Cc1ccc(-c2nc3cccnc3n2CC(=O)O)s1.O=C(n1ccnc1)n1ccnc1>>C1CCOC1.CC(C)O.CC(C)OC(C)C.Cc1ccc(-c2nc3cccnc3n2CC(=O)N(C)C)s1.O=C=O.c1c[nH]cn1.c1c[nH]cn1"
+    },
+    "u087": {
+      "meta": {},
+      "source_id": "USPTO_US04824470_104256",
+      "target": "CC(=O)C1=C(O)CC(C2CCCSC2)CC1=O.CC(=O)Cl.CCN(CC)CC.ClCCl>>CC(=O)OC1=C(C(C)=O)C(=O)CC(C2CCCSC2)C1.CC[NH+](CC)CC.ClCCl.[Cl-]"
+    },
+    "u088": {
+      "meta": {},
+      "source_id": "USPTO_US04843062_106249",
+      "target": "COc1ccc2c(C(=O)N(CC(=O)OC(C)(C)C)C(=O)c3ccccc3)cccc2c1C(F)(F)F.O.O=C(O)C(F)(F)F>>CC(C)(C)[OH2+].COc1ccc2c(C(=O)N(CC(=O)O)C(=O)c3ccccc3)cccc2c1C(F)(F)F.O=C([O-])C(F)(F)F"
+    },
+    "u089": {
+      "meta": {},
+      "source_id": "USPTO_US04859670_108093",
+      "target": "CCCC[N+](CCCC)(CCCC)CCCC.CS(=O)(=O)OCC1COC(CBr)(c2ccc(Cl)cc2Cl)O1.Cc1ccccc1.Oc1ccc(N2CCN(Cc3ccccn3)CC2)cc1.[Br-].[Na+].[OH-]>>CCCC[N+](CCCC)(CCCC)CCCC.CS(=O)(=O)[O-].Cc1ccccc1.Clc1ccc(C2(CBr)OCC(COc3ccc(N4CCN(Cc5ccccn5)CC4)cc3)O2)c(Cl)c1.O.[Br-].[Na+]"
+    },
+    "u090": {
+      "meta": {},
+      "source_id": "USPTO_US04866089_109028",
+      "target": "CC(C)I.CC1(C)CC(=O)c2ccc(O)c(O)c2O1.CN(C)C=O.COCCOCCOC.O=C([O-])[O-].[K+].[K+]>>CC(C)Oc1ccc2c(c1O)OC(C)(C)CC2=O.COCCOCCOC.C[NH+](C)C=O.O=C([O-])[O-].[I-].[K+].[K+]"
+    },
+    "u091": {
+      "meta": {},
+      "source_id": "USPTO_US04874775_110091",
+      "target": "ClCCl.O=C([O-])[O-].O=S(=O)(Cl)CCl.[K+].[K+].c1cncc(CNC2CCCCC2)c1>>ClCCl.O=C([O-])O.O=S(=O)(CCl)N(Cc1cccnc1)C1CCCCC1.[Cl-].[K+].[K+]"
+    },
+    "u092": {
+      "meta": {},
+      "source_id": "USPTO_US04889553_112012",
+      "target": "CCO.ClCc1ccccc1.Oc1nc(S)nn1-c1ccccc1.[Na+].[OH-]>>CCO.O.Oc1nc(SCc2ccccc2)nn1-c1ccccc1.[Cl-].[Na+]"
+    },
+    "u093": {
+      "meta": {},
+      "source_id": "USPTO_US04898871_113325",
+      "target": "C1CCOC1.CCCNC(=O)CO.O=C1c2ccccc2C(Cl)N1c1ccc2ccc(Cl)nc2n1.[H-].[Na+]>>C1CCOC1.CCCNC(=O)COC1c2ccccc2C(=O)N1c1ccc2ccc(Cl)nc2n1.[Cl-].[H][H].[Na+]"
+    },
+    "u094": {
+      "meta": {},
+      "source_id": "USPTO_US04925838_1020532",
+      "target": "CC(C)=O.C[C@@H](O)[C@H]1C(=O)N2C(C(=O)OCc3ccc([N+](=O)[O-])cc3)=C(S[C@H]3C[C@@H](CN4CCCC4)N(C(=O)OCc4ccc([N+](=O)[O-])cc4)C3)[C@H](C)[C@H]12.NC(=O)CI>>CC(C)=O.C[C@@H](O)[C@H]1C(=O)N2C(C(=O)OCc3ccc([N+](=O)[O-])cc3)=C(S[C@H]3C[C@@H](C[N+]4(CC(N)=O)CCCC4)N(C(=O)OCc4ccc([N+](=O)[O-])cc4)C3)[C@H](C)[C@H]12.[I-]"
+    },
+    "u095": {
+      "meta": {},
+      "source_id": "USPTO_US04927565_116364",
+      "target": "CC(C)(C)OC(=O)OC(=O)OC(C)(C)C.CCN(CC)CC.CCOC(=O)C(=C[C@H](O)[C@@H](N)CC(C)C)CCOC1CCCCO1.CN(C)C=O.O>>CC(C)(C)O.CCN(CC)CC.CCOC(=O)C(=C[C@H](O)[C@H](CC(C)C)NC(=O)OC(C)(C)C)CCOC1CCCCO1.CN(C)C=O.O.O=C=O"
+    },
+    "u096": {
+      "meta": {},
+      "source_id": "USPTO_US04950674_119380",
+      "target": "CC(C)O.CCCCO.COc1cc(C)ccc1OCCCCl.O=C(O)C(=O)O.O=C([O-])[O-].OC(c1ccc(F)cc1)(c1ccc(F)cc1)C1CCNCC1.[I-].[K+].[Na+].[Na+].c1ccc(OCCCN2CCC(=C(c3ccccc3)c3ccccc3)CC2)cc1>>CC(C)O.CCCCO.COc1cc(C)ccc1OCCCN1CCC(C(O)(c2ccc(F)cc2)c2ccc(F)cc2)CC1.O=C(O)C(=O)O.O=C([O-])O.[Cl-].[I-].[K+].[Na+].[Na+].c1ccc(OCCCN2CCC(=C(c3ccccc3)c3ccccc3)CC2)cc1"
+    },
+    "u097": {
+      "meta": {},
+      "source_id": "USPTO_US04971993_122418",
+      "target": "CC(C)(C)OC(=O)N[C@@H](CO)C(=O)O.CCN(CC)CC.CCN=C=NCCCN(C)C.Cl.Cl.ClCCl.O=C(OCc1ccccc1)[C@@H]1CCCN1.On1nnc2ccccc21>>CC(C)(C)OC(=O)N[C@@H](CO)C(=O)N1CCC[C@H]1C(=O)OCc1ccccc1.CCN(CC)CC.CCNC(=O)NCCCN(C)C.Cl.Cl.ClCCl.On1nnc2ccccc21"
+    },
+    "u098": {
+      "meta": {},
+      "source_id": "USPTO_US04983596_123546",
+      "target": "C1CCOC1.C=CCOC(=O)C1=C(S[C@H]2C[C@@H](COCCF)N(C(=O)OCC=C)C2)[C@H](C)[C@@H]2[C@@H]([C@@H](C)O[Si](C)(C)C(C)(C)C)C(=O)N12.CC(=O)O.CCCC[N+](CCCC)(CCCC)CCCC.CCOC(C)=O.O.[F-]>>C1CCOC1.C=CCOC(=O)C1=C(S[C@H]2C[C@@H](COCCF)N(C(=O)OCC=C)C2)[C@H](C)[C@@H]2[C@@H]([C@@H](C)O)C(=O)N12.CC(=O)O.CC(C)(C)[Si](C)(C)F.CCCC[N+](CCCC)(CCCC)CCCC.CCOC(C)=O.[OH-]"
+    },
+    "u099": {
+      "meta": {},
+      "source_id": "USPTO_US04997847_125435",
+      "target": "NCCCCCCCC(=O)O.O=S(=O)(Cl)c1ccc(Br)cc1.[Na+].[OH-]>>O.O=C(O)CCCCCCCNS(=O)(=O)c1ccc(Br)cc1.[Cl-].[Na+]"
+    },
+    "u100": {
+      "meta": {},
+      "source_id": "USPTO_US05025025_128650",
+      "target": "CC#N.CC(=O)O.COC(=O)CCC(CCCCNS(=O)(=O)c1ccc(Cl)cc1)CCCc1cccnc1.O.[Li+].[OH-]>>CC#N.CC(=O)O.C[O-].O.O=C(O)CCC(CCCCNS(=O)(=O)c1ccc(Cl)cc1)CCCc1cccnc1.[Li+]"
+    },
+    "u101": {
+      "meta": {},
+      "source_id": "USPTO_US05025031_128553",
+      "target": "CC#N.CCN(CC)CC.CNS(=O)(=O)Cl.OCCOc1ccccc1>>CC#N.CC[NH+](CC)CC.CNS(=O)(=O)OCCOc1ccccc1.[Cl-]"
+    },
+    "u102": {
+      "meta": {},
+      "source_id": "USPTO_US05034417_129681",
+      "target": "CC(=O)O.CC(=O)c1ccc(NS(C)(=O)=O)c(Nc2ccc(F)cc2F)c1.CO.[BH4-].[Na+]>>B.CC(=O)O.CC(O)c1ccc(NS(C)(=O)=O)c(Nc2ccc(F)cc2F)c1.C[O-].[Na+]"
+    },
+    "u103": {
+      "meta": {},
+      "source_id": "USPTO_US05136081_142119",
+      "target": "CC1(C)CCCC(=O)C1.O.O=Cc1ccc(Cl)cc1.[Na+].[OH-]>>CC1(C)CCC(=Cc2ccc(Cl)cc2)C(=O)C1.O.O.[Na+].[OH-]"
+    },
+    "u104": {
+      "meta": {},
+      "source_id": "USPTO_US05158970_144694",
+      "target": "CCN(CC)CC.CS(C)=O.Cc1ccc(S(=O)(=O)N(C)CC(=O)N2CCC[C@H]2CO)cc1.ClCCl.O=C(Cl)C(=O)Cl>>CCN(CC)CC.CSC.Cc1ccc(S(=O)(=O)N(C)CC(=O)N2CCC[C@H]2C=O)cc1.Cl.Cl.ClCCl.O=C=O.[C-]#[O+]"
+    },
+    "u105": {
+      "meta": {},
+      "source_id": "USPTO_US05189211_148106",
+      "target": "CC(C)=O.COC(=O)CBr.Cl.O=C([O-])[O-].Oc1c(F)cccc1F.[K+].[K+]>>CC(C)=O.COC(=O)COc1c(F)cccc1F.Cl.O=C([O-])O.[Br-].[K+].[K+]"
+    },
+    "u106": {
+      "meta": {},
+      "source_id": "USPTO_US05190959_148282",
+      "target": "BrC(c1ccccc1)c1ccccc1.CC(CCN1CCC(O)CC1)Oc1ccccc1[N+](=O)[O-].O=[N+]([O-])c1ccccc1OCCCN1CCC(O)CC1>>CC(CCN1CCC(OC(c2ccccc2)c2ccccc2)CC1)Oc1ccccc1[N+](=O)[O-].O=[N+](O)c1ccccc1OCCCN1CCC(O)CC1.[Br-]"
+    },
+    "u107": {
+      "meta": {},
+      "source_id": "USPTO_US05192766_148561",
+      "target": "CCN(CC)CC.COc1cc(C(=O)Cl)cc(OC)c1OC.COc1ccc(C(=CC(=S)N2CCNCC2)c2ccc(OC)cc2)cc1.ClCCl.O>>CC[NH+](CC)CC.COc1ccc(C(=CC(=S)N2CCN(C(=O)c3cc(OC)c(OC)c(OC)c3)CC2)c2ccc(OC)cc2)cc1.ClCCl.O.[Cl-]"
+    },
+    "u108": {
+      "meta": {},
+      "source_id": "USPTO_US05290630_160920",
+      "target": "CCN(CC)CC.CCO.CI.COc1ccc(OC)c(NCCCC#N)c1.O>>CCO.CC[NH+](CC)CC.COc1ccc(OC)c(N(C)CCCC#N)c1.O.[I-]"
+    },
+    "u109": {
+      "meta": {},
+      "source_id": "USPTO_US05310748_163331",
+      "target": "C1CCOC1.CCN(CC)CC.NCc1ccccn1.O.O=C(Cl)CCCCBr>>C1CCOC1.CC[NH+](CC)CC.O.O=C(CCCCBr)NCc1ccccn1.[Cl-]"
+    },
+    "u110": {
+      "meta": {},
+      "source_id": "USPTO_US05332729_165157",
+      "target": "CC(N)c1cccc(C#N)c1.CCN(C(C)C)C(C)C.CCO.CCOP(=O)(CC1CCCCC1)C[C@@H](O)CCl>>CCO.CCOP(=O)(CC1CCCCC1)C[C@@H](O)CNC(C)c1cccc(C#N)c1.CC[NH+](C(C)C)C(C)C.[Cl-]"
+    },
+    "u111": {
+      "meta": {},
+      "source_id": "USPTO_US05338719_165757",
+      "target": "CCOC(=O)C1(C)Oc2cc(Oc3ccc(C(F)(F)F)cc3Cl)ccc2N(C)C1=O.CO.Cl.[Na+].[OH-]>>CC[O-].CN1C(=O)C(C)(C(=O)O)Oc2cc(Oc3ccc(C(F)(F)F)cc3Cl)ccc21.CO.Cl.[Na+]"
+    },
+    "u112": {
+      "meta": {},
+      "source_id": "USPTO_US05378701_170335",
+      "target": "CCCc1nc2c(C)cccc2[nH]1.CCOC(=O)C=C1c2ccccc2COc2cc(CCl)ccc21.CN(C)C=O.Cc1ccccc1.[H-].[Na+]>>CCCc1nc2c(C)cccc2n1Cc1ccc2c(c1)OCc1ccccc1C2=CC(=O)OCC.CN(C)C=O.Cc1ccccc1.[Cl-].[H][H].[Na+]"
+    },
+    "u113": {
+      "meta": {},
+      "source_id": "USPTO_US05378703_170322",
+      "target": "CC1Cc2ccsc2S(=O)(=O)N1.CN(C)C=O.COCCCBr.[H-].[Na+]>>CN(C)C=O.COCCCN1C(C)Cc2ccsc2S1(=O)=O.[Br-].[H][H].[Na+]"
+    },
+    "u114": {
+      "meta": {},
+      "source_id": "USPTO_US05407916_173577",
+      "target": "CCOC(=O)[C@H](CC(C)C)NC(=O)[C@@H](NC(=O)[C@@H](N)Cc1c[nH]c2ccccc12)C(C)(C)C.CN(C)C(On1nnc2ccccc21)=[N+](C)C.CN(C)C=O.CN1CCOCC1.F[B-](F)(F)F.O=C(O)[C@@H]1CCCN1C(=O)OCc1ccccc1>>CCOC(=O)[C@H](CC(C)C)NC(=O)[C@@H](NC(=O)[C@H](Cc1c[nH]c2ccccc12)NC(=O)[C@@H]1CCCN1C(=O)OCc1ccccc1)C(C)(C)C.CN(C)C(=O)N(C)C.CN(C)C=O.C[NH+]1CCOCC1.F[B-](F)(F)F.On1nnc2ccccc21"
+    },
+    "u115": {
+      "meta": {},
+      "source_id": "USPTO_US05422358_175030",
+      "target": "BrCCCc1ccccc1.CC#N.N#CC(c1ccccc1)(c1ccccc1)C1CCCNC1.O=C([O-])[O-].[K+].[K+]>>CC#N.N#CC(c1ccccc1)(c1ccccc1)C1CCCN(CCCc2ccccc2)C1.O=C([O-])O.[Br-].[K+].[K+]"
+    },
+    "u116": {
+      "meta": {},
+      "source_id": "USPTO_US05446158_177550",
+      "target": "C1CCOC1.CO[C@@H](C[C@@H](C)COC(=O)C(C)(C)C)[C@@H](O[Si](C)(C)C(C)(C)C)[C@H](C[C@@H](C)CO[Si](C)(C)C(C)(C)C)OC.O.O=C(O)C(F)(F)F>>C1CCOC1.CC(C)(C)[Si](C)(C)[OH2+].CO[C@@H](C[C@@H](C)CO)[C@H](O[Si](C)(C)C(C)(C)C)[C@H](C[C@@H](C)COC(=O)C(C)(C)C)OC.O=C([O-])C(F)(F)F"
+    },
+    "u117": {
+      "meta": {},
+      "source_id": "USPTO_US05466697_179633",
+      "target": "CC(C)I.CN(C)C=O.O.O=C([O-])[O-].O=c1[nH]cc(-c2cccc(Cl)c2)c2ncccc12.[K+].[K+]>>CC(C)n1cc(-c2cccc(Cl)c2)c2ncccc2c1=O.CN(C)C=O.O.O=C([O-])O.[I-].[K+].[K+]"
+    },
+    "u118": {
+      "meta": {},
+      "source_id": "USPTO_US05474994_180456",
+      "target": "CCOC(=O)c1cccc2c(=O)c(C)c(-c3ccccc3)oc12.ClC(Cl)(Cl)Cl.O=C(OOC(=O)c1ccccc1)c1ccccc1.O=C1CCC(=O)N1.O=C1CCC(=O)N1Br>>CCOC(=O)c1cccc2c(=O)c(CBr)c(-c3ccccc3)oc12.ClC(Cl)(Cl)Cl.O=C(OOC(=O)c1ccccc1)c1ccccc1.O=C1CCC(=O)N1.O=C1CCC(=O)N1"
+    },
+    "u119": {
+      "meta": {},
+      "source_id": "USPTO_US05475106_180514",
+      "target": "CCOC(=O)c1ccccc1N(CC(=O)N(C)c1ccccc1)C(=O)CN.Cc1cccc(N=C=O)c1>>CCOC(=O)c1ccccc1N(CC(=O)N(C)c1ccccc1)C(=O)CNC(=O)Nc1cccc(C)c1"
+    },
+    "u120": {
+      "meta": {},
+      "source_id": "USPTO_US05504244_183955",
+      "target": "CCCCCCOC(=O)c1cccc(C(=O)c2ccc(C)cc2OCCCCCC)c1.O.[Na+].[OH-]>>CCCCCCOc1cc(C)ccc1C(=O)c1cccc(C(=O)O)c1.CCCCCC[O-].O.[Na+]"
+    },
+    "u121": {
+      "meta": {},
+      "source_id": "USPTO_US05521173_185822",
+      "target": "CCN(CC)CC.ClCCl.O.O=C(Br)c1ccc(Br)nc1.c1ccc2c(c1)Cn1cccc1CN2>>CC[NH+](CC)CC.ClCCl.O.O=C(c1ccc(Br)nc1)N1Cc2cccn2Cc2ccccc21.[Br-]"
+    },
+    "u122": {
+      "meta": {},
+      "source_id": "USPTO_US05523421_186308",
+      "target": "O=C(O)c1ccc(O)c(O)c1.O=c1cc(CCl)occ1O.[Na+].[OH-]>>O.O=C(OCc1cc(=O)c(O)co1)c1ccc(O)c(O)c1.[Cl-].[Na+]"
+    },
+    "u123": {
+      "meta": {},
+      "source_id": "USPTO_US05545643_189059",
+      "target": "C1CCOC1.CCOC(=O)N=NC(=O)OCC.CCOC(=O)N=NC(=O)OCC.COc1cccc2c1OC(CO)CC2.COc1cccc2c1OC(CO)CC2.O=C1NC(=O)c2ccccc21.c1ccc(P(c2ccccc2)c2ccccc2)cc1>>C1CCOC1.CCOC(=O)N=NC(=O)OCC.CCOC(=O)NNC(=O)OCC.COc1cccc2c1OC(CN1C(=O)c3ccccc3C1=O)CC2.COc1cccc2c1OC(CO)CC2.O=P(c1ccccc1)(c1ccccc1)c1ccccc1"
+    },
+    "u124": {
+      "meta": {},
+      "source_id": "USPTO_US05545735_189226",
+      "target": "C1CCOC1.CC(C)(C)OC(=O)N1CC(=O)O[C@@H](c2ccccc2)[C@H]1c1ccccc1.C[Si](C)(C)[N-][Si](C)(C)C.N#Cc1ccccc1CBr.[Na+]>>C1CCOC1.CC(C)(C)OC(=O)N1[C@H](Cc2ccccc2C#N)C(=O)O[C@@H](c2ccccc2)[C@H]1c1ccccc1.C[Si](C)(C)N[Si](C)(C)C.[Br-].[Na+]"
+    },
+    "u125": {
+      "meta": {},
+      "source_id": "USPTO_US05552405_189981",
+      "target": "C1COCCO1.CC(C)(C)NC(=O)[C@@H]1C[C@H](OCc2ccccc2)CN1C(=O)OC(C)(C)C.Cl>>C1COCCO1.CC(C)(C)Cl.CC(C)(C)NC(=O)[C@@H]1C[C@H](OCc2ccccc2)CN1.O=C=O"
+    },
+    "u126": {
+      "meta": {},
+      "source_id": "USPTO_US05565451_191850",
+      "target": "CC(C)=O.O=C([O-])[O-].O=[N+]([O-])c1cccc(CBr)c1.Oc1ccc2ccccc2c1.[K+].[K+]>>CC(C)=O.O=C([O-])O.O=[N+]([O-])c1cccc(COc2ccc3ccccc3c2)c1.[Br-].[K+].[K+]"
+    },
+    "u127": {
+      "meta": {},
+      "source_id": "USPTO_US05589478_194780",
+      "target": "CC(=O)N(C)C.COc1cccc(Oc2c(NS(=O)(=O)c3ccc(C(C)(C)C)cc3)ncnc2OCCO)c1.Clc1ncc(Br)cn1.[Cl-].[H-].[NH4+].[Na+]>>CC(=O)N(C)C.COc1cccc(Oc2c(NS(=O)(=O)c3ccc(C(C)(C)C)cc3)ncnc2OCCOc2ncc(Br)cn2)c1.[Cl-].[Cl-].[H][H].[NH4+].[Na+]"
+    },
+    "u128": {
+      "meta": {},
+      "source_id": "USPTO_US05589478_194804",
+      "target": "CC(=O)N(C)C.CC(=O)c1ccc(OCCO)cc1.COc1ccccc1Oc1c(Cl)nc(-c2ncccn2)nc1NS(=O)(=O)c1ccc(C(C)(C)C)cc1.Cl.[H-].[Na+]>>CC(=O)N(C)C.COc1ccccc1Oc1c(NS(=O)(=O)c2ccc(C(C)(C)C)cc2)nc(-c2ncccn2)nc1OCCOc1ccc(C(C)=O)cc1.Cl.[Cl-].[H][H].[Na+]"
+    },
+    "u129": {
+      "meta": {},
+      "source_id": "USPTO_US05608109_197710",
+      "target": "C#CCSCC(=NNC(=O)Nc1ccc(OC(F)(F)F)cc1)c1ccccc1.CO.Cl.[BH3-]C#N.[Na+]>>BC#N.C#CCSCC(NNC(=O)Nc1ccc(OC(F)(F)F)cc1)c1ccccc1.CO.[Cl-].[Na+]"
+    },
+    "u130": {
+      "meta": {},
+      "source_id": "USPTO_US05646149_202627",
+      "target": "CC(=O)OC(C)=O.COC1(C)CCc2c(C)c(O)c(C)c(C)c2O1.c1ccncc1>>CC(=O)[O-].COC1(C)CCc2c(C)c(OC(C)=O)c(C)c(C)c2O1.c1cc[nH+]cc1"
+    },
+    "u131": {
+      "meta": {},
+      "source_id": "USPTO_US05681839_207765",
+      "target": "BrB(Br)Br.CO.COc1ccc(CC2CCC3=C(C2)CC(C)C(=O)N3)cc1.Cl.ClCCl>>CBr.CC1CC2=C(CCC(Cc3ccc(O)cc3)C2)NC1=O.COB(Br)Br.Cl.ClCCl"
+    },
+    "u132": {
+      "meta": {},
+      "source_id": "USPTO_US05703096_210696",
+      "target": "CC(=NOCCO)c1ccc(-c2ccc3c(c2)OCO3)cc1.CC(=NOCCO)c1ccc(-c2ccc3c(c2)OCO3)cc1.CCOC(=O)N=NC(=O)OCC.O=C1SC(Cc2ccc(O)cc2)C(=O)N1C(c1ccccc1)(c1ccccc1)c1ccccc1.c1ccc(P(c2ccccc2)c2ccccc2)cc1>>CC(=NOCCO)c1ccc(-c2ccc3c(c2)OCO3)cc1.CC(=NOCCOc1ccc(CC2SC(=O)N(C(c3ccccc3)(c3ccccc3)c3ccccc3)C2=O)cc1)c1ccc(-c2ccc3c(c2)OCO3)cc1.CCOC(=O)NNC(=O)OCC.O=P(c1ccccc1)(c1ccccc1)c1ccccc1"
+    },
+    "u133": {
+      "meta": {},
+      "source_id": "USPTO_US05714489_212325",
+      "target": "CN(C)C=O.NC1CCCCC1.O.O=C([O-])[O-].O=C([O-])[O-].O=[N+]([O-])c1ccc(Cl)c([N+](=O)[O-])c1.[K+].[K+]>>CN(C)C=O.O.O=C([O-])O.O=C([O-])[O-].O=[N+]([O-])c1ccc(NC2CCCCC2)c([N+](=O)[O-])c1.[Cl-].[K+].[K+]"
+    },
+    "u134": {
+      "meta": {},
+      "source_id": "USPTO_US05716974_212627",
+      "target": "CN(C)C=O.COC(=O)Cc1c(C)nc2sc(-c3ccc(OC)cc3)nn12.COC=O.O.[Br-].[H-].[Na+]>>CN(C)C=O.COC=C(C(=O)OC)c1c(C)nc2sc(-c3ccc(OC)cc3)nn12.O.[Br-].[H][H].[Na+].[OH-]"
+    },
+    "u135": {
+      "meta": {},
+      "source_id": "USPTO_US05719135_212816",
+      "target": "CS(=O)(=O)Cl.Nc1ccc(C=C2C(=O)Nc3ncccc32)cc1.c1ccncc1>>CS(=O)(=O)Nc1ccc(C=C2C(=O)Nc3ncccc32)cc1.[Cl-].c1cc[nH+]cc1"
+    },
+    "u136": {
+      "meta": {},
+      "source_id": "USPTO_US05756518_217975",
+      "target": "CCCC[N+](CCCC)(CCCC)CCCC.CN(C)C=O.ClCc1ncc2ccccc2n1.O=C([O-])[O-].OCc1cccc(O)c1.[Br-].[K+].[K+]>>CCCC[N+](CCCC)(CCCC)CCCC.C[NH+](C)C=O.O=C([O-])[O-].OCc1cccc(OCc2ncc3ccccc3n2)c1.[Br-].[Cl-].[K+].[K+]"
+    },
+    "u137": {
+      "meta": {},
+      "source_id": "USPTO_US05760032_218494",
+      "target": "CCOC(=O)Cn1c(C(=O)NCc2nnc(C)n2-c2sc(CC)cc2C(=O)c2ccccc2Cl)cc2ccccc21.CO.[Na+].[OH-]>>CC[O-].CCc1cc(C(=O)c2ccccc2Cl)c(-n2c(C)nnc2CNC(=O)c2cc3ccccc3n2CC(=O)O)s1.CO.[Na+]"
+    },
+    "u138": {
+      "meta": {},
+      "source_id": "USPTO_US05770624_219378",
+      "target": "CC(C)(C)ON.CCCO[C@H]1CC[C@H]([C@H](C(=O)O)N(Cc2ccncc2)S(=O)(=O)c2ccc(OC)cc2)CC1.CCN=C=NCCCN(C)C.CN1CCOCC1.Cl.Cl.Cl.ClCCl.O.On1nnc2ccccc21>>CCCO[C@H]1CC[C@H]([C@H](C(=O)NOC(C)(C)C)N(Cc2ccncc2)S(=O)(=O)c2ccc(OC)cc2)CC1.CCNC(=O)NCCCN(C)C.CN1CCOCC1.Cl.Cl.Cl.ClCCl.O.On1nnc2ccccc21"
+    },
+    "u139": {
+      "meta": {},
+      "source_id": "USPTO_US05780607_220550",
+      "target": "CC(C)C(=O)OC(=O)C(C)C.C[Si](C)(C)Cl.Nc1nc2c(ncn2[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2NC(=O)OCC2c3ccccc3-c3ccccc32)c(=O)[nH]1.c1ccncc1>>CC(C)C(=O)Nc1nc2c(ncn2[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2NC(=O)OCC2c3ccccc3-c3ccccc32)c(=O)[nH]1.CC(C)C(=O)O.C[Si](C)(C)Cl.c1ccncc1"
+    },
+    "u140": {
+      "meta": {},
+      "source_id": "USPTO_US05851425_226833",
+      "target": "C(=NC1CCCCC1)=NC1CCCCC1.CCCCCCCCOc1ccc(O)cc1.CCCCCCCc1cn2cc(C(=O)O)nc2s1.CN(C)c1ccncc1.ClCCl>>CCCCCCCCOc1ccc(OC(=O)c2cn3cc(CCCCCCC)sc3n2)cc1.CN(C)c1ccncc1.ClCCl.O=C(NC1CCCCC1)NC1CCCCC1"
+    },
+    "u141": {
+      "meta": {},
+      "source_id": "USPTO_US05856518_227526",
+      "target": "CC(C)(C)OC(=O)OC(=O)OC(C)(C)C.CCN(CC)CC.CCOC(=O)C1(C(N)C#N)CC1.Cc1ccccc1>>CC(C)(C)O.CCN(CC)CC.CCOC(=O)C1(C(C#N)NC(=O)OC(C)(C)C)CC1.Cc1ccccc1.O=C=O"
+    },
+    "u142": {
+      "meta": {},
+      "source_id": "USPTO_US05859044_228035",
+      "target": "CCO.CCOC(=O)c1cc2cc(Br)ccc2n1Cc1ccc([N+](=O)[O-])cc1.O.[K+].[OH-]>>CCO.CC[O-].O.O=C(O)c1cc2cc(Br)ccc2n1Cc1ccc([N+](=O)[O-])cc1.[K+]"
+    },
+    "u143": {
+      "meta": {},
+      "source_id": "USPTO_US05864039_228899",
+      "target": "COc1cc(N)c(Cl)cc1C(=O)NCC1CCNCC1.COc1ccc(C(=O)CCCCCBr)cc1Cl.Cl.Cl.O=C([O-])[O-].[K+].[K+]>>COc1ccc(C(=O)CCCCCN2CCC(CNC(=O)c3cc(Cl)c(N)cc3OC)CC2)cc1Cl.Cl.Cl.O=C([O-])O.[Br-].[K+].[K+]"
+    },
+    "u144": {
+      "meta": {},
+      "source_id": "USPTO_US05885990_1033838",
+      "target": "C(=NC1CCCCC1)=NC1CCCCC1.CN(C)c1ccncc1.Cl.Cl.N=C(N)c1ccc2c(CCC(N)=O)c(O)ccc2c1.O=C(O)c1ccc(NC=NNCCO)cc1.c1ccncc1>>CN(C)c1ccncc1.Cl.Cl.N=C(N)c1ccc2c(CCC(N)=O)c(OC(=O)c3ccc(NC=NNCCO)cc3)ccc2c1.O=C(NC1CCCCC1)NC1CCCCC1.c1ccncc1"
+    },
+    "u145": {
+      "meta": {},
+      "source_id": "USPTO_US05917015_233629",
+      "target": "CCOC(=O)CCCCOc1ccc(C=O)c(O)c1.CO.CO.ClC(Cl)Cl.[Na+].[OH-]>>CC[O-].CO.CO.ClC(Cl)Cl.O=Cc1ccc(OCCCCC(=O)O)cc1O.[Na+]"
+    },
+    "u146": {
+      "meta": {},
+      "source_id": "USPTO_US05977101_240401",
+      "target": "C1CCOC1.CC#N.COC(=O)CC1Nc2ccc(C(=O)NCc3nc4ccccc4[nH]3)cc2CN(C)C1=O.O.O.[Li+].[OH-]>>C1CCOC1.CC#N.CN1Cc2cc(C(=O)NCc3nc4ccccc4[nH]3)ccc2NC(CC(=O)O)C1=O.C[O-].O.O.[Li+]"
+    },
+    "u147": {
+      "meta": {},
+      "source_id": "USPTO_US05977141_240436",
+      "target": "Cl.NCC(=O)O.O.O=C([O-])[O-].O=S(=O)(Cl)c1ccc(F)cc1.[Na+].[Na+]>>Cl.O.O=C(O)CNS(=O)(=O)c1ccc(F)cc1.O=C([O-])O.[Cl-].[Na+].[Na+]"
+    },
+    "u148": {
+      "meta": {},
+      "source_id": "USPTO_US05986096_241419",
+      "target": "C(=NC1CCCCC1)=NC1CCCCC1.CCCCCCCCCCCCCCOc1ccc(C(=O)O)cc1.CCCCCC[C@H](C)OC(=O)c1cnc(-c2ccc(O)cc2)nc1.CN(C)c1ccccn1.ClCCl>>CCCCCCCCCCCCCCOc1ccc(C(=O)Oc2ccc(-c3ncc(C(=O)O[C@@H](C)CCCCCC)cn3)cc2)cc1.CN(C)c1ccccn1.ClCCl.O=C(NC1CCCCC1)NC1CCCCC1"
+    },
+    "u149": {
+      "meta": {},
+      "source_id": "USPTO_US05994368_242259",
+      "target": "CN(C)C=O.COC(=O)/C=C/c1ccc(NC(=O)CCCBr)nc1.O.[H-].[Na+]>>CN(C)C=O.COC(=O)/C=C/c1ccc(N2CCCC2=O)nc1.O.[Br-].[H][H].[Na+]"
+    },
+    "u150": {
+      "meta": {},
+      "source_id": "USPTO_US06017919_245573",
+      "target": "CCCCCOc1cc(-c2cccc(C=CC(=O)OC)c2)c(Br)c2ccccc12.CCO.[Na+].[OH-]>>CCCCCOc1cc(-c2cccc(C=CC(=O)O)c2)c(Br)c2ccccc12.CCO.C[O-].[Na+]"
+    },
+    "u151": {
+      "meta": {},
+      "source_id": "USPTO_US06034239_247215",
+      "target": "C1CCOC1.CCOC(=O)CCc1cc(Br)c2c(c1)CCO2.Cl.[Na+].[OH-]>>C1CCOC1.CC[O-].Cl.O=C(O)CCc1cc(Br)c2c(c1)CCO2.[Na+]"
+    },
+    "u152": {
+      "meta": {},
+      "source_id": "USPTO_US06046204_248271",
+      "target": "CC(C)Cn1c(=O)n(C)c(=O)c2c(SCCCO)n(Cc3cccc4ccccc34)cc21.CCN(CC)CC.CS(=O)(=O)Cl.ClCCl>>CC(C)Cn1c(=O)n(C)c(=O)c2c(SCCCOS(C)(=O)=O)n(Cc3cccc4ccccc34)cc21.CC[NH+](CC)CC.ClCCl.[Cl-]"
+    },
+    "u153": {
+      "meta": {},
+      "source_id": "USPTO_US06090803_252801",
+      "target": "CCCCCC.Cc1cc[nH]n1.O=C(c1ccc(F)cc1Cl)N1Cc2cccnc2Nc2ccccc21.[H-].[H-].[Na+]>>CCCCCC.Cc1ccn(-c2ccc(C(=O)N3Cc4cccnc4Nc4ccccc43)c(Cl)c2)n1.[F-].[H-].[H][H].[Na+]"
+    },
+    "u154": {
+      "meta": {},
+      "source_id": "USPTO_US06093838_253683",
+      "target": "CCCCN(c1ccc(C(=O)OCC)cc1)c1ccc2c(c1)C(C)(C)OC2(C)C.CCO.[Na+].[OH-]>>CCCCN(c1ccc(C(=O)O)cc1)c1ccc2c(c1)C(C)(C)OC2(C)C.CCO.CC[O-].[Na+]"
+    },
+    "u155": {
+      "meta": {},
+      "source_id": "USPTO_US06121286_256405",
+      "target": "CN(C)C=O.COc1ccc2[nH]c(=O)c(-c3nnn(Cc4cccc(OCc5ccc6ccccc6n5)c4)n3)cc2c1.ClCCCBr.O=C([O-])[O-].[K+].[K+]>>CN(C)C=O.COc1ccc2c(c1)cc(-c1nnn(Cc3cccc(OCc4ccc5ccccc5n4)c3)n1)c(=O)n2CCCCl.O=C([O-])O.[Br-].[K+].[K+]"
+    },
+    "u156": {
+      "meta": {},
+      "source_id": "USPTO_US06143779_260110",
+      "target": "CCC(=O)Cl.CCOC(C)=O.COc1ccc(C=C2Oc3cc(O)ccc3C2=O)cc1C.c1ccncc1>>CCC(=O)Oc1ccc2c(c1)OC(=Cc1ccc(OC)c(C)c1)C2=O.CCOC(C)=O.[Cl-].c1cc[nH+]cc1"
+    },
+    "u157": {
+      "meta": {},
+      "source_id": "USPTO_US06162809_262097",
+      "target": "CC#N.Cc1c(SCCCCl)ccnc1CSc1ccncc1.O=C([O-])[O-].[K+].[K+].c1ccc(CN2CCNCC2)cc1>>CC#N.Cc1c(SCCCN2CCN(Cc3ccccc3)CC2)ccnc1CSc1ccncc1.O=C([O-])O.[Cl-].[K+].[K+]"
+    },
+    "u158": {
+      "meta": {},
+      "source_id": "USPTO_US06245716B1_273169",
+      "target": "Cc1ccc(C)c([N+](=O)[O-])c1C(=O)O.O=S(Cl)Cl.c1ccccc1.c1ccncc1>>Cc1ccc(C)c([N+](=O)[O-])c1C(=O)Cl.Cl.O=S=O.c1ccccc1.c1ccncc1"
+    },
+    "u159": {
+      "meta": {},
+      "source_id": "USPTO_US06294555B1_280186",
+      "target": "CC#N.CC(=O)C(C)Cl.COc1cc(N)c(Cl)cc1C(=O)NC1CCN(CC2CCNCC2)CC1.O=C([O-])[O-].[K+].[K+]>>CC#N.COc1cc(N)c(Cl)cc1C(=O)NC1CCN(CC2CCN(C(C)C(C)=O)CC2)CC1.O=C([O-])O.[Cl-].[K+].[K+]"
+    },
+    "u160": {
+      "meta": {},
+      "source_id": "USPTO_US06335459B1_287313",
+      "target": "C1CCOC1.CC(C)(C)OC(=O)COc1cccc(/C=C/COC(=O)N(c2ccccc2)c2ccccc2)c1.CO.[Li+].[OH-]>>C1CCOC1.CC(C)(C)[O-].CO.O=C(O)COc1cccc(/C=C/COC(=O)N(c2ccccc2)c2ccccc2)c1.[Li+]"
+    },
+    "u161": {
+      "meta": {},
+      "source_id": "USPTO_US06350762B1_289152",
+      "target": "C1CCNCC1.CC(=O)CC(=O)NCC=Cc1ccccc1.Cc1ccc(S(=O)(=O)O)cc1.N#Cc1cccc(C=O)c1.O.c1ccccc1>>C1CCNCC1.CC(=O)C(=Cc1cccc(C#N)c1)C(=O)NCC=Cc1ccccc1.Cc1ccc(S(=O)(=O)O)cc1.O.O.c1ccccc1"
+    },
+    "u162": {
+      "meta": {},
+      "source_id": "USPTO_US06353025B1_289757",
+      "target": "CCOC(=O)CBr.CCOC(C)=O.CN(C)C=O.O=C(Nc1ccc(CCOC2CCCCO2)cc1Cl)C(F)(F)F.[H-].[Na+]>>CCOC(=O)CN(C(=O)C(F)(F)F)c1ccc(CCOC2CCCCO2)cc1Cl.CCOC(C)=O.CN(C)C=O.[Br-].[H][H].[Na+]"
+    },
+    "u163": {
+      "meta": {},
+      "source_id": "USPTO_US06395916B1_295562",
+      "target": "C1CCNC1.CC(C)(C)[O-].CC(C)(C)[O-].COc1ccc(Cl)cc1.Cc1ccccc1.O=C(/C=C/c1ccccc1)/C=C/c1ccccc1.O=C(/C=C/c1ccccc1)/C=C/c1ccccc1.O=C(/C=C/c1ccccc1)/C=C/c1ccccc1.[Na+].[Pd].[Pd]>>CC(C)(C)O.CC(C)(C)[O-].COc1ccc(N2CCCC2)cc1.Cc1ccccc1.O=C(/C=C/c1ccccc1)/C=C/c1ccccc1.O=C(/C=C/c1ccccc1)/C=C/c1ccccc1.O=C(/C=C/c1ccccc1)/C=C/c1ccccc1.[Cl-].[Na+].[Pd].[Pd]"
+    },
+    "u164": {
+      "meta": {},
+      "source_id": "USPTO_US06417200B1_298285",
+      "target": "CC(C)=O.CC(C)c1ccc(C(=O)Nc2cc(O)ccc2NC(=O)c2cccc(C#N)c2)cc1.O=C(CBr)OCc1ccccc1.O=C([O-])[O-].[K+].[K+]>>CC(C)=O.CC(C)c1ccc(C(=O)Nc2cc(OCC(=O)OCc3ccccc3)ccc2NC(=O)c2cccc(C#N)c2)cc1.O=C([O-])O.[Br-].[K+].[K+]"
+    },
+    "u165": {
+      "meta": {},
+      "source_id": "USPTO_US06417203B1_298398",
+      "target": "C1CCOC1.CC(C)(C)OC(=O)N1CCC[C@@H]1CO.CC(C)(C)OC(=O)N1CCC[C@@H]1CO.CCOC(=O)N=NC(=O)OCC.N#CCc1cccc(O)c1.c1ccc(P(c2ccccc2)c2ccccc2)cc1>>C1CCOC1.CC(C)(C)OC(=O)N1CCC[C@@H]1CO.CC(C)(C)OC(=O)N1CCC[C@@H]1COc1cccc(CC#N)c1.CCOC(=O)NNC(=O)OCC.O=P(c1ccccc1)(c1ccccc1)c1ccccc1"
+    },
+    "u166": {
+      "meta": {},
+      "source_id": "USPTO_US06420375B1_298721",
+      "target": "CC(=O)CCl.CN(C)C=O.Fc1ccc(S)c(F)c1.O.O=C([O-])[O-].[K+].[K+]>>CC(=O)CSc1ccc(F)cc1F.CN(C)C=O.O.O=C([O-])O.[Cl-].[K+].[K+]"
+    },
+    "u167": {
+      "meta": {},
+      "source_id": "USPTO_US06465455B1_304642",
+      "target": "COc1ccc(C(=O)Nc2cc(N)ccc2Cl)cc1OC.O.O=C(Cl)c1cccc(N2CCOCC2)c1.c1ccncc1>>COc1ccc(C(=O)Nc2cc(NC(=O)c3cccc(N4CCOCC4)c3)ccc2Cl)cc1OC.O.[Cl-].c1cc[nH+]cc1"
+    },
+    "u168": {
+      "meta": {},
+      "source_id": "USPTO_US06465485B1_304677",
+      "target": "CC(C)(C)OC(=O)N1CCc2cccc(C#N)c2C1.ClCCl.O=C(O)C(F)(F)F>>C=C(C)C.ClCCl.N#Cc1cccc2c1CNCC2.O=C(O)C(F)(F)F.O=C=O"
+    },
+    "u169": {
+      "meta": {},
+      "source_id": "USPTO_US06495581B1_309251",
+      "target": "C1CCOC1.CO.COC(=O)CC/C(=N\\OCc1ccc(OCc2ccccc2)cc1)c1ccccc1.Cl.O.O.[Li+].[OH-]>>C1CCOC1.CO.C[O-].Cl.O.O.O=C(O)CC/C(=N\\OCc1ccc(OCc2ccccc2)cc1)c1ccccc1.[Li+]"
+    },
+    "u170": {
+      "meta": {},
+      "source_id": "USPTO_US06500852B1_310132",
+      "target": "CCN(CC)CC.CS(=O)(=O)Cl.ClCCl.OCCCCCCCOc1ccccc1>>CC[NH+](CC)CC.CS(=O)(=O)OCCCCCCCOc1ccccc1.ClCCl.[Cl-]"
+    },
+    "u171": {
+      "meta": {},
+      "source_id": "USPTO_US06518450B2_313431",
+      "target": "BrCCBr.COc1ccccc1O.[Na+].[OH-]>>COc1ccccc1OCCBr.O.[Br-].[Na+]"
+    },
+    "u172": {
+      "meta": {},
+      "source_id": "USPTO_US06528525B1_315117",
+      "target": "CCCCC(Cc1ccc(OCCCNC(=O)c2ccc(-c3ccccn3)cc2)cc1)C(=O)OCC.[Na+].[OH-]>>CCCCC(Cc1ccc(OCCCNC(=O)c2ccc(-c3ccccn3)cc2)cc1)C(=O)O.CC[O-].[Na+]"
+    },
+    "u173": {
+      "meta": {},
+      "source_id": "USPTO_US06537948B1_316462",
+      "target": "CO.COC(=O)C(C)Oc1ncccc1OC(C)=O.O.O=C([O-])[O-].[K+].[K+]>>CC(=O)OC(=O)[O-].COC(=O)C(C)Oc1ncccc1O.C[O-].O.[K+].[K+]"
+    },
+    "u174": {
+      "meta": {},
+      "source_id": "USPTO_US06544985B2_317766",
+      "target": "C1CNC1.CC(C)(C)OC(=O)Nc1cc(Cl)c(C(F)(F)F)cc1[N+](=O)[O-].CCN(CC)CC.CCN(CC)CC.CS(C)=O>>CC(C)(C)OC(=O)Nc1cc(N2CCC2)c(C(F)(F)F)cc1[N+](=O)[O-].CCN(CC)CC.CC[NH+](CC)CC.CS(C)=O.[Cl-]"
+    },
+    "u175": {
+      "meta": {},
+      "source_id": "USPTO_US06555577B1_319608",
+      "target": "CCOC(=O)[C@H](Cc1ccc(OC/C=C/c2cc(-c3ccc(C(C)(C)C)cc3)cc(-c3ccc(C(C)(C)C)cc3)c2)cc1)OCC.[Na+].[OH-]>>CCO[C@@H](Cc1ccc(OC/C=C/c2cc(-c3ccc(C(C)(C)C)cc3)cc(-c3ccc(C(C)(C)C)cc3)c2)cc1)C(=O)O.CC[O-].[Na+]"
+    },
+    "u176": {
+      "meta": {},
+      "source_id": "USPTO_US06569851B1_321303",
+      "target": "CC(C)c1cccc(C(C)C)c1N=C=O.C[C@H](N)C(=O)N[C@H]1N=C(c2ccccc2)c2ccccc2N(C)C1=O>>CC(C)c1cccc(C(C)C)c1NC(=O)N[C@@H](C)C(=O)NC1N=C(c2ccccc2)c2ccccc2N(C)C1=O"
+    },
+    "u177": {
+      "meta": {},
+      "source_id": "USPTO_US06593330B2_324929",
+      "target": "C1CNCCN1.COc1ccc2cc(OCCO)ccc2c1.COc1ccc2cc(OCCOc3cncc(Cl)n3)ccc2c1.O=C([O-])[O-].O=C([O-])[O-].[K+].[K+]>>COc1ccc2cc(OCCO)ccc2c1.COc1ccc2cc(OCCOc3cncc(N4CCNCC4)n3)ccc2c1.O=C([O-])O.O=C([O-])[O-].[Cl-].[K+].[K+]"
+    },
+    "u178": {
+      "meta": {},
+      "source_id": "USPTO_US06599902B2_326117",
+      "target": "CCN=C=NCCCN(C)C.CN(C)C=O.Cc1[nH]c(/C=C2\\C(=O)Nc3ccc(S(=O)(=O)Cc4c(Cl)cccc4Cl)cc32)c(C)c1CC(=O)O.NCC(O)CN1CCCC1.On1nnc2ccccc21>>CCNC(=O)NCCCN(C)C.CN(C)C=O.Cc1[nH]c(/C=C2\\C(=O)Nc3ccc(S(=O)(=O)Cc4c(Cl)cccc4Cl)cc32)c(C)c1CC(=O)NCC(O)CN1CCCC1.On1nnc2ccccc21"
+    },
+    "u179": {
+      "meta": {},
+      "source_id": "USPTO_US06610701B2_327641",
+      "target": "CCOC(=O)Cc1c(Cl)cnc(NCC(F)(F)c2cccc[n+]2[O-])c1F.CO.Cl.[Li+].[OH-]>>CC[O-].CO.Cl.O=C(O)Cc1c(Cl)cnc(NCC(F)(F)c2cccc[n+]2[O-])c1F.[Li+]"
+    },
+    "u180": {
+      "meta": {},
+      "source_id": "USPTO_US06664265B2_334411",
+      "target": "CCN(CC)CC.CCc1nc2c(N)nc3ccccc3c2n1CCOCCN.ClC(Cl)Cl.ClCCl.O.O=C(Cl)c1ccccc1>>CC[NH+](CC)CC.CCc1nc2c(N)nc3ccccc3c2n1CCOCCNC(=O)c1ccccc1.ClC(Cl)Cl.ClCCl.O.[Cl-]"
+    },
+    "u181": {
+      "meta": {},
+      "source_id": "USPTO_US06699880B1_338321",
+      "target": "C1CCOC1.CC(=O)OCCBr.COC(=O)N1CCC(N2CCC(n3c(=O)[nH]c4ccccc43)CC2)CC1.[H-].[Na+]>>C1CCOC1.COC(=O)N1CCC(N2CCC(n3c(=O)n(CCOC(C)=O)c4ccccc43)CC2)CC1.[Br-].[H][H].[Na+]"
+    },
+    "u182": {
+      "meta": {},
+      "source_id": "USPTO_US06720320B2_341343",
+      "target": "CI.CI.CN(C)C=O.COc1ccccc1C=C1CCNC1=O.O.[H-].[H-].[Na+]>>CI.CN(C)C=O.COc1ccccc1C=C1CCN(C)C1=O.O.[H-].[H][H].[I-].[Na+]"
+    },
+    "u183": {
+      "meta": {},
+      "source_id": "USPTO_US06743793B2_344500",
+      "target": "C=CCBr.CCOC(C)=O.CN(C)C=O.Cc1cc2c(CC(=O)O)cccc2[nH]1.Cl.O=C([O-])[O-].[K+].[K+]>>C=CCOC(=O)Cc1cccc2[nH]c(C)cc12.CCOC(C)=O.C[NH+](C)C=O.Cl.O=C([O-])[O-].[Br-].[K+].[K+]"
+    },
+    "u184": {
+      "meta": {},
+      "source_id": "USPTO_US06759428B2_346280",
+      "target": "C1CCOC1.CO.COC(=O)CC[C@@H](C#N)NC(=O)[C@@H]1CCCC[C@@H]1NC(=O)c1cc2ccccc2n1C.Cl.O.O.[Li+].[OH-]>>C1CCOC1.CO.C[O-].Cl.Cn1c(C(=O)N[C@H]2CCCC[C@H]2C(=O)N[C@H](C#N)CCC(=O)O)cc2ccccc21.O.O.[Li+]"
+    },
+    "u185": {
+      "meta": {},
+      "source_id": "USPTO_US06759428B2_346301",
+      "target": "CN(C)C=O.CN(C)c1ccncc1.CN1CCOCC1.CS(=O)(=O)Cl.Cn1c(C(=O)N[C@H]2CCCC[C@H]2C(=O)N[C@H](C#N)Cc2ccc(N)cc2)cc2ccccc21>>CN(C)C=O.CN(C)c1cc[nH+]cc1.CN1CCOCC1.Cn1c(C(=O)N[C@H]2CCCC[C@H]2C(=O)N[C@H](C#N)Cc2ccc(NS(C)(=O)=O)cc2)cc2ccccc21.[Cl-]"
+    },
+    "u186": {
+      "meta": {},
+      "source_id": "USPTO_US06765008B1_347144",
+      "target": "CC(=O)O.CCC(O)(CC)c1nc(C)nc2c1c(C)c(C)n2-c1c(C)cc(C)cc1C.Cc1ccc(COC(=O)NNC(=O)c2cnccn2)cc1.O.O=S(=O)(O)O.[Na+].[OH-]>>CC(=O)O.CC=C(CC)c1nc(C)nc2c1c(C)c(C)n2-c1c(C)cc(C)cc1C.Cc1ccc(COC(=O)NNC(=O)c2cnccn2)cc1.O.O.O=S(=O)(O)O.[Na+].[OH-]"
+    },
+    "u187": {
+      "meta": {},
+      "source_id": "USPTO_US06770667B1_347739",
+      "target": "CCN=C=NCCCN(C)C.CN(C)c1ccncc1.Cc1ncn(-c2cccc(N)c2)c1C.Cl.ClCCl.O=C(O)c1cccc(-c2cccs2)c1>>CCNC(=O)NCCCN(C)C.CN(C)c1ccncc1.Cc1ncn(-c2cccc(NC(=O)c3cccc(-c4cccs4)c3)c2)c1C.Cl.ClCCl"
+    },
+    "u188": {
+      "meta": {},
+      "source_id": "USPTO_US06784192B2_349157",
+      "target": "CN(C)C=O.COc1ncccc1CCl.O.O=C([O-])[O-].OCCC1CCNCC1.[K+].[K+]>>CN(C)C=O.COc1ncccc1CN1CCC(CCO)CC1.O.O=C([O-])O.[Cl-].[K+].[K+]"
+    },
+    "u189": {
+      "meta": {},
+      "source_id": "USPTO_US06790860B2_1045931",
+      "target": "COc1ccc(CS[C@@H]2C[C@@H](CCC(=O)c3ccc(F)cc3)N(C(=O)OC(C)(C)C)C2)cc1.ClCCl.O=C(O)C(F)(F)F>>C=C(C)C.COc1ccc(CS[C@H]2CN[C@H](CCC(=O)c3ccc(F)cc3)C2)cc1.ClCCl.O=C(O)C(F)(F)F.O=C=O"
+    },
+    "u190": {
+      "meta": {},
+      "source_id": "USPTO_US06803384B2_351605",
+      "target": "C1CCOC1.CO.COC(=O)[C@H](CNC(=O)c1cccs1)NC(=O)c1ccc(C(=O)CCc2cccc(O)c2)cc1Cl.O.O.[Li+].[OH-]>>C1CCOC1.CO.C[O-].O.O.O=C(CCc1cccc(O)c1)c1ccc(C(=O)N[C@@H](CNC(=O)c2cccs2)C(=O)O)c(Cl)c1.[Li+]"
+    },
+    "u191": {
+      "meta": {},
+      "source_id": "USPTO_US06821967B2_353325",
+      "target": "CCOC=CC(=O)Cl.Nc1ccccc1Br.c1ccncc1>>CCOC=CC(=O)Nc1ccccc1Br.[Cl-].c1cc[nH+]cc1"
+    },
+    "u192": {
+      "meta": {},
+      "source_id": "USPTO_US06833421B1_355310",
+      "target": "C=C(C)C(=O)O.CCCC[N+](CCCC)(CCCC)CCCC.CN(C)C=O.COC(=O)/C=C/c1ccc(OCc2cc(COc3ccc(/C=C/C(=O)OC)cc3OC)cc(OCCCCCCCl)c2)c(OC)c1.[I-].c1ccc2c(c1)Nc1ccccc1S2>>C=C(C)C(=O)OCCCCCCOc1cc(COc2ccc(/C=C/C(=O)OC)cc2OC)cc(COc2ccc(/C=C/C(=O)OC)cc2OC)c1.CCCC[N+](CCCC)(CCCC)CCCC.C[NH+](C)C=O.[Cl-].[I-].c1ccc2c(c1)Nc1ccccc1S2"
+    },
+    "u193": {
+      "meta": {},
+      "source_id": "USPTO_US06872833B2_360026",
+      "target": "C1CCOC1.CCN(C(C)C)C(C)C.CN(C)C(On1nnc2cccnc21)=[N+](C)C.COc1ccc(C2COCCO2)c2sc(N)nc12.F[P-](F)(F)(F)(F)F.O=C(O)c1ccnc(CCl)c1.O=C([O-])O.[Na+]>>C1CCOC1.CCN(C(C)C)C(C)C.CN(C)C(=O)N(C)C.COc1ccc(C2COCCO2)c2sc(NC(=O)c3ccnc(CCl)c3)nc12.F[P-](F)(F)(F)(F)F.O=C([O-])O.On1nnc2ccc[nH+]c21.[Na+]"
+    },
+    "u194": {
+      "meta": {},
+      "source_id": "USPTO_US06908916B2_365704",
+      "target": "C1CCOC1.CO.COC(=O)c1cn2nc[nH]c(=O)c2c1C.O.[Li+].[OH-]>>C1CCOC1.CO.C[O-].Cc1c(C(=O)O)cn2nc[nH]c(=O)c12.O.[Li+]"
+    },
+    "u195": {
+      "meta": {},
+      "source_id": "USPTO_US06919336B2_366881",
+      "target": "C1CCOC1.CCOC(=O)Cl.O=C([O-])[O-].O=Cc1ccc(N2CCNCC2)cc1Cl.[Na+].[Na+]>>C1CCOC1.CCOC(=O)N1CCN(c2ccc(C=O)c(Cl)c2)CC1.O=C([O-])O.[Cl-].[Na+].[Na+]"
+    },
+    "u196": {
+      "meta": {},
+      "source_id": "USPTO_US06939874B2_370262",
+      "target": "CCO.CCOC(=O)c1cnc2cc(OC)ccc2c1.Cl.[Na+].[OH-]>>CCO.CC[O-].COc1ccc2cc(C(=O)O)cnc2c1.Cl.[Na+]"
+    },
+    "u197": {
+      "meta": {},
+      "source_id": "USPTO_US06949550B2_371152",
+      "target": "C1CCOC1.CCOC(=O)c1nn(-c2ccc(OC)cc2)c2c1CCN(c1ccc(-c3ccccc3C=O)cc1)C2=O.CCOC(C)=O.CN.CO.Cl.[BH3-]C#N.[Cl-].[Cl-].[Na+].[Zn+2]>>BC#N.C1CCOC1.CCOC(=O)c1nn(-c2ccc(OC)cc2)c2c1CCN(c1ccc(-c3ccccc3CNC)cc1)C2=O.CCOC(C)=O.CO.O.[Cl-].[Cl-].[Cl-].[Na+].[Zn+2]"
+    },
+    "u198": {
+      "meta": {},
+      "source_id": "USPTO_US06951706B2_372294",
+      "target": "CO.O=C(O)c1cc([N+](=O)[O-])c(Cl)c([N+](=O)[O-])c1.O=S(=O)(O)O.O=S1(=O)CCCC1.OCCC1CCCCC1>>C[OH2+].O.O=C(OCCC1CCCCC1)c1cc([N+](=O)[O-])c(Cl)c([N+](=O)[O-])c1.O=S(=O)([O-])O.O=S1(=O)CCCC1"
+    },
+    "u199": {
+      "meta": {},
+      "source_id": "USPTO_US06956036B1_373451",
+      "target": "CC(=O)CCl.CN(C)C=O.COc1ccc2c(C)n[nH]c2c1.[Cl-].[H-].[NH4+].[Na+]>>CN(C)C=O.COc1ccc2c(C)nn(CC(C)=O)c2c1.[Cl-].[Cl-].[H][H].[NH4+].[Na+]"
+    },
+    "u200": {
+      "meta": {},
+      "source_id": "USPTO_US06977263B2_376762",
+      "target": "CC(C)(C)OC(=O)N1CCC(O)(c2cccc(CN)c2)CC1.ClCCl.O.O=C(Cl)OCc1ccccc1.O=C([O-])[O-].[K+].[K+]>>CC(C)(C)OC(=O)N1CCC(O)(c2cccc(CNC(=O)OCc3ccccc3)c2)CC1.ClCCl.O.O=C([O-])O.[Cl-].[K+].[K+]"
+    },
+    "u201": {
+      "meta": {},
+      "source_id": "USPTO_US06982348B2_377311",
+      "target": "CCOC(C)=O.Cl.NC(Cc1ccc(C(F)(F)F)cc1)C(O)c1ccc(F)cc1.O.O=C(Cl)c1cc(C(F)(F)F)cc(C(F)(F)F)c1.O=C([O-])O.[Na+]>>CCOC(C)=O.Cl.O.O=C(NC(Cc1ccc(C(F)(F)F)cc1)C(O)c1ccc(F)cc1)c1cc(C(F)(F)F)cc(C(F)(F)F)c1.O=C(O)O.[Cl-].[Na+]"
+    },
+    "u202": {
+      "meta": {},
+      "source_id": "USPTO_US06995144B2_379224",
+      "target": "CC(=O)O[BH-](OC(C)=O)OC(C)=O.CC(C)(C)Oc1nccnc1C=O.Cc1ccccc1CC(=O)C1CCNCC1.Cl.Cl.ClCCl.[Na+].[Na+].[OH-]>>CC(=O)OB(OC(C)=O)OC(C)=O.Cc1ccccc1CC(=O)C1CCN(Cc2nccnc2OC(C)(C)C)CC1.ClCCl.O.O.[Cl-].[Cl-].[Na+].[Na+]"
+    },
+    "u203": {
+      "meta": {},
+      "source_id": "USPTO_US07045544B2_385771",
+      "target": "CCN=C=NCCCN(C)C.CN(C)C=O.CN(C)c1ccncc1.Cl.ClCCl.Nc1ccc(F)cc1.O=C(O)c1cc2cc([N+](=O)[O-])ccc2n1Cc1ccc(F)cc1F>>CCNC(=O)NCCCN(C)C.CN(C)C=O.CN(C)c1ccncc1.Cl.ClCCl.O=C(Nc1ccc(F)cc1)c1cc2cc([N+](=O)[O-])ccc2n1Cc1ccc(F)cc1F"
+    },
+    "u204": {
+      "meta": {},
+      "source_id": "USPTO_US07045544B2_385781",
+      "target": "CCN=C=NCCCN(C)C.CN(C)C=O.CN(C)c1ccncc1.Cl.ClCCl.Nc1ccccc1.O=C(O)c1cc2cc([N+](=O)[O-])ccc2[nH]1>>CCNC(=O)NCCCN(C)C.CN(C)C=O.CN(C)c1ccncc1.Cl.ClCCl.O=C(Nc1ccccc1)c1cc2cc([N+](=O)[O-])ccc2[nH]1"
+    },
+    "u205": {
+      "meta": {},
+      "source_id": "USPTO_US07071192B1_390626",
+      "target": "CC(=O)CC(C)C.N#CCCl.O.O=C([O-])[O-].[I-].[K+].[K+].[K+].c1ccc2c(Cn3c(NC4CCNCC4)nc4ccccc43)ccnc2c1>>CC(=O)CC(C)C.N#CCN1CCC(Nc2nc3ccccc3n2Cc2ccnc3ccccc23)CC1.O.O=C([O-])O.[Cl-].[I-].[K+].[K+].[K+]"
+    },
+    "u206": {
+      "meta": {},
+      "source_id": "USPTO_US07074800B1_391736",
+      "target": "CCOC(=O)N=NC(=O)OCC.CN(C)C=O.COc1cc2c(Nc3ccc4[nH]c(C)cc4c3)ncnc2cc1O.ClCCl.OCCCN1CCOCC1.c1ccc(P(c2ccccc2)c2ccccc2)cc1>>CCOC(=O)NNC(=O)OCC.CN(C)C=O.COc1cc2c(Nc3ccc4[nH]c(C)cc4c3)ncnc2cc1OCCCN1CCOCC1.ClCCl.O=P(c1ccccc1)(c1ccccc1)c1ccccc1"
+    },
+    "u207": {
+      "meta": {},
+      "source_id": "USPTO_US07087601B2_393601",
+      "target": "C1CCOC1.CCN(C(C)C)C(C)C.Cc1ccc(C(=O)O)cc1Br.Nc1ccccc1O.O=S(Cl)Cl>>C1CCOC1.CCN(C(C)C)C(C)C.Cc1ccc(C(=O)Nc2ccccc2O)cc1Br.Cl.Cl.O=S=O"
+    },
+    "u208": {
+      "meta": {},
+      "source_id": "USPTO_US07094801B2_395653",
+      "target": "CC(=O)c1ccc(C(=O)O)cc1.CN(C)C=O.COc1cc(OC)c(-c2cc3ccccc3s2)cc1C=O.O.[Na+].[OH-]>>CN(C)C=O.COc1cc(OC)c(-c2cc3ccccc3s2)cc1/C=C/C(=O)c1ccc(C(=O)O)cc1.O.O.[Na+].[OH-]"
+    },
+    "u209": {
+      "meta": {},
+      "source_id": "USPTO_US07101905B2_397067",
+      "target": "CCOC(=O)c1c(-c2ccc(CC)cc2)csc1N1C(=O)c2ccccc2C1=O.CO.Cl.O.[Na+].[OH-]>>CC[O-].CCc1ccc(-c2csc(N3C(=O)c4ccccc4C3=O)c2C(=O)O)cc1.CO.Cl.O.[Na+]"
+    },
+    "u210": {
+      "meta": {},
+      "source_id": "USPTO_US07109225B2_398805",
+      "target": "CCO[C@@H](Cc1ccc(O)cc1CC)C(=O)OC.Cc1oc(C(C)(C)C)nc1CCl.O=C([O-])[O-].[Cs+].[Cs+].[I-].[K+]>>CCO[C@@H](Cc1ccc(OCc2nc(C(C)(C)C)oc2C)cc1CC)C(=O)OC.O=C([O-])O.[Cl-].[Cs+].[Cs+].[I-].[K+]"
+    },
+    "u211": {
+      "meta": {},
+      "source_id": "USPTO_US07115589B2_400019",
+      "target": "CCO.O=[PH2]C(O)(c1ccc(Nc2nc(F)nc3c2ncn3CCc2cccc(O)c2)cc1)P(=O)(O)O.[H-].[Na+]>>CCOc1nc(Nc2ccc(C(O)([PH2]=O)P(=O)(O)O)cc2)c2ncn(CCc3cccc(O)c3)c2n1.[F-].[H][H].[Na+]"
+    },
+    "u212": {
+      "meta": {},
+      "source_id": "USPTO_US07115634B2_400317",
+      "target": "ClCCl.O=C(Nc1cccc(C(F)(F)F)c1)N(CCC(c1ccccc1)c1ccccc1)C1CCNCC1.O=C=Nc1ccccc1>>ClCCl.O=C(Nc1ccccc1)N1CCC(N(CCC(c2ccccc2)c2ccccc2)C(=O)Nc2cccc(C(F)(F)F)c2)CC1"
+    },
+    "u213": {
+      "meta": {},
+      "source_id": "USPTO_US07157463B2_410033",
+      "target": "CC(C)(C)OC(=O)OC(=O)OC(C)(C)C.ClCCl.c1cc(N2CCNCC2)c2ccncc2c1>>CC(C)(C)O.CC(C)(C)OC(=O)N1CCN(c2cccc3cnccc23)CC1.ClCCl.O=C=O"
+    },
+    "u214": {
+      "meta": {},
+      "source_id": "USPTO_US07157464B2_410595",
+      "target": "CCCCCC.CCOC(C)=O.CN(C)C=O.Clc1n[nH]c2ccccc12.O=C(CCl)N1CCN(c2ccc(F)cc2)CC1.O=C([O-])[O-].[K+].[K+]>>CCCCCC.CCOC(C)=O.CN(C)C=O.O=C(Cn1nc(Cl)c2ccccc21)N1CCN(c2ccc(F)cc2)CC1.O=C([O-])O.[Cl-].[K+].[K+]"
+    },
+    "u215": {
+      "meta": {},
+      "source_id": "USPTO_US07157577B2_410858",
+      "target": "CC1(C)CC(=O)c2c(CCC(=O)O)c[nH]c2C1.CCNCC.ClCCl.O=C(n1ccnc1)n1ccnc1>>CCN(CC)C(=O)CCc1c[nH]c2c1C(=O)CC(C)(C)C2.ClCCl.O=C=O.c1c[nH]cn1.c1c[nH]cn1"
+    },
+    "u216": {
+      "meta": {},
+      "source_id": "USPTO_US07161006B2_411586",
+      "target": "CNCCC(C)C(c1cc(F)ccc1F)S(=O)(=O)c1ccc(Cl)cc1.CS(=O)(=O)Cl.ClCCl.c1ccncc1>>CC(CCN(C)S(C)(=O)=O)C(c1cc(F)ccc1F)S(=O)(=O)c1ccc(Cl)cc1.ClCCl.[Cl-].c1cc[nH+]cc1"
+    },
+    "u217": {
+      "meta": {},
+      "source_id": "USPTO_US07169797B2_413090",
+      "target": "CC(=O)N1CCC(C(=O)Cl)CC1.CCN(CC)CC.CCOC(=O)c1cc(-c2cccc(N)c2)on1.Cl.Cl.ClCCl>>CCOC(=O)c1cc(-c2cccc(NC(=O)C3CCN(C(C)=O)CC3)c2)on1.CC[NH+](CC)CC.Cl.Cl.ClCCl.[Cl-]"
+    },
+    "u218": {
+      "meta": {},
+      "source_id": "USPTO_US07173048B2_413736",
+      "target": "CCN(C(C)C)C(C)C.CCOCC.CC[Si](CC)(CC)OC(c1ccc2c(c1)CC(C)N2)(C(F)(F)F)C(F)(F)F.ClCCl.O=C(Br)Cc1ccccc1.[Cl-].[NH4+]>>CCOCC.CC[NH+](C(C)C)C(C)C.CC[Si](CC)(CC)OC(c1ccc2c(c1)CC(C)N2C(=O)Cc1ccccc1)(C(F)(F)F)C(F)(F)F.ClCCl.[Br-].[Cl-].[NH4+]"
+    },
+    "u219": {
+      "meta": {},
+      "source_id": "USPTO_US07176242B2_415161",
+      "target": "CN(C)C=O.CN(C)c1ccncc1.COC(=O)c1cc(N)c2cc[nH]c2c1.CS(=O)(=O)Cl>>CN(C)C=O.CN(C)c1cc[nH+]cc1.COC(=O)c1cc(NS(C)(=O)=O)c2cc[nH]c2c1.[Cl-]"
+    },
+    "u220": {
+      "meta": {},
+      "source_id": "USPTO_US07199135B2_419916",
+      "target": "C1CCOC1.CC(C)C(=O)Cl.CCN(CC)CC.Nc1cc(Br)c(F)cc1F>>C1CCOC1.CC(C)C(=O)Nc1cc(Br)c(F)cc1F.CC[NH+](CC)CC.[Cl-]"
+    },
+    "u221": {
+      "meta": {},
+      "source_id": "USPTO_US07208524B2_422084",
+      "target": "BrCc1ccccc1.CC(C)c1ccc(C=O)c(O)c1.CN(C)C=O.O=C([O-])[O-].[K+].[K+]>>CC(C)c1ccc(C=O)c(OCc2ccccc2)c1.C[NH+](C)C=O.O=C([O-])[O-].[Br-].[K+].[K+]"
+    },
+    "u222": {
+      "meta": {},
+      "source_id": "USPTO_US07230098B2_427210",
+      "target": "CN(C)C=O.Cl.Nc1ncc(-c2ccc(OCCN3CCOCC3)cc2)cc1O.Nc1ncc(-c2ccccc2)cc1O.O=[N+]([O-])c1cccc(CBr)c1.[H-].[Na+]>>C[NH+](C)C=O.Cl.Nc1ncc(-c2ccc(OCCN3CCOCC3)cc2)cc1OCc1cccc([N+](=O)[O-])c1.Nc1ncc(-c2ccccc2)cc1O.[Br-].[H-].[Na+]"
+    },
+    "u223": {
+      "meta": {},
+      "source_id": "USPTO_US07241770B2_429665",
+      "target": "CC(=O)OC(C)=O.CC1(C)C2CCC(CCN3CCC(C#N)(Nc4cccc(F)c4)CC3)C1C2.O=CO.[Na+].[OH-]>>CC(=O)OC(C)=O.CC1(C)C2CCC(CCN3CCC(Nc4cccc(F)c4)(C(N)=O)CC3)C1C2.O=C[O-].[Na+]"
+    },
+    "u224": {
+      "meta": {},
+      "source_id": "USPTO_US07253285B2_432892",
+      "target": "CC[S-].CN(C)C=O.Clc1ccnc2ccc(Br)cc12.O.[Na+]>>CCSc1ccnc2ccc(Br)cc12.CN(C)C=O.O.[Cl-].[Na+]"
+    },
+    "u225": {
+      "meta": {},
+      "source_id": "USPTO_US07259175B2_434061",
+      "target": "CCOC(C)=O.CN(C)C=O.COC(=O)CCc1ccc(O)cc1C.Cc1ccc(S(=O)(=O)OCCc2nc(-c3ccc(Cl)nc3)oc2C)cc1.O=C([O-])[O-].[Cs+].[Cs+]>>CCOC(C)=O.COC(=O)CCc1ccc(OCCc2nc(-c3ccc(Cl)nc3)oc2C)cc1C.C[NH+](C)C=O.Cc1ccc(S(=O)(=O)[O-])cc1.O=C([O-])[O-].[Cs+].[Cs+]"
+    },
+    "u226": {
+      "meta": {},
+      "source_id": "USPTO_US07268135B2_436466",
+      "target": "CN(C)C=O.COC(=O)C(NS(=O)(=O)c1ccc(-c2ccc(CO)cc2)cc1)C(C)C.Cc1cc2ccccc2nc1Cl.O.[H-].[Na+]>>CN(C)C=O.COC(=O)C(NS(=O)(=O)c1ccc(-c2ccc(COc3nc4ccccc4cc3C)cc2)cc1)C(C)C.O.[Cl-].[H][H].[Na+]"
+    },
+    "u227": {
+      "meta": {},
+      "source_id": "USPTO_US07271197B2_437178",
+      "target": "CC(=O)OC(C)=O.CCN(CC)CC.CN(C)c1ccncc1.ClCCl.OCCOc1ccc(CCBr)cc1>>CC(=O)OCCOc1ccc(CCBr)cc1.CC(=O)[O-].CCN(CC)CC.CN(C)c1cc[nH+]cc1.ClCCl"
+    },
+    "u228": {
+      "meta": {},
+      "source_id": "USPTO_US07271266B2_437309",
+      "target": "C1CCOC1.CO.COC(=O)c1cc(-c2ccc(F)cc2)c(-c2ccc(Cl)cc2Cl)nc1OCc1ccc(F)c(F)c1.[Na+].[OH-]>>C1CCOC1.CO.C[O-].O=C(O)c1cc(-c2ccc(F)cc2)c(-c2ccc(Cl)cc2Cl)nc1OCc1ccc(F)c(F)c1.[Na+]"
+    },
+    "u229": {
+      "meta": {},
+      "source_id": "USPTO_US07314877B2_444353",
+      "target": "CC(C)(C)OC(=O)N1CCNCC1.CN1CCN(Cc2cc(-c3ccc4c(c3)CCO4)nn(CC3CC3)c2=O)CC1.CS(=O)(=O)OCc1cc(-c2ccc3c(c2)CCO3)nn(CC2CC2)c1=O>>CC(C)(C)OC(=O)N1CCN(Cc2cc(-c3ccc4c(c3)CCO4)nn(CC3CC3)c2=O)CC1.CS(=O)(=O)[O-].C[NH+]1CCN(Cc2cc(-c3ccc4c(c3)CCO4)nn(CC3CC3)c2=O)CC1"
+    },
+    "u230": {
+      "meta": {},
+      "source_id": "USPTO_US07326791B2_447420",
+      "target": "CCN(C(C)C)C(C)C.CN(C)C(On1nnc2ccccc21)=[N+](C)C.CN(C)C=O.CO.Cc1cc(C(=O)O)ccc1C(=O)N1CCCC1.ClCCl.ClCl.F[B-](F)(F)F.NC(=O)C[C@H](N)c1nc2cc(Cl)ccc2[nH]1>>CC[NH+](C(C)C)C(C)C.CN(C)C(=O)N(C)C.CN(C)C=O.CO.Cc1cc(C(=O)N[C@@H](CC(N)=O)c2nc3cc(Cl)ccc3[nH]2)ccc1C(=O)N1CCCC1.ClCCl.ClCl.F[B-](F)(F)F.On1nnc2ccccc21"
+    },
+    "u231": {
+      "meta": {},
+      "source_id": "USPTO_US07326791B2_447492",
+      "target": "C1CCOC1.CCN(C(C)C)C(C)C.CCO.CCOC(C)=O.CN(C)C(On1nnc2ccccc21)=[N+](C)C.Cc1cc(C(=O)O)ccc1C(=O)N1CCCC1.ClCl.F[B-](F)(F)F.NC1(c2nc3cc(Cl)ccc3[nH]2)CC1>>C1CCOC1.CCO.CCOC(C)=O.CC[NH+](C(C)C)C(C)C.CN(C)C(=O)N(C)C.Cc1cc(C(=O)NC2(c3nc4cc(Cl)ccc4[nH]3)CC2)ccc1C(=O)N1CCCC1.ClCl.F[B-](F)(F)F.On1nnc2ccccc21"
+    },
+    "u232": {
+      "meta": {},
+      "source_id": "USPTO_US07332501B2_448355",
+      "target": "CN(C)C=O.Cc1[nH]c2ccccc2c1C(=O)N1CCC2(CC1)OCc1ccccc12.O=C(Cl)c1ccccc1.[H-].[Na+]>>CN(C)C=O.Cc1c(C(=O)N2CCC3(CC2)OCc2ccccc23)c2ccccc2n1C(=O)c1ccccc1.[Cl-].[H][H].[Na+]"
+    },
+    "u233": {
+      "meta": {},
+      "source_id": "USPTO_US07345180B2_450463",
+      "target": "CC(=O)OCBr.CN(C)C=O.Cl.O.O=C(O)c1c[nH]c2ccccc12.[H-].[Na+]>>CC(=O)OCn1cc(C(=O)O)c2ccccc21.CN(C)C=O.Cl.O.[Br-].[H][H].[Na+]"
+    },
+    "u234": {
+      "meta": {},
+      "source_id": "USPTO_US07348340B2_450750",
+      "target": "CC(C)(C)OC(=O)Nc1ccc2nc(-c3cccc(Cl)c3)cc(N)c2c1.ClCCl.O=C(O)C(F)(F)F>>C=C(C)C.ClCCl.Nc1ccc2nc(-c3cccc(Cl)c3)cc(N)c2c1.O=C(O)C(F)(F)F.O=C=O"
+    },
+    "u235": {
+      "meta": {},
+      "source_id": "USPTO_US07355069B2_452302",
+      "target": "CCCCCCCNCc1ccc(F)cc1F.CCN(C(C)C)C(C)C.CN(C)C(On1nnc2ccccc21)=[N+](C)C.CN(C)C=O.COC(=O)c1ccccc1CSc1ccc(CC(=O)O)cc1.F[B-](F)(F)F.On1nnc2ccccc21>>CCCCCCCN(Cc1ccc(F)cc1F)C(=O)Cc1ccc(SCc2ccccc2C(=O)OC)cc1.CC[NH+](C(C)C)C(C)C.CN(C)C(=O)N(C)C.CN(C)C=O.F[B-](F)(F)F.On1nnc2ccccc21.On1nnc2ccccc21"
+    },
+    "u236": {
+      "meta": {},
+      "source_id": "USPTO_US07371743B2_455405",
+      "target": "C1COCCO1.CC(C)(C)OC(=O)N[C@@H](CO)c1nc2cc(Br)ccc2[nH]1.CCOC(C)=O.Cl>>C1COCCO1.CC(C)(C)Cl.CCOC(C)=O.N[C@@H](CO)c1nc2cc(Br)ccc2[nH]1.O=C=O"
+    },
+    "u237": {
+      "meta": {},
+      "source_id": "USPTO_US07371773B2_455258",
+      "target": "CC(=O)OC(C)=O.COc1ccc(/C(C#N)=C/c2ccc(O)cc2)cc1OC.c1ccncc1>>CC(=O)[O-].COc1ccc(/C(C#N)=C/c2ccc(OC(C)=O)cc2)cc1OC.c1cc[nH+]cc1"
+    },
+    "u238": {
+      "meta": {},
+      "source_id": "USPTO_US07375115B2_456393",
+      "target": "C1CCOC1.CC(=O)OCCC(CCC1(CCO[Si](c2ccccc2)(c2ccccc2)C(C)(C)C)CCCCC1)(COC(C)=O)COC(C)=O.CO.Cl.O.O>>C1CCOC1.CC(=O)OCCC(CCC1(CCO)CCCCC1)(COC(C)=O)COC(C)=O.CC(C)(C)[Si]([OH2+])(c1ccccc1)c1ccccc1.CO.O.[Cl-]"
+    },
+    "u239": {
+      "meta": {},
+      "source_id": "USPTO_US07375226B2_456052",
+      "target": "CCOC(=O)c1cc2cc(OC(F)(F)F)ccc2[nH]1.CN(C)C=O.N#CCCl.O.[H-].[Na+]>>CCOC(=O)c1cc2cc(OC(F)(F)F)ccc2n1CC#N.CN(C)C=O.O.[Cl-].[H][H].[Na+]"
+    },
+    "u240": {
+      "meta": {},
+      "source_id": "USPTO_US07385061B2_458726",
+      "target": "CCOC(C)=O.CN(C)C=O.Nc1nonc1-c1nc2ccccc2[nH]1.O=C(C=Cc1ccccc1)CCl.O=C([O-])[O-].[K+].[K+]>>CCOC(C)=O.CN(C)C=O.Nc1nonc1-c1nc2ccccc2n1CC(=O)/C=C/c1ccccc1.O=C([O-])O.[Cl-].[K+].[K+]"
+    },
+    "u241": {
+      "meta": {},
+      "source_id": "USPTO_US07402581B2_461833",
+      "target": "C=CCC(CNC)c1ccc(F)cc1.CCN(C(C)C)C(C)C.ClCCl.N#Cc1cc(C(=O)Cl)c2ccccc2c1>>C=CCC(CN(C)C(=O)c1cc(C#N)cc2ccccc12)c1ccc(F)cc1.CC[NH+](C(C)C)C(C)C.ClCCl.[Cl-]"
+    },
+    "u242": {
+      "meta": {},
+      "source_id": "USPTO_US07402684B2_462207",
+      "target": "CCOC(C)=O.CN(C)C=O.COC(=O)CCCBr.Cl.Clc1ccc(Oc2ccc(OC[C@@H]3CCCN3)cc2)cc1.O.O=C([O-])[O-].[K+].[K+]>>CCOC(C)=O.CN(C)C=O.COC(=O)CCCN1CCC[C@H]1COc1ccc(Oc2ccc(Cl)cc2)cc1.Cl.O.O=C([O-])O.[Br-].[K+].[K+]"
+    },
+    "u243": {
+      "meta": {},
+      "source_id": "USPTO_US07452882B2_474208",
+      "target": "CC(C)c1cc(Cl)nnc1Cl.CS(C)=O.Cl.O.O=C([O-])[O-].OCCc1cc(Cl)c(S)c(Cl)c1.[K+].[K+]>>CC(C)c1cc(Sc2c(Cl)cc(CCO)cc2Cl)nnc1Cl.CS(C)=O.Cl.O.O=C([O-])O.[Cl-].[K+].[K+]"
+    },
+    "u244": {
+      "meta": {},
+      "source_id": "USPTO_US07456169B2_475082",
+      "target": "C1COCCO1.CO.COc1cc2c(cc1OC[C@H]1CCCN1C(=O)OC(C)(C)C)Nc1cc(-c3ccc([N+](=O)[O-])c(OC)c3)ccc1C(=O)N2.Cl>>C1C[OH+]CC[OH+]1.C=C(C)C.COc1cc2c(cc1OC[C@H]1CCCN1)Nc1cc(-c3ccc([N+](=O)[O-])c(OC)c3)ccc1C(=O)N2.C[O-].O=C=O.[Cl-]"
+    },
+    "u245": {
+      "meta": {},
+      "source_id": "USPTO_US07456315B2_475698",
+      "target": "CC(=O)O.CC1COc2cc(C(=O)NN)ccc2O1.CCC(=NNC(=O)c1ccc2c(c1C)OCCO2)C(C)(C)C.CCC(=O)C(C)(C)C.CCO.[BH3-]C#N.[Na+]>>BC#N.CC(=O)[O-].CC1COc2cc(C(=O)NN)ccc2O1.CCC(=O)C(C)(C)C.CCC(NNC(=O)c1ccc2c(c1C)OCCO2)C(C)(C)C.CCO.[Na+]"
+    },
+    "u246": {
+      "meta": {},
+      "source_id": "USPTO_US07465731B2_477761",
+      "target": "C1COCCO1.CCOC(=O)/C=C/c1ccc(N[C@@H]2CCN(C(=O)c3ccc(Cl)cc3)C2)nc1.CO.O.[Na+].[OH-]>>C1COCCO1.CC[O-].CO.O.O=C(O)/C=C/c1ccc(N[C@@H]2CCN(C(=O)c3ccc(Cl)cc3)C2)nc1.[Na+]"
+    },
+    "u247": {
+      "meta": {},
+      "source_id": "USPTO_US07488712B2_1055571",
+      "target": "CC[C@H](C)[C@H](NC(=O)[C@@H](Cc1ccc(OC)cc1)NC(=O)OC(C)(C)C)C(=O)N1CCC[C@@H]1C(=O)OCc1ccccc1.O=C(O)C(F)(F)F>>C=C(C)C.CC[C@H](C)[C@H](NC(=O)[C@H](N)Cc1ccc(OC)cc1)C(=O)N1CCC[C@@H]1C(=O)OCc1ccccc1.O=C(O)C(F)(F)F.O=C=O"
+    },
+    "u248": {
+      "meta": {},
+      "source_id": "USPTO_US07491718B2_482548",
+      "target": "BrCc1ccccc1.CN(C)C=O.Cc1c(Br)ccc(NC(=O)OC(C)(C)C)c1C(=O)O.O=C([O-])[O-].[K+].[K+]>>C[NH+](C)C=O.Cc1c(Br)ccc(NC(=O)OC(C)(C)C)c1C(=O)OCc1ccccc1.O=C([O-])[O-].[Br-].[K+].[K+]"
+    },
+    "u249": {
+      "meta": {},
+      "source_id": "USPTO_US07495007B2_1055670",
+      "target": "CC(C)Oc1ccc(F)c(F)c1C1NC(=O)CC(c2cccc(Cl)c2)C12C(=O)Nc1cc(Cl)ccc12.CN(C)C=O.COC(C)[Si](C)(C)C.ClCCCI.[H-].[Li+]>>CC(C)Oc1ccc(F)c(F)c1C1N(CCCCl)C(=O)CC(c2cccc(Cl)c2)C12C(=O)Nc1cc(Cl)ccc12.CN(C)C=O.COC(C)[Si](C)(C)C.[H][H].[I-].[Li+]"
+    },
+    "u250": {
+      "meta": {},
+      "source_id": "USPTO_US07514437B2_488310",
+      "target": "CO.COC(=O)[C@H](CC(C)C)NC(C(=O)N(C)C)c1ccc(F)cc1F.O.[Li+].[OH-]>>CC(C)C[C@H](NC(C(=O)N(C)C)c1ccc(F)cc1F)C(=O)O.CO.C[O-].O.[Li+]"
+    },
+    "u251": {
+      "meta": {},
+      "source_id": "USPTO_US07517899B2_489301",
+      "target": "CCN(CC)CC.CS(=O)(=O)Cl.ClCCl.O=C(OCC(O)C(c1ccccc1)n1ccc2ccccc21)c1ccc([N+](=O)[O-])cc1>>CC[NH+](CC)CC.CS(=O)(=O)OC(COC(=O)c1ccc([N+](=O)[O-])cc1)C(c1ccccc1)n1ccc2ccccc21.ClCCl.[Cl-]"
+    },
+    "u252": {
+      "meta": {},
+      "source_id": "USPTO_US07518000B2_489859",
+      "target": "BrCCCBr.CC(C)(C)OC(=O)n1nc(-c2cc3cc(O)ccc3n2C(=O)OC(C)(C)C)c2sccc21.O=C([O-])[O-].[Cs+].[Cs+]>>CC(C)(C)OC(=O)n1nc(-c2cc3cc(OCCCBr)ccc3n2C(=O)OC(C)(C)C)c2sccc21.O=C([O-])O.[Br-].[Cs+].[Cs+]"
+    },
+    "u253": {
+      "meta": {},
+      "source_id": "USPTO_US07524847B2_491056",
+      "target": "CC(C)(C)OC(=O)N1CCN(c2ncnc3[nH]cnc23)CC1.CCOC(C)=O.CI.CN(C)C=O.O.O=C([O-])[O-].[K+].[K+]>>CCOC(C)=O.CN(C)C=O.Cn1cnc2c(N3CCN(C(=O)OC(C)(C)C)CC3)ncnc21.O.O=C([O-])O.[I-].[K+].[K+]"
+    },
+    "u254": {
+      "meta": {},
+      "source_id": "USPTO_US07528158B2_491759",
+      "target": "C1CCOC1.CCOC(=O)Cn1[nH]c(=O)c2cc([N+](=O)[O-])ccc21.CCOC(C)=O.Cl.[Na+].[OH-]>>C1CCOC1.CCOC(C)=O.CC[O-].Cl.O=C(O)Cn1[nH]c(=O)c2cc([N+](=O)[O-])ccc21.[Na+]"
+    },
+    "u255": {
+      "meta": {},
+      "source_id": "USPTO_US07534802B2_493329",
+      "target": "Br.BrCc1ccncc1.CCN(CC)CC.CN(C)C=O.O.O=C(O)c1cccnc1S>>Br.CC[NH+](CC)CC.CN(C)C=O.O.O=C(O)c1cccnc1SCc1ccncc1.[Br-]"
+    },
+    "u256": {
+      "meta": {},
+      "source_id": "USPTO_US07534894B2_493437",
+      "target": "BrBr.CC(=O)O.COc1ccc(-c2ccc(C=O)cc2)cc1>>Br.CC(=O)O.COc1ccc(-c2ccc(C=O)cc2)cc1Br"
+    },
+    "u257": {
+      "meta": {},
+      "source_id": "USPTO_US07538132B2_494017",
+      "target": "C1CCOC1.CO.COC(=O)c1cc(C(=O)c2c(-c3ccccc3)noc2C)c[nH]1.O.O.[Li][OH]>>C1CCOC1.CO.C[O-].Cc1onc(-c2ccccc2)c1C(=O)c1c[nH]c(C(=O)O)c1.O.O.[Li+]"
+    },
+    "u258": {
+      "meta": {},
+      "source_id": "USPTO_US07572808B2_502730",
+      "target": "CN(C)C=O.Cc1nc(C(F)(F)F)ccc1CCl.N#Cc1ccc(-c2ccn3c(=O)[nH]nc3c2Br)cc1.O=C([O-])[O-].[K+].[K+]>>CN(C)C=O.Cc1nc(C(F)(F)F)ccc1Cn1nc2c(Br)c(-c3ccc(C#N)cc3)ccn2c1=O.O=C([O-])O.[Cl-].[K+].[K+]"
+    },
+    "u259": {
+      "meta": {},
+      "source_id": "USPTO_US07576111B2_504074",
+      "target": "C1CCOC1.CCN(CC)CC.Nc1ccc(N2C[C@H](CNC(=O)c3ccc(Cl)s3)OC2=O)cc1.O=C(Cl)CCCCCl>>C1CCOC1.CC[NH+](CC)CC.O=C(CCCCCl)Nc1ccc(N2C[C@H](CNC(=O)c3ccc(Cl)s3)OC2=O)cc1.[Cl-]"
+    },
+    "u260": {
+      "meta": {},
+      "source_id": "USPTO_US07576222B2_504582",
+      "target": "CC#CCOc1ccc(S(=O)(=O)NC(Cc2c[nH]c3ccc(C)cc23)C(=O)O)cc1.CN(C)C=O.COc1ccc(CCl)cc1.[H-].[Na+]>>CC#CCOc1ccc(S(=O)(=O)NC(Cc2cn(Cc3ccc(OC)cc3)c3ccc(C)cc23)C(=O)O)cc1.CN(C)C=O.[Cl-].[H][H].[Na+]"
+    },
+    "u261": {
+      "meta": {},
+      "source_id": "USPTO_US07579341B2_506087",
+      "target": "CCOC(=O)CCCN1CCC(N2CCN(C(=O)[C@@H](Cc3cc(Cl)c(N)c(C(F)(F)F)c3)OC(=O)N3CCC(N4CCc5ccccc5NC4=O)CC3)CC2)CC1.[Li+].[OH-]>>CC[O-].Nc1c(Cl)cc(C[C@@H](OC(=O)N2CCC(N3CCc4ccccc4NC3=O)CC2)C(=O)N2CCN(C3CCN(CCCC(=O)O)CC3)CC2)cc1C(F)(F)F.[Li+]"
+    },
+    "u262": {
+      "meta": {},
+      "source_id": "USPTO_US07579351B2_505485",
+      "target": "COCCBr.O=C1NCCCn2c1cc1cc(OCCCN3CCCC3)ccc12.[H-].[Na+]>>COCCN1CCCn2c(cc3cc(OCCCN4CCCC4)ccc32)C1=O.[Br-].[H][H].[Na+]"
+    },
+    "u263": {
+      "meta": {},
+      "source_id": "USPTO_US07595321B2_510719",
+      "target": "CC#N.CCN=C=NCCCN(C)C.Cl.NCCc1cccs1.Nc1ncc(Br)nc1C(=O)O.O.On1nnc2ccccc21>>CC#N.CCNC(=O)NCCCN(C)C.Cl.Nc1ncc(Br)nc1C(=O)NCCc1cccs1.O.On1nnc2ccccc21"
+    },
+    "u264": {
+      "meta": {},
+      "source_id": "USPTO_US07598249B2_511340",
+      "target": "FC1(F)Oc2ccc(CN3CCNCC3)cc2O1.O=C(Nc1ccncn1)Oc1ccccc1>>O=C(Nc1ccncn1)N1CCN(Cc2ccc3c(c2)OC(F)(F)O3)CC1.Oc1ccccc1"
+    },
+    "u265": {
+      "meta": {},
+      "source_id": "USPTO_US07601844B2_513471",
+      "target": "CC(C)C(Br)C(=O)O.CCN(C(C)C)C(C)C.CCN=C=NCCCN(C)C.CCOCC.CN(C)C=O.Cl.Clc1ccc(C2CCNCC2)cc1.On1nnc2ccccc21>>CC(C)C(Br)C(=O)N1CCC(c2ccc(Cl)cc2)CC1.CCN(C(C)C)C(C)C.CCNC(=O)NCCCN(C)C.CCOCC.CN(C)C=O.Cl.On1nnc2ccccc21"
+    },
+    "u266": {
+      "meta": {},
+      "source_id": "USPTO_US07608629B2_514660",
+      "target": "CC(C)n1cc(CCOS(C)(=O)=O)cn1.CN(C)C=O.O=C(Nc1cccc(OC2CCNCC2)n1)c1c(F)cc(F)cc1F.O=C([O-])O.[Na+]>>CC(C)n1cc(CCN2CCC(Oc3cccc(NC(=O)c4c(F)cc(F)cc4F)n3)CC2)cn1.CN(C)C=O.CS(=O)(=O)[O-].O=C(O)O.[Na+]"
+    },
+    "u267": {
+      "meta": {},
+      "source_id": "USPTO_US07622487B2_518774",
+      "target": "CC#N.CCN(CC)CC.CN=C=S.Cl.FC(F)(F)c1cc(CO[C@H]2CCNC[C@H]2c2ccccc2)cc(C(F)(F)F)c1.O>>CC#N.CC[NH+](CC)CC.CNC(=S)N1CC[C@H](OCc2cc(C(F)(F)F)cc(C(F)(F)F)c2)[C@H](c2ccccc2)C1.Cl.[OH-]"
+    },
+    "u268": {
+      "meta": {},
+      "source_id": "USPTO_US07625922B2_520154",
+      "target": "CN(C)C=O.C[S-].O.O=C([O-])[O-].O=[N+]([O-])c1ccc(O)cc1F.[K+].[K+].[Na+]>>CN(C)C=O.CSc1cc(O)ccc1[N+](=O)[O-].O.O=C([O-])[O-].[F-].[K+].[K+].[Na+]"
+    },
+    "u269": {
+      "meta": {},
+      "source_id": "USPTO_US07629294B2_520928",
+      "target": "C1COCCO1.COC(=O)c1cnn2c(N[C@H](C)C(C)C)c(-c3ccc(C#N)cc3Cl)c(Cl)nc12.Cl.O.[K+].[OH-]>>C1COCCO1.CC(C)[C@@H](C)Nc1c(-c2ccc(C#N)cc2Cl)c(Cl)nc2c(C(=O)O)cnn12.C[O-].Cl.O.[K+]"
+    },
+    "u270": {
+      "meta": {},
+      "source_id": "USPTO_US07629375B2_521000",
+      "target": "COCOc1ccc(CO)cc1Br.ClCCl.O=S(Cl)Cl.c1ccncc1>>COCOc1ccc(CCl)cc1Br.ClCCl.O=S=O.[Cl-].c1cc[nH+]cc1"
+    },
+    "u271": {
+      "meta": {},
+      "source_id": "USPTO_US07629462B2_521115",
+      "target": "CCOC(C)=O.CS(C)=O.CSc1nc(Cl)c(C#N)c(Cl)n1.Nc1c(F)cccc1F.Nc1c(F)cccc1F.[H-].[H-].[Na+]>>CCOC(C)=O.CS(C)=O.CSc1nc(Cl)c(C#N)c(Nc2c(F)cccc2F)n1.Nc1c(F)cccc1F.[Cl-].[H-].[H][H].[Na+]"
+    },
+    "u272": {
+      "meta": {},
+      "source_id": "USPTO_US07642263B2_524324",
+      "target": "C1CCOC1.CC(C)OC(=O)/N=N/C(=O)OC(C)C.CC(C)OC(=O)/N=N/C(=O)OC(C)C.COC(=O)c1cc(O)cc(OCc2ccccc2)c1.OC(CF)CF.OC(CF)CF.c1ccc(P(c2ccccc2)c2ccccc2)cc1>>C1CCOC1.CC(C)OC(=O)/N=N/C(=O)OC(C)C.CC(C)OC(=O)NNC(=O)OC(C)C.COC(=O)c1cc(OCc2ccccc2)cc(OC(CF)CF)c1.O=P(c1ccccc1)(c1ccccc1)c1ccccc1.OC(CF)CF"
+    },
+    "u273": {
+      "meta": {},
+      "source_id": "USPTO_US07649093B2_526103",
+      "target": "CN(C)C=O.Cc1cc2ccccc2c(O)c1-c1ccccc1.O=Cc1ccc(F)cc1.[H-].[Na+]>>CN(C)C=O.Cc1cc2ccccc2c(Oc2ccc(C=O)cc2)c1-c1ccccc1.[F-].[H][H].[Na+]"
+    },
+    "u274": {
+      "meta": {},
+      "source_id": "USPTO_US07649093B2_526233",
+      "target": "CCOC(=O)CCCBr.CN(C)C=O.COc1ccc2c(Oc3ccc(O)cc3)c(-c3ccccc3)c(C)cc2c1.O=C([O-])[O-].[Cs+].[Cs+]>>CCOC(=O)CCCOc1ccc(Oc2c(-c3ccccc3)c(C)cc3cc(OC)ccc23)cc1.C[NH+](C)C=O.O=C([O-])[O-].[Br-].[Cs+].[Cs+]"
+    },
+    "u275": {
+      "meta": {},
+      "source_id": "USPTO_US07652022B2_526652",
+      "target": "C1COCCO1.FC(F)(F)c1cc(Cl)ncn1.Nc1ccc(O)cc1.[H-].[H][H].[Na+]>>C1COCCO1.Nc1ccc(Oc2cc(C(F)(F)F)ncn2)cc1.[Cl-].[H][H].[H][H].[Na+]"
+    },
+    "u276": {
+      "meta": {},
+      "source_id": "USPTO_US07674819B2_532055",
+      "target": "COc1ccc(CNC(=O)C(Oc2ccc(C#N)c(C(F)(F)F)c2)C(C)(C)CO)c(OC)c1.CS(=O)(=O)Cl.c1ccncc1>>COc1ccc(CNC(=O)C(Oc2ccc(C#N)c(C(F)(F)F)c2)C(C)(C)COS(C)(=O)=O)c(OC)c1.[Cl-].c1cc[nH+]cc1"
+    },
+    "u277": {
+      "meta": {},
+      "source_id": "USPTO_US07687526B2_534500",
+      "target": "CCO.COC(=O)C[C@H](C=C(C)C)c1ccc(OCc2ccc3c(c2)C(C)(C)CCC3(C)C)cc1.O.[Na+].[OH-]>>CC(C)=C[C@@H](CC(=O)O)c1ccc(OCc2ccc3c(c2)C(C)(C)CCC3(C)C)cc1.CCO.C[O-].O.[Na+]"
+    },
+    "u278": {
+      "meta": {},
+      "source_id": "USPTO_US07696215B2_537682",
+      "target": "CCN(C(C)C)C(C)C.CN(C)C=O.Cc1ccc(C(=O)O)cc1-n1cnc2ccc(N3CCN(C(C)C)CC3)cc2c1=O.ClCCl.Nc1ccon1.O=S(Cl)Cl>>CCN(C(C)C)C(C)C.CN(C)C=O.Cc1ccc(C(=O)Nc2ccon2)cc1-n1cnc2ccc(N3CCN(C(C)C)CC3)cc2c1=O.Cl.Cl.ClCCl.O=S=O"
+    },
+    "u279": {
+      "meta": {},
+      "source_id": "USPTO_US07700628B2_1059228",
+      "target": "CC(C)(C)OC(=O)NCCOc1cc(N2CCOCC2)ccc1C(=O)Nc1cc(F)ccc1C(=O)Nc1ccc(Cl)cn1.COc1ccccc1.ClCCl.O=C(O)C(F)(F)F>>C=C(C)C.COc1ccccc1.ClCCl.NCCOc1cc(N2CCOCC2)ccc1C(=O)Nc1cc(F)ccc1C(=O)Nc1ccc(Cl)cn1.O=C(O)C(F)(F)F.O=C=O"
+    },
+    "u280": {
+      "meta": {},
+      "source_id": "USPTO_US07700641B2_540063",
+      "target": "CC1(C)COc2cc(OCc3ccccc3)ccc21.CO.[H][H].[Pd]>>CC1(C)COc2cc(O)ccc21.CO.Cc1ccccc1.[Pd]"
+    },
+    "u281": {
+      "meta": {},
+      "source_id": "USPTO_US07704995B2_541356",
+      "target": "BrCCc1ccccc1.CCOC(C)=O.CN(C)C=O.CNC(=O)c1nc(-c2cccc(O)c2)cnc1N.O=C([O-])[O-].[Cs+].[Cs+]>>CCOC(C)=O.CNC(=O)c1nc(-c2cccc(OCCc3ccccc3)c2)cnc1N.C[NH+](C)C=O.O=C([O-])[O-].[Br-].[Cs+].[Cs+]"
+    },
+    "u282": {
+      "meta": {},
+      "source_id": "USPTO_US07705053B2_541036",
+      "target": "COc1ccc(C(=O)O)cc1/C=C/c1ccc(OC(F)(F)F)cc1.Nn1cnnc1>>COc1ccc(C(=O)Nn2cnnc2)cc1/C=C/c1ccc(OC(F)(F)F)cc1.O"
+    },
+    "u283": {
+      "meta": {},
+      "source_id": "USPTO_US07713996B2_543159",
+      "target": "CC(C)(C)OC(=O)c1ccc(NC(=O)c2ccc3cc[nH]c3c2)cc1.CCCC[N+](CCCC)(CCCC)CCCC.COc1ccc(C)cc1S(=O)(=O)Cl.O=S(=O)([O-])O.[Na+].[OH-]>>CCCC[N+](CCCC)(CCCC)CCCC.COc1ccc(C)cc1S(=O)(=O)n1ccc2ccc(C(=O)Nc3ccc(C(=O)OC(C)(C)C)cc3)cc21.O.O=S(=O)([O-])O.[Cl-].[Na+]"
+    },
+    "u284": {
+      "meta": {},
+      "source_id": "USPTO_US07718808B2_545311",
+      "target": "CCOC(=O)C1CCN(C(=O)N(C)C)CC1.CO.O.O.[Li+].[OH-]>>CC[O-].CN(C)C(=O)N1CCC(C(=O)O)CC1.CO.O.O.[Li+]"
+    },
+    "u285": {
+      "meta": {},
+      "source_id": "USPTO_US07727985B2_547296",
+      "target": "CC1(C)CN[C@H](C(=O)O)CO1.CCN=C=NCCCN(C)C.CO.C[C@@H](CN1CC(C)(C)OC[C@H]1C(=O)O)NC(=O)OC(C)(C)C.Cc1cncc2[nH]c3c(N)cc(Cl)cc3c12.ClCCl.c1ccncc1>>CC1(C)CN[C@H](C(=O)O)CO1.CCNC(=O)NCCCN(C)C.CO.Cc1cncc2[nH]c3c(NC(=O)[C@@H]4COC(C)(C)CN4C[C@H](C)NC(=O)OC(C)(C)C)cc(Cl)cc3c12.ClCCl.c1ccncc1"
+    },
+    "u286": {
+      "meta": {},
+      "source_id": "USPTO_US07741327B2_551981",
+      "target": "CCOC(=O)/C=C(\\C)Oc1cccc(OC(F)(F)F)c1.ClC(Cl)(Cl)Cl.O.O=C(OOC(=O)c1ccccc1)c1ccccc1.O=C1CCC(=O)N1Br>>CCOC(=O)/C=C(\\CBr)Oc1cccc(OC(F)(F)F)c1.ClC(Cl)(Cl)Cl.O.O=C(OOC(=O)c1ccccc1)c1ccccc1.O=C1CCC(=O)N1"
+    },
+    "u287": {
+      "meta": {},
+      "source_id": "USPTO_US07741341B2_551521",
+      "target": "C1CCOC1.CCOC(=O)c1c(F)ccc([N+](=O)[O-])c1N.Cl.OCC(F)(F)F.[H-].[Na+]>>C1CCOC1.CCOC(=O)c1c(OCC(F)(F)F)ccc([N+](=O)[O-])c1N.Cl.[F-].[H][H].[Na+]"
+    },
+    "u288": {
+      "meta": {},
+      "source_id": "USPTO_US07745641B2_553434",
+      "target": "CC#N.CC(C)(C)OC(=O)n1c(-c2ccc(O)c3c2C(=O)NC3)cc2cc(CN3CCCCC3)ccc21.CCN(CC)CC.COc1ccc(S(=O)(=O)Cl)c(OC)c1>>CC#N.CC[NH+](CC)CC.COc1ccc(S(=O)(=O)Oc2ccc(-c3cc4cc(CN5CCCCC5)ccc4n3C(=O)OC(C)(C)C)c3c2CNC3=O)c(OC)c1.[Cl-]"
+    },
+    "u289": {
+      "meta": {},
+      "source_id": "USPTO_US07754728B2_554684",
+      "target": "CCCCOc1nc(N)c2nc(O)n(Cc3cccc(C(=O)OC)c3)c2n1.Cl.[Na+].[OH-]>>CCCCOc1nc(N)c2nc(O)n(Cc3cccc(C(=O)O)c3)c2n1.C[O-].Cl.[Na+]"
+    },
+    "u290": {
+      "meta": {},
+      "source_id": "USPTO_US07759379B2_555671",
+      "target": "CC1(C)C(=O)N(c2ccc(OC(F)(F)F)c(N)c2)C(=O)N1Cc1ccncc1.CCN(C(C)C)C(C)C.ClCCCl.O=C(Cl)CCl>>CC1(C)C(=O)N(c2ccc(OC(F)(F)F)c(NC(=O)CCl)c2)C(=O)N1Cc1ccncc1.CC[NH+](C(C)C)C(C)C.ClCCCl.[Cl-]"
+    },
+    "u291": {
+      "meta": {},
+      "source_id": "USPTO_US07790751B2_562648",
+      "target": "CC(=O)O.CC(=O)O[BH-](OC(C)=O)OC(C)=O.ClC(Cl)Cl.ClCCCl.O=CCc1ccccc1.O=S(=O)(c1cccc2ccccc12)c1n[nH]c2ccc(OC3CCNCC3)cc12.[Na+]>>CC(=O)OB(OC(C)=O)OC(C)=O.CC(=O)[O-].ClC(Cl)Cl.ClCCCl.O.O=S(=O)(c1cccc2ccccc12)c1n[nH]c2ccc(OC3CCN(CCc4ccccc4)CC3)cc12.[Na+]"
+    },
+    "u292": {
+      "meta": {},
+      "source_id": "USPTO_US07803816B2_565762",
+      "target": "CCOc1nc2cc(C)ccc2n1C1CCN(C(=O)OC(C)(C)C)CC1.ClCCl.O=C(O)C(F)(F)F>>C=C(C)C.CCOc1nc2cc(C)ccc2n1C1CCNCC1.ClCCl.O=C(O)C(F)(F)F.O=C=O"
+    },
+    "u293": {
+      "meta": {},
+      "source_id": "USPTO_US07807690B2_567677",
+      "target": "C1CCOC1.CCCC[N+](CCCC)(CCCC)CCCC.CCOC(C)=O.CCc1cc(O[Si](C)(C)C(C)(C)C)c(F)c(C(=Nc2ccc(Br)c(CNC(=O)OC(C)(C)C)c2)C(=NC(=O)OC)SC)c1.O.[F-]>>C1CCOC1.CC(C)(C)[Si](C)(C)F.CCCC[N+](CCCC)(CCCC)CCCC.CCOC(C)=O.CCc1cc(O)c(F)c(C(=Nc2ccc(Br)c(CNC(=O)OC(C)(C)C)c2)C(=NC(=O)OC)SC)c1.[OH-]"
+    },
+    "u294": {
+      "meta": {},
+      "source_id": "USPTO_US07812160B2_568782",
+      "target": "C1CCOC1.CN(C)c1nc(Cc2ccc(NC(=O)c3ccc4ccccc4c3)cc2)nc(Cl)c1CC(=O)O.N.O=C(n1ccnc1)n1ccnc1>>C1CCOC1.CN(C)c1nc(Cc2ccc(NC(=O)c3ccc4ccccc4c3)cc2)nc(Cl)c1CC(N)=O.O=C=O.c1c[nH]cn1.c1c[nH]cn1"
+    },
+    "u295": {
+      "meta": {},
+      "source_id": "USPTO_US07816475B2_569341",
+      "target": "CCNC.ClCCCCCCOc1ccc(Br)cc1.O.[Na+].[OH-]>>CCN(C)CCCCCCOc1ccc(Br)cc1.O.O.[Cl-].[Na+]"
+    },
+    "u296": {
+      "meta": {},
+      "source_id": "USPTO_US07820654B2_570144",
+      "target": "CCCCO.CS(=O)(=O)c1ccc(Nc2cc(Cl)nc(-c3ccccc3)n2)cc1.CS(=O)(=O)c1ccc(Nc2cc(Cl)nc(-c3ccccc3)n2)cc1.OC1CCNCC1>>CCCCO.CS(=O)(=O)c1ccc(Nc2cc(N3CCC(O)CC3)nc(-c3ccccc3)n2)cc1.CS(=O)(=O)c1ccc([NH2+]c2cc(Cl)nc(-c3ccccc3)n2)cc1.[Cl-]"
+    },
+    "u297": {
+      "meta": {},
+      "source_id": "USPTO_US07820665B2_570691",
+      "target": "CC(=O)Nc1nc2ccc(-c3cnc(Cl)c(NS(C)(=O)=O)c3)nn2c1-c1ccncc1.CS(=O)(=O)Nc1cc(-c2ccc3nc(N)c(-c4cccc(F)c4)n3n2)cnc1Cl.[Na+].[OH-]>>CC(=O)[O-].CS(=O)(=O)Nc1cc(-c2ccc3nc(N)c(-c4cccc(F)c4)n3n2)cnc1Cl.CS(=O)(=O)Nc1cc(-c2ccc3nc(N)c(-c4ccncc4)n3n2)cnc1Cl.[Na+]"
+    },
+    "u298": {
+      "meta": {},
+      "source_id": "USPTO_US07834052B2_573641",
+      "target": "COC(=O)c1cc(C)c2c(c1)S(=O)(=O)Cc1cc(N)cc(Cl)c1O2.ClCCl.O=C(Cl)CCl.c1ccncc1>>COC(=O)c1cc(C)c2c(c1)S(=O)(=O)Cc1cc(NC(=O)CCl)cc(Cl)c1O2.ClCCl.[Cl-].c1cc[nH+]cc1"
+    },
+    "u299": {
+      "meta": {},
+      "source_id": "USPTO_US07842698B2_575299",
+      "target": "C=Cc1ccc2ncn(-c3ccc4c(c3)CCN4)c2n1.CCN(C(C)C)C(C)C.ClCCl.O=S(=O)(Cl)CCl>>C=Cc1ccc2ncn(-c3ccc4c(c3)CCN4S(=O)(=O)CCl)c2n1.CC[NH+](C(C)C)C(C)C.ClCCl.[Cl-]"
+    },
+    "u300": {
+      "meta": {},
+      "source_id": "USPTO_US07851493B2_578666",
+      "target": "CN(C)C=O.FC(F)(F)c1ccc(-c2nc(CCCOCc3ccccc3)c(CCl)s2)cc1.N#Cc1ccc(O)cc1F.[H-].[Na+]>>C[NH+](C)C=O.N#Cc1ccc(OCc2sc(-c3ccc(C(F)(F)F)cc3)nc2CCCOCc2ccccc2)cc1F.[Cl-].[H-].[Na+]"
+    },
+    "u301": {
+      "meta": {},
+      "source_id": "USPTO_US07855294B2_579752",
+      "target": "CCN(CC)CC.COC(=O)Cl.Cc1ccccc1[C@H]1CCN(Cc2ccccc2)C[C@@H]1CN.ClC(Cl)Cl.[Na+].[OH-]>>CC[NH+](CC)CC.COC(=O)NC[C@H]1CN(Cc2ccccc2)CC[C@@H]1c1ccccc1C.ClC(Cl)Cl.[Cl-].[Na+].[OH-]"
+    },
+    "u302": {
+      "meta": {},
+      "source_id": "USPTO_US07858781B2_581452",
+      "target": "CCO.CCOC(=O)c1cc2c(OC(C)C(C)C)cccc2[nH]1.[K+].[OH-]>>CC(C)C(C)Oc1cccc2[nH]c(C(=O)O)cc12.CCO.CC[O-].[K+]"
+    },
+    "u303": {
+      "meta": {},
+      "source_id": "USPTO_US07872031B2_584229",
+      "target": "CN(C)C=O.ClCCN1CCCC1.Ic1cn[nH]c1.[H-].[Na+]>>CN(C)C=O.Ic1cnn(CCN2CCCC2)c1.[Cl-].[H][H].[Na+]"
+    },
+    "u304": {
+      "meta": {},
+      "source_id": "USPTO_US07875715B2_585193",
+      "target": "CC(=O)O.CO.ClCCl.NC1CCN(CCn2c(=O)n[n+]([O-])c3ccc(Cl)cc32)CC1.O=Cc1cc2c(cn1)OCCO2.[BH3-]OC(C)=O.[Na+]>>BOC(C)=O.CC(=O)[O-].CO.ClCCl.O.O=c1n[n+]([O-])c2ccc(Cl)cc2n1CCN1CCC(NCc2cc3c(cn2)OCCO3)CC1.[Na+]"
+    },
+    "u305": {
+      "meta": {},
+      "source_id": "USPTO_US07893056B2_589587",
+      "target": "C1CCOC1.CCN(CC)CC.CCN(CC)CC.CNCc1nccs1.CSc1nc(Cl)c(F)c(Cl)n1.O>>C1CCOC1.CCN(CC)CC.CC[NH+](CC)CC.CSc1nc(Cl)c(F)c(N(C)Cc2nccs2)n1.O.[Cl-]"
+    },
+    "u306": {
+      "meta": {},
+      "source_id": "USPTO_US07893270B2_590109",
+      "target": "CC#N.CCN(C(C)C)C(C)C.CS(=O)(=O)c1ccc(C(=O)O)c([N+](=O)[O-])c1.O=C1C=C(Cl)CCC1.[Cl-].[Cl-].[Zn+2]>>CC#N.CC[NH+](C(C)C)C(C)C.CS(=O)(=O)c1ccc(C(=O)OC2=CC(=O)CCC2)c([N+](=O)[O-])c1.[Cl-].[Cl-].[Cl-].[Zn+2]"
+    },
+    "u307": {
+      "meta": {},
+      "source_id": "USPTO_US07893278B2_590121",
+      "target": "CCN(CC)CC.COc1ccc(C2=N[C@@H](c3ccc(Cl)cc3)[C@@H](c3ccc(Cl)cc3)N2)c(OC(C)C)c1.ClCCl.O=C(Cl)Cl>>CC[NH+](CC)CC.COc1ccc(C2=NC(c3ccc(Cl)cc3)C(c3ccc(Cl)cc3)N2C(=O)Cl)c(OC(C)C)c1.ClCCl.[Cl-]"
+    },
+    "u308": {
+      "meta": {},
+      "source_id": "USPTO_US07897631B2_1062562",
+      "target": "C#CCc1c[nH]c(N)n1.Cl.[N-]=[N+]=NCc1ccoc1>>Cl.Nc1nc(Cc2cn(Cc3ccoc3)nn2)c[nH]1"
+    },
+    "u309": {
+      "meta": {},
+      "source_id": "USPTO_US07906504B2_593076",
+      "target": "C1CCOC1.CO.COC(=O)c1cc(OC)ccc1/C=C/c1cccc(Cl)c1.O.O.[Li+].[OH-]>>C1CCOC1.CO.COc1ccc(/C=C/c2cccc(Cl)c2)c(C(=O)O)c1.C[O-].O.O.[Li+]"
+    },
+    "u310": {
+      "meta": {},
+      "source_id": "USPTO_US07906517B2_593812",
+      "target": "CCCC(=O)N(CC)c1ccc(C(F)(F)F)cc1CN(Cc1cc(C(F)(F)F)cc(C(F)(F)F)c1)c1ncc(OCCCC(=O)OCC)cn1.CCO.CCOC(C)=O.[Na+].[OH-]>>CCCC(=O)N(CC)c1ccc(C(F)(F)F)cc1CN(Cc1cc(C(F)(F)F)cc(C(F)(F)F)c1)c1ncc(OCCCC(=O)O)cn1.CCO.CCOC(C)=O.CC[O-].[Na+]"
+    },
+    "u311": {
+      "meta": {},
+      "source_id": "USPTO_US07910595B2_594857",
+      "target": "CCOC(=O)c1cc([N+](=O)[O-])c(Sc2ccc(O)cc2)s1.CO.Cl.O.[Li+].[OH-]>>CC[O-].CO.Cl.O.O=C(O)c1cc([N+](=O)[O-])c(Sc2ccc(O)cc2)s1.[Li+]"
+    },
+    "u312": {
+      "meta": {},
+      "source_id": "USPTO_US07915433B2_595838",
+      "target": "CC(=O)O.CO.ClCCCl.N[C@H]1CC[C@@H](C(c2ccccc2)c2ccccc2)OC1.O=Cc1ccc(F)cc1.[BH3-]C#N.[Na+]>>BC#N.CC(=O)[O-].CO.ClCCCl.Fc1ccc(CN[C@H]2CC[C@@H](C(c3ccccc3)c3ccccc3)OC2)cc1.O.[Na+]"
+    },
+    "u313": {
+      "meta": {},
+      "source_id": "USPTO_US07919468B2_596416",
+      "target": "C(=NC1CCCCC1)=NC1CCCCC1.C1CCOC1.COC(=O)[C@@H](N)Cc1c[nH]c2ccccc12.C[C@H](NC(=O)[C@H](Cc1ccc(OCc2ccccc2)cc1)NC(=O)OC(C)(C)C)C(=O)O.Cl.On1nnc2ccccc21>>C1CCOC1.COC(=O)[C@H](Cc1c[nH]c2ccccc12)NC(=O)[C@H](C)NC(=O)[C@H](Cc1ccc(OCc2ccccc2)cc1)NC(=O)OC(C)(C)C.Cl.O=C(NC1CCCCC1)NC1CCCCC1.On1nnc2ccccc21"
+    },
+    "u314": {
+      "meta": {},
+      "source_id": "USPTO_US07919653B2_596983",
+      "target": "CCN(CC)CC.CCN=C=NCCCN(C)C.CCOC(C)=O.CN(C)C=O.Cl.Cl.NCCNC(=O)OCC1c2ccccc2-c2ccccc21.O.O=C(O)[C@H](O)[C@@H](O)C(=O)O.On1nnc2ccccc21>>CCN(CC)CC.CCNC(=O)NCCCN(C)C.CCOC(C)=O.CN(C)C=O.Cl.Cl.O.O=C(NCCNC(=O)C(O)C(O)C(=O)O)OCC1c2ccccc2-c2ccccc21.On1nnc2ccccc21"
+    },
+    "u315": {
+      "meta": {},
+      "source_id": "USPTO_US07928225B2_598466",
+      "target": "CN(C)C=O.O=C(O)CCl.OCCc1ccc(Br)cc1.[H-].[Na+]>>C[NH+](C)C=O.O=C(O)COCCc1ccc(Br)cc1.[Cl-].[H-].[Na+]"
+    },
+    "u316": {
+      "meta": {},
+      "source_id": "USPTO_US07932281B2_600234",
+      "target": "CC(=O)O.CCCN(CCC)CCCCc1nc2ccc(CNCc3ncc[nH]3)cc2n1CCC.CO.Cn1ccnc1C=O.[BH3-]C#N.[Na+]>>BC#N.CC(=O)[O-].CCCN(CCC)CCCCc1nc2ccc(CN(Cc3ncc[nH]3)Cc3nccn3C)cc2n1CCC.CO.O.[Na+]"
+    },
+    "u317": {
+      "meta": {},
+      "source_id": "USPTO_US07943774B2_603927",
+      "target": "CO.COP(=O)(OC)C(=[N+]=[N-])C(C)=O.Cc1cc(C(F)(F)F)nn1CC(=O)N1CCC(c2nc(C=O)cs2)CC1.O=C([O-])[O-].[K+].[K+]>>C#Cc1csc(C2CCN(C(=O)Cn3nc(C(F)(F)F)cc3C)CC2)n1.CC(=O)OC(=O)[O-].CO.COP(=O)([O-])OC.N#N.[K+].[K+]"
+    },
+    "u318": {
+      "meta": {},
+      "source_id": "USPTO_US07951803B2_605327",
+      "target": "CC(C)(C)OC(=O)OC(=O)OC(C)(C)C.CCN(CC)CC.CCNCc1ccc([N+](=O)[O-])cc1.ClCCl>>CC(C)(C)O.CCN(CC)CC.CCN(Cc1ccc([N+](=O)[O-])cc1)C(=O)OC(C)(C)C.ClCCl.O=C=O"
+    },
+    "u319": {
+      "meta": {},
+      "source_id": "USPTO_US07968563B2_608828",
+      "target": "CCN(CC)CC.CN(C)C=O.CON.Cl.Nc1nc2cc(OCc3ccccc3)ccc2c2c1nc(CCl)n2CC1CCOCC1>>CC[NH+](CC)CC.CN(C)C=O.CONCc1nc2c(N)nc3cc(OCc4ccccc4)ccc3c2n1CC1CCOCC1.Cl.[Cl-]"
+    },
+    "u320": {
+      "meta": {},
+      "source_id": "USPTO_US07998988B2_617000",
+      "target": "CC(C)(C)c1ccc(CCl)cc1.CC(C)=O.COC(=O)c1cc(F)ccc1O.O=C([O-])[O-].[I-].[K+].[K+].[K+]>>CC(C)=O.COC(=O)c1cc(F)ccc1OCc1ccc(C(C)(C)C)cc1.O=C([O-])O.[Cl-].[I-].[K+].[K+].[K+]"
+    },
+    "u321": {
+      "meta": {},
+      "source_id": "USPTO_US08022223B2_624818",
+      "target": "C1CCOC1.CC(=O)CN.CCN(C(C)C)C(C)C.CCN=C=NCCCN(C)C.Cl.O.O=C(O)CCc1csc(Nc2ncc(Br)cc2Oc2ccccc2)n1.On1nnc2ccccc21>>C1CCOC1.CC(=O)CNC(=O)CCc1csc(Nc2ncc(Br)cc2Oc2ccccc2)n1.CCN(C(C)C)C(C)C.CCNC(=O)NCCCN(C)C.Cl.O.On1nnc2ccccc21"
+    },
+    "u322": {
+      "meta": {},
+      "source_id": "USPTO_US08026237B2_625443",
+      "target": "C1CCOC1.CCOC(=O)c1ccc(NC(=O)c2cc(C)n(-c3ccccc3C(F)(F)F)c2C)cc1.CO.O.O.[Li+].[OH-]>>C1CCOC1.CC[O-].CO.Cc1cc(C(=O)Nc2ccc(C(=O)O)cc2)c(C)n1-c1ccccc1C(F)(F)F.O.O.[Li+]"
+    },
+    "u323": {
+      "meta": {},
+      "source_id": "USPTO_US08030334B2_627162",
+      "target": "CC(C)(C)OC(=O)n1c(-c2cncc(OS(=O)(=O)N3CCCC3)c2)cc2ccc(Cl)cc21.ClCCl.O=C(O)C(F)(F)F.O=C([O-])O.[Na+]>>C=C(C)C.ClCCl.O=C(O)C(F)(F)F.O=C([O-])O.O=C=O.O=S(=O)(Oc1cncc(-c2cc3ccc(Cl)cc3[nH]2)c1)N1CCCC1.[Na+]"
+    },
+    "u324": {
+      "meta": {},
+      "source_id": "USPTO_US08039460B2_629552",
+      "target": "CC#N.CCN(CC)CC.CCN=C=NCCCN(C)C.COc1ccc(CNCC(CCCC(=O)O)c2cccc(F)c2F)c(OC)c1.Cl.Cl.O.On1nnc2ccccc21.[Na]>>CC#N.CCN(CC)CC.CCNC(=O)NCCCN(C)C.COc1ccc(CN2CC(c3cccc(F)c3F)CCCC2=O)c(OC)c1.Cl.Cl.O.On1nnc2ccccc21.[Na]"
+    },
+    "u325": {
+      "meta": {},
+      "source_id": "USPTO_US08039469B2_630201",
+      "target": "CC(C)=O.CC(C)=O.Cl.O.O.O=C([O-])O.O=C([O-])O.O=[N+]([O-])c1ccc(-c2nc(Cl)nc(Cl)n2)cc1.OC[C@@H]1CC[C@H](CO)N1.[Na+]>>CC(C)=O.CC(C)=O.Cl.O.O.O=C(O)O.O=C([O-])O.O=[N+]([O-])c1ccc(-c2nc(Cl)nc(N3[C@H](CO)CC[C@@H]3CO)n2)cc1.[Cl-].[Na+]"
+    },
+    "u326": {
+      "meta": {},
+      "source_id": "USPTO_US08039493B2_629755",
+      "target": "BrCc1cccc(Br)c1.CC(=O)N(C)C.CC(C)CNS(=O)(=O)c1ccccc1Cl.CCCC[N+](CCCC)(CCCC)CCCC.O=C([O-])[O-].[Cs+].[Cs+].[I-]>>CC(=O)N(C)C.CC(C)CN(Cc1cccc(Br)c1)S(=O)(=O)c1ccccc1Cl.CCCC[N+](CCCC)(CCCC)CCCC.O=C([O-])O.[Br-].[Cs+].[Cs+].[I-]"
+    },
+    "u327": {
+      "meta": {},
+      "source_id": "USPTO_US08053435B2_633051",
+      "target": "CC(C)(C)OC(=O)N1CCC(NC/C(=C/c2ccc(C(=O)NO)cc2)COc2cccc3ccccc23)C1.ClCCl.O=C(O)C(F)(F)F>>C=C(C)C.ClCCl.O=C(NO)c1ccc(/C=C(/CNC2CCNC2)COc2cccc3ccccc23)cc1.O=C(O)C(F)(F)F.O=C=O"
+    },
+    "u328": {
+      "meta": {},
+      "source_id": "USPTO_US08071768B2_640373",
+      "target": "CCCCc1ccc(N=C=O)cc1.CN(C)C=O.COc1cc2ncnc(C3CCNCC3)c2cc1OC>>CCCCc1ccc(NC(=O)N2CCC(c3ncnc4cc(OC)c(OC)cc34)CC2)cc1.CN(C)C=O"
+    },
+    "u329": {
+      "meta": {},
+      "source_id": "USPTO_US08076491B2_641299",
+      "target": "CI.CN(C)C=O.Cc1noc(C)c1Cn1cc(N2C(=O)CNC2=O)cn1.O.O=C([O-])[O-].[Cs+].[Cs+]>>CN(C)C=O.Cc1noc(C)c1Cn1cc(N2C(=O)CN(C)C2=O)cn1.O.O=C([O-])O.[Cs+].[Cs+].[I-]"
+    },
+    "u330": {
+      "meta": {},
+      "source_id": "USPTO_US08084469B2_642890",
+      "target": "C1CSCCN1.CCc1ccc(C2CC(C(=O)OC)CN(C(=O)Oc3ccc([N+](=O)[O-])cc3)C2)cc1F>>CCc1ccc(C2CC(C(=O)OC)CN(C(=O)N3CCSCC3)C2)cc1F.O=[N+](O)c1ccc([O-])cc1"
+    },
+    "u331": {
+      "meta": {},
+      "source_id": "USPTO_US08088368B2_645619",
+      "target": "CC(C)(C)OC(=O)NC1(C(=O)O)CC1.CCN(C(C)C)C(C)C.CN(C)C(On1nnc2cccnc21)=[N+](C)C.CN(C)C=O.Cl.F[P-](F)(F)(F)(F)F.NCC(=O)c1ccc(Br)cc1>>CC(C)(C)OC(=O)NC1(C(=O)NCC(=O)c2ccc(Br)cc2)CC1.CCN(C(C)C)C(C)C.CN(C)C(=O)N(C)C.CN(C)C=O.Cl.F[P-](F)(F)(F)(F)F.On1nnc2ccc[nH+]c21"
+    },
+    "u332": {
+      "meta": {},
+      "source_id": "USPTO_US08106221B2_650534",
+      "target": "C1CCOC1.CCO.CCOC(=O)CCN(C)C(=O)OC(C)(C)C.O.[Na+].[OH-]>>C1CCOC1.CCO.CC[O-].CN(CCC(=O)O)C(=O)OC(C)(C)C.O.[Na+]"
+    },
+    "u333": {
+      "meta": {},
+      "source_id": "USPTO_US08119676B2_653646",
+      "target": "CC(C)(C)OC(=O)OC(=O)OC(C)(C)C.CC(C)(C)OC(=O)OC(=O)OC(C)(C)C.CCN(C(C)C)C(C)C.CN(C)c1ccncc1.ClCCl.N#Cc1ccc(N)c([N+](=O)[O-])c1>>CC(C)(C)O.CC(C)(C)OC(=O)Nc1ccc(C#N)cc1[N+](=O)[O-].CC(C)(C)OC(=O)OC(=O)OC(C)(C)C.CCN(C(C)C)C(C)C.CN(C)c1ccncc1.ClCCl.O=C=O"
+    },
+    "u334": {
+      "meta": {},
+      "source_id": "USPTO_US08119809B2_653587",
+      "target": "CCN(C(C)C)C(C)C.CN(C)C=O.FC(F)(F)c1ccc(N2CCC(Oc3ccc4c(c3)CCC4NC3CCNCC3)CC2)cc1.Fc1ccc(CBr)cc1>>CC[NH+](C(C)C)C(C)C.CN(C)C=O.Fc1ccc(CN2CCC(NC3CCc4cc(OC5CCN(c6ccc(C(F)(F)F)cc6)CC5)ccc43)CC2)cc1.[Br-]"
+    },
+    "u335": {
+      "meta": {},
+      "source_id": "USPTO_US08129398B2_655263",
+      "target": "CCCCCC.CCOC(C)=O.ClCCl.N#CC1(N)CCC2(CC1)OCCO2.O.O.O=C(Cl)OCc1ccccc1.O=C([O-])[O-].[Na+].[Na+]>>CCCCCC.CCOC(C)=O.ClCCl.N#CC1(NC(=O)OCc2ccccc2)CCC2(CC1)OCCO2.O.O.O=C([O-])O.[Cl-].[Na+].[Na+]"
+    },
+    "u336": {
+      "meta": {},
+      "source_id": "USPTO_US08129552B2_655191",
+      "target": "C1CCOC1.CC(=O)OC(C)=O.CC(C)OC(C)C.CN(C)c1ccncc1.OCCCCCCBr>>C1CCOC1.CC(=O)OCCCCCCBr.CC(=O)[O-].CC(C)[OH+]C(C)C.CN(C)c1ccncc1"
+    },
+    "u337": {
+      "meta": {},
+      "source_id": "USPTO_US08138168B1_1067152",
+      "target": "COCCCc1nc2ccccc2n1[C@@H]1CCCN(C(=O)C[C@@H](Cc2ccc3ccccc3c2)NC(=O)OC(C)(C)C)C1.O=C(O)C(F)(F)F>>C=C(C)C.COCCCc1nc2ccccc2n1[C@@H]1CCCN(C(=O)C[C@H](N)Cc2ccc3ccccc3c2)C1.O=C(O)C(F)(F)F.O=C=O"
+    },
+    "u338": {
+      "meta": {},
+      "source_id": "USPTO_US08163511B2_666114",
+      "target": "C1COCCO1.CO.Cc1[nH]c(/C=C2\\C(=O)Nc3ccc(F)cc32)c(C)c1C(=O)NCCCNC(=O)OC(C)(C)C.Cl>>C1C[OH+]CC[OH+]1.C=C(C)C.C[O-].Cc1[nH]c(/C=C2\\C(=O)Nc3ccc(F)cc32)c(C)c1C(=O)NCCCN.O=C=O.[Cl-]"
+    },
+    "u339": {
+      "meta": {},
+      "source_id": "USPTO_US08163763B2_668179",
+      "target": "CN(C)C=O.C[C@H]1COCCN1c1nc(-c2ccc(Nc3cc(=O)n(C)c(=O)[nH]3)cc2)nc2c1CCNC2.O=C(Cl)c1nccs1.c1ccncc1>>CN(C)C=O.C[C@H]1COCCN1c1nc(-c2ccc(Nc3cc(=O)n(C)c(=O)[nH]3)cc2)nc2c1CCN(C(=O)c1nccs1)C2.[Cl-].c1cc[nH+]cc1"
+    },
+    "u340": {
+      "meta": {},
+      "source_id": "USPTO_US08163909B2_667545",
+      "target": "CC(=O)OI1(OC(C)=O)(OC(C)=O)OC(=O)c2ccccc21.COCOc1cnc(C(F)(F)F)cc1C(C)O.ClCCl.O=C([O-])O.[Na+]>>CC(=O)O.CC(=O)OI1OC(=O)c2ccccc21.CC(=O)[O-].COCOc1cnc(C(F)(F)F)cc1C(C)=O.ClCCl.O=C(O)O.[Na+]"
+    },
+    "u341": {
+      "meta": {},
+      "source_id": "USPTO_US08173812B2_670003",
+      "target": "CC(=O)O.CCc1nc2c(F)ccc(OCC(=O)OC)c2c(OC(F)F)c1Cc1ccc(NS(=O)(=O)CC)cc1.CO.O.[Na+].[OH-]>>CC(=O)O.CCc1nc2c(F)ccc(OCC(=O)O)c2c(OC(F)F)c1Cc1ccc(NS(=O)(=O)CC)cc1.CO.C[O-].O.[Na+]"
+    },
+    "u342": {
+      "meta": {},
+      "source_id": "USPTO_US08178533B2_671679",
+      "target": "CCCC1CC(=O)N(Cc2cncn2CC(=O)O)C1.CCN(CC)CC.CN(C)C(On1nnc2ccccc21)=[N+](C)C.CN(C)C=O.F[B-](F)(F)F.NCc1ccccc1>>CCCC1CC(=O)N(Cc2cncn2CC(=O)NCc2ccccc2)C1.CC[NH+](CC)CC.CN(C)C(=O)N(C)C.CN(C)C=O.F[B-](F)(F)F.On1nnc2ccccc21"
+    },
+    "u343": {
+      "meta": {},
+      "source_id": "USPTO_US08198449B2_677968",
+      "target": "C1CCOC1.CO.COC(=O)c1c(-c2ccc(F)cc2)sc2ccc(OC)cc12.Cl.[Li+].[OH-]>>C1CCOC1.CO.COc1ccc2sc(-c3ccc(F)cc3)c(C(=O)O)c2c1.C[O-].Cl.[Li+]"
+    },
+    "u344": {
+      "meta": {},
+      "source_id": "USPTO_US08202873B2_678860",
+      "target": "Cc1cccc(-c2nccnc2N2CCN(C(=O)OC(C)(C)C)CC2)c1.ClCCl.O=C(O)C(F)(F)F>>C=C(C)C.Cc1cccc(-c2nccnc2N2CCNCC2)c1.ClCCl.O=C(O)C(F)(F)F.O=C=O"
+    },
+    "u345": {
+      "meta": {},
+      "source_id": "USPTO_US08217032B2_682779",
+      "target": "BrB(Br)Br.CC(C)O.CCOCC.COc1ccc2c(C(=O)c3ccc(OCCN4CCCCC4)cc3)c(-c3cccc(F)c3F)ccc2c1.Cl.ClC(Cl)Cl.ClCCl.O=C([O-])O.[Na+]>>CBr.CC(C)OB(Br)Br.CCOCC.Cl.ClC(Cl)Cl.ClCCl.O=C([O-])O.O=C(c1ccc(OCCN2CCCCC2)cc1)c1c(-c2cccc(F)c2F)ccc2cc(O)ccc12.[Na+]"
+    },
+    "u346": {
+      "meta": {},
+      "source_id": "USPTO_US08232312B2_685530",
+      "target": "C1CCOC1.CCN(C(C)C)C(C)C.CCOC(C)=O.CN(C)C(On1nnc2ccccc21)=[N+](C)C.CN(C)C=O.CNC.Cn1cc(C(=O)O)c2ccc(NS(=O)(=O)c3cc(Cl)cc(Cl)c3)cc21.F[B-](F)(F)F.O>>C1CCOC1.CCOC(C)=O.CC[NH+](C(C)C)C(C)C.CN(C)C(=O)N(C)C.CN(C)C(=O)c1cn(C)c2cc(NS(=O)(=O)c3cc(Cl)cc(Cl)c3)ccc12.CN(C)C=O.F[B-](F)(F)F.O.On1nnc2ccccc21"
+    },
+    "u347": {
+      "meta": {},
+      "source_id": "USPTO_US08236808B2_1069093",
+      "target": "CN(C)C=O.CN(C)CCNC(=O)c1nc(Cl)c(N)nc1N.NC(=O)CCCCCCCBr>>CN(C)C=O.C[N+](C)(CCCCCCCC(N)=O)CCNC(=O)c1nc(Cl)c(N)nc1N.[Br-]"
+    },
+    "u348": {
+      "meta": {},
+      "source_id": "USPTO_US08242125B2_686607",
+      "target": "C1CCOC1.ClCCl.Nc1cncc(C(F)(F)F)c1.O=C(Cl)Oc1ccccc1.c1ccncc1>>C1CCOC1.ClCCl.O=C(Nc1cncc(C(F)(F)F)c1)Oc1ccccc1.[Cl-].c1cc[nH+]cc1"
+    },
+    "u349": {
+      "meta": {},
+      "source_id": "USPTO_US08242145B2_687183",
+      "target": "CCOC(=O)Cc1ccc(OC)c(Oc2ccc(C(F)(F)F)cc2CN2C(=O)O[C@H](c3ccccc3)[C@@H]2C)c1.CO.Cl.[Li+].[OH-]>>CC[O-].CO.COc1ccc(CC(=O)O)cc1Oc1ccc(C(F)(F)F)cc1CN1C(=O)O[C@H](c2ccccc2)[C@@H]1C.Cl.[Li+]"
+    },
+    "u350": {
+      "meta": {},
+      "source_id": "USPTO_US08252793B2_689735",
+      "target": "CCN(C(C)C)C(C)C.CCOC(C)=O.CN(C)C(On1nnc2ccccc21)=[N+](C)C.CN1CCCC1=O.COC(=O)c1ccc(CCC(=O)O)cc1.COc1nc2c(OCc3c(Cl)ccc(N(C)C(=O)CN)c3Cl)cccc2n1Cc1ccccn1.F[P-](F)(F)(F)(F)F>>CCOC(C)=O.CC[NH+](C(C)C)C(C)C.CN(C)C(=O)N(C)C.CN1CCCC1=O.COC(=O)c1ccc(CCC(=O)NCC(=O)N(C)c2ccc(Cl)c(COc3cccc4c3nc(OC)n4Cc3ccccn3)c2Cl)cc1.F[P-](F)(F)(F)(F)F.On1nnc2ccccc21"
+    },
+    "u351": {
+      "meta": {},
+      "source_id": "USPTO_US08252935B2_690056",
+      "target": "CCCC[N+](CCCC)(CCCC)CCCC.CCN(C(C)C)C(C)C.CCOC(=O)C(CC(C)C)c1cc(-c2ccc(C(F)(F)F)cc2)cc(C2CCCC(C(F)(F)F)N2)c1.FC(F)(F)c1ccc(CBr)cc1.[I-]>>CCCC[N+](CCCC)(CCCC)CCCC.CCOC(=O)C(CC(C)C)c1cc(-c2ccc(C(F)(F)F)cc2)cc(C2CCCC(C(F)(F)F)N2Cc2ccc(C(F)(F)F)cc2)c1.CC[NH+](C(C)C)C(C)C.[Br-].[I-]"
+    },
+    "u352": {
+      "meta": {},
+      "source_id": "USPTO_US08258160B2_691030",
+      "target": "C1CCOC1.CC(=O)O.CCOC(=O)c1sc(-c2cn(Cc3ccccc3)nn2)nc1C.O.[Li+].[OH-]>>C1CCOC1.CC(=O)O.CC[O-].Cc1nc(-c2cn(Cc3ccccc3)nn2)sc1C(=O)O.O.[Li+]"
+    },
+    "u353": {
+      "meta": {},
+      "source_id": "USPTO_US08258160B2_691050",
+      "target": "C#CCOc1ccccc1.C#Cc1ccccc1.Cc1nc(N=[N+]=[N-])sc1C(=O)NCc1ccccc1>>C#Cc1ccccc1.Cc1nc(-n2cc(COc3ccccc3)nn2)sc1C(=O)NCc1ccccc1"
+    },
+    "u354": {
+      "meta": {},
+      "source_id": "USPTO_US08273883B2_696792",
+      "target": "C=CCBr.CC(=O)N(C)C.CCN(CC)CC.OCCNC[C@H](O)c1ccc(Cl)cc1>>C=CCN(CCO)C[C@H](O)c1ccc(Cl)cc1.CC(=O)N(C)C.CC[NH+](CC)CC.[Br-]"
+    },
+    "u355": {
+      "meta": {},
+      "source_id": "USPTO_US08273890B2_696994",
+      "target": "CN(C)C=O.COC(=O)c1sc(-n2cnc3cnccc32)cc1O.FC(F)Oc1ccccc1CBr.O=C([O-])[O-].[K+].[K+]>>COC(=O)c1sc(-n2cnc3cnccc32)cc1OCc1ccccc1OC(F)F.C[NH+](C)C=O.O=C([O-])[O-].[Br-].[K+].[K+]"
+    },
+    "u356": {
+      "meta": {},
+      "source_id": "USPTO_US08278343B2_698079",
+      "target": "Br.CC(=O)O.COc1cnc(-c2ccc(Cl)cc2)nc1>>CBr.CC(=O)O.Oc1cnc(-c2ccc(Cl)cc2)nc1"
+    },
+    "u357": {
+      "meta": {},
+      "source_id": "USPTO_US08288385B2_699116",
+      "target": "CC(C)[C@H](NC(=O)OC(C)(C)C)C(=O)O.CCN(C(C)C)C(C)C.CN(C)C(On1nnc2cccnc21)=[N+](C)C.ClCCl.F[P-](F)(F)(F)(F)F.O.O=C(OCc1ccccc1)N1CCNCC1>>CC(C)[C@H](NC(=O)OC(C)(C)C)C(=O)N1CCN(C(=O)OCc2ccccc2)CC1.CCN(C(C)C)C(C)C.CN(C)C(=O)N(C)C.ClCCl.F[P-](F)(F)(F)(F)F.O.On1nnc2ccc[nH+]c21"
+    },
+    "u358": {
+      "meta": {},
+      "source_id": "USPTO_US08288433B2_699881",
+      "target": "CC#N.COC(=O)c1ccc(CN(C(=O)OC(C)(C)C)S(=O)(=O)c2cc(C(=O)NN3c4ccccc4CC3C)ccc2Cl)cc1.O.[Li+].[OH-]>>CC#N.CC1Cc2ccccc2N1NC(=O)c1ccc(Cl)c(S(=O)(=O)N(Cc2ccc(C(=O)O)cc2)C(=O)OC(C)(C)C)c1.C[O-].O.[Li+]"
+    },
+    "u359": {
+      "meta": {},
+      "source_id": "USPTO_US08293763B2_701491",
+      "target": "C1CCOC1.C=COCCON.CCN(C(C)C)C(C)C.CCN=C=NCCCN(C)C.O=C(O)c1ccn2cncc2c1Nc1ccc(C2CCC2)cc1F.On1nnc2ccccc21>>C1CCOC1.C=COCCONC(=O)c1ccn2cncc2c1Nc1ccc(C2CCC2)cc1F.CCN(C(C)C)C(C)C.CCNC(=O)NCCCN(C)C.On1nnc2ccccc21"
+    },
+    "u360": {
+      "meta": {},
+      "source_id": "USPTO_US08293925B2_702060",
+      "target": "C1CCOC1.CCC1(C(=O)OC)CN(c2c(C)cccc2C)C(=O)C1O.CI.[Cl-].[H-].[NH4+].[Na+]>>C1CCOC1.CCC1(C(=O)OC)CN(c2c(C)cccc2C)C(=O)C1OC.[Cl-].[H][H].[I-].[NH4+].[Na+]"
+    },
+    "u361": {
+      "meta": {},
+      "source_id": "USPTO_US08299063B2_702255",
+      "target": "CCOC(=O)c1cc(-c2ccccc2)sc1Br.O.[K+].[OH-]>>CC[O-].O.O=C(O)c1cc(-c2ccccc2)sc1Br.[K+]"
+    },
+    "u362": {
+      "meta": {},
+      "source_id": "USPTO_US08309542B2_705376",
+      "target": "C1CCOC1.CN1CCc2cc(C(=O)N3CC[C@@H](NC(=O)OC(C)(C)C)C3)ccc2C1.Cl>>C1CCOC1.CC(C)(C)Cl.CN1CCc2cc(C(=O)N3CC[C@@H](N)C3)ccc2C1.O=C=O"
+    },
+    "u363": {
+      "meta": {},
+      "source_id": "USPTO_US08309734B2_706402",
+      "target": "CCN(C(C)C)C(C)C.CN(C)C(On1nnc2cccnc21)=[N+](C)C.CN(C)C=O.F[P-](F)(F)(F)(F)F.O=C(O)c1cccnc1Oc1cccc(C(F)(F)F)c1.c1ccc2c(c1)CCCN2>>CCN(C(C)C)C(C)C.CN(C)C(=O)N(C)C.CN(C)C=O.F[P-](F)(F)(F)(F)F.O=C(c1cccnc1Oc1cccc(C(F)(F)F)c1)N1CCCc2ccccc21.On1nnc2ccc[nH+]c21"
+    },
+    "u364": {
+      "meta": {},
+      "source_id": "USPTO_US08318778B2_708835",
+      "target": "CCN(CC)CC.CS(C)=O.ClCCl.O.O=C(Cl)C(=O)Cl.OCC(F)(F)c1ccccc1>>CCN(CC)CC.CSC.Cl.Cl.ClCCl.O.O=C=O.O=CC(F)(F)c1ccccc1.[C-]#[O+]"
+    },
+    "u365": {
+      "meta": {},
+      "source_id": "USPTO_US08329729B2_1070630",
+      "target": "CC#N.O=C(CCl)Nc1ncccc1F.O=C(O[C@H]1CN2CCC1CC2)C1(c2ccccc2)CCCCCC1>>CC#N.O=C(C[N+]12CCC(CC1)[C@@H](OC(=O)C1(c3ccccc3)CCCCCC1)C2)Nc1ncccc1F.[Cl-]"
+    },
+    "u366": {
+      "meta": {},
+      "source_id": "USPTO_US08334236B2_713091",
+      "target": "C1COCCO1.CCOC(=O)c1cc2cccnc2n(C)c1=O.O.O.O=C([O-])O.[Li+].[Na+].[OH-]>>C1COCCO1.CC[O-].Cn1c(=O)c(C(=O)O)cc2cccnc21.O.O.O=C([O-])O.[Li+].[Na+]"
+    },
+    "u367": {
+      "meta": {},
+      "source_id": "USPTO_US08334295B2_713342",
+      "target": "CCOCn1c(N(C(C)=O)c2cc(C)cc(C)c2)c(CC)c(=O)[nH]c1=O.CO.C[O-].[Cl-].[NH4+].[Na+]>>CCOCn1c(Nc2cc(C)cc(C)c2)c(CC)c(=O)[nH]c1=O.COC(C)=O.C[O-].[Cl-].[NH4+].[Na+]"
+    },
+    "u368": {
+      "meta": {},
+      "source_id": "USPTO_US08338406B2_713916",
+      "target": "CC#N.CCN1C(=O)C(C)(C)C(=O)N(C)c2cc(OCCCNCCc3cccnc3)ccc21.CCN=C=NCCCN(C)C.Cl.O=C(O)c1ccncc1.On1nnc2ccccc21>>CC#N.CCN1C(=O)C(C)(C)C(=O)N(C)c2cc(OCCCN(CCc3cccnc3)C(=O)c3ccncc3)ccc21.CCNC(=O)NCCCN(C)C.Cl.On1nnc2ccccc21"
+    },
+    "u369": {
+      "meta": {},
+      "source_id": "USPTO_US08344005B2_715557",
+      "target": "C#CC[C@@](C)(N)C(=O)O.CO.O=S(Cl)Cl>>C#CC[C@@](C)(N)C(=O)OC.Cl.Cl.O=S=O"
+    },
+    "u370": {
+      "meta": {},
+      "source_id": "USPTO_US08344135B2_716336",
+      "target": "CC(=O)Cl.Cc1ccc(NC(=O)c2cccc(C(C)(C)C#N)c2)cc1Nc1ncc2nc(N)sc2n1.O=C([O-])O.[Na+].c1ccncc1>>CC(=O)Nc1nc2cnc(Nc3cc(NC(=O)c4cccc(C(C)(C)C#N)c4)ccc3C)nc2s1.O=C([O-])O.[Cl-].[Na+].c1cc[nH+]cc1"
+    },
+    "u371": {
+      "meta": {},
+      "source_id": "USPTO_US08344137B2_716887",
+      "target": "CNC(=O)c1cccc(C2Nc3ccc(C(=O)OC)cc3CC2(C)C)c1.CO.Cl.O.[Na+].[OH-]>>CNC(=O)c1cccc(C2Nc3ccc(C(=O)O)cc3CC2(C)C)c1.CO.C[O-].Cl.O.[Na+]"
+    },
+    "u372": {
+      "meta": {},
+      "source_id": "USPTO_US08354403B2_718814",
+      "target": "CC(C)(C)OC(=O)N1[C@H](Cc2ccc(C(=O)N3CCN(Cc4ccccn4)CC3)cc2)CC[C@@H]1[C@H](O)c1ccccc1.ClCCl.O=C(O)C(F)(F)F>>C=C(C)C.ClCCl.O=C(O)C(F)(F)F.O=C(c1ccc(C[C@@H]2CC[C@H]([C@H](O)c3ccccc3)N2)cc1)N1CCN(Cc2ccccn2)CC1.O=C=O"
+    },
+    "u373": {
+      "meta": {},
+      "source_id": "USPTO_US08354444B2_720138",
+      "target": "CC(C)(C)CC1NC(C(=O)O)C(c2cccc(Cl)c2F)C1(C#N)c1ccc(Cl)cc1F.CCN(C(C)C)C(C)C.CN(C)C(On1nnc2cccnc21)=[N+](C)C.ClCCl.F[P-](F)(F)(F)(F)F.Nc1ccc(N)cc1>>CC(C)(C)CC1NC(C(=O)Nc2ccc(N)cc2)C(c2cccc(Cl)c2F)C1(C#N)c1ccc(Cl)cc1F.CCN(C(C)C)C(C)C.CN(C)C(=O)N(C)C.ClCCl.F[P-](F)(F)(F)(F)F.On1nnc2ccc[nH+]c21"
+    },
+    "u374": {
+      "meta": {},
+      "source_id": "USPTO_US08362004B2_721284",
+      "target": "CC(C)(C)OC(=O)OC(=O)OC(C)(C)C.CCN(C(C)C)C(C)C.ClCCl.Nc1cc(N2CCNCC2)c(Cl)cc1Br.O=C(O)C(F)(F)F>>CC(C)(C)O.CC(C)(C)OC(=O)N1CCN(c2cc(N)c(Br)cc2Cl)CC1.CCN(C(C)C)C(C)C.ClCCl.O=C(O)C(F)(F)F.O=C=O"
+    },
+    "u375": {
+      "meta": {},
+      "source_id": "USPTO_US08362008B2_721332",
+      "target": "CCOC(=O)c1csc(C2CCN(C(=O)OCc3ccccc3)CC2)c1.O.[K+].[OH-]>>CC[O-].O.O=C(O)c1csc(C2CCN(C(=O)OCc3ccccc3)CC2)c1.[K+]"
+    },
+    "u376": {
+      "meta": {},
+      "source_id": "USPTO_US08362248B2_722265",
+      "target": "CC(C)OC(=O)Cl.CCN(C(C)C)C(C)C.ClCCl.OC1CCNCC1>>CC(C)OC(=O)N1CCC(O)CC1.CC[NH+](C(C)C)C(C)C.ClCCl.[Cl-]"
+    },
+    "u377": {
+      "meta": {},
+      "source_id": "USPTO_US08394792B2_729208",
+      "target": "CCN(CC)CC.COc1c(Br)cc(C(=O)Cl)cc1Br.Cl.ClCCl.c1ccc(-c2cnc3c(c2)NCCO3)cc1>>CC[NH+](CC)CC.COc1c(Br)cc(C(=O)N2CCOc3ncc(-c4ccccc4)cc32)cc1Br.Cl.ClCCl.[Cl-]"
+    },
+    "u378": {
+      "meta": {},
+      "source_id": "USPTO_US08394841B2_729777",
+      "target": "C1CCOC1.COC(=O)c1ccc2cc(NCc3nc(-c4ccccc4Cl)cs3)ccc2c1.Cl.O.[Li+].[OH-]>>C1CCOC1.C[O-].Cl.O.O=C(O)c1ccc2cc(NCc3nc(-c4ccccc4Cl)cs3)ccc2c1.[Li+]"
+    },
+    "u379": {
+      "meta": {},
+      "source_id": "USPTO_US08415378B2_736127",
+      "target": "CCN(C(C)C)C(C)C.COC(=O)C1CCNC(Cc2cc(C(C)(C)C)cc(C(C)(C)C)c2)C1.COC(=O)Cl.ClCCl>>CC[NH+](C(C)C)C(C)C.COC(=O)C1CCN(C(=O)OC)C(Cc2cc(C(C)(C)C)cc(C(C)(C)C)c2)C1.ClCCl.[Cl-]"
+    },
+    "u380": {
+      "meta": {},
+      "source_id": "USPTO_US08420825B2_1072362",
+      "target": "C[C@H](NC(=O)OC(C)(C)C)C(=O)OCCOc1ccc(-c2c(C#N)c(SCc3csc(-c4ccc(Cl)cc4)n3)nc(N3CCCC3)c2C#N)cc1.ClCCl.O=C(O)C(F)(F)F>>C=C(C)C.C[C@H](N)C(=O)OCCOc1ccc(-c2c(C#N)c(SCc3csc(-c4ccc(Cl)cc4)n3)nc(N3CCCC3)c2C#N)cc1.ClCCl.O=C(O)C(F)(F)F.O=C=O"
+    },
+    "u381": {
+      "meta": {},
+      "source_id": "USPTO_US08426420B2_739847",
+      "target": "CCN(C(C)C)C(C)C.CCOC(=O)N1CCN(C(=O)[C@H](CCN)NC(=O)c2cc(OCC(=O)N3CCC[C@H]3C(=O)NC3CCC3)n(-c3ccccc3)n2)CC1.CN(C)C(On1nnc2cccnc21)=[N+](C)C.CN(C)C=O.ClCCl.F[P-](F)(F)(F)(F)F.O=C(O)C1CC1(F)F>>CCN(C(C)C)C(C)C.CCOC(=O)N1CCN(C(=O)[C@H](CCNC(=O)C2CC2(F)F)NC(=O)c2cc(OCC(=O)N3CCC[C@H]3C(=O)NC3CCC3)n(-c3ccccc3)n2)CC1.CN(C)C(=O)N(C)C.CN(C)C=O.ClCCl.F[P-](F)(F)(F)(F)F.On1nnc2ccc[nH+]c21"
+    },
+    "u382": {
+      "meta": {},
+      "source_id": "USPTO_US08431525B2_739923",
+      "target": "CC(=O)Oc1ccc(-c2cnc(N)c(Cc3ccccc3)n2)cc1.O=C([O-])O.O=S(=O)(Cl)Cc1ccccc1.[Na+].c1ccncc1>>CC(=O)Oc1ccc(-c2cnc(NS(=O)(=O)Cc3ccccc3)c(Cc3ccccc3)n2)cc1.O=C([O-])O.[Cl-].[Na+].c1cc[nH+]cc1"
+    },
+    "u383": {
+      "meta": {},
+      "source_id": "USPTO_US08431564B2_740315",
+      "target": "C1COCCO1.CCOC(=O)C(=O)N(CCSCC#Cc1cccs1)C(C)(C)C.Cl.O.[K+].[OH-]>>C1COCCO1.CC(C)(C)N(CCSCC#Cc1cccs1)C(=O)C(=O)O.CC[O-].Cl.O.[K+]"
+    },
+    "u384": {
+      "meta": {},
+      "source_id": "USPTO_US08436009B2_742494",
+      "target": "CCCC[N+](CCCC)(CCCC)CCCC.COC(C)(C)C.COCOCC(C)(C)C(=O)O.O.O=P([O-])([O-])O.O=S(=O)(Cl)OCCl.O=S(=O)([O-])O.[K+].[K+]>>CCCC[N+](CCCC)(CCCC)CCCC.COCOCC(C)(C)C(=O)OCCl.C[OH+]C(C)(C)C.O.O=P([O-])([O-])O.O=S(=O)([O-])Cl.O=S(=O)([O-])O.[K+].[K+]"
+    },
+    "u385": {
+      "meta": {},
+      "source_id": "USPTO_US08436043B2_743538",
+      "target": "C1CCOC1.CO.Cc1c(C(=O)C2CCCCC2)oc2ccc(Br)cc12.[BH4-].[Na+]>>B.C1CCOC1.C[O-].Cc1c(C(O)C2CCCCC2)oc2ccc(Br)cc12.[Na+]"
+    },
+    "u386": {
+      "meta": {},
+      "source_id": "USPTO_US08450346B2_747070",
+      "target": "CN(C)C=O.Nc1ccncn1.O=C(Oc1ccc([N+](=O)[O-])cc1)N1CC(Oc2ccc(I)cn2)C1.[Cl-].[H-].[NH4+].[Na+]>>CN(C)C=O.O=C(Nc1ccncn1)N1CC(Oc2ccc(I)cn2)C1.O=[N+](O)c1ccc([O-])cc1.[Cl-].[H-].[NH4+].[Na+]"
+    },
+    "u387": {
+      "meta": {},
+      "source_id": "USPTO_US08461163B2_749446",
+      "target": "COC(=O)CC(C)(C)c1ccc(C(=O)Cl)cc1.Cc1cc2nc(N)cc(-c3ccccc3)n2n1.ClCCl.O=C([O-])O.[Na+].c1ccncc1>>COC(=O)CC(C)(C)c1ccc(C(=O)Nc2cc(-c3ccccc3)n3nc(C)cc3n2)cc1.ClCCl.O=C([O-])O.[Cl-].[Na+].c1cc[nH+]cc1"
+    },
+    "u388": {
+      "meta": {},
+      "source_id": "USPTO_US08461175B2_749271",
+      "target": "CCN(C(C)C)C(C)C.CN(C)C=O.C[Si](C)(C)CCOCCl.Fc1cccc(F)c1-c1nc2c(Br)n[nH]c2c2ccccc12>>CC[NH+](C(C)C)C(C)C.CN(C)C=O.C[Si](C)(C)CCOCn1nc(Br)c2nc(-c3c(F)cccc3F)c3ccccc3c21.[Cl-]"
+    },
+    "u389": {
+      "meta": {},
+      "source_id": "USPTO_US08481524B2_754069",
+      "target": "CCO.CCOC(=O)CN(C(=O)OCC)C(CC)Cc1cccs1.O.[Na+].[OH-]>>CCO.CCOC(=O)N(CC(=O)O)C(CC)Cc1cccs1.CC[O-].O.[Na+]"
+    },
+    "u390": {
+      "meta": {},
+      "source_id": "USPTO_US08501757B2_760333",
+      "target": "CN(C)c1ccncc1.CN(c1cncnc1)c1cc(N)cc(F)c1.ClCCl.N#Cc1cccc(C(=O)Cl)c1>>CN(C)c1cc[nH+]cc1.CN(c1cncnc1)c1cc(F)cc(NC(=O)c2cccc(C#N)c2)c1.ClCCl.[Cl-]"
+    },
+    "u391": {
+      "meta": {},
+      "source_id": "USPTO_US08501768B2_760352",
+      "target": "C=CC(=O)Cl.C=CCCNc1ccc(OC(F)(F)F)cc1.CCN(CC)CC>>C=CCCN(C(=O)C=C)c1ccc(OC(F)(F)F)cc1.CC[NH+](CC)CC.[Cl-]"
+    },
+    "u392": {
+      "meta": {},
+      "source_id": "USPTO_US08501946B2_761385",
+      "target": "CCN(CC)CC.CCOC(C)=O.CO.ClCCl.O=C(Cl)c1ccc(Cl)c(F)c1Cl.O=C([O-])O.[Na+].c1nsc(-c2nnc3n2CCNC3)n1>>CCN(CC)CC.CCOC(C)=O.CO.ClCCl.O=C(O)O.O=C(c1ccc(Cl)c(F)c1Cl)N1CCn2c(nnc2-c2ncns2)C1.[Cl-].[Na+]"
+    },
+    "u393": {
+      "meta": {},
+      "source_id": "USPTO_US08507672B2_763441",
+      "target": "CC(C)(C)OC(=O)N1C2CCC1CNC2.CC(C)O.CCN(CC)CC.CCN(CC)CC.Cc1c[nH]c2ncnc(Cl)c12>>CC(C)O.CCN(CC)CC.CC[NH+](CC)CC.Cc1c[nH]c2ncnc(N3CC4CCC(C3)N4C(=O)OC(C)(C)C)c12.[Cl-]"
+    },
+    "u394": {
+      "meta": {},
+      "source_id": "USPTO_US08519137B2_766315",
+      "target": "C1CCOC1.CCOC(=O)c1nc(C(C)(C)C)nn1Cc1ccccc1.CN(C)C(On1nnc2cccnc21)=[N+](C)C.CN(C)C=O.F[P-](F)(F)(F)(F)F.Nc1cccc(S(N)(=O)=O)c1.O.O.[Li][OH]>>C1CCOC1.CC(C)(C)c1nc(C(=O)Nc2cccc(S(N)(=O)=O)c2)n(Cc2ccccc2)n1.CC[O-].CN(C)C(=O)N(C)C.CN(C)C=O.F[P-](F)(F)(F)(F)F.O.O.On1nnc2ccc[nH+]c21.[Li+]"
+    },
+    "u395": {
+      "meta": {},
+      "source_id": "USPTO_US08519165B2_766494",
+      "target": "CCCCC(=O)CC(=O)c1ccc(OCc2ccccc2)cc1.Cc1ccccc1.[H][H].[Pd]>>CCCCC(=O)CC(=O)c1ccc(O)cc1.Cc1ccccc1.Cc1ccccc1.[Pd]"
+    },
+    "u396": {
+      "meta": {},
+      "source_id": "USPTO_US08530480B2_768405",
+      "target": "CN(C)C=O.Cc1nc[nH]n1.O.O=C([O-])[O-].O=C([O-])[O-].O=[N+]([O-])c1ccc(F)cc1.[K+].[K+]>>CN(C)C=O.Cc1ncn(-c2ccc([N+](=O)[O-])cc2)n1.O.O=C([O-])O.O=C([O-])[O-].[F-].[K+].[K+]"
+    },
+    "u397": {
+      "meta": {},
+      "source_id": "USPTO_US08546399B2_772095",
+      "target": "CC1CN(C(=O)OC(C)(C)C)CCN1CC1=C(c2ccc(Cl)cc2)CC(C)(C)CC1.Cl>>CC(C)(C)Cl.CC1CNCCN1CC1=C(c2ccc(Cl)cc2)CC(C)(C)CC1.O=C=O"
+    },
+    "u398": {
+      "meta": {},
+      "source_id": "USPTO_US08551981B2_773964",
+      "target": "CCN(C(C)C)C(C)C.CN(C)C(On1nnc2cccnc21)=[N+](C)C.CN(C)C=O.F[P-](F)(F)(F)(F)F.NC1CC1.O=C(O)c1n[nH]c2cc(Nc3nc(NC4CC4)c4occc4n3)ccc12.O=C([O-])[O-].O=C([O-])c1n[nH]c2ccccc12.[Na+].[Na+]>>CCN(C(C)C)C(C)C.CN(C)C(=O)N(C)C.CN(C)C=O.F[P-](F)(F)(F)(F)F.O=C(NC1CC1)c1n[nH]c2cc(Nc3nc(NC4CC4)c4occc4n3)ccc12.O=C(O)c1n[nH]c2ccccc12.O=C([O-])[O-].On1nnc2cccnc21.[Na+].[Na+]"
+    },
+    "u399": {
+      "meta": {},
+      "source_id": "USPTO_US08557797B2_775052",
+      "target": "BrCCN1CCOCC1.CN(C)C=O.Cl.O=C([O-])[O-].Oc1cccc(-c2nnc3ccc(Br)cn23)c1.[K+].[K+]>>Brc1ccc2nnc(-c3cccc(OCCN4CCOCC4)c3)n2c1.C[NH+](C)C=O.Cl.O=C([O-])[O-].[Br-].[K+].[K+]"
+    },
+    "u400": {
+      "meta": {},
+      "source_id": "USPTO_US08569341B2_779276",
+      "target": "C=CC[C@@]1(C)C[C@H](c2cccc(Cl)c2)[C@@H](c2ccc(Cl)cc2)N([C@@H](CC)CNCC(F)(F)F)C1=O.CN(C)c1ccncc1.CS(=O)(=O)Cl.ClCCCl.c1ccncc1>>C=CC[C@@]1(C)C[C@H](c2cccc(Cl)c2)[C@@H](c2ccc(Cl)cc2)N([C@@H](CC)CN(CC(F)(F)F)S(C)(=O)=O)C1=O.CN(C)c1ccncc1.ClCCCl.[Cl-].c1cc[nH+]cc1"
+    },
+    "u401": {
+      "meta": {},
+      "source_id": "USPTO_US08575177B2_780717",
+      "target": "C1CCOC1.CCN(C(C)C)C(C)C.Nc1cc(NC2CC2)n2ncc(C=O)c2n1.O=C(Cl)c1ccccc1F>>C1CCOC1.CC[NH+](C(C)C)C(C)C.O=Cc1cnn2c(NC3CC3)cc(NC(=O)c3ccccc3F)nc12.[Cl-]"
+    },
+    "u402": {
+      "meta": {},
+      "source_id": "USPTO_US08598190B2_785981",
+      "target": "C1CCOC1.CO.COC(=O)c1cc(N)c(N)cn1.S=C=Nc1c(Cl)cccc1Cl>>C1CC[OH+]C1.COC(=O)c1cc(NC(=S)Nc2c(Cl)cccc2Cl)c(N)cn1.C[O-]"
+    },
+    "u403": {
+      "meta": {},
+      "source_id": "USPTO_US08598217B2_786514",
+      "target": "C1CCOC1.CC(C)(C)OC(=O)OC(=O)OC(C)(C)C.CN(C)C1CCN(c2ccc3nc[nH]c3n2)CC1.O.O.O=C([O-])O.[Na+]>>C1CCOC1.CC(C)(C)O.CN(C)C1CCN(c2ccc3ncn(C(=O)OC(C)(C)C)c3n2)CC1.O.O.O=C([O-])O.O=C=O.[Na+]"
+    },
+    "u404": {
+      "meta": {},
+      "source_id": "USPTO_US08604004B2_787292",
+      "target": "CC(C)(C)[Si](C)(C)Cl.CN(C)C=O.COc1ccc(CO[C@H]2[C@@H](O)[C@@H](CO)O[C@@H](OCC[Si](C)(C)C)[C@@H]2OCc2ccccc2)cc1.c1c[nH]cn1>>COc1ccc(CO[C@H]2[C@@H](O)[C@@H](CO[Si](C)(C)C(C)(C)C)O[C@@H](OCC[Si](C)(C)C)[C@@H]2OCc2ccccc2)cc1.C[NH+](C)C=O.[Cl-].c1c[nH]cn1"
+    },
+    "u405": {
+      "meta": {},
+      "source_id": "USPTO_US08604015B2_1075554",
+      "target": "CC#N.CC(C)(C)OC(=O)CCl.O=C(OC(c1cccc(F)c1)c1cccc(F)c1)C1CN2CCC1CC2>>CC#N.CC(C)(C)OC(=O)C[N+]12CCC(CC1)C(C(=O)OC(c1cccc(F)c1)c1cccc(F)c1)C2.[Cl-]"
+    },
+    "u406": {
+      "meta": {},
+      "source_id": "USPTO_US08609653B2_788414",
+      "target": "CN(C)C=O.COC(=O)C(OC(C)(C)C)c1c(C)nc2[nH]ccc2c1-c1ccc(C)cc1.Cc1cc(CBr)ccc1F.O.[H-].[Na+]>>CN(C)C=O.COC(=O)C(OC(C)(C)C)c1c(C)nc2c(ccn2Cc2ccc(F)c(C)c2)c1-c1ccc(C)cc1.O.[Br-].[H][H].[Na+]"
+    },
+    "u407": {
+      "meta": {},
+      "source_id": "USPTO_US08637666B2_797569",
+      "target": "CC(C)CC(C)O.CCN(C(C)C)C(C)C.CCN(C(C)C)C(C)C.CC[C@H](c1nnco1)N(c1nc(Cl)ncc1[N+](=O)[O-])C1CCCC1.COC(=O)c1ccc(N)c(OC)c1.COC(=O)c1ccc(N)c(OC)c1>>CC(C)CC(C)O.CCN(C(C)C)C(C)C.CC[C@H](c1nnco1)N(c1nc(Nc2ccc(C(=O)OC)cc2OC)ncc1[N+](=O)[O-])C1CCCC1.CC[NH+](C(C)C)C(C)C.COC(=O)c1ccc(N)c(OC)c1.[Cl-]"
+    },
+    "u408": {
+      "meta": {},
+      "source_id": "USPTO_US08648066B2_799935",
+      "target": "CC(C)COC(=O)Cl.CCN(C(C)C)C(C)C.CCOC(C)=O.CN(C)C=O.Cc1nc2ncc(Br)cc2[nH]1>>CCOC(C)=O.CC[NH+](C(C)C)C(C)C.CN(C)C=O.Cc1nc2ncc(Br)cc2n1C(=O)OCC(C)C.[Cl-]"
+    },
+    "u409": {
+      "meta": {},
+      "source_id": "USPTO_US08680159B2_809628",
+      "target": "C1CCOC1.CC(C)(C)OC(=O)N[C@@H]1CCc2ccc(C(=O)O)cc21.CCN(C(C)C)C(C)C.CN(C)C(On1nnc2cccnc21)=[N+](C)C.CNC1CCN(c2ccncc2)CC1.ClCCl.F[P-](F)(F)(F)(F)F>>C1CCOC1.CCN(C(C)C)C(C)C.CN(C(=O)c1ccc2c(c1)[C@H](NC(=O)OC(C)(C)C)CC2)C1CCN(c2ccncc2)CC1.CN(C)C(=O)N(C)C.ClCCl.F[P-](F)(F)(F)(F)F.On1nnc2ccc[nH+]c21"
+    },
+    "u410": {
+      "meta": {},
+      "source_id": "USPTO_US08680339B2_809300",
+      "target": "CO.Cc1cc(OCc2ccccc2)cc(C)c1C1=C(OC(=O)C(C)(C)C)C2C3CCC(CC3)C2C1=O.[H][H].[Pd]>>CO.Cc1cc(O)cc(C)c1C1=C(OC(=O)C(C)(C)C)C2C3CCC(CC3)C2C1=O.Cc1ccccc1.[Pd]"
+    },
+    "u411": {
+      "meta": {},
+      "source_id": "USPTO_US08697685B2_814330",
+      "target": "CC#N.CCN(C(C)C)C(C)C.CCN(C(C)C)C(C)C.CNC.Nc1nc(Cl)cc(Cl)n1.O>>CC#N.CCN(C(C)C)C(C)C.CC[NH+](C(C)C)C(C)C.CN(C)c1cc(Cl)nc(N)n1.O.[Cl-]"
+    },
+    "u412": {
+      "meta": {},
+      "source_id": "USPTO_US08716280B2_817248",
+      "target": "C1CCOC1.COC(=O)c1cc2ccc(OC)cc2nc1OCC[C@H]1CC[C@H](NC(=O)c2ccc3c(c2)NC(=O)CS3)CC1.O.O.[Li+].[OH-]>>C1CCOC1.COc1ccc2cc(C(=O)O)c(OCC[C@H]3CC[C@H](NC(=O)c4ccc5c(c4)NC(=O)CS5)CC3)nc2c1.C[O-].O.O.[Li+]"
+    },
+    "u413": {
+      "meta": {},
+      "source_id": "USPTO_US08729072B2_820982",
+      "target": "C1CCOC1.CC(=O)OCc1c(-c2cc(Nc3ccc(N4CCN(C5COC5)C[C@@H]4C)cn3)c(=O)n(C)c2)cc(F)cc1N1CCc2c(cc3n2CCCC3)C1=O.CC(C)O.O.[Li+].[OH-]>>C1CCOC1.CC(=O)O.CC(C)[O-].C[C@H]1CN(C2COC2)CCN1c1ccc(Nc2cc(-c3cc(F)cc(N4CCc5c(cc6n5CCCC6)C4=O)c3CO)cn(C)c2=O)nc1.O.[Li+]"
+    },
+    "u414": {
+      "meta": {},
+      "source_id": "USPTO_US08729098B2_820511",
+      "target": "ClCCl.O=C(O)c1ccc2cccnc2c1O.O=S(Cl)Cl>>Cl.ClCCl.O=C(Cl)c1ccc2cccnc2c1O.O=S=O"
+    },
+    "u415": {
+      "meta": {},
+      "source_id": "USPTO_US08729271B2_821186",
+      "target": "CC#N.CC(C)NCc1ccnc(Br)c1.CCN=C=NCCCN(C)C.Cl.Cn1cnc(C(=O)O)c1.O.On1nnc2ccccc21>>CC#N.CC(C)N(Cc1ccnc(Br)c1)C(=O)c1cn(C)cn1.CCNC(=O)NCCCN(C)C.Cl.O.On1nnc2ccccc21"
+    },
+    "u416": {
+      "meta": {},
+      "source_id": "USPTO_US08735387B2_821807",
+      "target": "CC(C)(C)OC(=O)CN.CCCOc1nc(Cc2ccc(Cl)cc2)nc2oc(-c3cc(C)c(OCC(=O)Cl)c(C)c3)nc12.CCN(CC)CC.Cl.ClCCl>>CCCOc1nc(Cc2ccc(Cl)cc2)nc2oc(-c3cc(C)c(OCC(=O)NCC(=O)OC(C)(C)C)c(C)c3)nc12.CC[NH+](CC)CC.Cl.ClCCl.[Cl-]"
+    },
+    "u417": {
+      "meta": {},
+      "source_id": "USPTO_US08759352B2_827252",
+      "target": "CCN(CC)CC.COC(=O)c1ccnc(CO)c1.CS(=O)(=O)Cl.ClCCl>>CC[NH+](CC)CC.COC(=O)c1ccnc(COS(C)(=O)=O)c1.ClCCl.[Cl-]"
+    },
+    "u418": {
+      "meta": {},
+      "source_id": "USPTO_US08759366B2_827785",
+      "target": "C1CCOC1.CCOCC.CO.COC(=O)[C@H]1CC[C@H](c2ncc(-c3cccc(Nc4nccc(C(F)(F)F)n4)c3)s2)CC1.Cl.[Li+].[OH-]>>C1CCOC1.CCOCC.CO.C[O-].Cl.O=C(O)[C@H]1CC[C@H](c2ncc(-c3cccc(Nc4nccc(C(F)(F)F)n4)c3)s2)CC1.[Li+]"
+    },
+    "u419": {
+      "meta": {},
+      "source_id": "USPTO_US08765727B2_828211",
+      "target": "C1COCCO1.COc1cccc(CCNc2nc(Cl)ncc2Cl)c1.Cc1ccc(S(=O)(=O)O)cc1.Nc1cccc(CO)c1.Nc1cccc(CO)c1.O.O=C([O-])O.O=C([O-])O.[Na+]>>C1COCCO1.COc1cccc(CCNc2nc(Nc3cccc(CO)c3)ncc2Cl)c1.Cc1ccc(S(=O)(=O)O)cc1.Nc1cccc(CO)c1.O.O=C(O)O.O=C([O-])O.[Cl-].[Na+]"
+    },
+    "u420": {
+      "meta": {},
+      "source_id": "USPTO_US08785473B2_834540",
+      "target": "CC(=O)N(C)C.CCN=C=NCCCN(C)C.CCOC(C)=O.COC(=O)c1cc(Cl)ccc1NC(=O)CCCN.Cl.Cl.O=C(O)c1cccc(-c2ccoc2)c1.On1nnc2ccccc21>>CC(=O)N(C)C.CCNC(=O)NCCCN(C)C.CCOC(C)=O.COC(=O)c1cc(Cl)ccc1NC(=O)CCCNC(=O)c1cccc(-c2ccoc2)c1.Cl.Cl.On1nnc2ccccc21"
+    },
+    "u421": {
+      "meta": {},
+      "source_id": "USPTO_US08785488B2_1078585",
+      "target": "CCOC(=O)c1cc(F)c(CBr)c(Cl)c1.Cc1ccccc1.c1ccc(P(c2ccccc2)c2ccccc2)cc1>>CCOC(=O)c1cc(F)c(C[P+](c2ccccc2)(c2ccccc2)c2ccccc2)c(Cl)c1.Cc1ccccc1.[Br-]"
+    },
+    "u422": {
+      "meta": {},
+      "source_id": "USPTO_US08796261B2_839005",
+      "target": "CC#N.CI.Cc1noc2c1-c1cc[nH]c(=O)c1C(c1ccc(Cl)cc1)=NC2.ClCCl.O=C([O-])[O-].[Cs+].[Cs+]>>CC#N.Cc1noc2c1-c1ccn(C)c(=O)c1C(c1ccc(Cl)cc1)=NC2.ClCCl.O=C([O-])O.[Cs+].[Cs+].[I-]"
+    },
+    "u423": {
+      "meta": {},
+      "source_id": "USPTO_US08809339B2_841167",
+      "target": "C1CCOC1.COC(=O)c1cccc(C(=O)NCCOCCO)c1.O.O.[Li+].[OH-]>>C1CCOC1.C[O-].O.O.O=C(O)c1cccc(C(=O)NCCOCCO)c1.[Li+]"
+    },
+    "u424": {
+      "meta": {},
+      "source_id": "USPTO_US08841304B2_851177",
+      "target": "CC(C)(C[C@@H](C(=O)N1CCN(c2c(-c3cccc(F)c3)cnc3[nH]ccc23)CC1)c1ccc(Cl)cc1)NC(=O)OC(C)(C)C.Cl.Cl.ClCCl.Nc1c(F)c(N)c(F)c(F)c1F.O=C(O)C(F)(F)F>>C=C(C)C.CC(C)(N)C[C@@H](C(=O)N1CCN(c2c(-c3cccc(F)c3)cnc3[nH]ccc23)CC1)c1ccc(Cl)cc1.Cl.Cl.ClCCl.Nc1c(F)c([NH3+])c(F)c(F)c1F.O=C([O-])C(F)(F)F.O=C=O"
+    },
+    "u425": {
+      "meta": {},
+      "source_id": "USPTO_US08841308B2_850527",
+      "target": "CC(=O)[O-].CN(C)C(=O)c1ccc(-c2cnc(N)c(-c3nnc(-c4ccc(CBr)cc4)o3)n2)cc1.CN(C)C=O.Cl.[K+]>>CC(=O)OCc1ccc(-c2nnc(-c3nc(-c4ccc(C(=O)N(C)C)cc4)cnc3N)o2)cc1.CN(C)C=O.Cl.[Br-].[K+]"
+    },
+    "u426": {
+      "meta": {},
+      "source_id": "USPTO_US08853207B2_854280",
+      "target": "Brc1cccc(-c2n[nH]c3c2Cc2sccc2-3)c1.C1CCOC1.C[Si](C)(C)CCOCCl.[H-].[Na+]>>C1CCOC1.C[Si](C)(C)CCOCn1nc(-c2cccc(Br)c2)c2c1-c1ccsc1C2.[Cl-].[H][H].[Na+]"
+    },
+    "u427": {
+      "meta": {},
+      "source_id": "USPTO_US08859536B2_855759",
+      "target": "CCCBr.CN(C)C=O.COc1ccc2[nH]c(-c3ccccc3)cc2c1.O=C([O-])[O-].[Cs+].[Cs+]>>CCCn1c(-c2ccccc2)cc2cc(OC)ccc21.CN(C)C=O.O=C([O-])O.[Br-].[Cs+].[Cs+]"
+    },
+    "u428": {
+      "meta": {},
+      "source_id": "USPTO_US08859571B2_855955",
+      "target": "C1CCOC1.CCN(CC)CC.CN.Cl.Cl.O.O=[N+]([O-])c1ccc(F)c(S(=O)(=O)Cl)c1>>C1CCOC1.CC[NH+](CC)CC.CNS(=O)(=O)c1cc([N+](=O)[O-])ccc1F.Cl.Cl.O.[Cl-]"
+    },
+    "u429": {
+      "meta": {},
+      "source_id": "USPTO_US08871756B2_858064",
+      "target": "CC(=O)NC1(C)CCN(c2cc(N3CCS(=O)(=O)c4ccccc4C3)nc3ccc(C)cc23)C1.Cl.ClCCl.O=C([O-])[O-].[K+].[K+]>>CC(=O)OC(=O)[O-].Cc1ccc2nc(N3CCS(=O)(=O)c4ccccc4C3)cc(N3CCC(C)(N)C3)c2c1.ClCCl.[Cl-].[K+].[K+]"
+    },
+    "u430": {
+      "meta": {},
+      "source_id": "USPTO_US08871790B2_858687",
+      "target": "CO.COC(=O)c1ccc(C2CCC2)cc1C.O=C1CCC(=O)N1I.O=S(=O)(O)O>>CO.COC(=O)c1cc(I)c(C2CCC2)cc1C.O=C1CCC(=[OH+])N1.O=S(=O)([O-])O"
+    },
+    "u431": {
+      "meta": {},
+      "source_id": "USPTO_US08877922B2_860273",
+      "target": "CCO.CCOC(=O)Cc1ncccn1.[Na+].[OH-]>>CCO.CC[O-].O=C(O)Cc1ncccn1.[Na+]"
+    },
+    "u432": {
+      "meta": {},
+      "source_id": "USPTO_US08883789B2_860843",
+      "target": "CO.COC(=O)c1cc2ccccc2c(C2CC2)n1.[Na+].[OH-]>>CO.C[O-].O=C(O)c1cc2ccccc2c(C2CC2)n1.[Na+]"
+    },
+    "u433": {
+      "meta": {},
+      "source_id": "USPTO_US08889638B2_861725",
+      "target": "O=[N+]([O-])c1ccc(S(=O)(=O)Cl)c([N+](=O)[O-])c1.O=c1cccccc1O.c1ccncc1>>O=c1cccccc1OS(=O)(=O)c1ccc([N+](=O)[O-])cc1[N+](=O)[O-].[Cl-].c1cc[nH+]cc1"
+    },
+    "u434": {
+      "meta": {},
+      "source_id": "USPTO_US08895613B2_864210",
+      "target": "C1CCOC1.CCN(C(C)C)C(C)C.CCN=C=NCCN(C)C.CCOC(=O)C1=C[C@@H](OC(CC)CC)[C@H](N)[C@@H](NC(=O)OC(C)(C)C)C1.CCOC(=O)C1=C[C@@H](OC(CC)CC)[C@H](NC(=O)C(F)F)[C@@H](NC(=O)OC(C)(C)C)C1.CS(=O)(=O)O.Cl.ClCCl.O=C(O)C(F)(F)F.On1nnc2ccccc21>>C1CC[OH+]C1.C=C(C)C.CCN(C(C)C)C(C)C.CCOC(=O)C1=C[C@@H](OC(CC)CC)[C@H](N)[C@@H](NC(=O)OC(C)(C)C)C1.CCOC(=O)C1=C[C@@H](OC(CC)CC)[C@H](NC(=O)C(F)F)[C@@H](N)C1.CC[NH+]=C=NCCN(C)C.CS(=O)(=O)[O-].ClCCl.O=C(O)C(F)(F)F.O=C=O.On1nnc2ccccc21.[Cl-]"
+    },
+    "u435": {
+      "meta": {},
+      "source_id": "USPTO_US08895733B2_864599",
+      "target": "CCOC(C)=O.CI.CN(C)C=O.Nc1nc(Cl)nc(Nc2ccc(F)nc2)n1.[H-].[Na+]>>CCOC(C)=O.CN(C)C=O.CN(c1ccc(F)nc1)c1nc(N)nc(Cl)n1.[H][H].[I-].[Na+]"
+    },
+    "u436": {
+      "meta": {},
+      "source_id": "USPTO_US08921389B2_872871",
+      "target": "CN(C)C=O.COC(=O)CNS(=O)(=O)c1ccc(C)cc1.COC(=O)c1cc(Br)c(=O)n(-c2ccccc2)c1CBr.O.O=C([O-])[O-].[Cl-].[I-].[K+].[K+].[Na+].[Na+]>>CN(C)C=O.COC(=O)CN(Cc1c(C(=O)OC)cc(Br)c(=O)n1-c1ccccc1)S(=O)(=O)c1ccc(C)cc1.O.O=C([O-])O.[Br-].[Cl-].[I-].[K+].[K+].[Na+].[Na+]"
+    },
+    "u437": {
+      "meta": {},
+      "source_id": "USPTO_US08927577B2_874822",
+      "target": "C1CCOC1.CCOC(=O)c1ccc(C(=O)C2CC(C)(C)C2)cc1.CO.[Na+].[OH-]>>C1CCOC1.CC1(C)CC(C(=O)c2ccc(C(=O)O)cc2)C1.CC[O-].CO.[Na+]"
+    },
+    "u438": {
+      "meta": {},
+      "source_id": "USPTO_US08933232B2_876369",
+      "target": "CC(C)(C)OC(=O)N[C@@H]1CC[C@H](C(=O)O)C1.CCN(C(C)C)C(C)C.CN(C)C(On1nnc2cccnc21)=[N+](C)C.CN(C)C=O.F[P-](F)(F)(F)(F)F.NNC(=O)[C@@H]1CC[C@@H]2CN1C(=O)N2OCc1ccccc1.O>>CC(C)(C)OC(=O)N[C@@H]1CC[C@H](C(=O)NNC(=O)[C@@H]2CC[C@@H]3CN2C(=O)N3OCc2ccccc2)C1.CCN(C(C)C)C(C)C.CN(C)C(On1nnc2cccnc21)=[N+](C)C.CN(C)C=O.F[P-](F)(F)(F)(F)F.O.O"
+    },
+    "u439": {
+      "meta": {},
+      "source_id": "USPTO_US08946204B2_879543",
+      "target": "CCCCCC.CCOC(C)=O.CO.COC(=O)C(C)c1ccc(S(C)(=O)=O)c(Cl)c1.Cl.O.[Na+].[OH-]>>CC(C(=O)O)c1ccc(S(C)(=O)=O)c(Cl)c1.CCCCCC.CCOC(C)=O.CO.C[O-].Cl.O.[Na+]"
+    },
+    "u440": {
+      "meta": {},
+      "source_id": "USPTO_US08946443B2_880367",
+      "target": "CC(CO)CCN(C(=O)OC(C)(C)C)C(=O)OC(C)(C)C.CCN(CC)CC.CS(C)=O.ClCCl.O=C(Cl)C(=O)Cl>>CC(C=O)CCN(C(=O)OC(C)(C)C)C(=O)OC(C)(C)C.CCN(CC)CC.CSC.Cl.Cl.ClCCl.O=C=O.[C-]#[O+]"
+    },
+    "u441": {
+      "meta": {},
+      "source_id": "USPTO_US08969346B2_886773",
+      "target": "CCOC(C)=O.CN1CCCC1=O.Clc1ccc(Cl)nn1.O.[H-].[H-].[Na+].c1cn[nH]c1>>CCOC(C)=O.CN1CCCC1=O.Clc1ccc(-n2cccn2)nn1.O.[Cl-].[H-].[H][H].[Na+]"
+    },
+    "u442": {
+      "meta": {},
+      "source_id": "USPTO_US08987250B2_893105",
+      "target": "C1CCOC1.CO.COC(=O)[C@@H](OC(C)(C)C)c1c(C)cc2nc(-c3cnc(C)c(-c4ccc5c(cnn5C)n4)c3)sc2c1-c1ccc(Cl)cc1.[Na+].[OH-]>>C1CCOC1.CO.C[O-].Cc1cc2nc(-c3cnc(C)c(-c4ccc5c(cnn5C)n4)c3)sc2c(-c2ccc(Cl)cc2)c1[C@H](OC(C)(C)C)C(=O)O.[Na+]"
+    },
+    "u443": {
+      "meta": {},
+      "source_id": "USPTO_US08993295B2_893162",
+      "target": "C1COCCO1.CC(C)(C)OC(=O)OC(=O)OC(C)(C)C.NCCOCCOCCNC(=O)COCC(=O)O.O.O=C([O-])O.[Na+]>>C1COCCO1.CC(C)(C)O.CC(C)(C)OC(=O)NCCOCCOCCNC(=O)COCC(=O)O.O.O=C([O-])O.O=C=O.[Na+]"
+    },
+    "u444": {
+      "meta": {},
+      "source_id": "USPTO_US09012463B2_897318",
+      "target": "C1CCOC1.CCN(CC)CC.CN(C)C(On1nnc2cccnc21)=[N+](C)C.F[P-](F)(F)(F)(F)F.Nc1ncnc2c1c(-c1ccc(Oc3ccccc3)cc1)nn2[C@@H]1CCCNC1.O=C(O)CO>>C1CCOC1.CCN(CC)CC.CN(C)C(=O)N(C)C.F[P-](F)(F)(F)(F)F.Nc1ncnc2c1c(-c1ccc(Oc3ccccc3)cc1)nn2[C@@H]1CCCN(C(=O)CO)C1.On1nnc2ccc[nH+]c21"
+    },
+    "u445": {
+      "meta": {},
+      "source_id": "USPTO_US09018175B2_899751",
+      "target": "CC(C)(C)OC(=O)N1CCC(n2c(=O)[nH]c3cc(-c4ccccc4)sc3c2=O)CC1.CCc1cnc(CCl)o1.CN(C)C=O.O=C([O-])[O-].[K+].[K+]>>CCc1cnc(Cn2c(=O)n(C3CCN(C(=O)OC(C)(C)C)CC3)c(=O)c3sc(-c4ccccc4)cc32)o1.CN(C)C=O.O=C([O-])O.[Cl-].[K+].[K+]"
+    },
+    "u446": {
+      "meta": {},
+      "source_id": "USPTO_US09029366B2_900815",
+      "target": "CCN(CC)CC.ClCCl.O=C(Cl)c1ccc(F)cc1.O=C([O-])[O-].[Na+].[Na+].c1ccc(COc2cc3n(n2)CCNC3)cc1>>CCN(CC)CC.ClCCl.O=C([O-])O.O=C(c1ccc(F)cc1)N1CCn2nc(OCc3ccccc3)cc2C1.[Cl-].[Na+].[Na+]"
+    },
+    "u447": {
+      "meta": {},
+      "source_id": "USPTO_US09029405B2_901282",
+      "target": "CC(C)(C)OC(=O)CNC(CO)c1ccc(C#N)cc1.CC(C)(C)[Si](C)(C)Cl.CCOC(C)=O.CN(C)C=O.c1c[nH]cn1>>CC(C)(C)OC(=O)CNC(CO[Si](C)(C)C(C)(C)C)c1ccc(C#N)cc1.CCOC(C)=O.C[NH+](C)C=O.[Cl-].c1c[nH]cn1"
+    },
+    "u448": {
+      "meta": {},
+      "source_id": "USPTO_US09029409B2_901380",
+      "target": "CCN(C(C)C)C(C)C.CN(C)C(On1nnc2cccnc21)=[N+](C)C.CN(C)C=O.COc1cc(CN)ccc1F.Cn1nc(C(=O)O)cc(C2=NOC(c3ccccc3)C2)c1=O.F[P-](F)(F)(F)(F)F>>CCN(C(C)C)C(C)C.CN(C)C(=O)N(C)C.CN(C)C=O.COc1cc(CNC(=O)c2cc(C3=NOC(c4ccccc4)C3)c(=O)n(C)n2)ccc1F.F[P-](F)(F)(F)(F)F.On1nnc2ccc[nH+]c21"
+    },
+    "u449": {
+      "meta": {},
+      "source_id": "USPTO_US09040515B2_904355",
+      "target": "CCN(C(C)C)C(C)C.CN(C)C(On1nnc2cccnc21)=[N+](C)C.CN(C)C=O.CNC.Cc1cc(C)c(CN2CCc3ccc(C(=O)O)c(C)c3C2=O)c(OCc2ccccc2)n1.Cl.F[P-](F)(F)(F)(F)F.O>>CCN(C(C)C)C(C)C.CN(C)C(=O)N(C)C.CN(C)C=O.Cc1cc(C)c(CN2CCc3ccc(C(=O)N(C)C)c(C)c3C2=O)c(OCc2ccccc2)n1.Cl.F[P-](F)(F)(F)(F)F.O.On1nnc2ccc[nH+]c21"
+    },
+    "u450": {
+      "meta": {},
+      "source_id": "USPTO_US09073864B2_913341",
+      "target": "CC(=O)OI1(OC(C)=O)(OC(C)=O)OC(=O)c2ccccc21.CCOC(C)=O.COC(=O)c1ccc(NC(CCC(F)(F)F)c2ccc(C(=O)NCC(O)C(C)(C)C)cc2C)cc1.O=C([O-])O.O=S([O-])([O-])=S.[Na+].[Na+].[Na+]>>CC(=O)O.CC(=O)OI1OC(=O)c2ccccc21.CC(=O)[O-].CCOC(C)=O.COC(=O)c1ccc(NC(CCC(F)(F)F)c2ccc(C(=O)NCC(=O)C(C)(C)C)cc2C)cc1.O=C(O)O.O=S([O-])([O-])=S.[Na+].[Na+].[Na+]"
+    },
+    "u451": {
+      "meta": {},
+      "source_id": "USPTO_US09078442B2_914554",
+      "target": "CC1(C(=O)O)CC(c2cc(F)cc(F)c2)=NO1.CCN(C(C)C)C(C)C.CCN=C=NCCCN(C)C.Cl.ClCCl.NCc1cn[nH]c1.O=S(=O)(O)O.On1nnc2ccccc21>>CC1(C(=O)NCc2cn[nH]c2)CC(c2cc(F)cc(F)c2)=NO1.CCN(C(C)C)C(C)C.CCNC(=O)NCCCN(C)C.Cl.ClCCl.O=S(=O)(O)O.On1nnc2ccccc21"
+    },
+    "u452": {
+      "meta": {},
+      "source_id": "USPTO_US09096545B2_919274",
+      "target": "C1CCOC1.CCN(C(C)C)C(C)C.Cl.NCc1ccc(Cl)c([N+](=O)[O-])c1.O=C(Cl)C1CC1>>C1CCOC1.CC[NH+](C(C)C)C(C)C.Cl.O=C(NCc1ccc(Cl)c([N+](=O)[O-])c1)C1CC1.[Cl-]"
+    },
+    "u453": {
+      "meta": {},
+      "source_id": "USPTO_US09096545B2_919474",
+      "target": "C1CCOC1.CCN(C(C)C)C(C)C.COc1cc(-n2nc(-c3cc(CN)ccc3Cl)[nH]c2=O)ccc1C(=O)Nc1ccc(F)c(C(F)F)c1.O=C(Cl)C1CC1>>C1CCOC1.CC[NH+](C(C)C)C(C)C.COc1cc(-n2nc(-c3cc(CNC(=O)C4CC4)ccc3Cl)[nH]c2=O)ccc1C(=O)Nc1ccc(F)c(C(F)F)c1.[Cl-]"
+    },
+    "u454": {
+      "meta": {},
+      "source_id": "USPTO_US09108956B2_923097",
+      "target": "C=CCCBr.CN(C)C=O.COC(=O)Cc1ccc(Br)cc1.[H-].[Na+]>>C=CCCC(C(=O)OC)c1ccc(Br)cc1.CN(C)C=O.[Br-].[H][H].[Na+]"
+    },
+    "u455": {
+      "meta": {},
+      "source_id": "USPTO_US09133128B2_927947",
+      "target": "CCN(CC)CC.CS(=O)(=O)Cl.Cc1c(C(=O)N2CCC(N)CC2)nn(-c2ccc(Cl)cc2Cl)c1-c1ccc(Cl)cc1.ClCCl>>CC[NH+](CC)CC.Cc1c(C(=O)N2CCC(NS(C)(=O)=O)CC2)nn(-c2ccc(Cl)cc2Cl)c1-c1ccc(Cl)cc1.ClCCl.[Cl-]"
+    },
+    "u456": {
+      "meta": {},
+      "source_id": "USPTO_US09133154B2_928023",
+      "target": "CC(C)(C)OC(=O)OC(=O)OC(C)(C)C.ClCCl.NCC[C@@H](O)c1cccc(OCC2CCOCC2)c1>>CC(C)(C)O.CC(C)(C)OC(=O)NCCC(O)c1cccc(OCC2CCOCC2)c1.ClCCl.O=C=O"
+    },
+    "u457": {
+      "meta": {},
+      "source_id": "USPTO_US09139584B2_930813",
+      "target": "CCN(C(C)C)C(C)C.CS(=O)(=O)Cl.C[C@H]1CCCCN1c1nnc2ccc(O[C@@H]3CC[C@H](NC(=O)Nc4cc(C(C)(C)C)nn4-c4cccc(CO)c4)c4ccccc43)cn12.ClCCl>>CC[NH+](C(C)C)C(C)C.C[C@H]1CCCCN1c1nnc2ccc(O[C@@H]3CC[C@H](NC(=O)Nc4cc(C(C)(C)C)nn4-c4cccc(COS(C)(=O)=O)c4)c4ccccc43)cn12.ClCCl.[Cl-]"
+    },
+    "u458": {
+      "meta": {},
+      "source_id": "USPTO_US09150508B2_932397",
+      "target": "C1CCOC1.COC(=O)c1ccc(S(=O)(=O)N(CC(C)C)c2ccc(C)cc2C)cc1.Cl.O.[Na+].[OH-]>>C1CCOC1.C[O-].Cc1ccc(N(CC(C)C)S(=O)(=O)c2ccc(C(=O)O)cc2)c(C)c1.Cl.O.[Na+]"
+    },
+    "u459": {
+      "meta": {},
+      "source_id": "USPTO_US09156827B2_934292",
+      "target": "CCCOc1ccc2c(c1CN1CCN(C(=O)OC(C)(C)C)CC1)O/C(=C\\c1n[nH]c3ccccc13)C2=O.ClCCl.O=C(O)C(F)(F)F.O=C([O-])O.[Na+]>>C=C(C)C.CCCOc1ccc2c(c1CN1CCNCC1)O/C(=C\\c1n[nH]c3ccccc13)C2=O.ClCCl.O=C(O)C(F)(F)F.O=C([O-])O.O=C=O.[Na+]"
+    },
+    "u460": {
+      "meta": {},
+      "source_id": "USPTO_US09169212B2_936445",
+      "target": "BrCc1ccccc1.CN(C)C=O.COC(=O)c1ccc(Br)c(S(=O)(=O)N2CCCC(O)CC2)c1.[Cl-].[H-].[NH4+].[Na+]>>COC(=O)c1ccc(Br)c(S(=O)(=O)N2CCCC(OCc3ccccc3)CC2)c1.C[NH+](C)C=O.[Br-].[Cl-].[H-].[NH4+].[Na+]"
+    },
+    "u461": {
+      "meta": {},
+      "source_id": "USPTO_US09169254B2_936672",
+      "target": "C1CCOC1.CC(C)(C)OC(=O)N1CCC(C#N)(NC(=O)c2cccc(Cl)c2F)CC1.Cl.OO.[Na+].[OH-]>>C1CCOC1.CC(C)(C)OC(=O)N1CCC(NC(=O)c2cccc(Cl)c2F)(C(N)=O)CC1.OO.[Cl-].[Na+]"
+    },
+    "u462": {
+      "meta": {},
+      "source_id": "USPTO_US09181266B2_941161",
+      "target": "CC(=O)O.CC(=O)O[BH-](OC(C)=O)OC(C)=O.ClCCl.NCc1nc2c(c(=O)[nH]1)COCC2.O=Cc1cccs1.[Na+]>>CC(=O)OB(OC(C)=O)OC(C)=O.CC(=O)[O-].ClCCl.O.O=c1[nH]c(CNCc2cccs2)nc2c1COCC2.[Na+]"
+    },
+    "u463": {
+      "meta": {},
+      "source_id": "USPTO_US09187430B2_941549",
+      "target": "CC(C)(C)OC(=O)N1CCNCC1.ClCC1CC1.ClCCl.O=C([O-])[O-].[K+].[K+]>>CC(C)(C)OC(=O)N1CCN(CC2CC2)CC1.ClCCl.O=C([O-])O.[Cl-].[K+].[K+]"
+    },
+    "u464": {
+      "meta": {},
+      "source_id": "USPTO_US09187451B2_941779",
+      "target": "C1CCOC1.CCOC(=O)C1CCN(C2CCCN(C(=O)OCC)CC2)CC1.Cl.[Li+].[OH-]>>C1CCOC1.CCOC(=O)N1CCCC(N2CCC(C(=O)O)CC2)CC1.CC[O-].Cl.[Li+]"
+    },
+    "u465": {
+      "meta": {},
+      "source_id": "USPTO_US09187451B2_941794",
+      "target": "CCOC(=O)N1CCCC(N2CCC(C#N)(C(=O)OCC)CC2)CC1.CO.Cl.[Li+].[OH-]>>CCOC(=O)N1CCCC(N2CCC(C#N)(C(=O)O)CC2)CC1.CC[O-].CO.Cl.[Li+]"
+    },
+    "u466": {
+      "meta": {},
+      "source_id": "USPTO_US09187453B2_942024",
+      "target": "C1CCOC1.CCI.COc1ccc(CN2C(=O)CCC2C)cc1.C[Si](C)(C)[N-][Si](C)(C)C.[Cl-].[NH4+].[Na+]>>C1CCOC1.CCC1CC(C)N(Cc2ccc(OC)cc2)C1=O.C[Si](C)(C)N[Si](C)(C)C.[Cl-].[I-].[NH4+].[Na+]"
+    },
+    "u467": {
+      "meta": {},
+      "source_id": "USPTO_US09187484B2_942682",
+      "target": "C1COCCO1.CCOC(=O)C(CC)Sc1ccc2nnc(-c3ccccc3F)n2n1.[Na+].[OH-]>>C1COCCO1.CCC(Sc1ccc2nnc(-c3ccccc3F)n2n1)C(=O)O.CC[O-].[Na+]"
+    },
+    "u468": {
+      "meta": {},
+      "source_id": "USPTO_US09199982B2_946122",
+      "target": "C1CCOC1.CO.COC(=O)c1ccc(-c2c(C)c(Cl)cc(C(C)n3nc(C)c4c(N)ncnc43)c2OC)cc1F.Cl.O.O.[Li+].[OH-]>>C1CCOC1.CO.COc1c(C(C)n2nc(C)c3c(N)ncnc32)cc(Cl)c(C)c1-c1ccc(C(=O)O)c(F)c1.C[O-].Cl.O.O.[Li+]"
+    },
+    "u469": {
+      "meta": {},
+      "source_id": "USPTO_US09199982B2_946179",
+      "target": "CCNC(=O)c1c(C)c(Cl)cc(C(C)Cl)c1OCC.CCOCC.CN(C)C=O.Nc1ncnc2[nH]nc(I)c12.O=C([O-])[O-].[Cs+].[Cs+].[I-].[K+]>>CCNC(=O)c1c(C)c(Cl)cc(C(C)n2nc(I)c3c(N)ncnc32)c1OCC.CCOCC.CN(C)C=O.O=C([O-])O.[Cl-].[Cs+].[Cs+].[I-].[K+]"
+    },
+    "u470": {
+      "meta": {},
+      "source_id": "USPTO_US09206128B2_947044",
+      "target": "C1CCOC1.CO.COC(=O)c1ccc(CN2CCCCC2)cc1C.O.O.[Li+].[OH-]>>C1CCOC1.CO.C[O-].Cc1cc(CN2CCCCC2)ccc1C(=O)O.O.O.[Li+]"
+    },
+    "u471": {
+      "meta": {},
+      "source_id": "USPTO_US09221826B2_950436",
+      "target": "CCN(CC)CC.CN(C)C=O.CN(C)[P+](On1nnc2ccccc21)(N(C)C)N(C)C.C[C@@H](Nc1c(C(N)=O)cnn2cc(-c3cccc(CN)c3)cc12)C(C)(C)F.F[P-](F)(F)(F)(F)F.O=C(O)C1CC1>>CC[NH+](CC)CC.CN(C)C=O.CN(C)P(=O)(N(C)C)N(C)C.C[C@@H](Nc1c(C(N)=O)cnn2cc(-c3cccc(CNC(=O)C4CC4)c3)cc12)C(C)(C)F.F[P-](F)(F)(F)(F)F.On1nnc2ccccc21"
+    },
+    "u472": {
+      "meta": {},
+      "source_id": "USPTO_US09238639B2_953831",
+      "target": "CN(C)C=O.COC(=O)CC(=O)CCl.COc1cc(S)cc(Cl)c1.O.O=C([O-])[O-].[K+].[K+]>>CN(C)C=O.COC(=O)CC(=O)CSc1cc(Cl)cc(OC)c1.O.O=C([O-])O.[Cl-].[K+].[K+]"
+    },
+    "u473": {
+      "meta": {},
+      "source_id": "USPTO_US09238639B2_953879",
+      "target": "C1CCOC1.CO.COC(=O)Cc1csc2c(F)c(OCc3cc(C(F)(F)F)nn3C)cc(C)c12.Cl.[Na+].[OH-]>>C1CCOC1.CO.C[O-].Cc1cc(OCc2cc(C(F)(F)F)nn2C)c(F)c2scc(CC(=O)O)c12.Cl.[Na+]"
+    },
+    "u474": {
+      "meta": {},
+      "source_id": "USPTO_US09249160B2_957979",
+      "target": "C1COCCO1.COc1nc(N)ccc1C.O=S(=O)(Cl)c1cccnc1Cl.c1ccncc1>>C1COCCO1.COc1nc(NS(=O)(=O)c2cccnc2Cl)ccc1C.[Cl-].c1cc[nH+]cc1"
+    },
+    "u475": {
+      "meta": {},
+      "source_id": "USPTO_US09249163B2_957765",
+      "target": "CCN(C(C)C)C(C)C.CI.CN(C)C=O.CN1C(=O)NS(=O)(=O)c2cc(Br)ccc21.O>>CC[NH+](C(C)C)C(C)C.CN(C)C=O.CN1C(=O)N(C)S(=O)(=O)c2cc(Br)ccc21.O.[I-]"
+    },
+    "u476": {
+      "meta": {},
+      "source_id": "USPTO_US09255097B2_958245",
+      "target": "CN(C)C=O.COC(=O)CBr.O.O=c1[nH]c(Cl)nc(Cl)c1Cl.[H-].[Na+]>>CN(C)C=O.COC(=O)Cn1c(Cl)nc(Cl)c(Cl)c1=O.O.[Br-].[H][H].[Na+]"
+    },
+    "u477": {
+      "meta": {},
+      "source_id": "USPTO_US09266857B2_960625",
+      "target": "C1CCOC1.CCOC(=O)N1CCC2(CC(N3CCC(F)(C(=O)OC)CC3)C2)C1.Cl.[Li+].[OH-]>>C1CCOC1.CCOC(=O)N1CCC2(CC(N3CCC(F)(C(=O)O)CC3)C2)C1.C[O-].Cl.[Li+]"
+    },
+    "u478": {
+      "meta": {},
+      "source_id": "USPTO_US09290496B2_967425",
+      "target": "C=CC(=O)Cl.CC(C)n1cnc2c(Nc3cnn(C)c3)nc(C3CCCNC3)nc21.CCOC(C)=O.O=C([O-])O.[Na+]>>C=CC(=O)N1CCCC(c2nc(Nc3cnn(C)c3)c3ncn(C(C)C)c3n2)C1.CCOC(C)=O.O=C(O)O.[Cl-].[Na+]"
+    },
+    "u479": {
+      "meta": {},
+      "source_id": "USPTO_US09290511B2_967768",
+      "target": "CC#N.CO.ClCCl.Clc1ncnc2scc(Br)c12.O=C([O-])[O-].O=C([O-])[O-].OCC1CC2CCC(C1)N2.[K+].[K+]>>CC#N.CO.ClCCl.O=C([O-])O.O=C([O-])[O-].OCC1CC2CCC(C1)N2c1ncnc2scc(Br)c12.[Cl-].[K+].[K+]"
+    },
+    "u480": {
+      "meta": {},
+      "source_id": "USPTO_US09296745B2_969456",
+      "target": "C1COCCO1.CC(C)(C)OC(=O)N1CCC[C@@H](C(=O)O)C1.CCCP1(=O)OP(=O)(CCC)OP(=O)(CCC)O1.CCN(CC)CC.Nc1ccc(N2CCC[C@@H](C(=O)N3CCCC3)C2)nc1N>>C1C[OH+]CCO1.CC(C)(C)OC(=O)N1CCCC(C(=O)Nc2ccc(N3CCC[C@@H](C(=O)N4CCCC4)C3)nc2N)C1.CCCP(=O)([O-])OP(=O)(CCC)OP(=O)([O-])CCC.CC[NH+](CC)CC"
+    },
+    "u481": {
+      "meta": {},
+      "source_id": "USPTO_US09328096B2_976338",
+      "target": "COC(=O)c1cc(-c2ccccn2)c(Cl)cc1Cl.Cl.O.[Li+].[OH-]>>C[O-].Cl.O.O=C(O)c1cc(-c2ccccn2)c(Cl)cc1Cl.[Li+]"
+    },
+    "u482": {
+      "meta": {},
+      "source_id": "USPTO_US09334366B2_977289",
+      "target": "CN1CCCC1=O.COC(=O)C=Cc1ccc(O)cc1.Cl.O=C([O-])[O-].OCCCBr.[K+].[K+]>>COC(=O)/C=C/c1ccc(OCCCO)cc1.C[NH+]1CCCC1=O.Cl.O=C([O-])[O-].[Br-].[K+].[K+]"
+    },
+    "u483": {
+      "meta": {},
+      "source_id": "USPTO_US09340538B2_977796",
+      "target": "COC(=O)C=P(c1ccccc1)(c1ccccc1)c1ccccc1.ClCCl.O=CC1CN(C(=O)OCc2ccccc2)CCO1>>COC(=O)C=CC1CN(C(=O)OCc2ccccc2)CCO1.ClCCl.O=P(c1ccccc1)(c1ccccc1)c1ccccc1"
+    },
+    "u484": {
+      "meta": {},
+      "source_id": "USPTO_US09346795B2_980142",
+      "target": "CCCCN(CCCC)C(=O)c1cn(CCc2ccccc2)c(-c2ccc(C(=O)OC)cc2C(=O)O)n1.CCN(C(C)C)C(C)C.CN(C)C(On1nnc2cccnc21)=[N+](C)C.CN(C)C=O.F[P-](F)(F)(F)(F)F.O.OC[C@@H]1Cc2ccccc2CN1>>CCCCN(CCCC)C(=O)c1cn(CCc2ccccc2)c(-c2ccc(C(=O)OC)cc2C(=O)N2Cc3ccccc3C[C@H]2CO)n1.CCN(C(C)C)C(C)C.CN(C)C(=O)N(C)C.CN(C)C=O.F[P-](F)(F)(F)(F)F.O.On1nnc2ccc[nH+]c21"
+    },
+    "u485": {
+      "meta": {},
+      "source_id": "USPTO_US09346812B2_980439",
+      "target": "CN(C)C=O.C[Si](C)(C)CCOCCl.ClCCl.Clc1nc(Cl)c2c(I)c[nH]c2n1.O.[Cl-].[H-].[NH4+].[Na+]>>CN(C)C=O.C[Si](C)(C)CCOCn1cc(I)c2c(Cl)nc(Cl)nc21.ClCCl.O.[Cl-].[Cl-].[H][H].[NH4+].[Na+]"
+    },
+    "u486": {
+      "meta": {},
+      "source_id": "USPTO_US09346815B2_980581",
+      "target": "CCN(C(C)C)C(C)C.CN(C)C(On1nnc2cccnc21)=[N+](C)C.CN(C)C=O.CNC(=O)CN1CCNCC1.Cl.F[P-](F)(F)(F)(F)F.O=C(O)Cn1cc(NC(=O)c2cnn3cccnc23)c(-c2cc(Cl)ccc2OC(F)F)n1>>CCN(C(C)C)C(C)C.CN(C)C(=O)N(C)C.CN(C)C=O.CNC(=O)CN1CCN(C(=O)Cn2cc(NC(=O)c3cnn4cccnc34)c(-c3cc(Cl)ccc3OC(F)F)n2)CC1.Cl.F[P-](F)(F)(F)(F)F.On1nnc2ccc[nH+]c21"
+    },
+    "u487": {
+      "meta": {},
+      "source_id": "USPTO_US09365499B2_1087598",
+      "target": "CC(C)(C)OC(=O)NC1CC2(CC2)C1.O=C(O)C(F)(F)F>>C=C(C)C.NC1CC2(CC2)C1.O=C(O)C(F)(F)F.O=C=O"
+    },
+    "u488": {
+      "meta": {},
+      "source_id": "USPTO_US09376422B2_986666",
+      "target": "CC#N.CI.COC(=O)c1cc(Cl)cc(NCC2CCCC2)c1C.O=C([O-])[O-].[Cs+].[Cs+]>>CC#N.COC(=O)c1cc(Cl)cc(N(C)CC2CCCC2)c1C.O=C([O-])O.[Cs+].[Cs+].[I-]"
+    },
+    "u489": {
+      "meta": {},
+      "source_id": "USPTO_US09382238B2_988074",
+      "target": "CCCP1(=O)OP(=O)(CCC)OP(=O)(CCC)O1.CCOc1cc(OCc2ccc(OC)cc2)ncc1-c1ccc(CC(=O)O)c(F)c1.N#Cc1ccc(N)cc1C(F)(F)F.c1ccncc1>>CCCP(=O)([O-])OP(=O)(CCC)OP(=O)(O)CCC.CCOc1cc(OCc2ccc(OC)cc2)ncc1-c1ccc(CC(=O)Nc2ccc(C#N)c(C(F)(F)F)c2)c(F)c1.c1cc[nH+]cc1"
+    },
+    "u490": {
+      "meta": {},
+      "source_id": "USPTO_US09382246B2_988445",
+      "target": "CCOC(C)=O.CN(C(=O)N[C@@H]1CCCN(c2cnc(C#N)c(Cl)n2)C1)c1ccccc1.CN(C(=O)N[C@@H]1CCCN(c2cnc(C#N)c(Cl)n2)C1)c1ccccc1.CS(C)=O.NC1CC1>>CCOC(C)=O.CN(C(=O)N[C@@H]1CCCN(c2cnc(C#N)c(NC3CC3)n2)C1)c1ccccc1.CS(C)=O.C[NH+](C(=O)NC1CCCN(c2cnc(C#N)c(Cl)n2)C1)c1ccccc1.[Cl-]"
+    },
+    "u491": {
+      "meta": {},
+      "source_id": "USPTO_US09388177B2_989089",
+      "target": "CCI.CN(C)C=O.O=C([O-])[O-].Oc1cc(F)ccc1Br.[K+].[K+]>>CCOc1cc(F)ccc1Br.C[NH+](C)C=O.O=C([O-])[O-].[I-].[K+].[K+]"
+    },
+    "u492": {
+      "meta": {},
+      "source_id": "USPTO_US09394291B2_990397",
+      "target": "C1CCOC1.CC(C)(C)OC(=O)OC(=O)OC(C)(C)C.CCOC(C)=O.CN(C)c1ccncc1.O=C1COc2cc(Cl)ccc2N1>>C1CCOC1.CC(C)(C)O.CC(C)(C)OC(=O)N1C(=O)COc2cc(Cl)ccc21.CCOC(C)=O.CN(C)c1ccncc1.O=C=O"
+    },
+    "u493": {
+      "meta": {},
+      "source_id": "USPTO_US09394291B2_990404",
+      "target": "C1CCOC1.CCOC(=O)C[C@H]1COc2cc(Cl)ccc2N1C(=O)c1ccc2c(c1)NC(=O)CO2.CCOC(C)=O.O.[Li+].[OH-]>>C1CCOC1.CCOC(C)=O.CC[O-].O.O=C(O)C[C@H]1COc2cc(Cl)ccc2N1C(=O)c1ccc2c(c1)NC(=O)CO2.[Li+]"
+    },
+    "u494": {
+      "meta": {},
+      "source_id": "USPTO_US09399647B2_992116",
+      "target": "C1CCOC1.CCN=C=NCCCN(C)C.CN(c1nc(CC(=O)O)nc2sc3c(c12)CCCCC3)C1CC1.CNC.On1nnc2ccccc21>>C1CCOC1.CCNC(=O)NCCCN(C)C.CN(C)C(=O)Cc1nc(N(C)C2CC2)c2c3c(sc2n1)CCCCC3.On1nnc2ccccc21"
+    },
+    "u495": {
+      "meta": {},
+      "source_id": "USPTO_US09409924B2_994885",
+      "target": "CC(C)(C)OC(=O)OC(=O)OC(C)(C)C.CCN(C(C)C)C(C)C.CN(C)C=O.CNC1=N[C@@H]2[C@@H](O)[C@H](O)[C@@H](CO)O[C@@H]2S1.CO>>CC(C)(C)O.CCN(C(C)C)C(C)C.CN(C(=O)OC(C)(C)C)C1=N[C@@H]2[C@@H](O)[C@H](O)[C@@H](CO)O[C@@H]2S1.CN(C)C=O.CO.O=C=O"
+    },
+    "u496": {
+      "meta": {},
+      "source_id": "USPTO_US09422263B2_996197",
+      "target": "CI.CN(C)C=O.Cc1n[nH]c2ccc(C3C(C#N)=C(C(F)F)NC(C(F)F)=C3C#N)cc12.O=C([O-])[O-].[Cs+].[Cs+]>>CN(C)C=O.Cc1n[nH]c2ccc(C3C(C#N)=C(C(F)F)N(C)C(C(F)F)=C3C#N)cc12.O=C([O-])O.[Cs+].[Cs+].[I-]"
+    },
+    "u497": {
+      "meta": {},
+      "source_id": "USPTO_US09428502B2_998111",
+      "target": "C1CNC1.C1COCCO1.CC#N.Cc1nc(C)c(-c2cc(C(=O)N3CCC(c4ccc(C#N)cc4)CC3)ccc2F)[nH]1.Cl.O.O=C([O-])[O-].O=C([O-])[O-].[Cs+].[Cs+]>>C1COCCO1.CC#N.Cc1nc(C)c(-c2cc(C(=O)N3CCC(c4ccc(C#N)cc4)CC3)ccc2N2CCC2)[nH]1.Cl.O.O=C([O-])O.O=C([O-])[O-].[Cs+].[Cs+].[F-]"
+    },
+    "u498": {
+      "meta": {},
+      "source_id": "USPTO_US09428502B2_998417",
+      "target": "BrCc1ccccc1.C1CCOC1.Cc1cc[nH]n1.[H-].[Na+]>>C1CCOC1.Cc1ccn(Cc2ccccc2)n1.[Br-].[H][H].[Na+]"
+    },
+    "u499": {
+      "meta": {},
+      "source_id": "USPTO_US09434684B2_998603",
+      "target": "CCCON=C(CN)c1ncc(Cl)cc1Cl.CCN(CC)CC.ClCCl.O.O=C(Cl)c1ccccc1C(F)(F)F>>CCCON=C(CNC(=O)c1ccccc1C(F)(F)F)c1ncc(Cl)cc1Cl.CC[NH+](CC)CC.ClCCl.O.[Cl-]"
+    },
+    "u500": {
+      "meta": {},
+      "source_id": "USPTO_US09447095B2_1002825",
+      "target": "C#CCN.C#CCNc1nc(-n2cc(C(=O)OCC)cn2)nc(N)c1Br.CCOC(=O)c1cnn(-c2nc(N)c(Br)c(Cl)n2)c1.[Na+].[OH-]>>C#CCN.C#CCNc1nc(-n2cc(C(=O)O)cn2)nc(N)c1Br.CCOC(=O)c1cnn(-c2nc(N)c(Br)c(Cl)n2)c1.CC[O-].[Na+]"
+    }
+  },
+  "version": "1"
+}

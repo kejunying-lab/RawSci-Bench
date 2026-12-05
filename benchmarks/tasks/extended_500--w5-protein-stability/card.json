@@ -1,0 +1,87 @@
+{
+  "bars": {
+    "floor": {
+      "answers": {
+        "seed": 20261123,
+        "strategy": "shuffled_key"
+      },
+      "kind": "shuffled_key",
+      "score": 0.07458646616541353
+    },
+    "human": null,
+    "specialist": {
+      "locator": "Chu et al. (2024), Table 1, Mega-scale dataset row, ESMtherm column. Sample predictions from S2 Spreadsheet (pcbi.1012248.s006).",
+      "name": "ESMtherm 35M",
+      "predictions_column": "specialist_prediction",
+      "score": 0.587218045112782,
+      "snippet": "“Mega-scale dataset” / “ESMtherm” / “0.65” (published Spearman's R). Released predictions score 0.587218045112782 across 40 sampled domains.",
+      "tolerance": 1e-12,
+      "url": "https://doi.org/10.1371/journal.pcbi.1012248.t001"
+    }
+  },
+  "comparability": "Uses Chu et al.'s metric, the mean of within-domain Spearman correlations. This sample contains 40 held-out domains with 20 S2 variants each. The released predictions and benchmark use identical sampled rows.",
+  "context": "The amino acid sequences are written from N to C terminus in one-letter codes.",
+  "domain": "Sequences",
+  "id": "w5-protein-stability",
+  "metric": {
+    "direction": "higher",
+    "id": "list_spearman"
+  },
+  "observations": [
+    {
+      "column": "sequences",
+      "kind": "text",
+      "name": "Amino acid sequences"
+    }
+  ],
+  "question": "infer",
+  "question_text": "What is the unfolding free energy estimated by cDNA display proteolysis for each sequence, in kcal/mol? Give the values in sequence order.",
+  "record_type": "protein_seq",
+  "source": {
+    "access": "public",
+    "data_url": "https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1012248.s006&type=supplementary",
+    "files": [
+      {
+        "path": "source/CC-BY-4.0.txt",
+        "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+      },
+      {
+        "path": "source/EsmTherm-MIT.txt",
+        "sha256": "d5c9234331db12d383d274e2b6c578d1c005157d60b786c8fba9f8033606e731"
+      },
+      {
+        "path": "source/pcbi.1012248.s004.pdf",
+        "sha256": "b08957c9be914ff1ea4911141e59e99da63beac50ee91bfd858a95961cabc7e7"
+      },
+      {
+        "path": "source/pcbi.1012248.s006.csv",
+        "sha256": "49174cf03d4563587e4436642de160e3a6fec740e5be3d8db243faeeabc58b06"
+      },
+      {
+        "path": "source/wildtype_split.csv",
+        "sha256": "3625fc45f27d20d85510e3a61c4c1f873c81f17f76f33e7f68d0b6c63280b53b"
+      }
+    ],
+    "licence": "Creative Commons Attribution 4.0 International",
+    "name": "Tsuboyama Mega-scale v1 and Chu et al. ESMtherm S2 Spreadsheet",
+    "retrieved": "2026-11-24",
+    "url": "https://doi.org/10.1371/journal.pcbi.1012248"
+  },
+  "split": {
+    "description": "Chu et al. S2 Spreadsheet evaluation rows from held-out domains.",
+    "kind": "official",
+    "rule": "Use only split=test and test_only=True rows verified against the pinned wild-type split. Select 20 rows per eligible domain and sample domains with the frozen sampler and seed 20261123.",
+    "sample": 40,
+    "seed": 20261123,
+    "test_units_total": 47
+  },
+  "target": {
+    "column": "unfolding_free_energy",
+    "length": 20,
+    "type": "number_list"
+  },
+  "title": "Protein unfolding free energy from sequence",
+  "track": "direct",
+  "unit": "One held-out protein domain",
+  "version": "2"
+}

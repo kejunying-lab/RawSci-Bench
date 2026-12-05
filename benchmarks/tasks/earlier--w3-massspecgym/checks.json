@@ -1,0 +1,118 @@
+{
+  "allow_missing_specialist": false,
+  "card_sha256": "5abadcfb65af72deb6e9f017938eb5e33e5f7bdf6aceb3f1455b35cad9ca9d17",
+  "floor": {
+    "score": 0.0
+  },
+  "gates": {
+    "floor": {
+      "status": "pass"
+    },
+    "no_identifiers": {
+      "status": "pass"
+    },
+    "no_labelled_target": {
+      "status": "pass"
+    },
+    "observation_roundtrip": {
+      "status": "pass"
+    },
+    "oracle": {
+      "status": "pass"
+    },
+    "records": {
+      "status": "pass"
+    },
+    "schema": {
+      "status": "pass"
+    },
+    "source_sha256": {
+      "status": "pass"
+    },
+    "specialist_evidence": {
+      "status": "pass"
+    },
+    "target_not_observed": {
+      "status": "pass"
+    },
+    "token_budget": {
+      "status": "pass"
+    }
+  },
+  "grading_sha256": "789c450f6ae629faf46e0a0d7f29d7b23ec972259b57eb0f28683979ae71f5f4",
+  "max_estimated_tokens": 1740.571,
+  "oracle": {
+    "score": 1.0
+  },
+  "prompts_sha256": "2964f108623b8703702894867f31bf24d2d468bd3e503c5f92332c72c1ebce8f",
+  "records_sha256": "eccae43080f7e697dbc0e47127776ae74c8e8209ecebbb3f8ce6730382aee644",
+  "seed": 20261123,
+  "source_files": [
+    {
+      "path": "source/MassSpecGym.tsv",
+      "sha256": "0c9cc50450def3f0d4fe2dc09dea1105fc15e635db8c6656bc3e3be37a3bcd95"
+    },
+    {
+      "path": "source/README.md",
+      "sha256": "29a86fa2300e1d6dc1676a02475ff4bb7d20682e0e3a7b0811447b83ea234c1b"
+    },
+    {
+      "path": "source/LICENCE",
+      "sha256": "151fa2fc17a1ebb0231627a438c6f0c615969d5eb16cb4a8d971e76135188c68"
+    },
+    {
+      "path": "source/de_novo_base.py",
+      "sha256": "5d2d61d7ac3c6503b3869d5cec687e7e82d438900df3d01c6f7cf4c340e5a004"
+    },
+    {
+      "path": "source/utils.py",
+      "sha256": "50874e52d36aa8135a66ff812f4bcce7d2ab0642ee823c77b1de0e4c728cb8c9"
+    },
+    {
+      "path": "source/evaluation.ipynb",
+      "sha256": "b295150692532123555c38418a7dbc12df4ea88f7bd1f0ab25f71d2563734a6b"
+    }
+  ],
+  "units": [
+    "u001",
+    "u002",
+    "u003",
+    "u004",
+    "u005",
+    "u006",
+    "u007",
+    "u008",
+    "u009",
+    "u010",
+    "u011",
+    "u012",
+    "u013",
+    "u014",
+    "u015",
+    "u016",
+    "u017",
+    "u018",
+    "u019",
+    "u020",
+    "u021",
+    "u022",
+    "u023",
+    "u024",
+    "u025",
+    "u026",
+    "u027",
+    "u028",
+    "u029",
+    "u030",
+    "u031",
+    "u032",
+    "u033",
+    "u034",
+    "u035",
+    "u036",
+    "u037",
+    "u038",
+    "u039",
+    "u040"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "bars": {
+    "floor": {
+      "kind": "chance by definition",
+      "score": 0.5
+    },
+    "human": null,
+    "specialist": {
+      "locator": "predictions.zip / pneumoniamnist_test_[AUC]0.949_[ACC]0.857@resnet50_28_1.csv",
+      "name": "ResNet-50 (28x28), run 1",
+      "predictions_column": "spec_pred",
+      "score": 0.949,
+      "snippet": "ResNet-50 (28x28) AUC 0.949",
+      "url": "https://zenodo.org/records/7782114"
+    }
+  },
+  "comparability": "same units",
+  "context": "Each image is an anterior-posterior pediatric chest X-ray evaluated for pneumonia (1 = pneumonia, 0 = normal).",
+  "domain": "Health records and society",
+  "id": "w9-medmnist-pneumonia",
+  "metric": {
+    "direction": "higher",
+    "id": "auroc"
+  },
+  "observations": [
+    {
+      "column": "image_path",
+      "describe": "28 by 28 grayscale pediatric chest X-ray.",
+      "kind": "image",
+      "name": "Medical image"
+    }
+  ],
+  "question": "infer",
+  "question_text": "What probability do you assign to this chest radiograph showing pneumonia?",
+  "record_type": "med_image",
+  "source": {
+    "access": "public",
+    "data_url": "https://zenodo.org/api/records/10519652/files/pneumoniamnist.npz/content",
+    "files": [
+      {
+        "path": "source/test_labels.npy",
+        "sha256": "b4fd412d25a92b7f3d6d01ed063609627464fca4f52d66d6ce6c493cdf99d130"
+      },
+      {
+        "path": "source/pneumoniamnist_test_[AUC]0.949_[ACC]0.857@resnet50_28_1.csv",
+        "sha256": "ff1138ee99452b9ed19f6e62088c666be7fc2829821cbce3d45e1a27e0476974"
+      },
+      {
+        "path": "source/upstream-license",
+        "sha256": "efb6c96c8faf57e482d4704c9737a240a87af56ca3b6d4c58bd6b343efe933a6"
+      }
+    ],
+    "licence": "CC BY 4.0",
+    "name": "MedMNIST v2 pneumoniamnist",
+    "retrieved": "2026-11-25",
+    "url": "https://arxiv.org/html/2110.14795"
+  },
+  "split": {
+    "description": "Official MedMNIST v2 pneumoniamnist held-out test split (624 images).",
+    "kind": "official",
+    "sample": 40,
+    "seed": 20261125,
+    "strata": "label",
+    "test_units_total": 624
+  },
+  "target": {
+    "column": "label",
+    "type": "probability"
+  },
+  "title": "Pediatric chest X-ray pneumonia detection",
+  "track": "direct",
+  "unit": "One 28 by 28 grayscale pediatric chest radiograph",
+  "version": "1"
+}

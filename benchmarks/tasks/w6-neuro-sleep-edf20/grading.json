@@ -1,0 +1,207 @@
+{
+  "seed": 20261123,
+  "task_id": "w6-neuro-sleep-edf20",
+  "units": {
+    "u001": {
+      "meta": {},
+      "source_id": "SC4011E0-30180",
+      "target": "REM"
+    },
+    "u002": {
+      "meta": {},
+      "source_id": "SC4011E0-51420",
+      "target": "W"
+    },
+    "u003": {
+      "meta": {},
+      "source_id": "SC4012E0-33330",
+      "target": "N2"
+    },
+    "u004": {
+      "meta": {},
+      "source_id": "SC4012E0-43020",
+      "target": "N2"
+    },
+    "u005": {
+      "meta": {},
+      "source_id": "SC4012E0-46260",
+      "target": "N2"
+    },
+    "u006": {
+      "meta": {},
+      "source_id": "SC4021E0-29520",
+      "target": "N2"
+    },
+    "u007": {
+      "meta": {},
+      "source_id": "SC4032E0-47940",
+      "target": "N2"
+    },
+    "u008": {
+      "meta": {},
+      "source_id": "SC4032E0-52860",
+      "target": "W"
+    },
+    "u009": {
+      "meta": {},
+      "source_id": "SC4041E0-27780",
+      "target": "N2"
+    },
+    "u010": {
+      "meta": {},
+      "source_id": "SC4042E0-31500",
+      "target": "W"
+    },
+    "u011": {
+      "meta": {},
+      "source_id": "SC4051E0-38340",
+      "target": "W"
+    },
+    "u012": {
+      "meta": {},
+      "source_id": "SC4062E0-47190",
+      "target": "N2"
+    },
+    "u013": {
+      "meta": {},
+      "source_id": "SC4081E0-27150",
+      "target": "W"
+    },
+    "u014": {
+      "meta": {},
+      "source_id": "SC4082E0-43470",
+      "target": "N2"
+    },
+    "u015": {
+      "meta": {},
+      "source_id": "SC4092E0-34440",
+      "target": "N3"
+    },
+    "u016": {
+      "meta": {},
+      "source_id": "SC4092E0-48000",
+      "target": "N1"
+    },
+    "u017": {
+      "meta": {},
+      "source_id": "SC4092E0-55590",
+      "target": "N2"
+    },
+    "u018": {
+      "meta": {},
+      "source_id": "SC4092E0-55710",
+      "target": "N1"
+    },
+    "u019": {
+      "meta": {},
+      "source_id": "SC4092E0-56370",
+      "target": "N2"
+    },
+    "u020": {
+      "meta": {},
+      "source_id": "SC4101E0-35520",
+      "target": "N2"
+    },
+    "u021": {
+      "meta": {},
+      "source_id": "SC4111E0-42030",
+      "target": "REM"
+    },
+    "u022": {
+      "meta": {},
+      "source_id": "SC4111E0-44730",
+      "target": "N3"
+    },
+    "u023": {
+      "meta": {},
+      "source_id": "SC4111E0-45900",
+      "target": "N2"
+    },
+    "u024": {
+      "meta": {},
+      "source_id": "SC4111E0-48870",
+      "target": "REM"
+    },
+    "u025": {
+      "meta": {},
+      "source_id": "SC4111E0-52230",
+      "target": "N2"
+    },
+    "u026": {
+      "meta": {},
+      "source_id": "SC4112E0-55080",
+      "target": "REM"
+    },
+    "u027": {
+      "meta": {},
+      "source_id": "SC4121E0-34230",
+      "target": "N2"
+    },
+    "u028": {
+      "meta": {},
+      "source_id": "SC4121E0-44280",
+      "target": "N3"
+    },
+    "u029": {
+      "meta": {},
+      "source_id": "SC4131E0-50520",
+      "target": "N1"
+    },
+    "u030": {
+      "meta": {},
+      "source_id": "SC4141E0-48390",
+      "target": "REM"
+    },
+    "u031": {
+      "meta": {},
+      "source_id": "SC4152E0-54780",
+      "target": "REM"
+    },
+    "u032": {
+      "meta": {},
+      "source_id": "SC4161E0-20700",
+      "target": "W"
+    },
+    "u033": {
+      "meta": {},
+      "source_id": "SC4161E0-54210",
+      "target": "W"
+    },
+    "u034": {
+      "meta": {},
+      "source_id": "SC4171E0-37230",
+      "target": "N3"
+    },
+    "u035": {
+      "meta": {},
+      "source_id": "SC4172E0-16470",
+      "target": "N2"
+    },
+    "u036": {
+      "meta": {},
+      "source_id": "SC4172E0-21060",
+      "target": "W"
+    },
+    "u037": {
+      "meta": {},
+      "source_id": "SC4172E0-40590",
+      "target": "N2"
+    },
+    "u038": {
+      "meta": {},
+      "source_id": "SC4172E0-50040",
+      "target": "N2"
+    },
+    "u039": {
+      "meta": {},
+      "source_id": "SC4172E0-51090",
+      "target": "REM"
+    },
+    "u040": {
+      "meta": {},
+      "source_id": "SC4182E0-32190",
+      "target": "N3"
+    }
+  },
+  "version": "1"
+}

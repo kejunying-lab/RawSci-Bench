@@ -1,0 +1,101 @@
+{
+  "bars": {
+    "floor": {
+      "answers": {
+        "strategy": "constant",
+        "value": "none"
+      },
+      "kind": "Predict no base pairs"
+    },
+    "human": null,
+    "specialist": {
+      "locator": "Table 1, ArchiveII F1, BPfold row",
+      "name": "BPfold",
+      "predictions_column": "bpfold_prediction",
+      "score": 0.82,
+      "snippet": "archiveII & 3966 & 0.823 & 0.820",
+      "url": "https://github.com/heqin-zhu/BPfold#reproduction"
+    }
+  },
+  "comparability": "Same test release, question and per-strand metric. The specialist used all 3966 strands, and its released predictions reproduce 0.820081 on them. The scorer also evaluates those predictions on the same 40 strands as both prompt views. The original deposited sequences and pair keys match the BPfold release; prompts may be redistributed with attribution. PriFold Table 4 uses a 3,975-record ArchiveII version and its score is not carried across.",
+  "context": "The RNA sequence runs from 5′ to 3′. Number nucleotides starting at 1.",
+  "domain": "Sequences",
+  "id": "w8-archiveii-full",
+  "metric": {
+    "best": 1.0,
+    "direction": "higher",
+    "id": "native",
+    "missing": 0.0,
+    "name": "Mean per-strand exact base-pair F1",
+    "scorer": {
+      "aggregation": "mean",
+      "argv": [
+        "python3",
+        "-B",
+        "scorer.py"
+      ],
+      "columns": [
+        "length"
+      ]
+    }
+  },
+  "observations": [
+    {
+      "column": "sequence",
+      "kind": "text",
+      "name": "RNA sequence"
+    }
+  ],
+  "question": "infer",
+  "question_text": "Which positions form canonical base pairs in this strand’s secondary structure? Include A–U, G–C and G–U pairs in either orientation.",
+  "record_type": "rna",
+  "source": {
+    "access": "public",
+    "data_url": "https://github.com/heqin-zhu/BPfold/releases/download/v0.2/BPfold_data.tar.gz",
+    "files": [
+      {
+        "path": "source/BPfold_data.tar.gz",
+        "sha256": "819acdea53c6b093df14cab35bf079c4678325d2d5ea4296b904068d35959403"
+      },
+      {
+        "path": "source/BPfold_test_results.tar.gz",
+        "sha256": "e8a3420e3458f7aad4c86b500f5d56d0e935b7da82b936675fefda64c5e03073"
+      },
+      {
+        "path": "source/mxfold2-data.tar.gz",
+        "sha256": "8332469e74c0b2be2140a883f92166488c308e87b662c39eebe771002e1ef51c"
+      },
+      {
+        "path": "source/mxfold.json",
+        "sha256": "90aa0e895e8b741ec7054802452c8d6e073414eafd76b68ca1ffa4135880a4c9"
+      },
+      {
+        "path": "source/loss_and_metric.py",
+        "sha256": "ec980df2264b1cf2952108d3b8f98481bae1aa79d4a10c4452c3ee6002ecde4e"
+      },
+      {
+        "path": "source/bpfold-code.tar.gz",
+        "sha256": "86b35ff9fd9f7753305006f5ea2688cd4bfcd4ec797ca4f0fd8db226033bc764"
+      }
+    ],
+    "licence": "MXfold2 deposited data: CC BY 4.0, “Share — copy and redistribute the material in any medium or format” (https://zenodo.org/api/records/4430150; https://creativecommons.org/licenses/by/4.0/). BPfold scorer code: MIT (https://github.com/heqin-zhu/BPfold/blob/v0.2.4/LICENSE).",
+    "name": "BPfold archiveII published test set",
+    "retrieved": "2026-11-25",
+    "url": "https://doi.org/10.1038/s41467-025-60048-1"
+  },
+  "split": {
+    "description": "Released BPfold secondary structure test directory archiveII.",
+    "kind": "official",
+    "sample": 40,
+    "seed": 20261123,
+    "test_units_total": 3966
+  },
+  "target": {
+    "column": "pair_key",
+    "type": "index_pairs"
+  },
+  "title": "ArchiveII full RNA secondary structure",
+  "track": "direct",
+  "unit": "One RNA strand",
+  "version": "1"
+}

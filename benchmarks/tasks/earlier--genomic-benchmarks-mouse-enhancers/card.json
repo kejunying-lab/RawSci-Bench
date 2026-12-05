@@ -1,0 +1,70 @@
+{
+  "id": "genomic-benchmarks-mouse-enhancers",
+  "title": "Genomic Benchmarks mouse enhancer classification",
+  "version": "2",
+  "domain": "Sequences",
+  "record_type": "dna",
+  "question": "infer",
+  "source": {
+    "name": "Genomic Benchmarks",
+    "url": "https://doi.org/10.1186/s12863-023-01123-8",
+    "data_url": "https://zenodo.org/records/16605299/files/dummy_mouse_enhancers_ensembl_test.csv.gz?download=1",
+    "licence": "CC BY 4.0 (Zenodo author release 16605299)",
+    "access": "public",
+    "retrieved": "2026-11-23",
+    "files": [
+      {
+        "path": "dummy_mouse_enhancers_ensembl_v0.zip",
+        "sha256": "8b6a1fd2e943eae6ea7d05953ccfafe7843a9445397cb163ff9f499bab56b82a"
+      },
+      {
+        "path": "dummy_mouse_enhancers_ensembl_test.csv.gz",
+        "sha256": "98276934f9c3432788026655e526e1d6d7ec4eb9b17715d8a140fc4a608588f8"
+      }
+    ]
+  },
+  "unit": "One genomic DNA segment from the mouse reference assembly",
+  "context": "The comparison is between mouse sequences with experimentally demonstrated enhancer activity and length-matched background sequences. N denotes a base whose identity is unknown.",
+  "question_text": "Does this mouse DNA segment contain an experimentally established enhancer or represent genomic background?",
+  "observations": [
+    {
+      "name": "DNA sequence",
+      "kind": "text",
+      "column": "dna"
+    }
+  ],
+  "target": {
+    "type": "label",
+    "column": "class",
+    "labels": {
+      "0": "genomic background",
+      "1": "experimentally established enhancer"
+    }
+  },
+  "metric": {
+    "id": "accuracy",
+    "direction": "higher"
+  },
+  "split": {
+    "description": "The first dataset listed in Table 2, with the author-released mouse enhancer test split. The 40-unit sample is stratified by class.",
+    "test_units_total": 242,
+    "sample": 40,
+    "seed": 20261123,
+    "strata": "class"
+  },
+  "bars": {
+    "specialist": {
+      "name": "PyTorch CNN",
+      "score": 0.69,
+      "locator": "Table 2, dummy_mouse_enhancers_ensembl, PyTorch Accuracy",
+      "snippet": "dummy_mouse_enhancers_ensembl 69.0 70.4 50.0 66.9 [PyTorch accuracy 69.0%]",
+      "url": "https://doi.org/10.1186/s12863-023-01123-8"
+    },
+    "floor": {
+      "kind": "Majority class on the official training split, with the tie resolved to genomic background and evaluated on the full test split",
+      "score": 0.5
+    },
+    "human": null
+  },
+  "comparability": "Same author-released test split and accuracy metric. The published score covers all 242 test units and rawbench samples 40."
+}

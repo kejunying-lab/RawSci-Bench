@@ -1,0 +1,16 @@
+benchmark,root,requested_model,view,condition,metric,direction,units,units_answered_by_opus5,score_reported,reported_lo,reported_hi,score_opus5_counted,counted_lo,counted_hi
+w6-moleculeace-ar,conversions,claude-fable-5-2,record,with the record,native,lower,32,32,1.3569514423174776,1.1101096584711287,1.6064886209581506,1.2625542267214682,0.9904021368584753,1.483846812339519
+w6-moleculeace-ar,conversions,claude-opus-5-5,metadata,record removed,native,lower,32,22,1.35488626225904,1.1173038273719171,1.6046406918983254,1.3663560499230056,1.1178447141216021,1.62936442127301
+w6-moleculeace-ar,conversions,claude-opus-5-5,record,with the record,native,lower,32,32,1.3569514423174776,1.1101096584711287,1.6064886209581506,1.37023658210934,1.0647956060371102,1.614018703659117
+w6-tdc-caco2,conversions,claude-fable-5-2,record,with the record,native,lower,40,30,0.59236086,0.43400330712500007,0.757444733375,0.492732805,0.3965406727500002,0.6125822458125
+w6-tdc-caco2,conversions,claude-opus-5-5,metadata,record removed,native,lower,40,18,0.6408300800000001,0.5124355992500003,0.7979396158750003,0.6895678131578947,0.545341539324324,0.8771678507328489
+w6-tdc-caco2,conversions,claude-opus-5-5,record,with the record,native,lower,40,19,0.42540086,0.3131235670624999,0.5817632515,0.4427328200000001,0.3442985605625,0.5608428596250002
+w8-ogbg-molhiv,conversions,claude-fable-5-2,record,with the record,native,higher,40,7,1.0,,,1.0,,
+w8-ogbg-molhiv,conversions,claude-opus-5-5,metadata,record removed,native,higher,40,2,0.32051282051282054,,,0.28205128205128205,,
+w8-proteingym-substitutions,conversions,claude-fable-5-2,record,with the record,list_spearman,higher,40,1,0.3423301020087428,0.24646153313317481,0.4336895193652988,0.33827997834431595,0.23964084479788844,0.4322541763383945
+w8-proteingym-substitutions,conversions,claude-opus-5-5,record,with the record,list_spearman,higher,40,7,0.3102011065868335,0.20940039813442296,0.4113796643384723,0.3364128590292003,0.2438613513073608,0.4300854209647599
+w9-tdc-ames,conversions,claude-fable-5-2,record,with the record,auroc,higher,40,39,0.53125,0.5,0.6,0.7630208333333334,0.5996961805555556,0.8937709223646723
+w9-tdc-ames,conversions,claude-opus-5-5,record,with the record,auroc,higher,40,8,0.76171875,0.6035225191475191,0.8952324556304734,0.8502604166666666,0.7183662280701755,0.95
+w9-tdc-herg,conversions,claude-fable-5-2,record,with the record,auroc,higher,40,40,0.5,0.5,0.5,0.8761755485893417,0.6874719982078853,0.9906067066662172
+w9-tdc-herg,conversions,claude-opus-5-5,metadata,record removed,auroc,higher,40,40,0.5,0.5,0.5,0.4278996865203762,0.22114494301994303,0.651674019607843
+w9-tdc-herg,conversions,claude-opus-5-5,record,with the record,auroc,higher,40,37,0.5454545454545454,0.46551724137931033,0.6538461538461539,0.8573667711598746,0.6632916666666666,0.9848928571428572

@@ -1,0 +1,167 @@
+{
+  "seed": 20261123,
+  "task_id": "ecg200",
+  "units": {
+    "u001": {
+      "source_id": "ecg200-row-002",
+      "target": "1"
+    },
+    "u002": {
+      "source_id": "ecg200-row-003",
+      "target": "1"
+    },
+    "u003": {
+      "source_id": "ecg200-row-004",
+      "target": "1"
+    },
+    "u004": {
+      "source_id": "ecg200-row-006",
+      "target": "1"
+    },
+    "u005": {
+      "source_id": "ecg200-row-007",
+      "target": "1"
+    },
+    "u006": {
+      "source_id": "ecg200-row-008",
+      "target": "1"
+    },
+    "u007": {
+      "source_id": "ecg200-row-009",
+      "target": "1"
+    },
+    "u008": {
+      "source_id": "ecg200-row-013",
+      "target": "-1"
+    },
+    "u009": {
+      "source_id": "ecg200-row-018",
+      "target": "1"
+    },
+    "u010": {
+      "source_id": "ecg200-row-019",
+      "target": "-1"
+    },
+    "u011": {
+      "source_id": "ecg200-row-026",
+      "target": "1"
+    },
+    "u012": {
+      "source_id": "ecg200-row-028",
+      "target": "1"
+    },
+    "u013": {
+      "source_id": "ecg200-row-031",
+      "target": "1"
+    },
+    "u014": {
+      "source_id": "ecg200-row-032",
+      "target": "1"
+    },
+    "u015": {
+      "source_id": "ecg200-row-037",
+      "target": "1"
+    },
+    "u016": {
+      "source_id": "ecg200-row-042",
+      "target": "1"
+    },
+    "u017": {
+      "source_id": "ecg200-row-045",
+      "target": "1"
+    },
+    "u018": {
+      "source_id": "ecg200-row-050",
+      "target": "1"
+    },
+    "u019": {
+      "source_id": "ecg200-row-051",
+      "target": "1"
+    },
+    "u020": {
+      "source_id": "ecg200-row-052",
+      "target": "-1"
+    },
+    "u021": {
+      "source_id": "ecg200-row-054",
+      "target": "-1"
+    },
+    "u022": {
+      "source_id": "ecg200-row-055",
+      "target": "-1"
+    },
+    "u023": {
+      "source_id": "ecg200-row-058",
+      "target": "-1"
+    },
+    "u024": {
+      "source_id": "ecg200-row-061",
+      "target": "-1"
+    },
+    "u025": {
+      "source_id": "ecg200-row-066",
+      "target": "-1"
+    },
+    "u026": {
+      "source_id": "ecg200-row-069",
+      "target": "1"
+    },
+    "u027": {
+      "source_id": "ecg200-row-071",
+      "target": "1"
+    },
+    "u028": {
+      "source_id": "ecg200-row-075",
+      "target": "1"
+    },
+    "u029": {
+      "source_id": "ecg200-row-076",
+      "target": "-1"
+    },
+    "u030": {
+      "source_id": "ecg200-row-080",
+      "target": "1"
+    },
+    "u031": {
+      "source_id": "ecg200-row-081",
+      "target": "1"
+    },
+    "u032": {
+      "source_id": "ecg200-row-082",
+      "target": "-1"
+    },
+    "u033": {
+      "source_id": "ecg200-row-084",
+      "target": "1"
+    },
+    "u034": {
+      "source_id": "ecg200-row-086",
+      "target": "-1"
+    },
+    "u035": {
+      "source_id": "ecg200-row-087",
+      "target": "-1"
+    },
+    "u036": {
+      "source_id": "ecg200-row-090",
+      "target": "1"
+    },
+    "u037": {
+      "source_id": "ecg200-row-092",
+      "target": "-1"
+    },
+    "u038": {
+      "source_id": "ecg200-row-097",
+      "target": "1"
+    },
+    "u039": {
+      "source_id": "ecg200-row-099",
+      "target": "-1"
+    },
+    "u040": {
+      "source_id": "ecg200-row-100",
+      "target": "1"
+    }
+  },
+  "version": "1"
+}

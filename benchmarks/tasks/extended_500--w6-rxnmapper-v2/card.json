@@ -1,0 +1,134 @@
+{
+  "bars": {
+    "floor": {
+      "answers": {
+        "column": "element_match",
+        "strategy": "column"
+      },
+      "kind": "Match each product atom to the first unused same-element reactant atom"
+    },
+    "human": null,
+    "specialist": {
+      "locator": "Table 1, Golden dataset column, RXNMapper-v2 row",
+      "name": "RXNMapper-v2",
+      "score": 0.8912,
+      "snippet": "RXNMapper-v2 89.12%",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13678721/#tab1"
+    }
+  },
+  "comparability": "Golden is the first named open evaluation set in the paper and uses the 1,758 filtered references from the authors' cited Chen et al. release. Unmapped SMILES are canonicalized independently after stripping map indices. The scorer applies the published canonicalization and graph comparator, and invalid or absent model answers score zero. Saved RXNMapper-v2 per-reaction answers were not located. Prompts may be redistributed noncommercially under CC BY-NC-SA 4.0 with attribution and changes indicated.",
+  "context": "The equation lists reactants and products as SMILES. Write the same reaction with atom-map numbers inside square brackets. Assign each product atom one unique map number that matches its corresponding reactant atom. Retain molecular connectivity and stereochemistry.",
+  "domain": "Molecules and materials",
+  "id": "w6-rxnmapper-v2",
+  "metric": {
+    "best": 1.0,
+    "direction": "higher",
+    "id": "native",
+    "missing": 0.0,
+    "name": "Reaction-graph isomorphism accuracy",
+    "scorer": {
+      "aggregation": "mean",
+      "argv": [
+        ".venv/bin/python",
+        "-B",
+        "scorer.py"
+      ]
+    }
+  },
+  "observations": [
+    {
+      "column": "reaction",
+      "kind": "text",
+      "name": "Reaction SMILES"
+    }
+  ],
+  "question": "compute",
+  "question_text": "Which reactant atoms correspond to the product atoms? Return a single atom-mapped reaction SMILES.",
+  "record_type": "reaction",
+  "source": {
+    "access": "public",
+    "data_url": "https://raw.githubusercontent.com/snu-micc/LocalMapper/8ff6b3ff2109d834388d4e08ba69399ed3419cad/data/Golden/test_data.csv",
+    "files": [
+      {
+        "path": "source/golden.csv",
+        "sha256": "5bfb9d1878cf49ba332f19fceb4db5d4667409d7ad5594437030735f0d3d08db"
+      },
+      {
+        "path": "source/golden-LICENSE",
+        "sha256": "492704db651a67a9486c660fb16bf55e1e1792ef59f09dd737834ce90acf613a"
+      },
+      {
+        "path": "source/atommap-README.md",
+        "sha256": "c0006664cc13dbbd169e037fc333ca4dede3ed3dfe8ef9ce3fc43698fb432c48"
+      },
+      {
+        "path": "source/atommap-LICENSE",
+        "sha256": "851aa9066bbe702326d6e4b6b3b220a57a69eab571600aeb57f769bbce0283ff"
+      },
+      {
+        "path": "source/paper.xml",
+        "sha256": "aa2ce8661aeafc3759d609758e313718345178b6d03926e63ccda60b849a0b5b"
+      },
+      {
+        "path": "source/rxnmapper-README.md",
+        "sha256": "18180ac0bfcc2c0b9ae7832282a98cd749e18bccf6f0d6b6656c1eaf34f00a7e"
+      },
+      {
+        "path": "source/atommap_eval/__init__.py",
+        "sha256": "ef11b3b70c0887af4bfbd83790381d5d0d429dd817f2a9d1bc417e23b056fab5"
+      },
+      {
+        "path": "source/atommap_eval/cli.py",
+        "sha256": "f4c3d94a5680c7a678cf413653dbb400a043b8674c4be60162cc2de46eed770a"
+      },
+      {
+        "path": "source/atommap_eval/data_models.py",
+        "sha256": "c800f02765ffca59df92f9783ec3fea36bf1cfdafa24b124dd10512502f682fb"
+      },
+      {
+        "path": "source/atommap_eval/evaluator.py",
+        "sha256": "f25088500a6a17de5a525b537ecccc985b4d72a93fe41d23ac786c3a9ed52a7a"
+      },
+      {
+        "path": "source/atommap_eval/input_io.py",
+        "sha256": "4a20352e66bb066de0239b5e1d4f5a3fa7aa6636a56c42edf01d6202e40a4deb"
+      },
+      {
+        "path": "source/atommap_eval/pair_evaluation.py",
+        "sha256": "695fabd554e337ff730ca2870479d72f221dc56b8deebcd8548ffa9d6898ccf2"
+      },
+      {
+        "path": "source/atommap_eval/preprocess.py",
+        "sha256": "f2f47ea5aac6ceaa2f4121f0ae457a76d1aa59f406282a368502ff8e0a6670e8"
+      },
+      {
+        "path": "source/atommap_eval/rxn_graph.py",
+        "sha256": "edd8e3e41d9905526b1fd797682112cfc769fdf5e681bf1a47277c00cc4958be"
+      },
+      {
+        "path": "source/atommap_eval/rxnmapper_utils.py",
+        "sha256": "f5394163e19ff6196903dfc2a8779f22e9a5d5699f0164b6421a623e50915b1e"
+      }
+    ],
+    "licence": "Golden release “Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)”. Scoring code “MIT License”.",
+    "name": "RXNMapper-v2 Golden evaluation",
+    "retrieved": "2026-11-25",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13678721/"
+  },
+  "split": {
+    "description": "The 1,758 Golden reactions filtered by Chen et al. and used in RXNMapper-v2 Table 1.",
+    "kind": "official",
+    "sample": 40,
+    "seed": 20261123,
+    "test_units_total": 1758
+  },
+  "target": {
+    "column": "mapped",
+    "normalize": "none",
+    "type": "text_exact"
+  },
+  "title": "Atom mapping across chemical reactions",
+  "track": "direct",
+  "unit": "One chemical reaction equation",
+  "version": "1"
+}

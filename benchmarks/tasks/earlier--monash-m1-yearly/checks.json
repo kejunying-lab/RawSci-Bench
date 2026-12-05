@@ -1,0 +1,89 @@
+{
+  "allow_missing_specialist": false,
+  "card_sha256": "414086fce905544304eecaf8761a1dd2c502c4c2eaebf147b10f7ff6691151a4",
+  "gates": {
+    "floor_declared": {
+      "status": "pass"
+    },
+    "no_identifiers": {
+      "status": "pass"
+    },
+    "no_labelled_target": {
+      "status": "pass"
+    },
+    "observation_roundtrip": {
+      "status": "pass"
+    },
+    "records": {
+      "status": "pass"
+    },
+    "schema": {
+      "status": "pass"
+    },
+    "source_sha256": {
+      "status": "pass"
+    },
+    "specialist_evidence": {
+      "status": "pass"
+    },
+    "target_not_observed": {
+      "status": "pass"
+    },
+    "token_budget": {
+      "status": "pass"
+    }
+  },
+  "grading_sha256": "d104410956cee6dfd1d01e928a095964dc1432907ba498d33ee0eaed144179e1",
+  "max_estimated_tokens": 228.571,
+  "prompts_sha256": "7568e924b1b9ff8e2a4fff94ad6652c63dfb3b519eb94ca5ca782e006987eec4",
+  "records_sha256": "f15cfc140b0e228d60d038fe90cb06a9963fab6f774fb7990081f455d6b5747b",
+  "seed": 20261123,
+  "source_files": [
+    {
+      "path": "m1_yearly_dataset.zip",
+      "sha256": "334ecda7a9bb5ca15764716958e0087b0db3229ec40d253ffa7603f2ae7d0cf1"
+    }
+  ],
+  "units": [
+    "u001",
+    "u002",
+    "u003",
+    "u004",
+    "u005",
+    "u006",
+    "u007",
+    "u008",
+    "u009",
+    "u010",
+    "u011",
+    "u012",
+    "u013",
+    "u014",
+    "u015",
+    "u016",
+    "u017",
+    "u018",
+    "u019",
+    "u020",
+    "u021",
+    "u022",
+    "u023",
+    "u024",
+    "u025",
+    "u026",
+    "u027",
+    "u028",
+    "u029",
+    "u030",
+    "u031",
+    "u032",
+    "u033",
+    "u034",
+    "u035",
+    "u036",
+    "u037",
+    "u038",
+    "u039",
+    "u040"
+  ]
+}

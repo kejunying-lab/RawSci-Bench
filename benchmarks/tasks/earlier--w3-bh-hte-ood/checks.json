@@ -1,0 +1,122 @@
+{
+  "allow_missing_specialist": false,
+  "card_sha256": "29bdf038e77e6c73e5a78264456c7a3367a170e742ff3fd8f44f54e24770dc93",
+  "floor": {
+    "score": 0.5
+  },
+  "gates": {
+    "floor": {
+      "status": "pass"
+    },
+    "no_identifiers": {
+      "status": "pass"
+    },
+    "no_labelled_target": {
+      "status": "pass"
+    },
+    "observation_roundtrip": {
+      "status": "pass"
+    },
+    "oracle": {
+      "status": "pass"
+    },
+    "records": {
+      "status": "pass"
+    },
+    "schema": {
+      "status": "pass"
+    },
+    "source_sha256": {
+      "status": "pass"
+    },
+    "specialist_evidence": {
+      "status": "pass"
+    },
+    "target_not_observed": {
+      "status": "pass"
+    },
+    "token_budget": {
+      "status": "pass"
+    }
+  },
+  "grading_sha256": "c8ddbb150c15a47d290de2654c5281ba02bce1c2bbec6ba3b7faad0263be200d",
+  "max_estimated_tokens": 259.714,
+  "oracle": {
+    "score": 1.0
+  },
+  "prompts_sha256": "ed218848c83b99705c74351290a879175c741083673f9bebcfd9daef59131107",
+  "records_sha256": "22a66a3fa109e1bd55c2731b4c5137889fb952a121c0123e12fc7684a5d9fe87",
+  "seed": 20261123,
+  "source_files": [
+    {
+      "path": "source/BH_HTE_Curated_Dataset_v20260219.csv",
+      "sha256": "247473787c33fb22ee48a4177593188f2a2c6ef140756566fe4610fee89ba333"
+    },
+    {
+      "path": "source/README.md",
+      "sha256": "686d927b7415fe3c852aaa604e97fcf5772583442bbb11db64e698ebd8efffed"
+    },
+    {
+      "path": "source/LICENSE.txt",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "source/performance.py",
+      "sha256": "a2147a2bc54605155002d0562e7c2be6bb95bbee9c4f9660f1bb454a48ac6261"
+    },
+    {
+      "path": "source/data-sources-benchmark.ipynb",
+      "sha256": "d011f8f41069a170efc8724ed54b43481795c2cd6ae98f4413b0fcb5be91ef05"
+    },
+    {
+      "path": "source/Data_Source_DRFP_all.csv",
+      "sha256": "caf820237b314073f74ce5dec42c982b42cfc399e01337e423f556f28007740d"
+    },
+    {
+      "path": "source/paper.xml",
+      "sha256": "d2333c69392965dfc054782b82e5af0c5d7b5f8bb9fbfb09fb58fad0add30ed6"
+    }
+  ],
+  "units": [
+    "u001",
+    "u002",
+    "u003",
+    "u004",
+    "u005",
+    "u006",
+    "u007",
+    "u008",
+    "u009",
+    "u010",
+    "u011",
+    "u012",
+    "u013",
+    "u014",
+    "u015",
+    "u016",
+    "u017",
+    "u018",
+    "u019",
+    "u020",
+    "u021",
+    "u022",
+    "u023",
+    "u024",
+    "u025",
+    "u026",
+    "u027",
+    "u028",
+    "u029",
+    "u030",
+    "u031",
+    "u032",
+    "u033",
+    "u034",
+    "u035",
+    "u036",
+    "u037",
+    "u038",
+    "u039",
+    "u040"
+  ]
+}

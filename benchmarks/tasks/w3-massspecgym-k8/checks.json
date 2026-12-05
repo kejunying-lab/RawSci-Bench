@@ -1,0 +1,144 @@
+{
+  "allow_missing_specialist": false,
+  "card_sha256": "f381d5219b037177bf9d133a3188b38b60b795b87c99ae0ae6bb37af96f374d5",
+  "examples_used": {
+    "ids": [
+      "MassSpecGymID0046067",
+      "MassSpecGymID0230460",
+      "MassSpecGymID0359364",
+      "MassSpecGymID0006042",
+      "MassSpecGymID0171473",
+      "MassSpecGymID0323302",
+      "MassSpecGymID0030157",
+      "MassSpecGymID0101291"
+    ],
+    "k": 8
+  },
+  "floor": {
+    "score": 0.0
+  },
+  "gates": {
+    "examples": {
+      "status": "pass"
+    },
+    "examples_disjoint": {
+      "status": "pass"
+    },
+    "examples_fit": {
+      "status": "pass"
+    },
+    "floor": {
+      "status": "pass"
+    },
+    "no_identifiers": {
+      "status": "pass"
+    },
+    "no_labelled_target": {
+      "status": "pass"
+    },
+    "observation_roundtrip": {
+      "status": "pass"
+    },
+    "oracle": {
+      "status": "pass"
+    },
+    "records": {
+      "status": "pass"
+    },
+    "schema": {
+      "status": "pass"
+    },
+    "source_sha256": {
+      "status": "pass"
+    },
+    "specialist_evidence": {
+      "status": "pass"
+    },
+    "target_not_observed": {
+      "status": "pass"
+    },
+    "token_budget": {
+      "status": "pass"
+    }
+  },
+  "grading_sha256": "ad9b09762e16981681dce9f96a9d135297a8f6312a2e33a6bf6eac711ac84f68",
+  "max_estimated_tokens": 4004.286,
+  "oracle": {
+    "score": 1.0
+  },
+  "prompts_sha256": "dbf3c0477a7b9c16992e88f5e3a38d9fb197202fa3783248fdd2310e2205d62f",
+  "records_sha256": "eccae43080f7e697dbc0e47127776ae74c8e8209ecebbb3f8ce6730382aee644",
+  "seed": 20261123,
+  "source_files": [
+    {
+      "path": "source/MassSpecGym.tsv",
+      "sha256": "0c9cc50450def3f0d4fe2dc09dea1105fc15e635db8c6656bc3e3be37a3bcd95"
+    },
+    {
+      "path": "source/README.md",
+      "sha256": "29a86fa2300e1d6dc1676a02475ff4bb7d20682e0e3a7b0811447b83ea234c1b"
+    },
+    {
+      "path": "source/LICENCE",
+      "sha256": "151fa2fc17a1ebb0231627a438c6f0c615969d5eb16cb4a8d971e76135188c68"
+    },
+    {
+      "path": "source/de_novo_base.py",
+      "sha256": "5d2d61d7ac3c6503b3869d5cec687e7e82d438900df3d01c6f7cf4c340e5a004"
+    },
+    {
+      "path": "source/utils.py",
+      "sha256": "50874e52d36aa8135a66ff812f4bcce7d2ab0642ee823c77b1de0e4c728cb8c9"
+    },
+    {
+      "path": "source/evaluation.ipynb",
+      "sha256": "b295150692532123555c38418a7dbc12df4ea88f7bd1f0ab25f71d2563734a6b"
+    },
+    {
+      "path": "examples.csv",
+      "sha256": "8c2056c2d35fab1b41a0fcdd6d5af2c353e117174f60e6819b86b33a609a8c57"
+    }
+  ],
+  "units": [
+    "u001",
+    "u002",
+    "u003",
+    "u004",
+    "u005",
+    "u006",
+    "u007",
+    "u008",
+    "u009",
+    "u010",
+    "u011",
+    "u012",
+    "u013",
+    "u014",
+    "u015",
+    "u016",
+    "u017",
+    "u018",
+    "u019",
+    "u020",
+    "u021",
+    "u022",
+    "u023",
+    "u024",
+    "u025",
+    "u026",
+    "u027",
+    "u028",
+    "u029",
+    "u030",
+    "u031",
+    "u032",
+    "u033",
+    "u034",
+    "u035",
+    "u036",
+    "u037",
+    "u038",
+    "u039",
+    "u040"
+  ]
+}

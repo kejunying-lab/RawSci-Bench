@@ -1,0 +1,74 @@
+{
+  "bars": {
+    "floor": {
+      "kind": "chance by definition",
+      "score": 0.5
+    },
+    "human": null,
+    "specialist": {
+      "locator": "Summary_performance_clinical_substitutions_AUC.csv, PoET (200M) row, Average_AUC column",
+      "name": "PoET (200M)",
+      "predictions_column": "spec_prob",
+      "score": 0.92,
+      "snippet": "PoET (200M), MSA, 0.920",
+      "url": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/clinical_zero_shot/substitutions/AUC/Summary_performance_clinical_substitutions_AUC.csv"
+    }
+  },
+  "comparability": "same units",
+  "context": "The wild-type human protein sequence is written from N to C terminus in one-letter amino acid codes. The variant is specified as <wild-type residue><1-based position><mutant residue> (e.g., R29L). Positive (1) indicates clinically pathogenic; negative (0) indicates benign.",
+  "domain": "Sequences",
+  "id": "w9-proteingym-clinical",
+  "metric": {
+    "direction": "higher",
+    "id": "auroc"
+  },
+  "observations": [
+    {
+      "column": "protein_sequence",
+      "kind": "text",
+      "name": "Wild-type protein sequence"
+    },
+    {
+      "column": "mutant",
+      "kind": "value",
+      "name": "Missense substitution"
+    }
+  ],
+  "question": "intervene",
+  "question_text": "What probability do you assign to this human missense substitution being clinically pathogenic?",
+  "record_type": "protein_seq",
+  "source": {
+    "access": "public",
+    "data_url": "https://zenodo.org/records/15293562/files/zero_shot_clinical_substitutions_scores.zip",
+    "files": [
+      {
+        "path": "source/Summary_performance_clinical_substitutions_AUC.csv",
+        "sha256": "fbe453d1aaa6c30a1d0adf610f7fc23c36044a8e2548b178d316777383f8fe93"
+      },
+      {
+        "path": "source/clinical_substitutions.csv",
+        "sha256": "cac520507b7fe39884775987e3e0c442a4eacce9b4659d95c4436c7ff354a257"
+      }
+    ],
+    "licence": "MIT (ProteinGym v1.3 dataset release)",
+    "name": "ProteinGym v1.3 Clinical Substitutions",
+    "retrieved": "2026-11-25",
+    "url": "https://zenodo.org/records/15293562"
+  },
+  "split": {
+    "description": "ProteinGym v1.3 official clinical substitutions (1990 human genes <=1000 aa with PoET scores, 1 variant per gene, stratified 40-unit sample).",
+    "kind": "official",
+    "sample": 40,
+    "seed": 20261125,
+    "strata": "pathogenic",
+    "test_units_total": 1990
+  },
+  "target": {
+    "column": "pathogenic",
+    "type": "probability"
+  },
+  "title": "Clinical variant pathogenicity from sequence",
+  "track": "direct",
+  "unit": "One human missense protein variant",
+  "version": "1"
+}

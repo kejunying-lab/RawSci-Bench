@@ -1,0 +1,115 @@
+{
+  "bars": {
+    "floor": {
+      "answers": {
+        "seed": 20261123,
+        "strategy": "shuffled_key"
+      },
+      "kind": "shuffled_key",
+      "score": 0.09865819454224747
+    },
+    "human": null,
+    "specialist": {
+      "locator": "ProteinGym 144fe22b07dfaeec2b366f2346203a9838a55b4c, Summary_performance_DMS_substitutions_Spearman.csv line 3, Average_Spearman. Matched predictions from https://zenodo.org/records/15293562/files/zero_shot_substitutions_scores.zip joined by mutant.",
+      "name": "VenusREM",
+      "predictions_column": "specialist_prediction",
+      "score": 0.4813266554570711,
+      "snippet": "“2,VenusREM,Structure & MSA,0.518” (released full benchmark). Matched Spearman mean 0.4813266554570711 across 40 assays with 20 variants each.",
+      "tolerance": 1e-12,
+      "url": "https://github.com/OATML-Markslab/ProteinGym/blob/144fe22b07dfaeec2b366f2346203a9838a55b4c/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv"
+    }
+  },
+  "comparability": "This test covers reviewed non-pathogen ProteinGym substitution assays. Of 217 released assays, 156 pass the organism and phenotype screen and all 156 have at least 20 measured variants. Assay decisions and excluded IDs are in assay_classification.csv and excluded_assays.csv. The comparison uses an unweighted mean of within-assay Spearman correlations on the same 40 × 20 rows. ProteinGym's full-release aggregate combines assays by protein and function and serves as publication context. Its first-place summary CSV row begins “1,AIDO Protein-RAG (16B),Structure & MSA,0.518” (source/summary-spearman.csv, line 2, Average_Spearman). The mean of its released full-assay values on the 40 sampled assay IDs is 0.545075 (source/assay-spearman.csv, AIDO Protein-RAG (16B) column). That reference uses all measured variants per assay as reported by ProteinGym. AIDO mutation-level predictions were absent from the released files. VenusREM supplies the matched bar. Each record contains the released mutated_sequence strings. The specialist also used structure and evolutionary information. Sequence-only prompts omit assay identity and conditions, so performance measures a sequence-only ranking under those information limits. The dataset release permits redistribution with the MIT notice.",
+  "context": "Each line is an amino acid sequence for one variant of the same protein. All variants were measured in the same assay. Higher fitness scores indicate better performance in that assay.",
+  "domain": "Sequences",
+  "id": "w8-proteingym-substitutions",
+  "metric": {
+    "direction": "higher",
+    "id": "list_spearman"
+  },
+  "observations": [
+    {
+      "column": "sequences",
+      "kind": "text",
+      "name": "Variant sequences"
+    }
+  ],
+  "question": "intervene",
+  "question_text": "What is the assay fitness score for each variant? Give one value per sequence in the order shown.",
+  "record_type": "protein_seq",
+  "source": {
+    "access": "public",
+    "data_url": "https://zenodo.org/records/15293562/files/DMS_ProteinGym_substitutions.zip",
+    "files": [
+      {
+        "path": "source/LICENSE",
+        "sha256": "9b0d23df61da60c379c15bef09ba5f5b14ab16bae6df025509dde9e50299393c"
+      },
+      {
+        "path": "source/assay-metadata.csv",
+        "sha256": "1c9b17c47082676d704c25b15856af5d1b8ee5b6c8ddd009f1cf96a4ce9f7580"
+      },
+      {
+        "path": "source/assay-metadata-origin.json",
+        "sha256": "26ed41b0169164ba0bfc8f40f7f59b2617197d0d24e138d446632de0cf8309e3"
+      },
+      {
+        "path": "source/assay-spearman.csv",
+        "sha256": "f432423b87f79ac9778dfac86e3d95be041d246bc618dc0a406b35b0b7466437"
+      },
+      {
+        "path": "source/summary-spearman.csv",
+        "sha256": "ee61a7c09efbfbd8d9a6c9355092c798032a578fa58c6f6256b5da8778555fd4"
+      },
+      {
+        "path": "source/official-scorer.py",
+        "sha256": "0002bc1b031c02dc2d67fde53da092c8fd301415645e8e83b425b4183570eba2"
+      },
+      {
+        "path": "source/pg-config.json",
+        "sha256": "7cd239d1e4c8b474f6ce2bd6574423b53ab48204f852f219e09a36f25d513608"
+      },
+      {
+        "path": "source/release.json",
+        "sha256": "1dade582036233ae5021f1c2323a8e4a5633370347bd97cac75ae94d908a22e1"
+      },
+      {
+        "path": "source/uniprot-provenance.tsv",
+        "sha256": "295d2ffbc04f67cf9db7a8078019601d2fe0bf26555d3ac5a4cce860ff387c59"
+      },
+      {
+        "path": "source/metric-plan.txt",
+        "sha256": "3d4c0c26caf55297959524822d91931f6a9c9017b12110debe80d60731a0a8d8"
+      },
+      {
+        "path": "source/source-review.txt",
+        "sha256": "9232b3e03239b62114ba4f18e390a11972c4ba9766d73f745a51ba98b703c217"
+      },
+      {
+        "path": "source/source-members.json",
+        "sha256": "01262d65fd0411fb8a972b0688478f9c5d3d4bd419ff3ef4de36ecb1c8567c1b"
+      }
+    ],
+    "licence": "MIT (ProteinGym v1.3 dataset release), “to deal in the Software without restriction”. Retain the copyright and permission notices.",
+    "name": "ProteinGym v1.3 zero-shot DMS substitutions",
+    "retrieved": "2026-11-25",
+    "url": "https://zenodo.org/records/15293562"
+  },
+  "split": {
+    "description": "Reviewed non-pathogen subset of the official ProteinGym v1.3 DMS substitution zero-shot evaluation pool.",
+    "kind": "official",
+    "rule": "Select 40 assays using the frozen sampler on sorted assay IDs. Within each assay, draw 20 variants from sorted unique mutation IDs with finite released DMS_score using random.Random seeded by SHA-256 of 20261123:<assay_id>. Keep the random draw order.",
+    "sample": 40,
+    "seed": 20261123,
+    "test_units_total": 156
+  },
+  "target": {
+    "column": "fitness",
+    "length": 20,
+    "type": "number_list"
+  },
+  "title": "Protein substitution fitness from sequence",
+  "track": "direct",
+  "unit": "One mutational scanning assay",
+  "version": "1"
+}

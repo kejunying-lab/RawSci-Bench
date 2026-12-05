@@ -1,0 +1,167 @@
+{
+  "seed": 20261123,
+  "task_id": "w8-geobench-eurosat-rgb",
+  "units": {
+    "u001": {
+      "source_id": "id_21635",
+      "target": "0"
+    },
+    "u002": {
+      "source_id": "id_21643",
+      "target": "0"
+    },
+    "u003": {
+      "source_id": "id_21820",
+      "target": "0"
+    },
+    "u004": {
+      "source_id": "id_22187",
+      "target": "0"
+    },
+    "u005": {
+      "source_id": "id_22344",
+      "target": "1"
+    },
+    "u006": {
+      "source_id": "id_22377",
+      "target": "1"
+    },
+    "u007": {
+      "source_id": "id_22563",
+      "target": "1"
+    },
+    "u008": {
+      "source_id": "id_22748",
+      "target": "1"
+    },
+    "u009": {
+      "source_id": "id_22899",
+      "target": "2"
+    },
+    "u010": {
+      "source_id": "id_23233",
+      "target": "2"
+    },
+    "u011": {
+      "source_id": "id_23260",
+      "target": "2"
+    },
+    "u012": {
+      "source_id": "id_23347",
+      "target": "2"
+    },
+    "u013": {
+      "source_id": "id_23622",
+      "target": "3"
+    },
+    "u014": {
+      "source_id": "id_23630",
+      "target": "3"
+    },
+    "u015": {
+      "source_id": "id_23701",
+      "target": "3"
+    },
+    "u016": {
+      "source_id": "id_23795",
+      "target": "3"
+    },
+    "u017": {
+      "source_id": "id_23917",
+      "target": "4"
+    },
+    "u018": {
+      "source_id": "id_24204",
+      "target": "4"
+    },
+    "u019": {
+      "source_id": "id_24246",
+      "target": "4"
+    },
+    "u020": {
+      "source_id": "id_24354",
+      "target": "4"
+    },
+    "u021": {
+      "source_id": "id_24507",
+      "target": "5"
+    },
+    "u022": {
+      "source_id": "id_24576",
+      "target": "5"
+    },
+    "u023": {
+      "source_id": "id_24716",
+      "target": "5"
+    },
+    "u024": {
+      "source_id": "id_24747",
+      "target": "5"
+    },
+    "u025": {
+      "source_id": "id_24815",
+      "target": "6"
+    },
+    "u026": {
+      "source_id": "id_24852",
+      "target": "6"
+    },
+    "u027": {
+      "source_id": "id_24964",
+      "target": "6"
+    },
+    "u028": {
+      "source_id": "id_25248",
+      "target": "6"
+    },
+    "u029": {
+      "source_id": "id_25524",
+      "target": "7"
+    },
+    "u030": {
+      "source_id": "id_25613",
+      "target": "7"
+    },
+    "u031": {
+      "source_id": "id_25617",
+      "target": "7"
+    },
+    "u032": {
+      "source_id": "id_25673",
+      "target": "7"
+    },
+    "u033": {
+      "source_id": "id_25881",
+      "target": "8"
+    },
+    "u034": {
+      "source_id": "id_25908",
+      "target": "8"
+    },
+    "u035": {
+      "source_id": "id_25934",
+      "target": "8"
+    },
+    "u036": {
+      "source_id": "id_26306",
+      "target": "8"
+    },
+    "u037": {
+      "source_id": "id_26673",
+      "target": "9"
+    },
+    "u038": {
+      "source_id": "id_26702",
+      "target": "9"
+    },
+    "u039": {
+      "source_id": "id_26819",
+      "target": "9"
+    },
+    "u040": {
+      "source_id": "id_26888",
+      "target": "9"
+    }
+  },
+  "version": "1"
+}

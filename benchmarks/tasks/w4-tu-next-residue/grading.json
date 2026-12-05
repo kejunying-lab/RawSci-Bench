@@ -1,0 +1,167 @@
+{
+  "seed": 20261123,
+  "task_id": "w4-tu-next-residue",
+  "units": {
+    "u001": {
+      "source_id": "A0A069D6R8-178",
+      "target": "I"
+    },
+    "u002": {
+      "source_id": "A0A081BAC4-125",
+      "target": "M"
+    },
+    "u003": {
+      "source_id": "A0A0B4XKK2-459",
+      "target": "V"
+    },
+    "u004": {
+      "source_id": "A0A0D7WBS9-185",
+      "target": "A"
+    },
+    "u005": {
+      "source_id": "A0A0H3J4F4-185",
+      "target": "D"
+    },
+    "u006": {
+      "source_id": "A0A0J7XKL3-157",
+      "target": "P"
+    },
+    "u007": {
+      "source_id": "A0A0K1NJ56-229",
+      "target": "Y"
+    },
+    "u008": {
+      "source_id": "A0A1G5PXF8-096",
+      "target": "K"
+    },
+    "u009": {
+      "source_id": "A0A1H0WRT6-093",
+      "target": "Q"
+    },
+    "u010": {
+      "source_id": "A0A1H8UI47-049",
+      "target": "F"
+    },
+    "u011": {
+      "source_id": "A0A1M7YWK9-256",
+      "target": "I"
+    },
+    "u012": {
+      "source_id": "A0A1S8TSI1-614",
+      "target": "S"
+    },
+    "u013": {
+      "source_id": "A0A1W0B1Q1-041",
+      "target": "G"
+    },
+    "u014": {
+      "source_id": "A0A1W0B1Q1-108",
+      "target": "S"
+    },
+    "u015": {
+      "source_id": "A0A255Z4G2-318",
+      "target": "L"
+    },
+    "u016": {
+      "source_id": "A0A286RKE4-115",
+      "target": "D"
+    },
+    "u017": {
+      "source_id": "A0A2M8RV61-055",
+      "target": "E"
+    },
+    "u018": {
+      "source_id": "A0A2M9R479-213",
+      "target": "P"
+    },
+    "u019": {
+      "source_id": "A0A2S7XTW7-076",
+      "target": "E"
+    },
+    "u020": {
+      "source_id": "A0A345YJ50-266",
+      "target": "H"
+    },
+    "u021": {
+      "source_id": "A0A368LGX1-032",
+      "target": "L"
+    },
+    "u022": {
+      "source_id": "A0A370X8F7-062",
+      "target": "V"
+    },
+    "u023": {
+      "source_id": "A0A399FD46-072",
+      "target": "L"
+    },
+    "u024": {
+      "source_id": "A0A495IV12-067",
+      "target": "K"
+    },
+    "u025": {
+      "source_id": "A0A4R6P1C6-309",
+      "target": "T"
+    },
+    "u026": {
+      "source_id": "A0A4Y9SYL9-223",
+      "target": "E"
+    },
+    "u027": {
+      "source_id": "A0A5S4H833-405",
+      "target": "T"
+    },
+    "u028": {
+      "source_id": "A0A6M7TRN6-389",
+      "target": "R"
+    },
+    "u029": {
+      "source_id": "A0A7W9AGE9-152",
+      "target": "F"
+    },
+    "u030": {
+      "source_id": "A0A839G8G4-193",
+      "target": "L"
+    },
+    "u031": {
+      "source_id": "A0A841ANZ0-077",
+      "target": "G"
+    },
+    "u032": {
+      "source_id": "A0A851HRE9-182",
+      "target": "W"
+    },
+    "u033": {
+      "source_id": "A0AA41WC66-050",
+      "target": "N"
+    },
+    "u034": {
+      "source_id": "A0ABN1N915-031",
+      "target": "N"
+    },
+    "u035": {
+      "source_id": "A0ABU5U469-051",
+      "target": "V"
+    },
+    "u036": {
+      "source_id": "A0ABV3J498-116",
+      "target": "A"
+    },
+    "u037": {
+      "source_id": "A0ABV5WPB7-050",
+      "target": "A"
+    },
+    "u038": {
+      "source_id": "A0ABX6V2J1-085",
+      "target": "A"
+    },
+    "u039": {
+      "source_id": "A0ABX9E086-290",
+      "target": "G"
+    },
+    "u040": {
+      "source_id": "A0ABZ0WPM0-083",
+      "target": "R"
+    }
+  },
+  "version": "1"
+}

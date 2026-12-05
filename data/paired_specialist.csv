@@ -1,6 +1,6 @@
 test,specialist,published_full_split,specialist_on_sample,model,model_on_sample,model_minus_spec_better_pos,lo,hi,units,verdict
-w8-proteingym-substitutions,VenusREM,0.4813266554570711,0.4813,claude-opus-5-5,0.3364,-0.157,-0.2518,-0.0712,39,worse
-w8-proteingym-substitutions,VenusREM,0.4813266554570711,0.4813,claude-fable-5-2,0.3383,-0.143,-0.2366,-0.0573,40,worse
+w8-proteingym-substitutions,VenusREM,0.4813266554570711,0.4813,claude-opus-5-5,0.3102,-0.1014,-0.1857,-0.0281,32,worse
+w8-proteingym-substitutions,VenusREM,0.4813266554570711,0.4813,claude-fable-5-2,0.3423,-0.1198,-0.1996,-0.0458,39,worse
 w8-proteingym-substitutions,VenusREM,0.4813266554570711,0.4813,gpt-6.2-sol,0.3795,-0.1018,-0.1619,-0.0432,40,worse
 w8-proteingym-substitutions,VenusREM,0.4813266554570711,0.4813,gpt-6.2-astra,0.3684,-0.1129,-0.1806,-0.0483,40,worse
 w8-proteingym-substitutions,VenusREM,0.4813266554570711,0.4813,gemini-4-neon,0.4085,-0.0728,-0.1425,-0.0051,40,worse
@@ -35,7 +35,7 @@ w8-archiveii-full,BPfold,0.82,0.8121,gemini-4-neon,0.6792,-0.133,-0.1824,-0.0657
 w8-archiveii-full,BPfold,0.82,0.8121,gemini-4-hydrogen,0.5682,-0.2439,-0.2976,-0.1765,40,worse
 w8-archiveii-full,BPfold,0.82,0.8121,gemini-3.8-flash,0.4419,-0.3774,-0.4565,-0.2996,39,worse
 w6-eternabench,EternaFold B,0.7359480554271001,0.7093,claude-opus-5-5,0.6524,-0.0569,-0.0853,-0.0322,40,worse
-w6-eternabench,EternaFold B,0.7359480554271001,0.7093,claude-fable-5-2,0.6503,-0.059,-0.0879,-0.0316,40,worse
+w6-eternabench,EternaFold B,0.7359480554271001,0.7093,claude-fable-5-2,0.6637,-0.0456,-0.0703,-0.0268,40,worse
 w6-eternabench,EternaFold B,0.7359480554271001,0.7093,gpt-6.2-sol,0.6029,-0.1064,-0.1733,-0.0596,40,worse
 w6-eternabench,EternaFold B,0.7359480554271001,0.7093,gpt-6.2-astra,0.6277,-0.0816,-0.1224,-0.0493,40,worse
 w6-eternabench,EternaFold B,0.7359480554271001,0.7093,gemini-4-neon,0.6367,-0.0726,-0.1045,-0.0438,40,worse
@@ -81,13 +81,6 @@ w9-medmnist-pneumonia,"ResNet-50 (28x28), run 1",0.949,0.9893,claude-opus-5-5,0.
 w9-medmnist-pneumonia,"ResNet-50 (28x28), run 1",0.949,0.9893,claude-fable-5-2,0.6387,-0.3507,-0.528,-0.1815,40,worse
 w9-medmnist-pneumonia,"ResNet-50 (28x28), run 1",0.949,0.9893,gpt-6.2-sol,0.8067,-0.1827,-0.3613,-0.0429,40,worse
 w9-medmnist-pneumonia,"ResNet-50 (28x28), run 1",0.949,0.9893,gpt-6.2-astra,0.7307,-0.2587,-0.4258,-0.1101,40,worse
-g4-german-covid-nowcast,ILM,142.62904907116408,148.8493,claude-opus-5-5,216.5786,-67.7293,-133.6177,-17.3316,40,worse
-g4-german-covid-nowcast,ILM,142.62904907116408,148.8493,claude-fable-5-2,206.3696,-57.5204,-105.1638,-9.0133,40,worse
-g4-german-covid-nowcast,ILM,142.62904907116408,148.8493,gpt-6.2-sol,375.4564,-226.6071,-339.8722,-122.9929,40,worse
-g4-german-covid-nowcast,ILM,142.62904907116408,148.8493,gpt-6.2-astra,333.992,-185.1427,-269.0461,-109.311,40,worse
-g4-german-covid-nowcast,ILM,142.62904907116408,148.8493,gemini-4-neon,293.7907,-144.9414,-209.8517,-87.2645,40,worse
-g4-german-covid-nowcast,ILM,142.62904907116408,148.8493,gemini-4-hydrogen,486.0871,-337.2379,-450.3883,-234.4125,40,worse
-g4-german-covid-nowcast,ILM,142.62904907116408,148.8493,gemini-3.8-flash,289.1607,-140.3114,-202.6332,-77.6302,40,worse
 w6-flusight,Google_SAI-FluEns,0.56,0.5552,claude-opus-5-5,0.6885,-0.1334,-0.2388,-0.0095,40,worse
 w6-flusight,Google_SAI-FluEns,0.56,0.5552,claude-fable-5-2,0.5263,0.0289,-0.088,0.1292,40,no difference
 w6-flusight,Google_SAI-FluEns,0.56,0.5552,gpt-6.2-sol,0.649,-0.0938,-0.2602,0.0454,40,no difference
@@ -99,3 +92,21 @@ w8-galaxy10-decals,Zoobot-pretrained ConvNeXt Base with full fine-tuning and see
 w8-galaxy10-decals,Zoobot-pretrained ConvNeXt Base with full fine-tuning and seed 42,0.8968432919954904,0.925,claude-fable-5-2,0.65,-0.275,-0.425,-0.125,40,worse
 w8-galaxy10-decals,Zoobot-pretrained ConvNeXt Base with full fine-tuning and seed 42,0.8968432919954904,0.925,gpt-6.2-sol,0.65,-0.275,-0.425,-0.15,40,worse
 w8-galaxy10-decals,Zoobot-pretrained ConvNeXt Base with full fine-tuning and seed 42,0.8968432919954904,0.925,gpt-6.2-astra,0.5,-0.425,-0.575,-0.275,40,worse
+w8-bprna-new,BPfold,0.647,0.6836,claude-opus-5-5,0.4989,-0.1847,-0.2651,-0.1014,40,worse
+w8-bprna-new,BPfold,0.647,0.6836,claude-fable-5-2,0.5332,-0.1505,-0.2275,-0.081,40,worse
+w8-bprna-new,BPfold,0.647,0.6836,gpt-6.2-sol,0.4608,-0.2228,-0.3159,-0.1351,40,worse
+w8-bprna-new,BPfold,0.647,0.6836,gpt-6.2-astra,0.3821,-0.3015,-0.3849,-0.2247,40,worse
+w8-bprna-new,BPfold,0.647,0.6836,gemini-4-neon,0.6259,-0.0578,-0.1441,0.0053,40,no difference
+w8-bprna-new,BPfold,0.647,0.6836,gemini-4-hydrogen,0.5804,-0.1032,-0.1618,-0.052,40,worse
+w8-bprna-ts0-macro,BPfold,0.658,0.5651,claude-opus-5-5,0.4337,-0.1314,-0.1893,-0.0773,40,worse
+w8-bprna-ts0-macro,BPfold,0.658,0.5651,claude-fable-5-2,0.4553,-0.1098,-0.1776,-0.0553,40,worse
+w8-bprna-ts0-macro,BPfold,0.658,0.5651,gpt-6.2-sol,0.3416,-0.2235,-0.3043,-0.1387,40,worse
+w8-bprna-ts0-macro,BPfold,0.658,0.5651,gpt-6.2-astra,0.2935,-0.2717,-0.3454,-0.1927,40,worse
+w8-bprna-ts0-macro,BPfold,0.658,0.5651,gemini-4-neon,0.4786,-0.0865,-0.1379,-0.0158,40,worse
+w8-bprna-ts0-macro,BPfold,0.658,0.5651,gemini-4-hydrogen,0.4666,-0.0985,-0.1654,-0.0371,40,worse
+g4-german-covid-nowcast-revisions,KIT,256.1101674082833,338.63732142857145,claude-fable-5-2,254.44642857142858,84.19089285714286,22.858745535714288,162.19618303571423,40,better
+g4-german-covid-nowcast-revisions,KIT,256.1101674082833,338.63732142857145,claude-opus-5-5,383.1832142857143,-44.545892857142846,-104.79801785714285,22.909223214285714,40,no difference
+g4-german-covid-nowcast-revisions,KIT,256.1101674082833,338.63732142857145,gpt-6.2-astra,180.16285714285715,158.4744642857143,107.30196875,224.89525446428564,40,better
+g4-german-covid-nowcast-revisions,KIT,256.1101674082833,338.63732142857145,gpt-6.2-sol,296.20482142857145,42.4325,-9.214607142857146,100.52583928571427,40,no difference
+g4-german-covid-nowcast-revisions,KIT,256.1101674082833,338.63732142857145,gemini-4-neon,174.1092857142857,164.52803571428572,102.70927678571428,240.97857589285715,40,better
+g4-german-covid-nowcast-revisions,KIT,256.1101674082833,338.63732142857145,gemini-4-hydrogen,219.96017857142857,118.67714285714287,60.210758928571416,191.41365178571428,40,better

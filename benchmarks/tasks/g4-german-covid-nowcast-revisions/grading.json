@@ -1,0 +1,167 @@
+{
+  "seed": 20261123,
+  "task_id": "g4-german-covid-nowcast-revisions",
+  "units": {
+    "u001": {
+      "source_id": "g4hospital-0241",
+      "target": "[10824]"
+    },
+    "u002": {
+      "source_id": "g4hospital-0369",
+      "target": "[9687]"
+    },
+    "u003": {
+      "source_id": "g4hospital-0390",
+      "target": "[7924]"
+    },
+    "u004": {
+      "source_id": "g4hospital-0414",
+      "target": "[10511]"
+    },
+    "u005": {
+      "source_id": "g4hospital-0435",
+      "target": "[11034]"
+    },
+    "u006": {
+      "source_id": "g4hospital-0498",
+      "target": "[10511]"
+    },
+    "u007": {
+      "source_id": "g4hospital-0605",
+      "target": "[10824]"
+    },
+    "u008": {
+      "source_id": "g4hospital-0728",
+      "target": "[10113]"
+    },
+    "u009": {
+      "source_id": "g4hospital-0827",
+      "target": "[11034]"
+    },
+    "u010": {
+      "source_id": "g4hospital-0908",
+      "target": "[6961]"
+    },
+    "u011": {
+      "source_id": "g4hospital-0935",
+      "target": "[7350]"
+    },
+    "u012": {
+      "source_id": "g4hospital-1311",
+      "target": "[5333]"
+    },
+    "u013": {
+      "source_id": "g4hospital-1421",
+      "target": "[5333]"
+    },
+    "u014": {
+      "source_id": "g4hospital-1523",
+      "target": "[7350]"
+    },
+    "u015": {
+      "source_id": "g4hospital-1605",
+      "target": "[7976]"
+    },
+    "u016": {
+      "source_id": "g4hospital-1928",
+      "target": "[5379]"
+    },
+    "u017": {
+      "source_id": "g4hospital-2159",
+      "target": "[5191]"
+    },
+    "u018": {
+      "source_id": "g4hospital-2226",
+      "target": "[6536]"
+    },
+    "u019": {
+      "source_id": "g4hospital-2230",
+      "target": "[7541]"
+    },
+    "u020": {
+      "source_id": "g4hospital-2310",
+      "target": "[6536]"
+    },
+    "u021": {
+      "source_id": "g4hospital-2636",
+      "target": "[10612]"
+    },
+    "u022": {
+      "source_id": "g4hospital-2677",
+      "target": "[10436]"
+    },
+    "u023": {
+      "source_id": "g4hospital-2803",
+      "target": "[10308]"
+    },
+    "u024": {
+      "source_id": "g4hospital-3030",
+      "target": "[10560]"
+    },
+    "u025": {
+      "source_id": "g4hospital-3092",
+      "target": "[10193]"
+    },
+    "u026": {
+      "source_id": "g4hospital-3184",
+      "target": "[10124]"
+    },
+    "u027": {
+      "source_id": "g4hospital-3224",
+      "target": "[10244]"
+    },
+    "u028": {
+      "source_id": "g4hospital-3313",
+      "target": "[11282]"
+    },
+    "u029": {
+      "source_id": "g4hospital-3357",
+      "target": "[9592]"
+    },
+    "u030": {
+      "source_id": "g4hospital-3434",
+      "target": "[10332]"
+    },
+    "u031": {
+      "source_id": "g4hospital-3478",
+      "target": "[10739]"
+    },
+    "u032": {
+      "source_id": "g4hospital-3823",
+      "target": "[12307]"
+    },
+    "u033": {
+      "source_id": "g4hospital-3860",
+      "target": "[11941]"
+    },
+    "u034": {
+      "source_id": "g4hospital-3910",
+      "target": "[12145]"
+    },
+    "u035": {
+      "source_id": "g4hospital-4046",
+      "target": "[12402]"
+    },
+    "u036": {
+      "source_id": "g4hospital-4197",
+      "target": "[11800]"
+    },
+    "u037": {
+      "source_id": "g4hospital-4245",
+      "target": "[12133]"
+    },
+    "u038": {
+      "source_id": "g4hospital-4249",
+      "target": "[11940]"
+    },
+    "u039": {
+      "source_id": "g4hospital-4403",
+      "target": "[9420]"
+    },
+    "u040": {
+      "source_id": "g4hospital-4419",
+      "target": "[11961]"
+    }
+  },
+  "version": "3"
+}

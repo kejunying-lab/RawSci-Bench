@@ -1,0 +1,100 @@
+{
+  "allow_missing_specialist": false,
+  "card_sha256": "a00e36989f0a9ae65595793b4637892a5db06c3b208b50de196dfebd6a08dc2e",
+  "floor": {
+    "score": 0.55
+  },
+  "gates": {
+    "floor": {
+      "status": "pass"
+    },
+    "floor_declared": {
+      "status": "pass"
+    },
+    "no_identifiers": {
+      "status": "pass"
+    },
+    "no_labelled_target": {
+      "status": "pass"
+    },
+    "observation_roundtrip": {
+      "status": "pass"
+    },
+    "records": {
+      "status": "pass"
+    },
+    "schema": {
+      "status": "pass"
+    },
+    "source_sha256": {
+      "status": "pass"
+    },
+    "specialist_evidence": {
+      "detail": "specialist score is missing",
+      "status": "waived"
+    },
+    "target_not_observed": {
+      "status": "pass"
+    },
+    "token_budget": {
+      "status": "pass"
+    }
+  },
+  "grading_sha256": "5ba2831771eb73f9c2ab8ae21278767d4eb8fba9be4b327054d2af235521d54c",
+  "max_estimated_tokens": 418.857,
+  "prompts_sha256": "0b9b21eb21d749da150ea750f8d27c74351b27c0f12eab5e203703d7aa66590b",
+  "records_sha256": "ee72750b29f6eb93578e9c15880ecfcc84340d2a4ea18706635a5e8e3e37b53b",
+  "seed": 20261123,
+  "source_files": [
+    {
+      "path": "source/EnzymeCommissionDataset.residue.avro.gz",
+      "sha256": "82adcaae9ba2459565428f88827bab7dc82b8f453d48b3c2d53206d2a4a7f776"
+    },
+    {
+      "path": "source/CC-BY-4.0.txt",
+      "sha256": "d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744"
+    }
+  ],
+  "units": [
+    "u001",
+    "u002",
+    "u003",
+    "u004",
+    "u005",
+    "u006",
+    "u007",
+    "u008",
+    "u009",
+    "u010",
+    "u011",
+    "u012",
+    "u013",
+    "u014",
+    "u015",
+    "u016",
+    "u017",
+    "u018",
+    "u019",
+    "u020",
+    "u021",
+    "u022",
+    "u023",
+    "u024",
+    "u025",
+    "u026",
+    "u027",
+    "u028",
+    "u029",
+    "u030",
+    "u031",
+    "u032",
+    "u033",
+    "u034",
+    "u035",
+    "u036",
+    "u037",
+    "u038",
+    "u039",
+    "u040"
+  ]
+}

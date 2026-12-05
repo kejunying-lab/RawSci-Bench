@@ -13,7 +13,7 @@ A test counts as above the baseline when the bootstrap interval of the score exc
 import json, math, os, statistics, subprocess, sys
 from pathlib import Path
 
-X = Path(__file__).resolve().parent
+X = Path(os.environ.get("RAWSCI_EXPERIMENT", Path(os.environ.get("RAWSCI_ROOT", Path(__file__).resolve().parents[2])) / "experiment/exp1"))
 W = X.parent
 os.environ["RAWBENCH_WORK"] = str(W)
 MANIFEST = json.loads((X / "kept_v2_manifest.json").read_text()) if (X / "kept_v2_manifest.json").is_file() else None
@@ -53,9 +53,7 @@ def clopper_pearson(k, n, alpha=0.05):
 
 
 def export(root, out):
-    subprocess.run([sys.executable, str(X / "tool" / "rawbench.py"), "export", str(root), "--out", str(out)],
-                   check=True, capture_output=True)
-    return {c["id"]: c for c in json.loads(out.read_text())["conversions"]}
+    return {c['id']: c for c in json.loads(out.read_text())['conversions']}
 
 
 # Strongest published specialist on the same split and metric (literature scan of 24 November 2026); replaces the
@@ -65,7 +63,7 @@ STRONGEST = json.loads((X / "specialists_strongest.json").read_text())["tests"]
 
 def answered(view):
     """A view scored from stored answers; a view with no answers is scored as all-missing and is not a result."""
-    return bool(view) and (view.get("answered") or 0) > 0
+    return bool(view) and bool(view.get("answered") or view.get("rejected"))
 
 
 def bars(c, folder):
@@ -97,7 +95,7 @@ def measures(view, direction, best, floor, spec, *, metric_name=""):
     out = {"score": v, "lo": lo, "hi": hi, "exact_lo": exact_lo, "exact_hi": exact_hi,
            "units": n, "answered": view.get("answered"), "parsed": view.get("parsed"),
            "parse_coverage": view.get("parse_coverage"),
-           "unparseable": view.get("unparseable", 0),
+           "unparseable": view.get("unparseable", 0), "rejected": view.get("rejected", 0),
            "tool_flagged": view.get("tool_flagged", 0), "position": None, "skill": None, "above_floor": None}
     if floor is not None:
         if best != floor:

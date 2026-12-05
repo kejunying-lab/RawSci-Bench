@@ -1,0 +1,207 @@
+{
+  "seed": 20261123,
+  "task_id": "w8-jarvis-dft",
+  "units": {
+    "u001": {
+      "meta": {},
+      "source_id": "JVASP-103135",
+      "target": "-3.01514"
+    },
+    "u002": {
+      "meta": {},
+      "source_id": "JVASP-105443",
+      "target": "-0.50414"
+    },
+    "u003": {
+      "meta": {},
+      "source_id": "JVASP-106244",
+      "target": "-0.00361"
+    },
+    "u004": {
+      "meta": {},
+      "source_id": "JVASP-10648",
+      "target": "-1.69076"
+    },
+    "u005": {
+      "meta": {},
+      "source_id": "JVASP-107264",
+      "target": "-1.17866"
+    },
+    "u006": {
+      "meta": {},
+      "source_id": "JVASP-108706",
+      "target": "-0.18232"
+    },
+    "u007": {
+      "meta": {},
+      "source_id": "JVASP-110264",
+      "target": "-0.17344"
+    },
+    "u008": {
+      "meta": {},
+      "source_id": "JVASP-111627",
+      "target": "-2.09186"
+    },
+    "u009": {
+      "meta": {},
+      "source_id": "JVASP-112878",
+      "target": "-0.9923"
+    },
+    "u010": {
+      "meta": {},
+      "source_id": "JVASP-113129",
+      "target": "-1.90207"
+    },
+    "u011": {
+      "meta": {},
+      "source_id": "JVASP-118920",
+      "target": "-0.0927"
+    },
+    "u012": {
+      "meta": {},
+      "source_id": "JVASP-120863",
+      "target": "0.34796"
+    },
+    "u013": {
+      "meta": {},
+      "source_id": "JVASP-123661",
+      "target": "-0.54192"
+    },
+    "u014": {
+      "meta": {},
+      "source_id": "JVASP-1363",
+      "target": "-2.04937"
+    },
+    "u015": {
+      "meta": {},
+      "source_id": "JVASP-18303",
+      "target": "-0.09088"
+    },
+    "u016": {
+      "meta": {},
+      "source_id": "JVASP-23545",
+      "target": "-0.91224"
+    },
+    "u017": {
+      "meta": {},
+      "source_id": "JVASP-23695",
+      "target": "-0.96876"
+    },
+    "u018": {
+      "meta": {},
+      "source_id": "JVASP-25788",
+      "target": "-1.43666"
+    },
+    "u019": {
+      "meta": {},
+      "source_id": "JVASP-35211",
+      "target": "-0.02048"
+    },
+    "u020": {
+      "meta": {},
+      "source_id": "JVASP-35901",
+      "target": "-1.62889"
+    },
+    "u021": {
+      "meta": {},
+      "source_id": "JVASP-37340",
+      "target": "0.01245"
+    },
+    "u022": {
+      "meta": {},
+      "source_id": "JVASP-41297",
+      "target": "-1.55148"
+    },
+    "u023": {
+      "meta": {},
+      "source_id": "JVASP-42536",
+      "target": "-2.6341"
+    },
+    "u024": {
+      "meta": {},
+      "source_id": "JVASP-46862",
+      "target": "-2.47957"
+    },
+    "u025": {
+      "meta": {},
+      "source_id": "JVASP-50206",
+      "target": "-2.67904"
+    },
+    "u026": {
+      "meta": {},
+      "source_id": "JVASP-58354",
+      "target": "-2.84975"
+    },
+    "u027": {
+      "meta": {},
+      "source_id": "JVASP-59516",
+      "target": "-0.53738"
+    },
+    "u028": {
+      "meta": {},
+      "source_id": "JVASP-62175",
+      "target": "-0.00768"
+    },
+    "u029": {
+      "meta": {},
+      "source_id": "JVASP-65305",
+      "target": "-0.12282"
+    },
+    "u030": {
+      "meta": {},
+      "source_id": "JVASP-71431",
+      "target": "0.15989"
+    },
+    "u031": {
+      "meta": {},
+      "source_id": "JVASP-7676",
+      "target": "-0.251"
+    },
+    "u032": {
+      "meta": {},
+      "source_id": "JVASP-78411",
+      "target": "1.16792"
+    },
+    "u033": {
+      "meta": {},
+      "source_id": "JVASP-79511",
+      "target": "-0.26866"
+    },
+    "u034": {
+      "meta": {},
+      "source_id": "JVASP-8323",
+      "target": "-0.83877"
+    },
+    "u035": {
+      "meta": {},
+      "source_id": "JVASP-9284",
+      "target": "-1.19627"
+    },
+    "u036": {
+      "meta": {},
+      "source_id": "JVASP-94912",
+      "target": "-0.40426"
+    },
+    "u037": {
+      "meta": {},
+      "source_id": "JVASP-95144",
+      "target": "-0.76757"
+    },
+    "u038": {
+      "meta": {},
+      "source_id": "JVASP-9520",
+      "target": "-2.06704"
+    },
+    "u039": {
+      "meta": {},
+      "source_id": "JVASP-96923",
+      "target": "-1.89553"
+    },
+    "u040": {
+      "meta": {},
+      "source_id": "JVASP-99410",
+      "target": "-2.15518"
+    }
+  },
+  "version": "1"
+}

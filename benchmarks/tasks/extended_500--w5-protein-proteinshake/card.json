@@ -1,0 +1,84 @@
+{
+  "bars": {
+    "floor": {
+      "answers": {
+        "strategy": "constant",
+        "value": "hydrolase"
+      },
+      "kind": "Constant training majority class",
+      "score": 0.55
+    },
+    "human": null,
+    "specialist": {
+      "locator": "Hartout et al. (2025), Table 2, ProteinShake EC ACC column, PST row",
+      "name": "Protein Structure Transformer (PST)",
+      "score": 0.883,
+      "snippet": "PST 0.650 0.883 0.704 0.436 0.797 0.501",
+      "url": "https://doi.org/10.1093/bioinformatics/btaf582"
+    }
+  },
+  "comparability": "Same published ProteinShake structure split, top-level EC target and top-1 accuracy. The specialist score covers the full split with graph input. Rawbench uses a 40-unit proportionally stratified sample and text-encoded C-alpha coordinates plus residue identity. Per-unit specialist predictions were not available to score on the sample.",
+  "context": "Each row of the record gives the residue number, one-letter amino acid code, and C-alpha x, y, z coordinates in ångströms in the deposited frame. Residue numbers can repeat in the source. The top-level Enzyme Commission class describes the type of reaction the enzyme catalyzes.",
+  "domain": "Structural biology",
+  "id": "w5-protein-proteinshake",
+  "limits": {
+    "prompt_chars": 60000
+  },
+  "metric": {
+    "direction": "higher",
+    "id": "accuracy"
+  },
+  "observations": [
+    {
+      "column": "coordinates",
+      "kind": "text",
+      "name": "C-alpha coordinates"
+    }
+  ],
+  "question": "infer",
+  "question_text": "Which top-level Enzyme Commission class does this enzyme belong to?",
+  "record_type": "structure",
+  "source": {
+    "access": "public",
+    "data_url": "https://zenodo.org/records/15259912/files/EnzymeCommissionDataset.residue.avro.gz?download=1",
+    "files": [
+      {
+        "path": "source/EnzymeCommissionDataset.residue.avro.gz",
+        "sha256": "82adcaae9ba2459565428f88827bab7dc82b8f453d48b3c2d53206d2a4a7f776"
+      },
+      {
+        "path": "source/CC-BY-4.0.txt",
+        "sha256": "d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744"
+      }
+    ],
+    "licence": "Creative Commons Attribution 4.0 International",
+    "name": "ProteinShake v1 EnzymeCommissionDataset",
+    "retrieved": "2026-11-24",
+    "url": "https://zenodo.org/records/15259912"
+  },
+  "split": {
+    "description": "ProteinShake v1 fixed 70% structure-similarity partition, using test rows in structure_split_0.7.",
+    "kind": "official",
+    "sample": 40,
+    "seed": 20261123,
+    "strata": "ec_class",
+    "test_units_total": 1560
+  },
+  "target": {
+    "column": "ec_class",
+    "labels": {
+      "1": "oxidoreductase",
+      "2": "transferase",
+      "3": "hydrolase",
+      "4": "lyase",
+      "5": "isomerase",
+      "6": "ligase",
+      "7": "translocase"
+    },
+    "type": "label"
+  },
+  "title": "ProteinShake enzyme class from structure",
+  "track": "direct",
+  "unit": "One experimentally resolved protein chain",
+  "version": "1"
+}

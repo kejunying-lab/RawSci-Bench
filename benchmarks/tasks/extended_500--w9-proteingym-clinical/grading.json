@@ -1,0 +1,2007 @@
+{
+  "seed": 20261125,
+  "task_id": "w9-proteingym-clinical",
+  "units": {
+    "u001": {
+      "source_id": "pgc_0027",
+      "target": "1"
+    },
+    "u002": {
+      "source_id": "pgc_0149",
+      "target": "0"
+    },
+    "u003": {
+      "source_id": "pgc_0204",
+      "target": "0"
+    },
+    "u004": {
+      "source_id": "pgc_0231",
+      "target": "0"
+    },
+    "u005": {
+      "source_id": "pgc_0286",
+      "target": "0"
+    },
+    "u006": {
+      "source_id": "pgc_0381",
+      "target": "0"
+    },
+    "u007": {
+      "source_id": "pgc_0448",
+      "target": "1"
+    },
+    "u008": {
+      "source_id": "pgc_0512",
+      "target": "1"
+    },
+    "u009": {
+      "source_id": "pgc_0541",
+      "target": "0"
+    },
+    "u010": {
+      "source_id": "pgc_0652",
+      "target": "1"
+    },
+    "u011": {
+      "source_id": "pgc_0658",
+      "target": "1"
+    },
+    "u012": {
+      "source_id": "pgc_0725",
+      "target": "0"
+    },
+    "u013": {
+      "source_id": "pgc_0744",
+      "target": "0"
+    },
+    "u014": {
+      "source_id": "pgc_0751",
+      "target": "1"
+    },
+    "u015": {
+      "source_id": "pgc_0752",
+      "target": "1"
+    },
+    "u016": {
+      "source_id": "pgc_0998",
+      "target": "0"
+    },
+    "u017": {
+      "source_id": "pgc_1011",
+      "target": "0"
+    },
+    "u018": {
+      "source_id": "pgc_1112",
+      "target": "0"
+    },
+    "u019": {
+      "source_id": "pgc_1145",
+      "target": "0"
+    },
+    "u020": {
+      "source_id": "pgc_1200",
+      "target": "0"
+    },
+    "u021": {
+      "source_id": "pgc_1235",
+      "target": "1"
+    },
+    "u022": {
+      "source_id": "pgc_1247",
+      "target": "0"
+    },
+    "u023": {
+      "source_id": "pgc_1260",
+      "target": "0"
+    },
+    "u024": {
+      "source_id": "pgc_1294",
+      "target": "0"
+    },
+    "u025": {
+      "source_id": "pgc_1313",
+      "target": "1"
+    },
+    "u026": {
+      "source_id": "pgc_1375",
+      "target": "1"
+    },
+    "u027": {
+      "source_id": "pgc_1524",
+      "target": "1"
+    },
+    "u028": {
+      "source_id": "pgc_1531",
+      "target": "0"
+    },
+    "u029": {
+      "source_id": "pgc_1602",
+      "target": "1"
+    },
+    "u030": {
+      "source_id": "pgc_1645",
+      "target": "1"
+    },
+    "u031": {
+      "source_id": "pgc_1646",
+      "target": "1"
+    },
+    "u032": {
+      "source_id": "pgc_1657",
+      "target": "1"
+    },
+    "u033": {
+      "source_id": "pgc_1676",
+      "target": "0"
+    },
+    "u034": {
+      "source_id": "pgc_1711",
+      "target": "1"
+    },
+    "u035": {
+      "source_id": "pgc_1721",
+      "target": "1"
+    },
+    "u036": {
+      "source_id": "pgc_1737",
+      "target": "0"
+    },
+    "u037": {
+      "source_id": "pgc_1739",
+      "target": "0"
+    },
+    "u038": {
+      "source_id": "pgc_1789",
+      "target": "1"
+    },
+    "u039": {
+      "source_id": "pgc_1824",
+      "target": "0"
+    },
+    "u040": {
+      "source_id": "pgc_1979",
+      "target": "0"
+    },
+    "u041": {
+      "source_id": "pgc_0001",
+      "target": "1"
+    },
+    "u042": {
+      "source_id": "pgc_0013",
+      "target": "1"
+    },
+    "u043": {
+      "source_id": "pgc_0018",
+      "target": "1"
+    },
+    "u044": {
+      "source_id": "pgc_0032",
+      "target": "0"
+    },
+    "u045": {
+      "source_id": "pgc_0035",
+      "target": "1"
+    },
+    "u046": {
+      "source_id": "pgc_0038",
+      "target": "0"
+    },
+    "u047": {
+      "source_id": "pgc_0041",
+      "target": "1"
+    },
+    "u048": {
+      "source_id": "pgc_0044",
+      "target": "0"
+    },
+    "u049": {
+      "source_id": "pgc_0045",
+      "target": "1"
+    },
+    "u050": {
+      "source_id": "pgc_0046",
+      "target": "1"
+    },
+    "u051": {
+      "source_id": "pgc_0051",
+      "target": "1"
+    },
+    "u052": {
+      "source_id": "pgc_0052",
+      "target": "1"
+    },
+    "u053": {
+      "source_id": "pgc_0058",
+      "target": "1"
+    },
+    "u054": {
+      "source_id": "pgc_0060",
+      "target": "1"
+    },
+    "u055": {
+      "source_id": "pgc_0062",
+      "target": "0"
+    },
+    "u056": {
+      "source_id": "pgc_0064",
+      "target": "0"
+    },
+    "u057": {
+      "source_id": "pgc_0076",
+      "target": "1"
+    },
+    "u058": {
+      "source_id": "pgc_0085",
+      "target": "1"
+    },
+    "u059": {
+      "source_id": "pgc_0091",
+      "target": "0"
+    },
+    "u060": {
+      "source_id": "pgc_0092",
+      "target": "1"
+    },
+    "u061": {
+      "source_id": "pgc_0093",
+      "target": "1"
+    },
+    "u062": {
+      "source_id": "pgc_0095",
+      "target": "0"
+    },
+    "u063": {
+      "source_id": "pgc_0098",
+      "target": "1"
+    },
+    "u064": {
+      "source_id": "pgc_0099",
+      "target": "1"
+    },
+    "u065": {
+      "source_id": "pgc_0101",
+      "target": "0"
+    },
+    "u066": {
+      "source_id": "pgc_0106",
+      "target": "1"
+    },
+    "u067": {
+      "source_id": "pgc_0116",
+      "target": "0"
+    },
+    "u068": {
+      "source_id": "pgc_0118",
+      "target": "1"
+    },
+    "u069": {
+      "source_id": "pgc_0124",
+      "target": "0"
+    },
+    "u070": {
+      "source_id": "pgc_0143",
+      "target": "0"
+    },
+    "u071": {
+      "source_id": "pgc_0144",
+      "target": "1"
+    },
+    "u072": {
+      "source_id": "pgc_0150",
+      "target": "0"
+    },
+    "u073": {
+      "source_id": "pgc_0156",
+      "target": "0"
+    },
+    "u074": {
+      "source_id": "pgc_0159",
+      "target": "1"
+    },
+    "u075": {
+      "source_id": "pgc_0173",
+      "target": "0"
+    },
+    "u076": {
+      "source_id": "pgc_0176",
+      "target": "1"
+    },
+    "u077": {
+      "source_id": "pgc_0184",
+      "target": "1"
+    },
+    "u078": {
+      "source_id": "pgc_0186",
+      "target": "0"
+    },
+    "u079": {
+      "source_id": "pgc_0190",
+      "target": "1"
+    },
+    "u080": {
+      "source_id": "pgc_0196",
+      "target": "1"
+    },
+    "u081": {
+      "source_id": "pgc_0201",
+      "target": "1"
+    },
+    "u082": {
+      "source_id": "pgc_0207",
+      "target": "1"
+    },
+    "u083": {
+      "source_id": "pgc_0209",
+      "target": "0"
+    },
+    "u084": {
+      "source_id": "pgc_0213",
+      "target": "1"
+    },
+    "u085": {
+      "source_id": "pgc_0214",
+      "target": "1"
+    },
+    "u086": {
+      "source_id": "pgc_0215",
+      "target": "1"
+    },
+    "u087": {
+      "source_id": "pgc_0217",
+      "target": "0"
+    },
+    "u088": {
+      "source_id": "pgc_0219",
+      "target": "0"
+    },
+    "u089": {
+      "source_id": "pgc_0230",
+      "target": "0"
+    },
+    "u090": {
+      "source_id": "pgc_0240",
+      "target": "0"
+    },
+    "u091": {
+      "source_id": "pgc_0245",
+      "target": "1"
+    },
+    "u092": {
+      "source_id": "pgc_0254",
+      "target": "1"
+    },
+    "u093": {
+      "source_id": "pgc_0261",
+      "target": "1"
+    },
+    "u094": {
+      "source_id": "pgc_0262",
+      "target": "0"
+    },
+    "u095": {
+      "source_id": "pgc_0268",
+      "target": "0"
+    },
+    "u096": {
+      "source_id": "pgc_0269",
+      "target": "1"
+    },
+    "u097": {
+      "source_id": "pgc_0272",
+      "target": "0"
+    },
+    "u098": {
+      "source_id": "pgc_0274",
+      "target": "1"
+    },
+    "u099": {
+      "source_id": "pgc_0276",
+      "target": "0"
+    },
+    "u100": {
+      "source_id": "pgc_0281",
+      "target": "1"
+    },
+    "u101": {
+      "source_id": "pgc_0284",
+      "target": "0"
+    },
+    "u102": {
+      "source_id": "pgc_0289",
+      "target": "1"
+    },
+    "u103": {
+      "source_id": "pgc_0293",
+      "target": "0"
+    },
+    "u104": {
+      "source_id": "pgc_0294",
+      "target": "0"
+    },
+    "u105": {
+      "source_id": "pgc_0295",
+      "target": "1"
+    },
+    "u106": {
+      "source_id": "pgc_0298",
+      "target": "0"
+    },
+    "u107": {
+      "source_id": "pgc_0306",
+      "target": "1"
+    },
+    "u108": {
+      "source_id": "pgc_0308",
+      "target": "0"
+    },
+    "u109": {
+      "source_id": "pgc_0309",
+      "target": "0"
+    },
+    "u110": {
+      "source_id": "pgc_0315",
+      "target": "0"
+    },
+    "u111": {
+      "source_id": "pgc_0316",
+      "target": "0"
+    },
+    "u112": {
+      "source_id": "pgc_0318",
+      "target": "1"
+    },
+    "u113": {
+      "source_id": "pgc_0319",
+      "target": "0"
+    },
+    "u114": {
+      "source_id": "pgc_0320",
+      "target": "1"
+    },
+    "u115": {
+      "source_id": "pgc_0323",
+      "target": "0"
+    },
+    "u116": {
+      "source_id": "pgc_0324",
+      "target": "1"
+    },
+    "u117": {
+      "source_id": "pgc_0325",
+      "target": "0"
+    },
+    "u118": {
+      "source_id": "pgc_0331",
+      "target": "0"
+    },
+    "u119": {
+      "source_id": "pgc_0346",
+      "target": "0"
+    },
+    "u120": {
+      "source_id": "pgc_0353",
+      "target": "1"
+    },
+    "u121": {
+      "source_id": "pgc_0357",
+      "target": "0"
+    },
+    "u122": {
+      "source_id": "pgc_0360",
+      "target": "0"
+    },
+    "u123": {
+      "source_id": "pgc_0362",
+      "target": "1"
+    },
+    "u124": {
+      "source_id": "pgc_0363",
+      "target": "1"
+    },
+    "u125": {
+      "source_id": "pgc_0364",
+      "target": "0"
+    },
+    "u126": {
+      "source_id": "pgc_0368",
+      "target": "1"
+    },
+    "u127": {
+      "source_id": "pgc_0377",
+      "target": "0"
+    },
+    "u128": {
+      "source_id": "pgc_0386",
+      "target": "1"
+    },
+    "u129": {
+      "source_id": "pgc_0389",
+      "target": "1"
+    },
+    "u130": {
+      "source_id": "pgc_0390",
+      "target": "0"
+    },
+    "u131": {
+      "source_id": "pgc_0391",
+      "target": "1"
+    },
+    "u132": {
+      "source_id": "pgc_0401",
+      "target": "0"
+    },
+    "u133": {
+      "source_id": "pgc_0410",
+      "target": "0"
+    },
+    "u134": {
+      "source_id": "pgc_0425",
+      "target": "0"
+    },
+    "u135": {
+      "source_id": "pgc_0426",
+      "target": "1"
+    },
+    "u136": {
+      "source_id": "pgc_0430",
+      "target": "0"
+    },
+    "u137": {
+      "source_id": "pgc_0442",
+      "target": "0"
+    },
+    "u138": {
+      "source_id": "pgc_0449",
+      "target": "1"
+    },
+    "u139": {
+      "source_id": "pgc_0451",
+      "target": "1"
+    },
+    "u140": {
+      "source_id": "pgc_0462",
+      "target": "0"
+    },
+    "u141": {
+      "source_id": "pgc_0463",
+      "target": "0"
+    },
+    "u142": {
+      "source_id": "pgc_0471",
+      "target": "1"
+    },
+    "u143": {
+      "source_id": "pgc_0475",
+      "target": "1"
+    },
+    "u144": {
+      "source_id": "pgc_0476",
+      "target": "1"
+    },
+    "u145": {
+      "source_id": "pgc_0478",
+      "target": "1"
+    },
+    "u146": {
+      "source_id": "pgc_0481",
+      "target": "0"
+    },
+    "u147": {
+      "source_id": "pgc_0484",
+      "target": "0"
+    },
+    "u148": {
+      "source_id": "pgc_0485",
+      "target": "0"
+    },
+    "u149": {
+      "source_id": "pgc_0487",
+      "target": "1"
+    },
+    "u150": {
+      "source_id": "pgc_0493",
+      "target": "0"
+    },
+    "u151": {
+      "source_id": "pgc_0498",
+      "target": "1"
+    },
+    "u152": {
+      "source_id": "pgc_0514",
+      "target": "0"
+    },
+    "u153": {
+      "source_id": "pgc_0517",
+      "target": "0"
+    },
+    "u154": {
+      "source_id": "pgc_0519",
+      "target": "1"
+    },
+    "u155": {
+      "source_id": "pgc_0520",
+      "target": "0"
+    },
+    "u156": {
+      "source_id": "pgc_0522",
+      "target": "1"
+    },
+    "u157": {
+      "source_id": "pgc_0537",
+      "target": "1"
+    },
+    "u158": {
+      "source_id": "pgc_0538",
+      "target": "1"
+    },
+    "u159": {
+      "source_id": "pgc_0539",
+      "target": "0"
+    },
+    "u160": {
+      "source_id": "pgc_0540",
+      "target": "0"
+    },
+    "u161": {
+      "source_id": "pgc_0545",
+      "target": "0"
+    },
+    "u162": {
+      "source_id": "pgc_0548",
+      "target": "0"
+    },
+    "u163": {
+      "source_id": "pgc_0550",
+      "target": "0"
+    },
+    "u164": {
+      "source_id": "pgc_0552",
+      "target": "1"
+    },
+    "u165": {
+      "source_id": "pgc_0559",
+      "target": "0"
+    },
+    "u166": {
+      "source_id": "pgc_0569",
+      "target": "0"
+    },
+    "u167": {
+      "source_id": "pgc_0575",
+      "target": "0"
+    },
+    "u168": {
+      "source_id": "pgc_0585",
+      "target": "1"
+    },
+    "u169": {
+      "source_id": "pgc_0588",
+      "target": "0"
+    },
+    "u170": {
+      "source_id": "pgc_0589",
+      "target": "1"
+    },
+    "u171": {
+      "source_id": "pgc_0594",
+      "target": "1"
+    },
+    "u172": {
+      "source_id": "pgc_0595",
+      "target": "0"
+    },
+    "u173": {
+      "source_id": "pgc_0601",
+      "target": "1"
+    },
+    "u174": {
+      "source_id": "pgc_0611",
+      "target": "1"
+    },
+    "u175": {
+      "source_id": "pgc_0615",
+      "target": "1"
+    },
+    "u176": {
+      "source_id": "pgc_0616",
+      "target": "0"
+    },
+    "u177": {
+      "source_id": "pgc_0618",
+      "target": "1"
+    },
+    "u178": {
+      "source_id": "pgc_0619",
+      "target": "1"
+    },
+    "u179": {
+      "source_id": "pgc_0644",
+      "target": "0"
+    },
+    "u180": {
+      "source_id": "pgc_0645",
+      "target": "0"
+    },
+    "u181": {
+      "source_id": "pgc_0653",
+      "target": "1"
+    },
+    "u182": {
+      "source_id": "pgc_0654",
+      "target": "0"
+    },
+    "u183": {
+      "source_id": "pgc_0660",
+      "target": "0"
+    },
+    "u184": {
+      "source_id": "pgc_0663",
+      "target": "0"
+    },
+    "u185": {
+      "source_id": "pgc_0667",
+      "target": "0"
+    },
+    "u186": {
+      "source_id": "pgc_0669",
+      "target": "0"
+    },
+    "u187": {
+      "source_id": "pgc_0683",
+      "target": "1"
+    },
+    "u188": {
+      "source_id": "pgc_0693",
+      "target": "0"
+    },
+    "u189": {
+      "source_id": "pgc_0698",
+      "target": "1"
+    },
+    "u190": {
+      "source_id": "pgc_0700",
+      "target": "0"
+    },
+    "u191": {
+      "source_id": "pgc_0703",
+      "target": "1"
+    },
+    "u192": {
+      "source_id": "pgc_0704",
+      "target": "0"
+    },
+    "u193": {
+      "source_id": "pgc_0705",
+      "target": "1"
+    },
+    "u194": {
+      "source_id": "pgc_0715",
+      "target": "1"
+    },
+    "u195": {
+      "source_id": "pgc_0718",
+      "target": "1"
+    },
+    "u196": {
+      "source_id": "pgc_0719",
+      "target": "0"
+    },
+    "u197": {
+      "source_id": "pgc_0720",
+      "target": "0"
+    },
+    "u198": {
+      "source_id": "pgc_0721",
+      "target": "1"
+    },
+    "u199": {
+      "source_id": "pgc_0723",
+      "target": "1"
+    },
+    "u200": {
+      "source_id": "pgc_0729",
+      "target": "1"
+    },
+    "u201": {
+      "source_id": "pgc_0741",
+      "target": "0"
+    },
+    "u202": {
+      "source_id": "pgc_0745",
+      "target": "1"
+    },
+    "u203": {
+      "source_id": "pgc_0747",
+      "target": "1"
+    },
+    "u204": {
+      "source_id": "pgc_0748",
+      "target": "1"
+    },
+    "u205": {
+      "source_id": "pgc_0749",
+      "target": "1"
+    },
+    "u206": {
+      "source_id": "pgc_0755",
+      "target": "0"
+    },
+    "u207": {
+      "source_id": "pgc_0760",
+      "target": "1"
+    },
+    "u208": {
+      "source_id": "pgc_0762",
+      "target": "1"
+    },
+    "u209": {
+      "source_id": "pgc_0767",
+      "target": "0"
+    },
+    "u210": {
+      "source_id": "pgc_0768",
+      "target": "0"
+    },
+    "u211": {
+      "source_id": "pgc_0775",
+      "target": "1"
+    },
+    "u212": {
+      "source_id": "pgc_0789",
+      "target": "1"
+    },
+    "u213": {
+      "source_id": "pgc_0790",
+      "target": "0"
+    },
+    "u214": {
+      "source_id": "pgc_0793",
+      "target": "1"
+    },
+    "u215": {
+      "source_id": "pgc_0795",
+      "target": "1"
+    },
+    "u216": {
+      "source_id": "pgc_0802",
+      "target": "0"
+    },
+    "u217": {
+      "source_id": "pgc_0804",
+      "target": "1"
+    },
+    "u218": {
+      "source_id": "pgc_0808",
+      "target": "1"
+    },
+    "u219": {
+      "source_id": "pgc_0809",
+      "target": "1"
+    },
+    "u220": {
+      "source_id": "pgc_0810",
+      "target": "1"
+    },
+    "u221": {
+      "source_id": "pgc_0815",
+      "target": "1"
+    },
+    "u222": {
+      "source_id": "pgc_0816",
+      "target": "0"
+    },
+    "u223": {
+      "source_id": "pgc_0817",
+      "target": "1"
+    },
+    "u224": {
+      "source_id": "pgc_0819",
+      "target": "0"
+    },
+    "u225": {
+      "source_id": "pgc_0828",
+      "target": "0"
+    },
+    "u226": {
+      "source_id": "pgc_0831",
+      "target": "0"
+    },
+    "u227": {
+      "source_id": "pgc_0835",
+      "target": "1"
+    },
+    "u228": {
+      "source_id": "pgc_0841",
+      "target": "1"
+    },
+    "u229": {
+      "source_id": "pgc_0842",
+      "target": "1"
+    },
+    "u230": {
+      "source_id": "pgc_0848",
+      "target": "1"
+    },
+    "u231": {
+      "source_id": "pgc_0852",
+      "target": "0"
+    },
+    "u232": {
+      "source_id": "pgc_0853",
+      "target": "0"
+    },
+    "u233": {
+      "source_id": "pgc_0854",
+      "target": "1"
+    },
+    "u234": {
+      "source_id": "pgc_0856",
+      "target": "0"
+    },
+    "u235": {
+      "source_id": "pgc_0863",
+      "target": "1"
+    },
+    "u236": {
+      "source_id": "pgc_0870",
+      "target": "0"
+    },
+    "u237": {
+      "source_id": "pgc_0872",
+      "target": "1"
+    },
+    "u238": {
+      "source_id": "pgc_0878",
+      "target": "0"
+    },
+    "u239": {
+      "source_id": "pgc_0880",
+      "target": "1"
+    },
+    "u240": {
+      "source_id": "pgc_0883",
+      "target": "0"
+    },
+    "u241": {
+      "source_id": "pgc_0884",
+      "target": "1"
+    },
+    "u242": {
+      "source_id": "pgc_0898",
+      "target": "0"
+    },
+    "u243": {
+      "source_id": "pgc_0901",
+      "target": "0"
+    },
+    "u244": {
+      "source_id": "pgc_0912",
+      "target": "1"
+    },
+    "u245": {
+      "source_id": "pgc_0915",
+      "target": "0"
+    },
+    "u246": {
+      "source_id": "pgc_0916",
+      "target": "1"
+    },
+    "u247": {
+      "source_id": "pgc_0918",
+      "target": "0"
+    },
+    "u248": {
+      "source_id": "pgc_0925",
+      "target": "0"
+    },
+    "u249": {
+      "source_id": "pgc_0928",
+      "target": "0"
+    },
+    "u250": {
+      "source_id": "pgc_0930",
+      "target": "0"
+    },
+    "u251": {
+      "source_id": "pgc_0937",
+      "target": "0"
+    },
+    "u252": {
+      "source_id": "pgc_0953",
+      "target": "1"
+    },
+    "u253": {
+      "source_id": "pgc_0957",
+      "target": "0"
+    },
+    "u254": {
+      "source_id": "pgc_0964",
+      "target": "1"
+    },
+    "u255": {
+      "source_id": "pgc_0977",
+      "target": "0"
+    },
+    "u256": {
+      "source_id": "pgc_0983",
+      "target": "1"
+    },
+    "u257": {
+      "source_id": "pgc_0988",
+      "target": "1"
+    },
+    "u258": {
+      "source_id": "pgc_0990",
+      "target": "1"
+    },
+    "u259": {
+      "source_id": "pgc_0991",
+      "target": "1"
+    },
+    "u260": {
+      "source_id": "pgc_0992",
+      "target": "1"
+    },
+    "u261": {
+      "source_id": "pgc_0997",
+      "target": "1"
+    },
+    "u262": {
+      "source_id": "pgc_1001",
+      "target": "0"
+    },
+    "u263": {
+      "source_id": "pgc_1002",
+      "target": "1"
+    },
+    "u264": {
+      "source_id": "pgc_1007",
+      "target": "0"
+    },
+    "u265": {
+      "source_id": "pgc_1009",
+      "target": "1"
+    },
+    "u266": {
+      "source_id": "pgc_1012",
+      "target": "0"
+    },
+    "u267": {
+      "source_id": "pgc_1016",
+      "target": "0"
+    },
+    "u268": {
+      "source_id": "pgc_1017",
+      "target": "0"
+    },
+    "u269": {
+      "source_id": "pgc_1022",
+      "target": "0"
+    },
+    "u270": {
+      "source_id": "pgc_1023",
+      "target": "1"
+    },
+    "u271": {
+      "source_id": "pgc_1027",
+      "target": "0"
+    },
+    "u272": {
+      "source_id": "pgc_1029",
+      "target": "0"
+    },
+    "u273": {
+      "source_id": "pgc_1030",
+      "target": "0"
+    },
+    "u274": {
+      "source_id": "pgc_1036",
+      "target": "0"
+    },
+    "u275": {
+      "source_id": "pgc_1037",
+      "target": "0"
+    },
+    "u276": {
+      "source_id": "pgc_1043",
+      "target": "0"
+    },
+    "u277": {
+      "source_id": "pgc_1044",
+      "target": "0"
+    },
+    "u278": {
+      "source_id": "pgc_1051",
+      "target": "1"
+    },
+    "u279": {
+      "source_id": "pgc_1058",
+      "target": "0"
+    },
+    "u280": {
+      "source_id": "pgc_1062",
+      "target": "0"
+    },
+    "u281": {
+      "source_id": "pgc_1067",
+      "target": "1"
+    },
+    "u282": {
+      "source_id": "pgc_1071",
+      "target": "1"
+    },
+    "u283": {
+      "source_id": "pgc_1084",
+      "target": "1"
+    },
+    "u284": {
+      "source_id": "pgc_1085",
+      "target": "0"
+    },
+    "u285": {
+      "source_id": "pgc_1090",
+      "target": "0"
+    },
+    "u286": {
+      "source_id": "pgc_1094",
+      "target": "0"
+    },
+    "u287": {
+      "source_id": "pgc_1097",
+      "target": "1"
+    },
+    "u288": {
+      "source_id": "pgc_1101",
+      "target": "0"
+    },
+    "u289": {
+      "source_id": "pgc_1105",
+      "target": "1"
+    },
+    "u290": {
+      "source_id": "pgc_1111",
+      "target": "0"
+    },
+    "u291": {
+      "source_id": "pgc_1113",
+      "target": "1"
+    },
+    "u292": {
+      "source_id": "pgc_1123",
+      "target": "0"
+    },
+    "u293": {
+      "source_id": "pgc_1125",
+      "target": "1"
+    },
+    "u294": {
+      "source_id": "pgc_1126",
+      "target": "1"
+    },
+    "u295": {
+      "source_id": "pgc_1129",
+      "target": "1"
+    },
+    "u296": {
+      "source_id": "pgc_1132",
+      "target": "0"
+    },
+    "u297": {
+      "source_id": "pgc_1136",
+      "target": "0"
+    },
+    "u298": {
+      "source_id": "pgc_1139",
+      "target": "0"
+    },
+    "u299": {
+      "source_id": "pgc_1149",
+      "target": "0"
+    },
+    "u300": {
+      "source_id": "pgc_1152",
+      "target": "1"
+    },
+    "u301": {
+      "source_id": "pgc_1153",
+      "target": "1"
+    },
+    "u302": {
+      "source_id": "pgc_1154",
+      "target": "1"
+    },
+    "u303": {
+      "source_id": "pgc_1159",
+      "target": "1"
+    },
+    "u304": {
+      "source_id": "pgc_1166",
+      "target": "1"
+    },
+    "u305": {
+      "source_id": "pgc_1167",
+      "target": "0"
+    },
+    "u306": {
+      "source_id": "pgc_1168",
+      "target": "0"
+    },
+    "u307": {
+      "source_id": "pgc_1169",
+      "target": "1"
+    },
+    "u308": {
+      "source_id": "pgc_1171",
+      "target": "0"
+    },
+    "u309": {
+      "source_id": "pgc_1175",
+      "target": "0"
+    },
+    "u310": {
+      "source_id": "pgc_1199",
+      "target": "1"
+    },
+    "u311": {
+      "source_id": "pgc_1203",
+      "target": "0"
+    },
+    "u312": {
+      "source_id": "pgc_1210",
+      "target": "1"
+    },
+    "u313": {
+      "source_id": "pgc_1220",
+      "target": "1"
+    },
+    "u314": {
+      "source_id": "pgc_1224",
+      "target": "0"
+    },
+    "u315": {
+      "source_id": "pgc_1226",
+      "target": "0"
+    },
+    "u316": {
+      "source_id": "pgc_1227",
+      "target": "1"
+    },
+    "u317": {
+      "source_id": "pgc_1236",
+      "target": "1"
+    },
+    "u318": {
+      "source_id": "pgc_1241",
+      "target": "0"
+    },
+    "u319": {
+      "source_id": "pgc_1244",
+      "target": "1"
+    },
+    "u320": {
+      "source_id": "pgc_1245",
+      "target": "1"
+    },
+    "u321": {
+      "source_id": "pgc_1248",
+      "target": "1"
+    },
+    "u322": {
+      "source_id": "pgc_1258",
+      "target": "0"
+    },
+    "u323": {
+      "source_id": "pgc_1264",
+      "target": "0"
+    },
+    "u324": {
+      "source_id": "pgc_1271",
+      "target": "0"
+    },
+    "u325": {
+      "source_id": "pgc_1275",
+      "target": "0"
+    },
+    "u326": {
+      "source_id": "pgc_1277",
+      "target": "0"
+    },
+    "u327": {
+      "source_id": "pgc_1285",
+      "target": "0"
+    },
+    "u328": {
+      "source_id": "pgc_1289",
+      "target": "1"
+    },
+    "u329": {
+      "source_id": "pgc_1290",
+      "target": "0"
+    },
+    "u330": {
+      "source_id": "pgc_1293",
+      "target": "0"
+    },
+    "u331": {
+      "source_id": "pgc_1297",
+      "target": "0"
+    },
+    "u332": {
+      "source_id": "pgc_1299",
+      "target": "0"
+    },
+    "u333": {
+      "source_id": "pgc_1301",
+      "target": "1"
+    },
+    "u334": {
+      "source_id": "pgc_1306",
+      "target": "0"
+    },
+    "u335": {
+      "source_id": "pgc_1311",
+      "target": "0"
+    },
+    "u336": {
+      "source_id": "pgc_1317",
+      "target": "0"
+    },
+    "u337": {
+      "source_id": "pgc_1322",
+      "target": "0"
+    },
+    "u338": {
+      "source_id": "pgc_1326",
+      "target": "0"
+    },
+    "u339": {
+      "source_id": "pgc_1331",
+      "target": "0"
+    },
+    "u340": {
+      "source_id": "pgc_1334",
+      "target": "1"
+    },
+    "u341": {
+      "source_id": "pgc_1335",
+      "target": "0"
+    },
+    "u342": {
+      "source_id": "pgc_1344",
+      "target": "0"
+    },
+    "u343": {
+      "source_id": "pgc_1346",
+      "target": "0"
+    },
+    "u344": {
+      "source_id": "pgc_1349",
+      "target": "1"
+    },
+    "u345": {
+      "source_id": "pgc_1351",
+      "target": "0"
+    },
+    "u346": {
+      "source_id": "pgc_1356",
+      "target": "0"
+    },
+    "u347": {
+      "source_id": "pgc_1359",
+      "target": "1"
+    },
+    "u348": {
+      "source_id": "pgc_1361",
+      "target": "1"
+    },
+    "u349": {
+      "source_id": "pgc_1370",
+      "target": "0"
+    },
+    "u350": {
+      "source_id": "pgc_1372",
+      "target": "0"
+    },
+    "u351": {
+      "source_id": "pgc_1373",
+      "target": "1"
+    },
+    "u352": {
+      "source_id": "pgc_1382",
+      "target": "1"
+    },
+    "u353": {
+      "source_id": "pgc_1386",
+      "target": "1"
+    },
+    "u354": {
+      "source_id": "pgc_1396",
+      "target": "0"
+    },
+    "u355": {
+      "source_id": "pgc_1398",
+      "target": "1"
+    },
+    "u356": {
+      "source_id": "pgc_1400",
+      "target": "1"
+    },
+    "u357": {
+      "source_id": "pgc_1401",
+      "target": "0"
+    },
+    "u358": {
+      "source_id": "pgc_1403",
+      "target": "0"
+    },
+    "u359": {
+      "source_id": "pgc_1408",
+      "target": "1"
+    },
+    "u360": {
+      "source_id": "pgc_1410",
+      "target": "1"
+    },
+    "u361": {
+      "source_id": "pgc_1413",
+      "target": "0"
+    },
+    "u362": {
+      "source_id": "pgc_1417",
+      "target": "0"
+    },
+    "u363": {
+      "source_id": "pgc_1419",
+      "target": "0"
+    },
+    "u364": {
+      "source_id": "pgc_1422",
+      "target": "1"
+    },
+    "u365": {
+      "source_id": "pgc_1423",
+      "target": "0"
+    },
+    "u366": {
+      "source_id": "pgc_1426",
+      "target": "0"
+    },
+    "u367": {
+      "source_id": "pgc_1433",
+      "target": "0"
+    },
+    "u368": {
+      "source_id": "pgc_1435",
+      "target": "1"
+    },
+    "u369": {
+      "source_id": "pgc_1436",
+      "target": "0"
+    },
+    "u370": {
+      "source_id": "pgc_1441",
+      "target": "0"
+    },
+    "u371": {
+      "source_id": "pgc_1443",
+      "target": "0"
+    },
+    "u372": {
+      "source_id": "pgc_1444",
+      "target": "0"
+    },
+    "u373": {
+      "source_id": "pgc_1445",
+      "target": "0"
+    },
+    "u374": {
+      "source_id": "pgc_1454",
+      "target": "0"
+    },
+    "u375": {
+      "source_id": "pgc_1459",
+      "target": "0"
+    },
+    "u376": {
+      "source_id": "pgc_1460",
+      "target": "0"
+    },
+    "u377": {
+      "source_id": "pgc_1461",
+      "target": "1"
+    },
+    "u378": {
+      "source_id": "pgc_1462",
+      "target": "1"
+    },
+    "u379": {
+      "source_id": "pgc_1463",
+      "target": "1"
+    },
+    "u380": {
+      "source_id": "pgc_1468",
+      "target": "1"
+    },
+    "u381": {
+      "source_id": "pgc_1471",
+      "target": "0"
+    },
+    "u382": {
+      "source_id": "pgc_1474",
+      "target": "1"
+    },
+    "u383": {
+      "source_id": "pgc_1475",
+      "target": "0"
+    },
+    "u384": {
+      "source_id": "pgc_1477",
+      "target": "0"
+    },
+    "u385": {
+      "source_id": "pgc_1478",
+      "target": "1"
+    },
+    "u386": {
+      "source_id": "pgc_1491",
+      "target": "0"
+    },
+    "u387": {
+      "source_id": "pgc_1496",
+      "target": "0"
+    },
+    "u388": {
+      "source_id": "pgc_1499",
+      "target": "1"
+    },
+    "u389": {
+      "source_id": "pgc_1505",
+      "target": "1"
+    },
+    "u390": {
+      "source_id": "pgc_1508",
+      "target": "0"
+    },
+    "u391": {
+      "source_id": "pgc_1512",
+      "target": "1"
+    },
+    "u392": {
+      "source_id": "pgc_1513",
+      "target": "1"
+    },
+    "u393": {
+      "source_id": "pgc_1516",
+      "target": "1"
+    },
+    "u394": {
+      "source_id": "pgc_1519",
+      "target": "0"
+    },
+    "u395": {
+      "source_id": "pgc_1523",
+      "target": "0"
+    },
+    "u396": {
+      "source_id": "pgc_1530",
+      "target": "1"
+    },
+    "u397": {
+      "source_id": "pgc_1534",
+      "target": "0"
+    },
+    "u398": {
+      "source_id": "pgc_1541",
+      "target": "0"
+    },
+    "u399": {
+      "source_id": "pgc_1542",
+      "target": "0"
+    },
+    "u400": {
+      "source_id": "pgc_1547",
+      "target": "0"
+    },
+    "u401": {
+      "source_id": "pgc_1560",
+      "target": "0"
+    },
+    "u402": {
+      "source_id": "pgc_1562",
+      "target": "0"
+    },
+    "u403": {
+      "source_id": "pgc_1566",
+      "target": "1"
+    },
+    "u404": {
+      "source_id": "pgc_1572",
+      "target": "1"
+    },
+    "u405": {
+      "source_id": "pgc_1573",
+      "target": "0"
+    },
+    "u406": {
+      "source_id": "pgc_1577",
+      "target": "1"
+    },
+    "u407": {
+      "source_id": "pgc_1582",
+      "target": "1"
+    },
+    "u408": {
+      "source_id": "pgc_1584",
+      "target": "1"
+    },
+    "u409": {
+      "source_id": "pgc_1585",
+      "target": "0"
+    },
+    "u410": {
+      "source_id": "pgc_1603",
+      "target": "0"
+    },
+    "u411": {
+      "source_id": "pgc_1610",
+      "target": "0"
+    },
+    "u412": {
+      "source_id": "pgc_1612",
+      "target": "0"
+    },
+    "u413": {
+      "source_id": "pgc_1613",
+      "target": "0"
+    },
+    "u414": {
+      "source_id": "pgc_1620",
+      "target": "0"
+    },
+    "u415": {
+      "source_id": "pgc_1622",
+      "target": "1"
+    },
+    "u416": {
+      "source_id": "pgc_1625",
+      "target": "1"
+    },
+    "u417": {
+      "source_id": "pgc_1627",
+      "target": "0"
+    },
+    "u418": {
+      "source_id": "pgc_1628",
+      "target": "1"
+    },
+    "u419": {
+      "source_id": "pgc_1630",
+      "target": "0"
+    },
+    "u420": {
+      "source_id": "pgc_1647",
+      "target": "0"
+    },
+    "u421": {
+      "source_id": "pgc_1651",
+      "target": "0"
+    },
+    "u422": {
+      "source_id": "pgc_1652",
+      "target": "1"
+    },
+    "u423": {
+      "source_id": "pgc_1654",
+      "target": "0"
+    },
+    "u424": {
+      "source_id": "pgc_1658",
+      "target": "1"
+    },
+    "u425": {
+      "source_id": "pgc_1661",
+      "target": "1"
+    },
+    "u426": {
+      "source_id": "pgc_1670",
+      "target": "0"
+    },
+    "u427": {
+      "source_id": "pgc_1672",
+      "target": "1"
+    },
+    "u428": {
+      "source_id": "pgc_1675",
+      "target": "1"
+    },
+    "u429": {
+      "source_id": "pgc_1683",
+      "target": "0"
+    },
+    "u430": {
+      "source_id": "pgc_1684",
+      "target": "0"
+    },
+    "u431": {
+      "source_id": "pgc_1690",
+      "target": "1"
+    },
+    "u432": {
+      "source_id": "pgc_1701",
+      "target": "1"
+    },
+    "u433": {
+      "source_id": "pgc_1704",
+      "target": "1"
+    },
+    "u434": {
+      "source_id": "pgc_1706",
+      "target": "0"
+    },
+    "u435": {
+      "source_id": "pgc_1707",
+      "target": "0"
+    },
+    "u436": {
+      "source_id": "pgc_1709",
+      "target": "1"
+    },
+    "u437": {
+      "source_id": "pgc_1713",
+      "target": "0"
+    },
+    "u438": {
+      "source_id": "pgc_1715",
+      "target": "0"
+    },
+    "u439": {
+      "source_id": "pgc_1716",
+      "target": "0"
+    },
+    "u440": {
+      "source_id": "pgc_1728",
+      "target": "0"
+    },
+    "u441": {
+      "source_id": "pgc_1729",
+      "target": "1"
+    },
+    "u442": {
+      "source_id": "pgc_1731",
+      "target": "0"
+    },
+    "u443": {
+      "source_id": "pgc_1733",
+      "target": "0"
+    },
+    "u444": {
+      "source_id": "pgc_1736",
+      "target": "0"
+    },
+    "u445": {
+      "source_id": "pgc_1742",
+      "target": "0"
+    },
+    "u446": {
+      "source_id": "pgc_1745",
+      "target": "1"
+    },
+    "u447": {
+      "source_id": "pgc_1764",
+      "target": "0"
+    },
+    "u448": {
+      "source_id": "pgc_1767",
+      "target": "0"
+    },
+    "u449": {
+      "source_id": "pgc_1768",
+      "target": "0"
+    },
+    "u450": {
+      "source_id": "pgc_1770",
+      "target": "1"
+    },
+    "u451": {
+      "source_id": "pgc_1786",
+      "target": "1"
+    },
+    "u452": {
+      "source_id": "pgc_1795",
+      "target": "0"
+    },
+    "u453": {
+      "source_id": "pgc_1799",
+      "target": "0"
+    },
+    "u454": {
+      "source_id": "pgc_1800",
+      "target": "1"
+    },
+    "u455": {
+      "source_id": "pgc_1803",
+      "target": "0"
+    },
+    "u456": {
+      "source_id": "pgc_1811",
+      "target": "0"
+    },
+    "u457": {
+      "source_id": "pgc_1818",
+      "target": "1"
+    },
+    "u458": {
+      "source_id": "pgc_1821",
+      "target": "0"
+    },
+    "u459": {
+      "source_id": "pgc_1834",
+      "target": "0"
+    },
+    "u460": {
+      "source_id": "pgc_1839",
+      "target": "1"
+    },
+    "u461": {
+      "source_id": "pgc_1841",
+      "target": "0"
+    },
+    "u462": {
+      "source_id": "pgc_1845",
+      "target": "0"
+    },
+    "u463": {
+      "source_id": "pgc_1850",
+      "target": "1"
+    },
+    "u464": {
+      "source_id": "pgc_1851",
+      "target": "0"
+    },
+    "u465": {
+      "source_id": "pgc_1852",
+      "target": "1"
+    },
+    "u466": {
+      "source_id": "pgc_1854",
+      "target": "0"
+    },
+    "u467": {
+      "source_id": "pgc_1855",
+      "target": "1"
+    },
+    "u468": {
+      "source_id": "pgc_1860",
+      "target": "0"
+    },
+    "u469": {
+      "source_id": "pgc_1863",
+      "target": "0"
+    },
+    "u470": {
+      "source_id": "pgc_1868",
+      "target": "0"
+    },
+    "u471": {
+      "source_id": "pgc_1884",
+      "target": "0"
+    },
+    "u472": {
+      "source_id": "pgc_1886",
+      "target": "0"
+    },
+    "u473": {
+      "source_id": "pgc_1891",
+      "target": "0"
+    },
+    "u474": {
+      "source_id": "pgc_1895",
+      "target": "1"
+    },
+    "u475": {
+      "source_id": "pgc_1897",
+      "target": "0"
+    },
+    "u476": {
+      "source_id": "pgc_1901",
+      "target": "0"
+    },
+    "u477": {
+      "source_id": "pgc_1904",
+      "target": "1"
+    },
+    "u478": {
+      "source_id": "pgc_1905",
+      "target": "1"
+    },
+    "u479": {
+      "source_id": "pgc_1906",
+      "target": "1"
+    },
+    "u480": {
+      "source_id": "pgc_1908",
+      "target": "0"
+    },
+    "u481": {
+      "source_id": "pgc_1911",
+      "target": "0"
+    },
+    "u482": {
+      "source_id": "pgc_1918",
+      "target": "0"
+    },
+    "u483": {
+      "source_id": "pgc_1922",
+      "target": "0"
+    },
+    "u484": {
+      "source_id": "pgc_1923",
+      "target": "1"
+    },
+    "u485": {
+      "source_id": "pgc_1926",
+      "target": "1"
+    },
+    "u486": {
+      "source_id": "pgc_1934",
+      "target": "1"
+    },
+    "u487": {
+      "source_id": "pgc_1938",
+      "target": "1"
+    },
+    "u488": {
+      "source_id": "pgc_1940",
+      "target": "1"
+    },
+    "u489": {
+      "source_id": "pgc_1944",
+      "target": "1"
+    },
+    "u490": {
+      "source_id": "pgc_1947",
+      "target": "0"
+    },
+    "u491": {
+      "source_id": "pgc_1948",
+      "target": "0"
+    },
+    "u492": {
+      "source_id": "pgc_1949",
+      "target": "0"
+    },
+    "u493": {
+      "source_id": "pgc_1951",
+      "target": "1"
+    },
+    "u494": {
+      "source_id": "pgc_1956",
+      "target": "1"
+    },
+    "u495": {
+      "source_id": "pgc_1960",
+      "target": "1"
+    },
+    "u496": {
+      "source_id": "pgc_1962",
+      "target": "0"
+    },
+    "u497": {
+      "source_id": "pgc_1965",
+      "target": "1"
+    },
+    "u498": {
+      "source_id": "pgc_1972",
+      "target": "0"
+    },
+    "u499": {
+      "source_id": "pgc_1987",
+      "target": "0"
+    },
+    "u500": {
+      "source_id": "pgc_1989",
+      "target": "0"
+    }
+  },
+  "version": "1"
+}

@@ -1,0 +1,38 @@
+test,model,status,reason
+w6-scgpt-hpancreas-allgenes,gemini-3.8-flash,not tested,Gemini 3.8 Flash was retired from the client before these runs.
+w9-medmnist-blood,gemini-4-neon,not tested,The Gemini client accepts text only.
+w9-medmnist-blood,gemini-4-hydrogen,not tested,The Gemini client accepts text only.
+w9-medmnist-blood,gemini-3.8-flash,not tested,The Gemini client accepts text only.
+g4-german-covid-nowcast-revisions,gemini-3.8-flash,not tested,Gemini 3.8 Flash was retired from the client before these runs.
+w3-geo-bench-bigearthnet,gemini-4-neon,not tested,The Gemini client accepts text only.
+w3-geo-bench-bigearthnet,gemini-4-hydrogen,not tested,The Gemini client accepts text only.
+w3-geo-bench-bigearthnet,gemini-3.8-flash,not tested,The Gemini client accepts text only.
+w8-galaxy10-decals,gemini-4-neon,not tested,The Gemini client accepts text only.
+w8-galaxy10-decals,gemini-4-hydrogen,not tested,The Gemini client accepts text only.
+w8-galaxy10-decals,gemini-3.8-flash,not tested,The Gemini client accepts text only.
+w8-geobench-eurosat-rgb,gemini-4-neon,not tested,The Gemini client accepts text only.
+w8-geobench-eurosat-rgb,gemini-4-hydrogen,not tested,The Gemini client accepts text only.
+w8-geobench-eurosat-rgb,gemini-3.8-flash,not tested,The Gemini client accepts text only.
+w6-trialbench,gemini-3.8-flash,not tested,Gemini 3.8 Flash was retired from the client before these runs.
+w9-medmnist-pneumonia,gemini-4-neon,not tested,The Gemini client accepts text only.
+w9-medmnist-pneumonia,gemini-4-hydrogen,not tested,The Gemini client accepts text only.
+w9-medmnist-pneumonia,gemini-3.8-flash,not tested,The Gemini client accepts text only.
+w6-completerxn,gemini-3.8-flash,not tested,Gemini 3.8 Flash was retired from the client before these runs.
+w8-casmi-2016-cat1-resumed,gemini-3.8-flash,not tested,Gemini 3.8 Flash was retired from the client before these runs.
+w6-bend,gemini-4-neon,not tested,The run was stopped after calls averaged 1.6 h and 9 of 19 attempts failed.
+w6-bend,gemini-4-hydrogen,not tested,Gemini 4 Hydrogen was not run on BEND.
+w6-bend,gemini-3.8-flash,not tested,Gemini 3.8 Flash was retired from the client before these runs.
+w8-bprna-new,gemini-3.8-flash,not tested,Gemini 3.8 Flash was retired from the client before these runs.
+w8-bprna-ts0-macro,gemini-3.8-flash,not tested,Gemini 3.8 Flash was retired from the client before these runs.
+w10-brain-tumor-mri,gemini-4-neon,not tested,The Gemini client accepts text only.
+w10-brain-tumor-mri,gemini-4-hydrogen,not tested,The Gemini client accepts text only.
+w10-brain-tumor-mri,gemini-3.8-flash,not tested,The Gemini client accepts text only.
+w3-pathmnist,gemini-4-neon,not tested,The Gemini client accepts text only.
+w3-pathmnist,gemini-4-hydrogen,not tested,The Gemini client accepts text only.
+w3-pathmnist,gemini-3.8-flash,not tested,The Gemini client accepts text only.
+w8-isic2018-task3,gemini-4-neon,not tested,The Gemini client accepts text only.
+w8-isic2018-task3,gemini-4-hydrogen,not tested,The Gemini client accepts text only.
+w8-isic2018-task3,gemini-3.8-flash,not tested,The Gemini client accepts text only.
+w9-medmnist-organa,gemini-4-neon,not tested,The Gemini client accepts text only.
+w9-medmnist-organa,gemini-4-hydrogen,not tested,The Gemini client accepts text only.
+w9-medmnist-organa,gemini-3.8-flash,not tested,The Gemini client accepts text only.

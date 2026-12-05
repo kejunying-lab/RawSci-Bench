@@ -1,0 +1,126 @@
+{
+  "allow_missing_specialist": false,
+  "card_sha256": "b9bf70bd49df6ded47b5e4f59e5de17045a15453c590ec8294203feea51cb784",
+  "floor": {
+    "score": 0.475
+  },
+  "gates": {
+    "floor": {
+      "status": "pass"
+    },
+    "no_identifiers": {
+      "status": "pass"
+    },
+    "no_labelled_target": {
+      "status": "pass"
+    },
+    "observation_roundtrip": {
+      "status": "pass"
+    },
+    "oracle": {
+      "status": "pass"
+    },
+    "records": {
+      "status": "pass"
+    },
+    "schema": {
+      "status": "pass"
+    },
+    "source_sha256": {
+      "status": "pass"
+    },
+    "specialist_evidence": {
+      "status": "pass"
+    },
+    "target_not_observed": {
+      "status": "pass"
+    },
+    "token_budget": {
+      "status": "pass"
+    }
+  },
+  "grading_sha256": "e7fbbe3415929399e22297a34591579e584ee0d10d569aaf01c244f98e24c195",
+  "max_estimated_tokens": 5292.0,
+  "oracle": {
+    "score": 1.0
+  },
+  "prompts_sha256": "b77939f670529151d6330f92e681082009b3180d360b9d19a2895125a049b09e",
+  "records_sha256": "0268a68c3467ff9dfabf7a2ca1575ba882a17c761d124e4c3c6f5df14a3bfe32",
+  "seed": 20261123,
+  "source_files": [
+    {
+      "path": "source/demo_test.h5ad",
+      "sha256": "1977b28260cf8eec8e9dc67266e39ba052f22e96fea4cba57fb2b0564d33f465"
+    },
+    {
+      "path": "source/demo_train.h5ad",
+      "sha256": "660e120cb991d47e101ef1259f763bdd64f2de0a51f1778336cc4322458c94e2"
+    },
+    {
+      "path": "source/README.md",
+      "sha256": "17a8fe579ffabbc1365b977838291995a358e40eed942f78bdfb89f32020c0a2"
+    },
+    {
+      "path": "source/tutorial.ipynb",
+      "sha256": "59eb77c8bee454ad99e764c68ed51e34f2ad0b4cd0740b1cd241c246ce154655"
+    },
+    {
+      "path": "source/scdiva-paper.html",
+      "sha256": "36d06ccfc0968ad1f93a00c0bae804e4b0c6bebc3873115481bcec3d8d22fb11"
+    },
+    {
+      "path": "source/scdiva-readme.md",
+      "sha256": "2665ca8053463d44aeb3911f75193a583de8c8efe2f4dfb8b0adc0fe64717591"
+    },
+    {
+      "path": "source/scdiva-tree.json",
+      "sha256": "a7b66784aecbbdb5bb4db0218fda64004a1036483f15cc7614345ecb37d12006"
+    },
+    {
+      "path": "source/origins.json",
+      "sha256": "5957631bb8722817b0926c977298703dfbd7f6ff6f012954c960b9dd1b7e4f34"
+    }
+  ],
+  "units": [
+    "u001",
+    "u002",
+    "u003",
+    "u004",
+    "u005",
+    "u006",
+    "u007",
+    "u008",
+    "u009",
+    "u010",
+    "u011",
+    "u012",
+    "u013",
+    "u014",
+    "u015",
+    "u016",
+    "u017",
+    "u018",
+    "u019",
+    "u020",
+    "u021",
+    "u022",
+    "u023",
+    "u024",
+    "u025",
+    "u026",
+    "u027",
+    "u028",
+    "u029",
+    "u030",
+    "u031",
+    "u032",
+    "u033",
+    "u034",
+    "u035",
+    "u036",
+    "u037",
+    "u038",
+    "u039",
+    "u040"
+  ]
+}

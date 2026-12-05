@@ -1,0 +1,115 @@
+{
+  "bars": {
+    "floor": {
+      "answers": {
+        "strategy": "constant",
+        "value": "none"
+      },
+      "kind": "Abstain on every spectrum"
+    },
+    "human": null,
+    "specialist": null
+  },
+  "comparability": "Author-distributed yeast holdout and full-coverage mass-tolerant peptide recall. The seed selects 40 ordered source row IDs uniformly from the full file. The scorer uses the benchmark paper release’s official peptide matcher and retains every missing answer as wrong. The download has 7149 peptides longer than 30 residues and 0 spectra above 800 peaks. The article describes filtering at both cutoffs, so there is no verified numeric specialist bar for this exact file. Research prompt redistribution is permitted under the cited data terms. Attribute DeepNovo and InstaNovo.",
+  "context": "The precursor charge is a positive integer. Fragment m/z values and intensities are in aligned lists. Treat cysteine as carbamidomethylated, shown as C or C(+57.02). Write oxidized methionine as M(+15.99) and deamidated asparagine and glutamine as N(+.98) and Q(+.98).",
+  "domain": "Molecules and materials",
+  "id": "w8-nine-species-yeast",
+  "metric": {
+    "best": 1.0,
+    "direction": "higher",
+    "id": "native",
+    "missing": 0.0,
+    "name": "Peptide recall at full coverage",
+    "scorer": {
+      "aggregation": "mean",
+      "argv": [
+        ".venv/bin/python",
+        "-B",
+        "scorer.py"
+      ]
+    }
+  },
+  "observations": [
+    {
+      "column": "precursor_mz",
+      "kind": "value",
+      "name": "Precursor m/z"
+    },
+    {
+      "column": "charge",
+      "kind": "value",
+      "name": "Precursor charge"
+    },
+    {
+      "column": "mz_peaks",
+      "kind": "text",
+      "name": "Fragment m/z"
+    },
+    {
+      "column": "intensities",
+      "kind": "text",
+      "name": "Fragment intensities"
+    }
+  ],
+  "question": "infer",
+  "question_text": "Which peptide sequence and residue modifications produced this tandem mass spectrum?",
+  "record_type": "spectra",
+  "source": {
+    "access": "public",
+    "data_url": "https://huggingface.co/datasets/InstaDeepAI/ms_ninespecies_benchmark/resolve/95d03bc005e512bd20c6abb3f8650e327272973a/data/test-00000-of-00001.parquet",
+    "files": [
+      {
+        "path": "source/ninespecies-yeast-test.parquet",
+        "sha256": "cd5917e07b461333354947494c5ba966c910e9962f77afa35b702e856fe40173"
+      },
+      {
+        "path": "source/ms-hf-meta.json",
+        "sha256": "93fc408b30aa837a966bd82a0fb24897a66674de48e56525fdac652dac521e9a"
+      },
+      {
+        "path": "source/ms-hf.json",
+        "sha256": "3c37c5eda108d5d5785d2badf366e731ab13000305695b3af6ef328696bbc0ff"
+      },
+      {
+        "path": "source/instanovo-code-metrics.py",
+        "sha256": "5d269552aeac2937109b91696d1d768148147313e8a335e29f3d48b0c2cc3773"
+      },
+      {
+        "path": "source/instanovo-base.yaml",
+        "sha256": "14526dafc94e215dc92b4c505b0c9c3c1b140a91cbcfd88fa17746b02e1680cc"
+      },
+      {
+        "path": "source/instanovo-code.tar.gz",
+        "sha256": "1c3da3b72a7c9f31f3a2a327dc33629d05629b66fb6551d90060c1aa300c5cc4"
+      },
+      {
+        "path": "source/pride-terms.source",
+        "sha256": "f0e32be0b599c81273f2197f5c2cf7a7d18ec2e8587e87ddd246b36b89100ab2"
+      },
+      {
+        "path": "source/instanovo-paper.pdf",
+        "sha256": "2fdd059dc34063644d788bc05af53ee69682df5ed92573dc3878298660fd4ee8"
+      }
+    ],
+    "licence": "EMBL-EBI terms: “places no additional restrictions on the use or redistribution of the data” (https://www.ebi.ac.uk/about/terms-of-use), subject to original owner terms. Source MassIVE data: CC0 1.0 Universal (https://massive.ucsd.edu/ProteoSAFe/dataset.jsp?accession=MSV000081382).",
+    "name": "Nine-species yeast holdout from the InstaNovo benchmark release",
+    "retrieved": "2026-11-25",
+    "url": "https://huggingface.co/datasets/InstaDeepAI/ms_ninespecies_benchmark"
+  },
+  "split": {
+    "description": "All spectra in the author-released yeast test Parquet file.",
+    "kind": "official",
+    "sample": 40,
+    "seed": 20261123,
+    "test_units_total": 111312
+  },
+  "target": {
+    "column": "peptide",
+    "normalize": "none",
+    "type": "text_exact"
+  },
+  "title": "Yeast peptide sequencing from tandem spectra",
+  "track": "direct",
+  "unit": "One yeast tandem mass spectrum",
+  "version": "1"
+}

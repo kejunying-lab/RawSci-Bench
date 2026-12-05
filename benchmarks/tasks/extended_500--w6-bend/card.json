@@ -1,0 +1,121 @@
+{
+  "bars": {
+    "floor": {
+      "answers": {
+        "column": "majority",
+        "strategy": "column"
+      },
+      "kind": "Full test split majority nucleotide class",
+      "score": 0.0
+    },
+    "human": null,
+    "specialist": {
+      "locator": "Table 3, Expert method row, Gene finding column",
+      "name": "AUGUSTUS",
+      "score": 0.8,
+      "snippet": "0.80 Augustus",
+      "url": "https://arxiv.org/html/2311.12570v2#S5.T3"
+    }
+  },
+  "comparability": "Gene finding is the paper’s first task. The published specialist used the complete official split and this conversion samples 40 official intervals. The released BED and HDF5 agree on 597 test intervals. The scorer calls the trainer’s scikit-learn MCC with pooled counts and retains all positions for invalid or missing answers. No AUGUSTUS prediction file was identified in the public release. Prompt redistribution is permitted under the data release’s CC BY 4.0 with attribution. The UCSC reference download states NCBI places no restrictions on GenBank data use or distribution.",
+  "context": "The DNA is written in increasing reference coordinate order. The interval contains one protein-coding gene with flanking context. The coding labels cover coding sequence including the start codon. Untranslated and intergenic positions, and the stop codon, use the noncoding code.",
+  "domain": "Sequences",
+  "id": "w6-bend",
+  "metric": {
+    "best": 1.0,
+    "direction": "higher",
+    "id": "native",
+    "missing": 0.0,
+    "name": "Pooled nucleotide MCC",
+    "scorer": {
+      "aggregation": "pooled",
+      "argv": [
+        ".venv/bin/python",
+        "-B",
+        "scorer.py"
+      ]
+    }
+  },
+  "observations": [
+    {
+      "column": "sequence",
+      "kind": "text",
+      "name": "DNA sequence"
+    }
+  ],
+  "question": "infer",
+  "question_text": "Which gene structure state applies to each nucleotide of this human DNA interval?",
+  "record_type": "dna",
+  "source": {
+    "access": "public",
+    "data_url": "https://sid.erda.dk/share_redirect/aNQa0Oz2lY/data/gene_finding/gene_finding.bed",
+    "files": [
+      {
+        "path": "source/LICENSE",
+        "sha256": "4cbec375de7ad3a9d1bfa561b6de4c43fbd38280916f9a2453b0859dc8ad6969"
+      },
+      {
+        "path": "source/README.md",
+        "sha256": "d42e3a8990c0a3492dbba665024360f97c82007f9153875cfb4a8048f181ddd4"
+      },
+      {
+        "path": "source/embed.yaml",
+        "sha256": "7ded9f625a78d1336688ba7648f773a12fb6aac3a27edfd672c40f5b740dadc9"
+      },
+      {
+        "path": "source/gene_finding.bed",
+        "sha256": "7829d9c65d14f82c77633e133604ddbe803d476a5f6d236ac57afe8a6f689eba"
+      },
+      {
+        "path": "source/gene_finding.hdf5",
+        "sha256": "f0b3e8c46884ae3e94373e46e15083faac7651bab6850e1bf8a2698a073c3620"
+      },
+      {
+        "path": "source/hg38.2bit",
+        "sha256": "1f67aaa17a77b327738fe750ab37430a85dddf73c7d9189385ad1839259acec0"
+      },
+      {
+        "path": "source/paper.html",
+        "sha256": "8e0c09089f10e9148af31586de4c6460d2ad851925ba74b046c2762751d2ca9d"
+      },
+      {
+        "path": "source/sequences.py",
+        "sha256": "1098722ae1f4053c9ac8c8d1704b815f2c4fe416dc561453e78bf6f7bf5f214a"
+      },
+      {
+        "path": "source/sequtils.py",
+        "sha256": "1bd5bceb676a76b35ee0359a9e92eca5ebe701ea5f8f6dd443b48982c8babe9c"
+      },
+      {
+        "path": "source/trainer.py",
+        "sha256": "142e2ad3635db039b49b58b7f266b0545c836faa7b9012d98c78dd94ebb2f329"
+      },
+      {
+        "path": "source/ucsc-README.txt",
+        "sha256": "305a384dcf6b04d73f8c6fe1bdf89eb8ace4bcf0b0726ea8e517de7a49de3528"
+      }
+    ],
+    "licence": "This work is licensed under the Creative Commons Attribution 4.0 International License.",
+    "name": "BEND gene finding from GENCODE release 44",
+    "retrieved": "2026-11-25",
+    "url": "https://arxiv.org/html/2311.12570v2"
+  },
+  "split": {
+    "description": "Official BEND GENCODE gene finding test rows.",
+    "kind": "official",
+    "sample": 40,
+    "seed": 20261123,
+    "test_units_total": 597
+  },
+  "target": {
+    "column": "gene_states",
+    "format": "text",
+    "instructions": "Return one contiguous string of digits in the order of the DNA, with exactly one digit per nucleotide. Use 0 for forward coding, 1 for forward donor, 2 for forward intron, 3 for forward acceptor, 4 for reverse coding, 5 for reverse donor, 6 for reverse intron, 7 for reverse acceptor, and 8 for noncoding. A donor or acceptor code occupies the first or last intronic base, respectively, in the direction of transcription.",
+    "max_chars": 14000,
+    "type": "structured"
+  },
+  "title": "Human gene finding",
+  "track": "direct",
+  "unit": "One human reference DNA interval",
+  "version": "1"
+}

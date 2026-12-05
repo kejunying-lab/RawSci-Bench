@@ -1,0 +1,87 @@
+{
+  "bars": {
+    "floor": {
+      "answers": {
+        "strategy": "constant",
+        "value": "neutrophil"
+      },
+      "kind": "majority class"
+    },
+    "human": null,
+    "specialist": {
+      "locator": "predictions.zip / bloodmnist_test_[AUC]0.998_[ACC]0.957@resnet50_28_1.csv",
+      "name": "ResNet-50 (28x28), run 1",
+      "predictions_column": "spec_pred",
+      "score": 0.957,
+      "snippet": "ResNet-50 (28x28) ACC 0.957",
+      "url": "https://zenodo.org/records/7782114"
+    }
+  },
+  "comparability": "same units",
+  "context": "Each image shows one stained human peripheral blood cell from clinical hematology microscopy.",
+  "domain": "Cells and omics",
+  "id": "w9-medmnist-blood",
+  "metric": {
+    "direction": "higher",
+    "id": "accuracy"
+  },
+  "observations": [
+    {
+      "column": "image_path",
+      "describe": "28 by 28 RGB peripheral blood cell micrograph.",
+      "kind": "image",
+      "name": "Medical image"
+    }
+  ],
+  "question": "infer",
+  "question_text": "Which blood cell type is shown in this microscopy image?",
+  "record_type": "cell_image",
+  "source": {
+    "access": "public",
+    "data_url": "https://zenodo.org/api/records/10519652/files/bloodmnist.npz/content",
+    "files": [
+      {
+        "path": "source/test_labels.npy",
+        "sha256": "6c39760c1d393efd1eb4bf4902c063d85cbcccce6d739a4a239ffcc2a78f7cec"
+      },
+      {
+        "path": "source/bloodmnist_test_[AUC]0.998_[ACC]0.957@resnet50_28_1.csv",
+        "sha256": "448fb94b3ca6f982a13d08792be298733892c271c9c6911def04a99082e487d8"
+      },
+      {
+        "path": "source/upstream-license",
+        "sha256": "efb6c96c8faf57e482d4704c9737a240a87af56ca3b6d4c58bd6b343efe933a6"
+      }
+    ],
+    "licence": "CC BY 4.0",
+    "name": "MedMNIST v2 bloodmnist",
+    "retrieved": "2026-11-25",
+    "url": "https://arxiv.org/html/2110.14795"
+  },
+  "split": {
+    "description": "Official MedMNIST v2 bloodmnist held-out test split (3421 images).",
+    "kind": "official",
+    "sample": 40,
+    "seed": 20261125,
+    "strata": "label",
+    "test_units_total": 3421
+  },
+  "target": {
+    "column": "label",
+    "labels": {
+      "0": "basophil",
+      "1": "eosinophil",
+      "2": "erythroblast",
+      "3": "immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",
+      "4": "lymphocyte",
+      "5": "monocyte",
+      "6": "neutrophil",
+      "7": "platelet"
+    },
+    "type": "label"
+  },
+  "title": "Peripheral blood cell microscopy classification",
+  "track": "direct",
+  "unit": "One 28 by 28 RGB peripheral blood smear microscopy image",
+  "version": "1"
+}

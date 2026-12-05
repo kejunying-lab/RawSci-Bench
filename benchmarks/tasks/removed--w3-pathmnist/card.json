@@ -1,0 +1,122 @@
+{
+  "id": "w3-pathmnist",
+  "title": "PathMNIST tissue classification",
+  "version": "1",
+  "domain": "Signals and images",
+  "record_type": "med_image",
+  "question": "infer",
+  "track": "direct",
+  "source": {
+    "name": "MedMNIST v2 PathMNIST",
+    "url": "https://arxiv.org/html/2110.14795",
+    "data_url": "https://zenodo.org/records/10519652/files/pathmnist.npz?download=1",
+    "licence": "CC BY 4.0",
+    "access": "public",
+    "retrieved": "2026-11-23",
+    "files": [
+      {
+        "path": "source/test_images.npy",
+        "sha256": "04c9bf479ecd015246aa56f19c398e2c1a678da239d3b34c5eedcb80babf2a8f"
+      },
+      {
+        "path": "source/test_labels.npy",
+        "sha256": "4e15dabc7cd3f6e5079165b81b75741c13686715f3cc7c3f6bd3acafbb92e2c5"
+      },
+      {
+        "path": "source/official_evaluator.py",
+        "sha256": "d864edefba9b6f1899a3b3efe82830160b2fe5a7a38ace6b1fc904ffe8aab33b"
+      },
+      {
+        "path": "source/official_info.py",
+        "sha256": "d85e77f308dcfad2000b610448cefbae7fae69d8f2a7ac15a3f1686fc289c8d2"
+      },
+      {
+        "path": "source/upstream-license",
+        "sha256": "efb6c96c8faf57e482d4704c9737a240a87af56ca3b6d4c58bd6b343efe933a6"
+      },
+      {
+        "path": "source/pathmnist_test_[AUC]0.991_[ACC]0.908@resnet50_28_1.csv",
+        "sha256": "ad703be559207a073daf353757767c69a732339f2ed63c2a4c2d7b642d2611ee"
+      },
+      {
+        "path": "source/pathmnist_test_[AUC]0.990_[ACC]0.902@resnet50_28_2.csv",
+        "sha256": "9d6e7e19841d07e070691621c763a1c3caabb8a35edea994c1a0606e5a2c74ad"
+      },
+      {
+        "path": "source/pathmnist_test_[AUC]0.989_[ACC]0.924@resnet50_28_3.csv",
+        "sha256": "cf545b49f26a691f8de468a273911c049ddb3e8f0662fc08148cd93f1a1f229b"
+      }
+    ]
+  },
+  "unit": "One 28 by 28 RGB histology patch",
+  "context": "Each patch is from hematoxylin and eosin stained colorectal histology.",
+  "question_text": "How likely is each tissue class in this histology patch?",
+  "observations": [
+    {
+      "name": "Histology patch",
+      "kind": "image",
+      "column": "image_path",
+      "describe": "28 by 28 RGB pixels."
+    }
+  ],
+  "target": {
+    "column": "probabilities",
+    "type": "structured",
+    "format": "json",
+    "instructions": "Return a JSON array of nine probabilities in this order: adipose, background, debris, lymphocytes, mucus, smooth muscle, normal colon mucosa, cancer-associated stroma, colorectal adenocarcinoma epithelium. Each value must be between zero and one. The nine values must sum to one.",
+    "max_chars": 512
+  },
+  "metric": {
+    "id": "native",
+    "name": "Macro one-vs-rest ROC AUC",
+    "direction": "higher",
+    "best": 1.0,
+    "missing": 0.0,
+    "scorer": {
+      "argv": [
+        ".venv/bin/python",
+        "scorer.py"
+      ],
+      "aggregation": "pooled",
+      "bootstrap": 0
+    }
+  },
+  "split": {
+    "kind": "official",
+    "description": "Official held-out CRC-VAL-HE-7K image-patch partition.",
+    "test_units_total": 7180,
+    "sample": 40,
+    "seed": 20261123,
+    "strata": "histology_code"
+  },
+  "bars": {
+    "specialist": {
+      "name": "ResNet-50 (28 × 28), run 2",
+      "score": 0.99,
+      "locator": "predictions.zip / pathmnist_test_[AUC]0.990_[ACC]0.902@resnet50_28_2.csv",
+      "snippet": "[AUC]0.990",
+      "url": "https://zenodo.org/records/7782114",
+      "predictions_column": "published_run2"
+    },
+    "floor": {
+      "kind": "Constant uniform tissue probabilities",
+      "score": 0.5,
+      "answers": {
+        "strategy": "constant",
+        "value": [
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111,
+          0.1111111111111111
+        ]
+      }
+    },
+    "human": null
+  },
+  "comparability": "Same official split, sampled. The scorer calls MedMNIST getAUC unchanged. The published bar is the 28-pixel run 2 full-split score. Rawbench rescoring uses the same run on 40 units, while SOURCE_EVIDENCE.json verifies the rounded full-split score and the Table 3 three-run mean. Native unstratified bootstrap is disabled because draws without all nine classes make official macro AUC undefined. Invalid responses receive the worst possible score ranks."
+}

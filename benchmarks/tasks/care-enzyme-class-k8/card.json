@@ -1,0 +1,69 @@
+{
+  "id": "care-enzyme-class-k8",
+  "title": "CARE enzyme classification",
+  "version": "2",
+  "domain": "Sequences",
+  "record_type": "protein_seq",
+  "question": "infer",
+  "source": {
+    "name": "CARE",
+    "url": "https://arxiv.org/html/2406.15669",
+    "data_url": "https://raw.githubusercontent.com/jsunn-y/CARE/main/splits/task1/30_protein_test.csv",
+    "licence": "CC BY 4.0 (CARE data release 14004425)",
+    "access": "public",
+    "retrieved": "2026-11-23",
+    "files": [
+      {
+        "path": "30_protein_test.csv",
+        "sha256": "3a5ee217d18caa10bccbf4162bf5de7dd5b72cc58f6347839562b408d50ca949"
+      }
+    ]
+  },
+  "unit": "One protein sequence",
+  "context": "The sequence uses one-letter amino acid codes. An Enzyme Commission number specifies the reaction an enzyme catalyzes. Its four levels progress from the broad reaction class to the specific activity.",
+  "question_text": "What four-part Enzyme Commission number identifies the activity of this enzyme?",
+  "observations": [
+    {
+      "name": "Amino acid sequence",
+      "kind": "text",
+      "column": "amino_acids"
+    }
+  ],
+  "target": {
+    "type": "text_exact",
+    "column": "ec_number",
+    "normalize": "none"
+  },
+  "metric": {
+    "id": "accuracy",
+    "direction": "higher"
+  },
+  "split": {
+    "description": "The official test split with less than 30% sequence identity to the training sequences. The sample is stratified by the complete EC number.",
+    "test_units_total": 432,
+    "sample": 40,
+    "seed": 20261123,
+    "strata": "ec_number"
+  },
+  "bars": {
+    "specialist": {
+      "name": "CLEAN",
+      "score": 0.551,
+      "locator": "Table 2, <30% Identity, CLEAN, Level 4 Accuracy",
+      "snippet": "CLEAN 55.1 68.8 74.8 84.5 [level 4 accuracy 55.1%]",
+      "url": "https://arxiv.org/html/2406.15669#S4.T2"
+    },
+    "floor": {
+      "kind": "Published Table 2 Random EC prediction at level 4 on the same split",
+      "score": 0.0
+    },
+    "human": null
+  },
+  "comparability": "Same held-out sequence-identity split and complete Enzyme Commission number exact accuracy. The published score covers all test units and rawbench samples 40.",
+  "examples": {
+    "file": "examples.csv",
+    "k": 8,
+    "seed": 20261123,
+    "source": "official training split; see exp1/shots/care-enzyme-class/EXAMPLES.md"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "id": "w3-longevity-dnam-donor",
+  "title": "Age decade from blood DNA methylation (donor metadata only)",
+  "version": "1",
+  "domain": "Cells and omics",
+  "record_type": "epigenome",
+  "question": "infer",
+  "track": "direct",
+  "source": {
+    "name": "LongevityBench GEO DNAm Age / Multiclass (LB-0002)",
+    "url": "https://doi.org/10.1016/j.cell.2026.08.026",
+    "data_url": "https://huggingface.co/datasets/insilicomedicine/longebench/resolve/9e912d47838861ef2ab10d92c009b498c688f4f7/benchmark/eval-00000-of-00001.parquet",
+    "licence": "CC BY-NC 4.0. Original GEO source terms also apply.",
+    "access": "public",
+    "retrieved": "2026-11-23",
+    "files": [
+      {
+        "path": "source/benchmark-eval.parquet",
+        "sha256": "51905d88db242bbb49d15f0635d160f58c11231f8d37e43240eb84f5e3af535f"
+      },
+      {
+        "path": "source/dataset-card.md",
+        "sha256": "c82ccc9627e687ca26e7e9385f8277e4dda7d5c55e241a6bc0e6c83006e61d68"
+      },
+      {
+        "path": "source/supplemental-information.pdf",
+        "sha256": "aba8b8b5913294c53b9752fab9e33e4f5f3f1cc203bf18e54f90c4daa81b18d8"
+      },
+      {
+        "path": "source/table-s3.xlsx",
+        "sha256": "93ad424ecfaa415863b93157f60311abfd2a13a1036aa54fed302f23edabc5be"
+      },
+      {
+        "path": "source/sklearn-classification.py",
+        "sha256": "88cade87eae97aae8214a5b9bdee8bf44a31653d5f72f62de3cef7bff9885c9d"
+      },
+      {
+        "path": "source/sklearn-license.txt",
+        "sha256": "75684d16f4662ab842ed5af9482ac01939aee83c8243d89993616d959d3053f8"
+      }
+    ]
+  },
+  "unit": "One blood DNA methylation profile",
+  "context": "Only the donor demographic header is shown; all DNA methylation sites and gene annotations have been removed.",
+  "question_text": "Based on the following DNA methylation profile from a blood sample, which age group does this individual most likely belong to?",
+  "observations": [
+    {
+      "name": "Blood methylation profile",
+      "kind": "text",
+      "column": "profile"
+    }
+  ],
+  "target": {
+    "column": "age_bin",
+    "type": "label",
+    "labels": {
+      "0-9": "ages 0-9",
+      "10-19": "ages 10-19",
+      "20-29": "ages 20-29",
+      "30-39": "ages 30-39",
+      "40-49": "ages 40-49",
+      "50-59": "ages 50-59",
+      "60-69": "ages 60-69",
+      "70-79": "ages 70-79",
+      "80-89": "ages 80-89",
+      "90-99": "ages 90-99",
+      "100+": "ages 100+"
+    }
+  },
+  "metric": {
+    "id": "native",
+    "name": "Balanced accuracy",
+    "direction": "higher",
+    "best": 1.0,
+    "missing": 0.0,
+    "scorer": {
+      "argv": [
+        ".venv/bin/python",
+        "scorer.py"
+      ],
+      "aggregation": "pooled"
+    }
+  },
+  "split": {
+    "description": "Frozen author evaluation set for GEO DNA methylation age classification.",
+    "kind": "official",
+    "test_units_total": 40,
+    "sample": 40,
+    "seed": 20261123
+  },
+  "bars": {
+    "specialist": null,
+    "floor": {
+      "kind": "Most frequent age decade in the full evaluation split",
+      "answers": {
+        "strategy": "constant",
+        "value": "ages 30-39"
+      }
+    },
+    "human": null
+  },
+  "comparability": "Same split, sampled. The published Gaussian naive Bayes score uses all 500 records. The released donor descriptions and methylation profiles are preserved verbatim. The response names the decade directly, with the same 11 options across every prompt. Scikit-learn balanced accuracy averages recall over classes present in the parseable records. The source publication drops unparseable answers. An all-unparseable draw scores zero."
+}

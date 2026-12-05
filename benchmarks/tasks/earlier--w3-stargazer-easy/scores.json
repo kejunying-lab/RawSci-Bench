@@ -1,0 +1,80 @@
+{
+  "bootstrap": {
+    "level": 0.95,
+    "method": "percentile by unit",
+    "replicates": 200,
+    "seed": 20261123
+  },
+  "metric": {
+    "best": 1,
+    "direction": "higher",
+    "id": "native",
+    "missing": 0,
+    "name": "Stargazer pass rate",
+    "scorer": {
+      "aggregation": "mean",
+      "argv": [
+        ".venv/bin/python",
+        "scorer.py"
+      ],
+      "columns": [
+        "source_task"
+      ]
+    }
+  },
+  "models": {
+    "claude-haiku-5-5": {
+      "predictions_sha256": "2ec75e1dceaff7cf252a47778c8ee4a19933ce70d70a6f53721239dfcd44dcf0",
+      "record_minus_metadata": {
+        "bootstrap_defined": 200,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "units": 20,
+        "value": 0.0
+      },
+      "run_fingerprint": "c6e223f706abd7fbc49422f2b1deb39cccbeb68c0e7fc987f5859952228a985a",
+      "state": "completed",
+      "tool_flagged": 0,
+      "track": "direct",
+      "views": {
+        "metadata": {
+          "answered": 0,
+          "bootstrap_defined": 200,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "parse_coverage": null,
+          "parsed": 0,
+          "sampled": 20,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 20,
+          "unparseable": 0,
+          "value": 0.0
+        },
+        "record": {
+          "answered": 1,
+          "bootstrap_defined": 200,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "parse_coverage": 1.0,
+          "parsed": 1,
+          "sampled": 20,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 20,
+          "unparseable": 0,
+          "value": 0.0
+        }
+      }
+    }
+  },
+  "task_id": "w3-stargazer-easy",
+  "track": "direct",
+  "version": "1"
+}

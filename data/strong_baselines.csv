@@ -4,3 +4,4 @@ monash-m1-yearly,mase,naive_persistence_last_value,4.2657,40
 monash-m1-yearly,mase,linear_drift,2.8203,40
 w4-neon-prospective,crps,recent_7d_ensemble,2.0124,40
 w4-neon-prospective,crps,linear_drift_5member_spread,2.2252,40
+w4-neon-prospective,crps,day_of_year_climatology,0.903148148978145,40

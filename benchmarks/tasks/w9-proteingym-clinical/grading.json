@@ -1,0 +1,167 @@
+{
+  "seed": 20261125,
+  "task_id": "w9-proteingym-clinical",
+  "units": {
+    "u001": {
+      "source_id": "pgc_0027",
+      "target": "1"
+    },
+    "u002": {
+      "source_id": "pgc_0149",
+      "target": "0"
+    },
+    "u003": {
+      "source_id": "pgc_0204",
+      "target": "0"
+    },
+    "u004": {
+      "source_id": "pgc_0231",
+      "target": "0"
+    },
+    "u005": {
+      "source_id": "pgc_0286",
+      "target": "0"
+    },
+    "u006": {
+      "source_id": "pgc_0381",
+      "target": "0"
+    },
+    "u007": {
+      "source_id": "pgc_0448",
+      "target": "1"
+    },
+    "u008": {
+      "source_id": "pgc_0512",
+      "target": "1"
+    },
+    "u009": {
+      "source_id": "pgc_0541",
+      "target": "0"
+    },
+    "u010": {
+      "source_id": "pgc_0652",
+      "target": "1"
+    },
+    "u011": {
+      "source_id": "pgc_0658",
+      "target": "1"
+    },
+    "u012": {
+      "source_id": "pgc_0725",
+      "target": "0"
+    },
+    "u013": {
+      "source_id": "pgc_0744",
+      "target": "0"
+    },
+    "u014": {
+      "source_id": "pgc_0751",
+      "target": "1"
+    },
+    "u015": {
+      "source_id": "pgc_0752",
+      "target": "1"
+    },
+    "u016": {
+      "source_id": "pgc_0998",
+      "target": "0"
+    },
+    "u017": {
+      "source_id": "pgc_1011",
+      "target": "0"
+    },
+    "u018": {
+      "source_id": "pgc_1112",
+      "target": "0"
+    },
+    "u019": {
+      "source_id": "pgc_1145",
+      "target": "0"
+    },
+    "u020": {
+      "source_id": "pgc_1200",
+      "target": "0"
+    },
+    "u021": {
+      "source_id": "pgc_1235",
+      "target": "1"
+    },
+    "u022": {
+      "source_id": "pgc_1247",
+      "target": "0"
+    },
+    "u023": {
+      "source_id": "pgc_1260",
+      "target": "0"
+    },
+    "u024": {
+      "source_id": "pgc_1294",
+      "target": "0"
+    },
+    "u025": {
+      "source_id": "pgc_1313",
+      "target": "1"
+    },
+    "u026": {
+      "source_id": "pgc_1375",
+      "target": "1"
+    },
+    "u027": {
+      "source_id": "pgc_1524",
+      "target": "1"
+    },
+    "u028": {
+      "source_id": "pgc_1531",
+      "target": "0"
+    },
+    "u029": {
+      "source_id": "pgc_1602",
+      "target": "1"
+    },
+    "u030": {
+      "source_id": "pgc_1645",
+      "target": "1"
+    },
+    "u031": {
+      "source_id": "pgc_1646",
+      "target": "1"
+    },
+    "u032": {
+      "source_id": "pgc_1657",
+      "target": "1"
+    },
+    "u033": {
+      "source_id": "pgc_1676",
+      "target": "0"
+    },
+    "u034": {
+      "source_id": "pgc_1711",
+      "target": "1"
+    },
+    "u035": {
+      "source_id": "pgc_1721",
+      "target": "1"
+    },
+    "u036": {
+      "source_id": "pgc_1737",
+      "target": "0"
+    },
+    "u037": {
+      "source_id": "pgc_1739",
+      "target": "0"
+    },
+    "u038": {
+      "source_id": "pgc_1789",
+      "target": "1"
+    },
+    "u039": {
+      "source_id": "pgc_1824",
+      "target": "0"
+    },
+    "u040": {
+      "source_id": "pgc_1979",
+      "target": "0"
+    }
+  },
+  "version": "1"
+}

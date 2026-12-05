@@ -1,0 +1,207 @@
+{
+  "seed": 20261123,
+  "task_id": "w8-physionet-2012-mortality",
+  "units": {
+    "u001": {
+      "meta": {},
+      "source_id": "153224",
+      "target": "0"
+    },
+    "u002": {
+      "meta": {},
+      "source_id": "153418",
+      "target": "0"
+    },
+    "u003": {
+      "meta": {},
+      "source_id": "153478",
+      "target": "0"
+    },
+    "u004": {
+      "meta": {},
+      "source_id": "153501",
+      "target": "0"
+    },
+    "u005": {
+      "meta": {},
+      "source_id": "153574",
+      "target": "0"
+    },
+    "u006": {
+      "meta": {},
+      "source_id": "153707",
+      "target": "0"
+    },
+    "u007": {
+      "meta": {},
+      "source_id": "154061",
+      "target": "0"
+    },
+    "u008": {
+      "meta": {},
+      "source_id": "154168",
+      "target": "0"
+    },
+    "u009": {
+      "meta": {},
+      "source_id": "154462",
+      "target": "1"
+    },
+    "u010": {
+      "meta": {},
+      "source_id": "155050",
+      "target": "0"
+    },
+    "u011": {
+      "meta": {},
+      "source_id": "155178",
+      "target": "0"
+    },
+    "u012": {
+      "meta": {},
+      "source_id": "155623",
+      "target": "1"
+    },
+    "u013": {
+      "meta": {},
+      "source_id": "155629",
+      "target": "0"
+    },
+    "u014": {
+      "meta": {},
+      "source_id": "155888",
+      "target": "1"
+    },
+    "u015": {
+      "meta": {},
+      "source_id": "156052",
+      "target": "0"
+    },
+    "u016": {
+      "meta": {},
+      "source_id": "156060",
+      "target": "0"
+    },
+    "u017": {
+      "meta": {},
+      "source_id": "156174",
+      "target": "0"
+    },
+    "u018": {
+      "meta": {},
+      "source_id": "156782",
+      "target": "0"
+    },
+    "u019": {
+      "meta": {},
+      "source_id": "156989",
+      "target": "0"
+    },
+    "u020": {
+      "meta": {},
+      "source_id": "157581",
+      "target": "0"
+    },
+    "u021": {
+      "meta": {},
+      "source_id": "157981",
+      "target": "0"
+    },
+    "u022": {
+      "meta": {},
+      "source_id": "158490",
+      "target": "0"
+    },
+    "u023": {
+      "meta": {},
+      "source_id": "158546",
+      "target": "0"
+    },
+    "u024": {
+      "meta": {},
+      "source_id": "158624",
+      "target": "0"
+    },
+    "u025": {
+      "meta": {},
+      "source_id": "159483",
+      "target": "1"
+    },
+    "u026": {
+      "meta": {},
+      "source_id": "159701",
+      "target": "0"
+    },
+    "u027": {
+      "meta": {},
+      "source_id": "160801",
+      "target": "0"
+    },
+    "u028": {
+      "meta": {},
+      "source_id": "160829",
+      "target": "0"
+    },
+    "u029": {
+      "meta": {},
+      "source_id": "160909",
+      "target": "0"
+    },
+    "u030": {
+      "meta": {},
+      "source_id": "161050",
+      "target": "0"
+    },
+    "u031": {
+      "meta": {},
+      "source_id": "161732",
+      "target": "0"
+    },
+    "u032": {
+      "meta": {},
+      "source_id": "161747",
+      "target": "0"
+    },
+    "u033": {
+      "meta": {},
+      "source_id": "161858",
+      "target": "0"
+    },
+    "u034": {
+      "meta": {},
+      "source_id": "162127",
+      "target": "0"
+    },
+    "u035": {
+      "meta": {},
+      "source_id": "162135",
+      "target": "0"
+    },
+    "u036": {
+      "meta": {},
+      "source_id": "162423",
+      "target": "1"
+    },
+    "u037": {
+      "meta": {},
+      "source_id": "162660",
+      "target": "0"
+    },
+    "u038": {
+      "meta": {},
+      "source_id": "162840",
+      "target": "1"
+    },
+    "u039": {
+      "meta": {},
+      "source_id": "162884",
+      "target": "0"
+    },
+    "u040": {
+      "meta": {},
+      "source_id": "162971",
+      "target": "0"
+    }
+  },
+  "version": "1"
+}

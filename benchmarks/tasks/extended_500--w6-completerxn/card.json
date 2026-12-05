@@ -1,0 +1,187 @@
+{
+  "bars": {
+    "floor": {
+      "answers": {
+        "strategy": "constant",
+        "value": "O>>O"
+      },
+      "kind": "Constant water identity reaction"
+    },
+    "human": null,
+    "specialist": {
+      "locator": "Table 1, random split, CRB, top-1 equivalence accuracy",
+      "name": "Constrained Reaction Balancer",
+      "predictions_column": "crb_answer",
+      "score": 0.9928,
+      "snippet": "CRB 98.22 ± 0.06 99.28% ± 0.06",
+      "url": "https://arxiv.org/html/2605.00222"
+    }
+  },
+  "comparability": "The abstract leads with the random split. The adapter uses its first released repetition and the shared in-vocabulary test population. The published specialist score averages five repetitions, and the saved predictions are rescored on the full released populations and evaluated on the same 40 units as the adapter. Input and reference stereochemistry are preserved, using the public v2 scorer with stereo enabled. Prompts may be redistributed with the CompleteRXN and FlowER MIT notices and USPTO attribution.",
+  "context": "The left side lists reactants and reagents, and the right side lists the recorded products. Dots delimit molecules. Add missing species on either side as needed, preserving the observed molecules and stereochemistry. Repeat a molecule if its stoichiometric count exceeds one.",
+  "domain": "Molecules and materials",
+  "id": "w6-completerxn",
+  "metric": {
+    "best": 1.0,
+    "direction": "higher",
+    "id": "native",
+    "missing": 0.0,
+    "name": "Top-1 reaction equivalence accuracy",
+    "scorer": {
+      "aggregation": "mean",
+      "argv": [
+        ".venv/bin/python",
+        "-B",
+        "scorer.py"
+      ]
+    }
+  },
+  "observations": [
+    {
+      "column": "reaction",
+      "kind": "text",
+      "name": "Incomplete reaction SMILES"
+    }
+  ],
+  "question": "complete",
+  "question_text": "What is the complete atom- and charge-balanced reaction? Give one full reaction SMILES in the form reactants>>products.",
+  "record_type": "reaction",
+  "source": {
+    "access": "public",
+    "data_url": "https://huggingface.co/datasets/Intelligent-molecular-systems/completeRXN-benchmark/resolve/main/benchmark_final.csv",
+    "files": [
+      {
+        "path": "source/benchmark_final.csv",
+        "sha256": "52b94a028705e77aee0e152489fd2b6c1ebaea8470090f8b214ccd81ffa85dc0"
+      },
+      {
+        "path": "source/paper.html",
+        "sha256": "732ec4f355eeafc3299172886d501feab7ce4adbc4fa763bbbcab0c005e0026a"
+      },
+      {
+        "path": "source/dataset-README.md",
+        "sha256": "9fd791363026b4f0e0b8965217a48a6749c2d29f4a28081640ce0953fe93746a"
+      },
+      {
+        "path": "source/coverage.csv",
+        "sha256": "017b76b74973c472bae66ddd9a1944eed965256af277981b04f71d95f4024770"
+      },
+      {
+        "path": "source/split-0.csv",
+        "sha256": "48852432e0e30b1a105e89f7a679ab9d9aaef00ab94044320a402ae1768e6221"
+      },
+      {
+        "path": "source/eligible-0.csv",
+        "sha256": "5408b19b661e794fc2e641da3172c17c5774f473da5de58338fbcaba6e3ac55c"
+      },
+      {
+        "path": "source/predictions-0.tsv",
+        "sha256": "f1c4af453a4639b21eea96816075c01e98afcd98e01435c0261e6f28a27ec42a"
+      },
+      {
+        "path": "source/eligible-1.csv",
+        "sha256": "3ed96a7f9bceaaee44864c6d1679d6af248890425af4ac386cf789b3925130f6"
+      },
+      {
+        "path": "source/predictions-1.tsv",
+        "sha256": "0ea38e94185a130ccb40d7d4411a3767a40d0bfcdf4eae969aa3358555b969ff"
+      },
+      {
+        "path": "source/eligible-2.csv",
+        "sha256": "7271937bd5a455f9785146a983fdd86a1bce2275a88f278cbf80ca3af5eefba0"
+      },
+      {
+        "path": "source/predictions-2.tsv",
+        "sha256": "bbdc2f95010ed0e4d0c2752e504787f3c92e49512b6a2d9a55e8b3e27189638a"
+      },
+      {
+        "path": "source/eligible-3.csv",
+        "sha256": "8e06d29bf7c5aa1e166f621a523c1daf404c46a820bda035bd32462159ab2dac"
+      },
+      {
+        "path": "source/predictions-3.tsv",
+        "sha256": "e56fb38fc57635d374c301499dfe2126b6d4023b01866ae45aa05f99c815ff2c"
+      },
+      {
+        "path": "source/eligible-4.csv",
+        "sha256": "8fdb25113199d9e0808fc545bab1d2b652852ebccfac4b0e9defe1578d06a678"
+      },
+      {
+        "path": "source/predictions-4.tsv",
+        "sha256": "a038e6410707114599eea1e18d54fee4d5b677ee7f770a05ac43a645786ee636"
+      },
+      {
+        "path": "source/official/src/completerxn/__init__.py",
+        "sha256": "ba8c3c368b3320edbd997170fb45efb7e779b41753c6d7cdbdc2dc4c3750792d"
+      },
+      {
+        "path": "source/official/src/completerxn/balance.py",
+        "sha256": "b91533999f94c3c8c808a1a13de6019c2bcb56242298eba0771457cc91e49066"
+      },
+      {
+        "path": "source/official/src/completerxn/equivalence.py",
+        "sha256": "26feb82b37d65fb057caf63cf46ea4b4681614ee9b0a7f601edbd1845950a719"
+      },
+      {
+        "path": "source/official/src/completerxn/scoring.py",
+        "sha256": "5f43f44170b22c484a598c637973592d13c03364cff9b5b18487dcfc3cc25025"
+      },
+      {
+        "path": "source/official/src/completerxn/io.py",
+        "sha256": "53478d26b99c4bcf2d1e363a423df99d12a478d63969bf83f0ab5506cbbef647"
+      },
+      {
+        "path": "source/official/src/completerxn/dataset.json",
+        "sha256": "4a971977b2d0af8747421e30887f1782623e65fe63c603b2911d60ed495e45c7"
+      },
+      {
+        "path": "source/official/LICENSE",
+        "sha256": "6179153441f4981ae4ef23e0f3162ca05ced4ba05c270fd3245bd132b02a71b1"
+      },
+      {
+        "path": "source/official/pyproject.toml",
+        "sha256": "e55e2892977c4ed8d8ad4d18381db56d14f3e505126268440c7d8d57c16afacb"
+      },
+      {
+        "path": "source/official/score_predictions.py",
+        "sha256": "89d9bb8664c24d211956569902639f1e68c924478167488610a1919fb4f819ed"
+      },
+      {
+        "path": "source/official/score_benchmark.py",
+        "sha256": "59fcf0190149c55715e21621e8e7d03826c5524a8a8c2a560835fa27f8350310"
+      },
+      {
+        "path": "source/official/filtered_scores.tar.gz",
+        "sha256": "c40f227bc751d17bc438e0b270c745a6c8a64e9737729cc7e44d3629efb1f518"
+      },
+      {
+        "path": "source/official/per_repetition.csv",
+        "sha256": "0bfc7444188026639bc1a102f298fc429cb409411c6dd0ff74fbaed43a18ddc4"
+      },
+      {
+        "path": "source/official/provenance.json",
+        "sha256": "2094212c5d01a83f2c1eded7b9630323a99faecac37ce4c2896f3f80daef6755"
+      }
+    ],
+    "licence": "“This dataset is released under the MIT License, like the code repository.” The USPTO extraction is CC0 and FlowER is MIT.",
+    "name": "CompleteRXN",
+    "retrieved": "2026-11-25",
+    "url": "https://arxiv.org/html/2605.00222"
+  },
+  "split": {
+    "description": "Vocabulary-filtered test rows of the first published random split repetition.",
+    "kind": "official",
+    "sample": 40,
+    "seed": 20261123,
+    "test_units_total": 19080
+  },
+  "target": {
+    "column": "completion",
+    "normalize": "none",
+    "type": "text_exact"
+  },
+  "title": "Completion of atom-imbalanced reactions",
+  "track": "direct",
+  "unit": "One incomplete chemical reaction equation",
+  "version": "1"
+}

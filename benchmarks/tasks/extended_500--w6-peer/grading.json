@@ -1,0 +1,2507 @@
+{
+  "seed": 20261123,
+  "task_id": "w6-peer",
+  "units": {
+    "u001": {
+      "meta": {},
+      "source_id": "gfp-source-row-00963",
+      "target": "3.5870614051818848"
+    },
+    "u002": {
+      "meta": {},
+      "source_id": "gfp-source-row-01472",
+      "target": "1.3010300397872925"
+    },
+    "u003": {
+      "meta": {},
+      "source_id": "gfp-source-row-01652",
+      "target": "1.6424314975738525"
+    },
+    "u004": {
+      "meta": {},
+      "source_id": "gfp-source-row-01739",
+      "target": "1.3010300397872925"
+    },
+    "u005": {
+      "meta": {},
+      "source_id": "gfp-source-row-01989",
+      "target": "1.511273741722107"
+    },
+    "u006": {
+      "meta": {},
+      "source_id": "gfp-source-row-02419",
+      "target": "3.514503240585327"
+    },
+    "u007": {
+      "meta": {},
+      "source_id": "gfp-source-row-02910",
+      "target": "3.4353373050689697"
+    },
+    "u008": {
+      "meta": {},
+      "source_id": "gfp-source-row-03306",
+      "target": "1.300991177558899"
+    },
+    "u009": {
+      "meta": {},
+      "source_id": "gfp-source-row-03628",
+      "target": "1.3017370700836182"
+    },
+    "u010": {
+      "meta": {},
+      "source_id": "gfp-source-row-05240",
+      "target": "1.302333950996399"
+    },
+    "u011": {
+      "meta": {},
+      "source_id": "gfp-source-row-05681",
+      "target": "1.3769111633300781"
+    },
+    "u012": {
+      "meta": {},
+      "source_id": "gfp-source-row-06091",
+      "target": "1.3011502027511597"
+    },
+    "u013": {
+      "meta": {},
+      "source_id": "gfp-source-row-08901",
+      "target": "1.371752142906189"
+    },
+    "u014": {
+      "meta": {},
+      "source_id": "gfp-source-row-08918",
+      "target": "1.7108021974563599"
+    },
+    "u015": {
+      "meta": {},
+      "source_id": "gfp-source-row-09238",
+      "target": "3.257617235183716"
+    },
+    "u016": {
+      "meta": {},
+      "source_id": "gfp-source-row-10704",
+      "target": "3.5221006870269775"
+    },
+    "u017": {
+      "meta": {},
+      "source_id": "gfp-source-row-11211",
+      "target": "3.4202845096588135"
+    },
+    "u018": {
+      "meta": {},
+      "source_id": "gfp-source-row-12367",
+      "target": "3.137350082397461"
+    },
+    "u019": {
+      "meta": {},
+      "source_id": "gfp-source-row-12734",
+      "target": "3.3956265449523926"
+    },
+    "u020": {
+      "meta": {},
+      "source_id": "gfp-source-row-13910",
+      "target": "1.7437467575073242"
+    },
+    "u021": {
+      "meta": {},
+      "source_id": "gfp-source-row-15291",
+      "target": "1.589356780052185"
+    },
+    "u022": {
+      "meta": {},
+      "source_id": "gfp-source-row-15438",
+      "target": "3.218147039413452"
+    },
+    "u023": {
+      "meta": {},
+      "source_id": "gfp-source-row-16182",
+      "target": "1.4900575876235962"
+    },
+    "u024": {
+      "meta": {},
+      "source_id": "gfp-source-row-17672",
+      "target": "3.4468560218811035"
+    },
+    "u025": {
+      "meta": {},
+      "source_id": "gfp-source-row-18365",
+      "target": "1.4325053691864014"
+    },
+    "u026": {
+      "meta": {},
+      "source_id": "gfp-source-row-18522",
+      "target": "3.251424789428711"
+    },
+    "u027": {
+      "meta": {},
+      "source_id": "gfp-source-row-18865",
+      "target": "1.5492724180221558"
+    },
+    "u028": {
+      "meta": {},
+      "source_id": "gfp-source-row-21385",
+      "target": "3.6558237075805664"
+    },
+    "u029": {
+      "meta": {},
+      "source_id": "gfp-source-row-21445",
+      "target": "3.338559627532959"
+    },
+    "u030": {
+      "meta": {},
+      "source_id": "gfp-source-row-21462",
+      "target": "1.6342854499816895"
+    },
+    "u031": {
+      "meta": {},
+      "source_id": "gfp-source-row-21657",
+      "target": "1.571131944656372"
+    },
+    "u032": {
+      "meta": {},
+      "source_id": "gfp-source-row-22087",
+      "target": "3.720560312271118"
+    },
+    "u033": {
+      "meta": {},
+      "source_id": "gfp-source-row-23830",
+      "target": "1.3010300397872925"
+    },
+    "u034": {
+      "meta": {},
+      "source_id": "gfp-source-row-24115",
+      "target": "1.5142836570739746"
+    },
+    "u035": {
+      "meta": {},
+      "source_id": "gfp-source-row-24734",
+      "target": "1.4103635549545288"
+    },
+    "u036": {
+      "meta": {},
+      "source_id": "gfp-source-row-24806",
+      "target": "1.4536808729171753"
+    },
+    "u037": {
+      "meta": {},
+      "source_id": "gfp-source-row-24838",
+      "target": "1.4497624635696411"
+    },
+    "u038": {
+      "meta": {},
+      "source_id": "gfp-source-row-26340",
+      "target": "1.3021918535232544"
+    },
+    "u039": {
+      "meta": {},
+      "source_id": "gfp-source-row-26634",
+      "target": "1.3010293245315552"
+    },
+    "u040": {
+      "meta": {},
+      "source_id": "gfp-source-row-26946",
+      "target": "1.3010300397872925"
+    },
+    "u041": {
+      "meta": {},
+      "source_id": "gfp-source-row-00060",
+      "target": "3.460875988006592"
+    },
+    "u042": {
+      "meta": {},
+      "source_id": "gfp-source-row-00114",
+      "target": "1.3010300397872925"
+    },
+    "u043": {
+      "meta": {},
+      "source_id": "gfp-source-row-00482",
+      "target": "1.5419358015060425"
+    },
+    "u044": {
+      "meta": {},
+      "source_id": "gfp-source-row-00578",
+      "target": "3.4761011600494385"
+    },
+    "u045": {
+      "meta": {},
+      "source_id": "gfp-source-row-00631",
+      "target": "3.7250518798828125"
+    },
+    "u046": {
+      "meta": {},
+      "source_id": "gfp-source-row-00716",
+      "target": "3.4861435890197754"
+    },
+    "u047": {
+      "meta": {},
+      "source_id": "gfp-source-row-00740",
+      "target": "3.387789011001587"
+    },
+    "u048": {
+      "meta": {},
+      "source_id": "gfp-source-row-00825",
+      "target": "3.770559549331665"
+    },
+    "u049": {
+      "meta": {},
+      "source_id": "gfp-source-row-00911",
+      "target": "1.6346884965896606"
+    },
+    "u050": {
+      "meta": {},
+      "source_id": "gfp-source-row-00925",
+      "target": "1.8573325872421265"
+    },
+    "u051": {
+      "meta": {},
+      "source_id": "gfp-source-row-00960",
+      "target": "1.3010300397872925"
+    },
+    "u052": {
+      "meta": {},
+      "source_id": "gfp-source-row-00964",
+      "target": "1.3023091554641724"
+    },
+    "u053": {
+      "meta": {},
+      "source_id": "gfp-source-row-00982",
+      "target": "1.5979019403457642"
+    },
+    "u054": {
+      "meta": {},
+      "source_id": "gfp-source-row-01025",
+      "target": "3.0497207641601562"
+    },
+    "u055": {
+      "meta": {},
+      "source_id": "gfp-source-row-01076",
+      "target": "3.863715171813965"
+    },
+    "u056": {
+      "meta": {},
+      "source_id": "gfp-source-row-01105",
+      "target": "3.443870782852173"
+    },
+    "u057": {
+      "meta": {},
+      "source_id": "gfp-source-row-01121",
+      "target": "1.4578430652618408"
+    },
+    "u058": {
+      "meta": {},
+      "source_id": "gfp-source-row-01148",
+      "target": "3.6666016578674316"
+    },
+    "u059": {
+      "meta": {},
+      "source_id": "gfp-source-row-01432",
+      "target": "1.3010300397872925"
+    },
+    "u060": {
+      "meta": {},
+      "source_id": "gfp-source-row-01441",
+      "target": "1.6028844118118286"
+    },
+    "u061": {
+      "meta": {},
+      "source_id": "gfp-source-row-01473",
+      "target": "1.4918919801712036"
+    },
+    "u062": {
+      "meta": {},
+      "source_id": "gfp-source-row-01474",
+      "target": "1.438475489616394"
+    },
+    "u063": {
+      "meta": {},
+      "source_id": "gfp-source-row-01480",
+      "target": "1.3010300397872925"
+    },
+    "u064": {
+      "meta": {},
+      "source_id": "gfp-source-row-01484",
+      "target": "1.296212911605835"
+    },
+    "u065": {
+      "meta": {},
+      "source_id": "gfp-source-row-01508",
+      "target": "3.260867118835449"
+    },
+    "u066": {
+      "meta": {},
+      "source_id": "gfp-source-row-01539",
+      "target": "3.513453960418701"
+    },
+    "u067": {
+      "meta": {},
+      "source_id": "gfp-source-row-01546",
+      "target": "1.303605318069458"
+    },
+    "u068": {
+      "meta": {},
+      "source_id": "gfp-source-row-01558",
+      "target": "1.301029920578003"
+    },
+    "u069": {
+      "meta": {},
+      "source_id": "gfp-source-row-01655",
+      "target": "3.273678779602051"
+    },
+    "u070": {
+      "meta": {},
+      "source_id": "gfp-source-row-01692",
+      "target": "2.861882209777832"
+    },
+    "u071": {
+      "meta": {},
+      "source_id": "gfp-source-row-01743",
+      "target": "1.3010668754577637"
+    },
+    "u072": {
+      "meta": {},
+      "source_id": "gfp-source-row-01808",
+      "target": "1.5593132972717285"
+    },
+    "u073": {
+      "meta": {},
+      "source_id": "gfp-source-row-01825",
+      "target": "1.7045948505401611"
+    },
+    "u074": {
+      "meta": {},
+      "source_id": "gfp-source-row-01868",
+      "target": "1.4861454963684082"
+    },
+    "u075": {
+      "meta": {},
+      "source_id": "gfp-source-row-01870",
+      "target": "1.3426939249038696"
+    },
+    "u076": {
+      "meta": {},
+      "source_id": "gfp-source-row-01975",
+      "target": "3.008162498474121"
+    },
+    "u077": {
+      "meta": {},
+      "source_id": "gfp-source-row-01994",
+      "target": "1.4912327527999878"
+    },
+    "u078": {
+      "meta": {},
+      "source_id": "gfp-source-row-02034",
+      "target": "3.395451307296753"
+    },
+    "u079": {
+      "meta": {},
+      "source_id": "gfp-source-row-02091",
+      "target": "1.3010309934616089"
+    },
+    "u080": {
+      "meta": {},
+      "source_id": "gfp-source-row-02111",
+      "target": "1.5216147899627686"
+    },
+    "u081": {
+      "meta": {},
+      "source_id": "gfp-source-row-02320",
+      "target": "1.6125726699829102"
+    },
+    "u082": {
+      "meta": {},
+      "source_id": "gfp-source-row-02425",
+      "target": "3.564007043838501"
+    },
+    "u083": {
+      "meta": {},
+      "source_id": "gfp-source-row-02429",
+      "target": "1.562281847000122"
+    },
+    "u084": {
+      "meta": {},
+      "source_id": "gfp-source-row-02661",
+      "target": "1.4876594543457031"
+    },
+    "u085": {
+      "meta": {},
+      "source_id": "gfp-source-row-02712",
+      "target": "3.3372998237609863"
+    },
+    "u086": {
+      "meta": {},
+      "source_id": "gfp-source-row-02755",
+      "target": "1.7291139364242554"
+    },
+    "u087": {
+      "meta": {},
+      "source_id": "gfp-source-row-02773",
+      "target": "3.5563201904296875"
+    },
+    "u088": {
+      "meta": {},
+      "source_id": "gfp-source-row-02917",
+      "target": "1.5355464220046997"
+    },
+    "u089": {
+      "meta": {},
+      "source_id": "gfp-source-row-02950",
+      "target": "1.6246657371520996"
+    },
+    "u090": {
+      "meta": {},
+      "source_id": "gfp-source-row-02997",
+      "target": "3.498185157775879"
+    },
+    "u091": {
+      "meta": {},
+      "source_id": "gfp-source-row-03054",
+      "target": "3.474316120147705"
+    },
+    "u092": {
+      "meta": {},
+      "source_id": "gfp-source-row-03057",
+      "target": "3.4371275901794434"
+    },
+    "u093": {
+      "meta": {},
+      "source_id": "gfp-source-row-03105",
+      "target": "3.806131601333618"
+    },
+    "u094": {
+      "meta": {},
+      "source_id": "gfp-source-row-03139",
+      "target": "1.6736009120941162"
+    },
+    "u095": {
+      "meta": {},
+      "source_id": "gfp-source-row-03200",
+      "target": "1.4336713552474976"
+    },
+    "u096": {
+      "meta": {},
+      "source_id": "gfp-source-row-03256",
+      "target": "3.7694976329803467"
+    },
+    "u097": {
+      "meta": {},
+      "source_id": "gfp-source-row-03314",
+      "target": "1.3010308742523193"
+    },
+    "u098": {
+      "meta": {},
+      "source_id": "gfp-source-row-03315",
+      "target": "1.3010307550430298"
+    },
+    "u099": {
+      "meta": {},
+      "source_id": "gfp-source-row-03368",
+      "target": "1.5721057653427124"
+    },
+    "u100": {
+      "meta": {},
+      "source_id": "gfp-source-row-03459",
+      "target": "3.3824679851531982"
+    },
+    "u101": {
+      "meta": {},
+      "source_id": "gfp-source-row-03631",
+      "target": "1.6191960573196411"
+    },
+    "u102": {
+      "meta": {},
+      "source_id": "gfp-source-row-03636",
+      "target": "3.5439257621765137"
+    },
+    "u103": {
+      "meta": {},
+      "source_id": "gfp-source-row-03637",
+      "target": "1.490164875984192"
+    },
+    "u104": {
+      "meta": {},
+      "source_id": "gfp-source-row-03728",
+      "target": "1.3010305166244507"
+    },
+    "u105": {
+      "meta": {},
+      "source_id": "gfp-source-row-03746",
+      "target": "1.301030158996582"
+    },
+    "u106": {
+      "meta": {},
+      "source_id": "gfp-source-row-03892",
+      "target": "1.6597670316696167"
+    },
+    "u107": {
+      "meta": {},
+      "source_id": "gfp-source-row-03902",
+      "target": "1.5620533227920532"
+    },
+    "u108": {
+      "meta": {},
+      "source_id": "gfp-source-row-03913",
+      "target": "1.3010300397872925"
+    },
+    "u109": {
+      "meta": {},
+      "source_id": "gfp-source-row-03925",
+      "target": "3.6939027309417725"
+    },
+    "u110": {
+      "meta": {},
+      "source_id": "gfp-source-row-03983",
+      "target": "1.3034374713897705"
+    },
+    "u111": {
+      "meta": {},
+      "source_id": "gfp-source-row-04025",
+      "target": "1.5399668216705322"
+    },
+    "u112": {
+      "meta": {},
+      "source_id": "gfp-source-row-04152",
+      "target": "3.3016889095306396"
+    },
+    "u113": {
+      "meta": {},
+      "source_id": "gfp-source-row-04162",
+      "target": "1.301029920578003"
+    },
+    "u114": {
+      "meta": {},
+      "source_id": "gfp-source-row-04198",
+      "target": "1.3010298013687134"
+    },
+    "u115": {
+      "meta": {},
+      "source_id": "gfp-source-row-04263",
+      "target": "1.3039472103118896"
+    },
+    "u116": {
+      "meta": {},
+      "source_id": "gfp-source-row-04301",
+      "target": "1.6399853229522705"
+    },
+    "u117": {
+      "meta": {},
+      "source_id": "gfp-source-row-04333",
+      "target": "3.8041818141937256"
+    },
+    "u118": {
+      "meta": {},
+      "source_id": "gfp-source-row-04458",
+      "target": "1.3010300397872925"
+    },
+    "u119": {
+      "meta": {},
+      "source_id": "gfp-source-row-04506",
+      "target": "1.3010300397872925"
+    },
+    "u120": {
+      "meta": {},
+      "source_id": "gfp-source-row-04557",
+      "target": "3.522984743118286"
+    },
+    "u121": {
+      "meta": {},
+      "source_id": "gfp-source-row-04793",
+      "target": "3.597791910171509"
+    },
+    "u122": {
+      "meta": {},
+      "source_id": "gfp-source-row-04918",
+      "target": "1.3010305166244507"
+    },
+    "u123": {
+      "meta": {},
+      "source_id": "gfp-source-row-05032",
+      "target": "3.666823625564575"
+    },
+    "u124": {
+      "meta": {},
+      "source_id": "gfp-source-row-05088",
+      "target": "1.3010300397872925"
+    },
+    "u125": {
+      "meta": {},
+      "source_id": "gfp-source-row-05195",
+      "target": "1.3013968467712402"
+    },
+    "u126": {
+      "meta": {},
+      "source_id": "gfp-source-row-05248",
+      "target": "1.3040368556976318"
+    },
+    "u127": {
+      "meta": {},
+      "source_id": "gfp-source-row-05250",
+      "target": "1.3010300397872925"
+    },
+    "u128": {
+      "meta": {},
+      "source_id": "gfp-source-row-05261",
+      "target": "1.3052634000778198"
+    },
+    "u129": {
+      "meta": {},
+      "source_id": "gfp-source-row-05359",
+      "target": "1.3597785234451294"
+    },
+    "u130": {
+      "meta": {},
+      "source_id": "gfp-source-row-05433",
+      "target": "1.7186107635498047"
+    },
+    "u131": {
+      "meta": {},
+      "source_id": "gfp-source-row-05540",
+      "target": "1.6324440240859985"
+    },
+    "u132": {
+      "meta": {},
+      "source_id": "gfp-source-row-05554",
+      "target": "1.301029920578003"
+    },
+    "u133": {
+      "meta": {},
+      "source_id": "gfp-source-row-05595",
+      "target": "1.3745073080062866"
+    },
+    "u134": {
+      "meta": {},
+      "source_id": "gfp-source-row-05632",
+      "target": "1.478531837463379"
+    },
+    "u135": {
+      "meta": {},
+      "source_id": "gfp-source-row-05692",
+      "target": "1.4703140258789062"
+    },
+    "u136": {
+      "meta": {},
+      "source_id": "gfp-source-row-05884",
+      "target": "1.3023223876953125"
+    },
+    "u137": {
+      "meta": {},
+      "source_id": "gfp-source-row-06006",
+      "target": "3.558866500854492"
+    },
+    "u138": {
+      "meta": {},
+      "source_id": "gfp-source-row-06097",
+      "target": "3.734534502029419"
+    },
+    "u139": {
+      "meta": {},
+      "source_id": "gfp-source-row-06098",
+      "target": "1.3010305166244507"
+    },
+    "u140": {
+      "meta": {},
+      "source_id": "gfp-source-row-06103",
+      "target": "3.592625379562378"
+    },
+    "u141": {
+      "meta": {},
+      "source_id": "gfp-source-row-06135",
+      "target": "1.4254659414291382"
+    },
+    "u142": {
+      "meta": {},
+      "source_id": "gfp-source-row-06169",
+      "target": "3.1964964866638184"
+    },
+    "u143": {
+      "meta": {},
+      "source_id": "gfp-source-row-06217",
+      "target": "1.3010306358337402"
+    },
+    "u144": {
+      "meta": {},
+      "source_id": "gfp-source-row-06325",
+      "target": "1.3010313510894775"
+    },
+    "u145": {
+      "meta": {},
+      "source_id": "gfp-source-row-06431",
+      "target": "1.5102139711380005"
+    },
+    "u146": {
+      "meta": {},
+      "source_id": "gfp-source-row-06511",
+      "target": "1.304871916770935"
+    },
+    "u147": {
+      "meta": {},
+      "source_id": "gfp-source-row-06522",
+      "target": "1.3002779483795166"
+    },
+    "u148": {
+      "meta": {},
+      "source_id": "gfp-source-row-06611",
+      "target": "1.3010317087173462"
+    },
+    "u149": {
+      "meta": {},
+      "source_id": "gfp-source-row-06632",
+      "target": "1.6444101333618164"
+    },
+    "u150": {
+      "meta": {},
+      "source_id": "gfp-source-row-06679",
+      "target": "1.526553750038147"
+    },
+    "u151": {
+      "meta": {},
+      "source_id": "gfp-source-row-06890",
+      "target": "1.3013103008270264"
+    },
+    "u152": {
+      "meta": {},
+      "source_id": "gfp-source-row-06906",
+      "target": "1.44290292263031"
+    },
+    "u153": {
+      "meta": {},
+      "source_id": "gfp-source-row-06985",
+      "target": "1.4376752376556396"
+    },
+    "u154": {
+      "meta": {},
+      "source_id": "gfp-source-row-07042",
+      "target": "3.408698320388794"
+    },
+    "u155": {
+      "meta": {},
+      "source_id": "gfp-source-row-07063",
+      "target": "1.3010300397872925"
+    },
+    "u156": {
+      "meta": {},
+      "source_id": "gfp-source-row-07075",
+      "target": "1.5586771965026855"
+    },
+    "u157": {
+      "meta": {},
+      "source_id": "gfp-source-row-07288",
+      "target": "1.725821614265442"
+    },
+    "u158": {
+      "meta": {},
+      "source_id": "gfp-source-row-07317",
+      "target": "1.3013830184936523"
+    },
+    "u159": {
+      "meta": {},
+      "source_id": "gfp-source-row-07332",
+      "target": "1.4281175136566162"
+    },
+    "u160": {
+      "meta": {},
+      "source_id": "gfp-source-row-07362",
+      "target": "1.4530458450317383"
+    },
+    "u161": {
+      "meta": {},
+      "source_id": "gfp-source-row-07467",
+      "target": "1.4261835813522339"
+    },
+    "u162": {
+      "meta": {},
+      "source_id": "gfp-source-row-07517",
+      "target": "1.73349130153656"
+    },
+    "u163": {
+      "meta": {},
+      "source_id": "gfp-source-row-07652",
+      "target": "1.6294111013412476"
+    },
+    "u164": {
+      "meta": {},
+      "source_id": "gfp-source-row-07721",
+      "target": "1.606589436531067"
+    },
+    "u165": {
+      "meta": {},
+      "source_id": "gfp-source-row-07746",
+      "target": "1.301029920578003"
+    },
+    "u166": {
+      "meta": {},
+      "source_id": "gfp-source-row-07809",
+      "target": "1.3010307550430298"
+    },
+    "u167": {
+      "meta": {},
+      "source_id": "gfp-source-row-07934",
+      "target": "1.5553374290466309"
+    },
+    "u168": {
+      "meta": {},
+      "source_id": "gfp-source-row-07978",
+      "target": "3.393340587615967"
+    },
+    "u169": {
+      "meta": {},
+      "source_id": "gfp-source-row-08050",
+      "target": "3.3101584911346436"
+    },
+    "u170": {
+      "meta": {},
+      "source_id": "gfp-source-row-08065",
+      "target": "3.8105344772338867"
+    },
+    "u171": {
+      "meta": {},
+      "source_id": "gfp-source-row-08163",
+      "target": "1.5601869821548462"
+    },
+    "u172": {
+      "meta": {},
+      "source_id": "gfp-source-row-08180",
+      "target": "1.4513134956359863"
+    },
+    "u173": {
+      "meta": {},
+      "source_id": "gfp-source-row-08187",
+      "target": "1.3010300397872925"
+    },
+    "u174": {
+      "meta": {},
+      "source_id": "gfp-source-row-08251",
+      "target": "3.51546311378479"
+    },
+    "u175": {
+      "meta": {},
+      "source_id": "gfp-source-row-08306",
+      "target": "2.6910483837127686"
+    },
+    "u176": {
+      "meta": {},
+      "source_id": "gfp-source-row-08519",
+      "target": "1.6007437705993652"
+    },
+    "u177": {
+      "meta": {},
+      "source_id": "gfp-source-row-08537",
+      "target": "1.3034000396728516"
+    },
+    "u178": {
+      "meta": {},
+      "source_id": "gfp-source-row-08562",
+      "target": "1.301031470298767"
+    },
+    "u179": {
+      "meta": {},
+      "source_id": "gfp-source-row-08645",
+      "target": "3.7238333225250244"
+    },
+    "u180": {
+      "meta": {},
+      "source_id": "gfp-source-row-08672",
+      "target": "1.5573811531066895"
+    },
+    "u181": {
+      "meta": {},
+      "source_id": "gfp-source-row-08694",
+      "target": "1.3010311126708984"
+    },
+    "u182": {
+      "meta": {},
+      "source_id": "gfp-source-row-08790",
+      "target": "1.4899505376815796"
+    },
+    "u183": {
+      "meta": {},
+      "source_id": "gfp-source-row-08823",
+      "target": "1.5978858470916748"
+    },
+    "u184": {
+      "meta": {},
+      "source_id": "gfp-source-row-08864",
+      "target": "1.5478909015655518"
+    },
+    "u185": {
+      "meta": {},
+      "source_id": "gfp-source-row-08882",
+      "target": "3.3805270195007324"
+    },
+    "u186": {
+      "meta": {},
+      "source_id": "gfp-source-row-08913",
+      "target": "1.3010319471359253"
+    },
+    "u187": {
+      "meta": {},
+      "source_id": "gfp-source-row-08914",
+      "target": "1.301029920578003"
+    },
+    "u188": {
+      "meta": {},
+      "source_id": "gfp-source-row-08932",
+      "target": "1.301030158996582"
+    },
+    "u189": {
+      "meta": {},
+      "source_id": "gfp-source-row-09077",
+      "target": "3.524653673171997"
+    },
+    "u190": {
+      "meta": {},
+      "source_id": "gfp-source-row-09241",
+      "target": "1.2974402904510498"
+    },
+    "u191": {
+      "meta": {},
+      "source_id": "gfp-source-row-09253",
+      "target": "3.51023006439209"
+    },
+    "u192": {
+      "meta": {},
+      "source_id": "gfp-source-row-09298",
+      "target": "3.571037530899048"
+    },
+    "u193": {
+      "meta": {},
+      "source_id": "gfp-source-row-09390",
+      "target": "1.301029920578003"
+    },
+    "u194": {
+      "meta": {},
+      "source_id": "gfp-source-row-09436",
+      "target": "3.3809685707092285"
+    },
+    "u195": {
+      "meta": {},
+      "source_id": "gfp-source-row-09445",
+      "target": "3.7683162689208984"
+    },
+    "u196": {
+      "meta": {},
+      "source_id": "gfp-source-row-09448",
+      "target": "1.3010308742523193"
+    },
+    "u197": {
+      "meta": {},
+      "source_id": "gfp-source-row-09487",
+      "target": "1.3010300397872925"
+    },
+    "u198": {
+      "meta": {},
+      "source_id": "gfp-source-row-09534",
+      "target": "3.4476847648620605"
+    },
+    "u199": {
+      "meta": {},
+      "source_id": "gfp-source-row-09551",
+      "target": "1.3054957389831543"
+    },
+    "u200": {
+      "meta": {},
+      "source_id": "gfp-source-row-09667",
+      "target": "3.259354829788208"
+    },
+    "u201": {
+      "meta": {},
+      "source_id": "gfp-source-row-09779",
+      "target": "2.7134132385253906"
+    },
+    "u202": {
+      "meta": {},
+      "source_id": "gfp-source-row-09812",
+      "target": "1.3013063669204712"
+    },
+    "u203": {
+      "meta": {},
+      "source_id": "gfp-source-row-09823",
+      "target": "3.657262086868286"
+    },
+    "u204": {
+      "meta": {},
+      "source_id": "gfp-source-row-09855",
+      "target": "3.6516246795654297"
+    },
+    "u205": {
+      "meta": {},
+      "source_id": "gfp-source-row-09893",
+      "target": "1.5004258155822754"
+    },
+    "u206": {
+      "meta": {},
+      "source_id": "gfp-source-row-09916",
+      "target": "3.6998376846313477"
+    },
+    "u207": {
+      "meta": {},
+      "source_id": "gfp-source-row-09945",
+      "target": "3.1380088329315186"
+    },
+    "u208": {
+      "meta": {},
+      "source_id": "gfp-source-row-10043",
+      "target": "3.608046770095825"
+    },
+    "u209": {
+      "meta": {},
+      "source_id": "gfp-source-row-10051",
+      "target": "3.7587764263153076"
+    },
+    "u210": {
+      "meta": {},
+      "source_id": "gfp-source-row-10081",
+      "target": "1.6197056770324707"
+    },
+    "u211": {
+      "meta": {},
+      "source_id": "gfp-source-row-10117",
+      "target": "1.7336360216140747"
+    },
+    "u212": {
+      "meta": {},
+      "source_id": "gfp-source-row-10142",
+      "target": "1.3010319471359253"
+    },
+    "u213": {
+      "meta": {},
+      "source_id": "gfp-source-row-10305",
+      "target": "1.3010300397872925"
+    },
+    "u214": {
+      "meta": {},
+      "source_id": "gfp-source-row-10390",
+      "target": "1.5954186916351318"
+    },
+    "u215": {
+      "meta": {},
+      "source_id": "gfp-source-row-10412",
+      "target": "1.5287041664123535"
+    },
+    "u216": {
+      "meta": {},
+      "source_id": "gfp-source-row-10425",
+      "target": "1.301029920578003"
+    },
+    "u217": {
+      "meta": {},
+      "source_id": "gfp-source-row-10441",
+      "target": "1.3010300397872925"
+    },
+    "u218": {
+      "meta": {},
+      "source_id": "gfp-source-row-10556",
+      "target": "1.3035595417022705"
+    },
+    "u219": {
+      "meta": {},
+      "source_id": "gfp-source-row-10610",
+      "target": "1.3028689622879028"
+    },
+    "u220": {
+      "meta": {},
+      "source_id": "gfp-source-row-10635",
+      "target": "3.623505115509033"
+    },
+    "u221": {
+      "meta": {},
+      "source_id": "gfp-source-row-10663",
+      "target": "3.197314977645874"
+    },
+    "u222": {
+      "meta": {},
+      "source_id": "gfp-source-row-10720",
+      "target": "1.6002182960510254"
+    },
+    "u223": {
+      "meta": {},
+      "source_id": "gfp-source-row-10810",
+      "target": "2.992424249649048"
+    },
+    "u224": {
+      "meta": {},
+      "source_id": "gfp-source-row-10830",
+      "target": "3.633357524871826"
+    },
+    "u225": {
+      "meta": {},
+      "source_id": "gfp-source-row-10843",
+      "target": "3.0285534858703613"
+    },
+    "u226": {
+      "meta": {},
+      "source_id": "gfp-source-row-10897",
+      "target": "3.115739107131958"
+    },
+    "u227": {
+      "meta": {},
+      "source_id": "gfp-source-row-10938",
+      "target": "1.3017665147781372"
+    },
+    "u228": {
+      "meta": {},
+      "source_id": "gfp-source-row-10970",
+      "target": "1.3009557723999023"
+    },
+    "u229": {
+      "meta": {},
+      "source_id": "gfp-source-row-10974",
+      "target": "1.3010821342468262"
+    },
+    "u230": {
+      "meta": {},
+      "source_id": "gfp-source-row-11040",
+      "target": "3.3340578079223633"
+    },
+    "u231": {
+      "meta": {},
+      "source_id": "gfp-source-row-11139",
+      "target": "3.3885953426361084"
+    },
+    "u232": {
+      "meta": {},
+      "source_id": "gfp-source-row-11228",
+      "target": "3.6980984210968018"
+    },
+    "u233": {
+      "meta": {},
+      "source_id": "gfp-source-row-11534",
+      "target": "3.146888017654419"
+    },
+    "u234": {
+      "meta": {},
+      "source_id": "gfp-source-row-11565",
+      "target": "3.794710397720337"
+    },
+    "u235": {
+      "meta": {},
+      "source_id": "gfp-source-row-11615",
+      "target": "3.7251126766204834"
+    },
+    "u236": {
+      "meta": {},
+      "source_id": "gfp-source-row-11627",
+      "target": "1.5449198484420776"
+    },
+    "u237": {
+      "meta": {},
+      "source_id": "gfp-source-row-11696",
+      "target": "3.5242104530334473"
+    },
+    "u238": {
+      "meta": {},
+      "source_id": "gfp-source-row-11823",
+      "target": "3.371971368789673"
+    },
+    "u239": {
+      "meta": {},
+      "source_id": "gfp-source-row-11843",
+      "target": "1.4283127784729004"
+    },
+    "u240": {
+      "meta": {},
+      "source_id": "gfp-source-row-11859",
+      "target": "2.951916217803955"
+    },
+    "u241": {
+      "meta": {},
+      "source_id": "gfp-source-row-11885",
+      "target": "1.3019475936889648"
+    },
+    "u242": {
+      "meta": {},
+      "source_id": "gfp-source-row-12061",
+      "target": "1.2960108518600464"
+    },
+    "u243": {
+      "meta": {},
+      "source_id": "gfp-source-row-12135",
+      "target": "1.300024151802063"
+    },
+    "u244": {
+      "meta": {},
+      "source_id": "gfp-source-row-12307",
+      "target": "3.2510128021240234"
+    },
+    "u245": {
+      "meta": {},
+      "source_id": "gfp-source-row-12385",
+      "target": "3.508740186691284"
+    },
+    "u246": {
+      "meta": {},
+      "source_id": "gfp-source-row-12400",
+      "target": "3.750865936279297"
+    },
+    "u247": {
+      "meta": {},
+      "source_id": "gfp-source-row-12518",
+      "target": "3.301669120788574"
+    },
+    "u248": {
+      "meta": {},
+      "source_id": "gfp-source-row-12551",
+      "target": "1.3010482788085938"
+    },
+    "u249": {
+      "meta": {},
+      "source_id": "gfp-source-row-12612",
+      "target": "1.5826364755630493"
+    },
+    "u250": {
+      "meta": {},
+      "source_id": "gfp-source-row-12685",
+      "target": "3.4490103721618652"
+    },
+    "u251": {
+      "meta": {},
+      "source_id": "gfp-source-row-12696",
+      "target": "3.7295336723327637"
+    },
+    "u252": {
+      "meta": {},
+      "source_id": "gfp-source-row-12724",
+      "target": "1.3012549877166748"
+    },
+    "u253": {
+      "meta": {},
+      "source_id": "gfp-source-row-12753",
+      "target": "1.3017842769622803"
+    },
+    "u254": {
+      "meta": {},
+      "source_id": "gfp-source-row-12764",
+      "target": "3.5549468994140625"
+    },
+    "u255": {
+      "meta": {},
+      "source_id": "gfp-source-row-12797",
+      "target": "1.6831285953521729"
+    },
+    "u256": {
+      "meta": {},
+      "source_id": "gfp-source-row-12798",
+      "target": "1.8656389713287354"
+    },
+    "u257": {
+      "meta": {},
+      "source_id": "gfp-source-row-12896",
+      "target": "1.8293460607528687"
+    },
+    "u258": {
+      "meta": {},
+      "source_id": "gfp-source-row-12903",
+      "target": "1.6213725805282593"
+    },
+    "u259": {
+      "meta": {},
+      "source_id": "gfp-source-row-12911",
+      "target": "3.7964651584625244"
+    },
+    "u260": {
+      "meta": {},
+      "source_id": "gfp-source-row-12959",
+      "target": "1.303228735923767"
+    },
+    "u261": {
+      "meta": {},
+      "source_id": "gfp-source-row-12981",
+      "target": "3.593508243560791"
+    },
+    "u262": {
+      "meta": {},
+      "source_id": "gfp-source-row-12995",
+      "target": "3.4084632396698"
+    },
+    "u263": {
+      "meta": {},
+      "source_id": "gfp-source-row-13198",
+      "target": "3.7156245708465576"
+    },
+    "u264": {
+      "meta": {},
+      "source_id": "gfp-source-row-13209",
+      "target": "1.3018511533737183"
+    },
+    "u265": {
+      "meta": {},
+      "source_id": "gfp-source-row-13215",
+      "target": "3.3423540592193604"
+    },
+    "u266": {
+      "meta": {},
+      "source_id": "gfp-source-row-13221",
+      "target": "1.35688316822052"
+    },
+    "u267": {
+      "meta": {},
+      "source_id": "gfp-source-row-13252",
+      "target": "1.3027961254119873"
+    },
+    "u268": {
+      "meta": {},
+      "source_id": "gfp-source-row-13269",
+      "target": "3.55263090133667"
+    },
+    "u269": {
+      "meta": {},
+      "source_id": "gfp-source-row-13357",
+      "target": "1.3010300397872925"
+    },
+    "u270": {
+      "meta": {},
+      "source_id": "gfp-source-row-13404",
+      "target": "1.301029920578003"
+    },
+    "u271": {
+      "meta": {},
+      "source_id": "gfp-source-row-13445",
+      "target": "1.301073670387268"
+    },
+    "u272": {
+      "meta": {},
+      "source_id": "gfp-source-row-13564",
+      "target": "3.6592636108398438"
+    },
+    "u273": {
+      "meta": {},
+      "source_id": "gfp-source-row-13591",
+      "target": "3.431014060974121"
+    },
+    "u274": {
+      "meta": {},
+      "source_id": "gfp-source-row-13735",
+      "target": "3.2582008838653564"
+    },
+    "u275": {
+      "meta": {},
+      "source_id": "gfp-source-row-13752",
+      "target": "1.3010300397872925"
+    },
+    "u276": {
+      "meta": {},
+      "source_id": "gfp-source-row-13764",
+      "target": "1.3010309934616089"
+    },
+    "u277": {
+      "meta": {},
+      "source_id": "gfp-source-row-13829",
+      "target": "1.419884204864502"
+    },
+    "u278": {
+      "meta": {},
+      "source_id": "gfp-source-row-13860",
+      "target": "1.5642913579940796"
+    },
+    "u279": {
+      "meta": {},
+      "source_id": "gfp-source-row-13930",
+      "target": "1.3010300397872925"
+    },
+    "u280": {
+      "meta": {},
+      "source_id": "gfp-source-row-13971",
+      "target": "1.5058263540267944"
+    },
+    "u281": {
+      "meta": {},
+      "source_id": "gfp-source-row-14045",
+      "target": "1.375200867652893"
+    },
+    "u282": {
+      "meta": {},
+      "source_id": "gfp-source-row-14185",
+      "target": "3.2516698837280273"
+    },
+    "u283": {
+      "meta": {},
+      "source_id": "gfp-source-row-14195",
+      "target": "1.570024847984314"
+    },
+    "u284": {
+      "meta": {},
+      "source_id": "gfp-source-row-14215",
+      "target": "3.5653131008148193"
+    },
+    "u285": {
+      "meta": {},
+      "source_id": "gfp-source-row-14295",
+      "target": "3.347895383834839"
+    },
+    "u286": {
+      "meta": {},
+      "source_id": "gfp-source-row-14301",
+      "target": "1.4272369146347046"
+    },
+    "u287": {
+      "meta": {},
+      "source_id": "gfp-source-row-14425",
+      "target": "3.4859771728515625"
+    },
+    "u288": {
+      "meta": {},
+      "source_id": "gfp-source-row-14452",
+      "target": "3.3864011764526367"
+    },
+    "u289": {
+      "meta": {},
+      "source_id": "gfp-source-row-14689",
+      "target": "3.1286253929138184"
+    },
+    "u290": {
+      "meta": {},
+      "source_id": "gfp-source-row-14694",
+      "target": "1.5952730178833008"
+    },
+    "u291": {
+      "meta": {},
+      "source_id": "gfp-source-row-14697",
+      "target": "1.4398328065872192"
+    },
+    "u292": {
+      "meta": {},
+      "source_id": "gfp-source-row-14727",
+      "target": "1.7556589841842651"
+    },
+    "u293": {
+      "meta": {},
+      "source_id": "gfp-source-row-14928",
+      "target": "1.301100254058838"
+    },
+    "u294": {
+      "meta": {},
+      "source_id": "gfp-source-row-14975",
+      "target": "1.3010668754577637"
+    },
+    "u295": {
+      "meta": {},
+      "source_id": "gfp-source-row-15173",
+      "target": "1.3010303974151611"
+    },
+    "u296": {
+      "meta": {},
+      "source_id": "gfp-source-row-15234",
+      "target": "1.572901725769043"
+    },
+    "u297": {
+      "meta": {},
+      "source_id": "gfp-source-row-15312",
+      "target": "1.5331919193267822"
+    },
+    "u298": {
+      "meta": {},
+      "source_id": "gfp-source-row-15358",
+      "target": "1.3010300397872925"
+    },
+    "u299": {
+      "meta": {},
+      "source_id": "gfp-source-row-15363",
+      "target": "1.4183948040008545"
+    },
+    "u300": {
+      "meta": {},
+      "source_id": "gfp-source-row-15454",
+      "target": "2.1632027626037598"
+    },
+    "u301": {
+      "meta": {},
+      "source_id": "gfp-source-row-15460",
+      "target": "3.46983003616333"
+    },
+    "u302": {
+      "meta": {},
+      "source_id": "gfp-source-row-15490",
+      "target": "1.406449317932129"
+    },
+    "u303": {
+      "meta": {},
+      "source_id": "gfp-source-row-15659",
+      "target": "1.50406014919281"
+    },
+    "u304": {
+      "meta": {},
+      "source_id": "gfp-source-row-15953",
+      "target": "1.6605600118637085"
+    },
+    "u305": {
+      "meta": {},
+      "source_id": "gfp-source-row-15963",
+      "target": "3.117248296737671"
+    },
+    "u306": {
+      "meta": {},
+      "source_id": "gfp-source-row-16046",
+      "target": "1.2997478246688843"
+    },
+    "u307": {
+      "meta": {},
+      "source_id": "gfp-source-row-16080",
+      "target": "1.8080693483352661"
+    },
+    "u308": {
+      "meta": {},
+      "source_id": "gfp-source-row-16158",
+      "target": "1.5807952880859375"
+    },
+    "u309": {
+      "meta": {},
+      "source_id": "gfp-source-row-16193",
+      "target": "1.3115488290786743"
+    },
+    "u310": {
+      "meta": {},
+      "source_id": "gfp-source-row-16205",
+      "target": "1.3010300397872925"
+    },
+    "u311": {
+      "meta": {},
+      "source_id": "gfp-source-row-16228",
+      "target": "1.7266111373901367"
+    },
+    "u312": {
+      "meta": {},
+      "source_id": "gfp-source-row-16283",
+      "target": "1.3010300397872925"
+    },
+    "u313": {
+      "meta": {},
+      "source_id": "gfp-source-row-16287",
+      "target": "1.3010308742523193"
+    },
+    "u314": {
+      "meta": {},
+      "source_id": "gfp-source-row-16473",
+      "target": "1.2985326051712036"
+    },
+    "u315": {
+      "meta": {},
+      "source_id": "gfp-source-row-16506",
+      "target": "1.301031470298767"
+    },
+    "u316": {
+      "meta": {},
+      "source_id": "gfp-source-row-16546",
+      "target": "1.3008623123168945"
+    },
+    "u317": {
+      "meta": {},
+      "source_id": "gfp-source-row-16590",
+      "target": "1.3010982275009155"
+    },
+    "u318": {
+      "meta": {},
+      "source_id": "gfp-source-row-16629",
+      "target": "1.301029920578003"
+    },
+    "u319": {
+      "meta": {},
+      "source_id": "gfp-source-row-16732",
+      "target": "1.6086111068725586"
+    },
+    "u320": {
+      "meta": {},
+      "source_id": "gfp-source-row-16808",
+      "target": "3.6840031147003174"
+    },
+    "u321": {
+      "meta": {},
+      "source_id": "gfp-source-row-16945",
+      "target": "1.3010300397872925"
+    },
+    "u322": {
+      "meta": {},
+      "source_id": "gfp-source-row-17002",
+      "target": "1.301029920578003"
+    },
+    "u323": {
+      "meta": {},
+      "source_id": "gfp-source-row-17014",
+      "target": "1.3010530471801758"
+    },
+    "u324": {
+      "meta": {},
+      "source_id": "gfp-source-row-17017",
+      "target": "1.4979631900787354"
+    },
+    "u325": {
+      "meta": {},
+      "source_id": "gfp-source-row-17220",
+      "target": "1.4389369487762451"
+    },
+    "u326": {
+      "meta": {},
+      "source_id": "gfp-source-row-17337",
+      "target": "1.3012982606887817"
+    },
+    "u327": {
+      "meta": {},
+      "source_id": "gfp-source-row-17340",
+      "target": "1.5036348104476929"
+    },
+    "u328": {
+      "meta": {},
+      "source_id": "gfp-source-row-17542",
+      "target": "3.1341121196746826"
+    },
+    "u329": {
+      "meta": {},
+      "source_id": "gfp-source-row-17632",
+      "target": "3.191312074661255"
+    },
+    "u330": {
+      "meta": {},
+      "source_id": "gfp-source-row-17696",
+      "target": "1.4584293365478516"
+    },
+    "u331": {
+      "meta": {},
+      "source_id": "gfp-source-row-17721",
+      "target": "1.3010305166244507"
+    },
+    "u332": {
+      "meta": {},
+      "source_id": "gfp-source-row-17834",
+      "target": "3.5647518634796143"
+    },
+    "u333": {
+      "meta": {},
+      "source_id": "gfp-source-row-17838",
+      "target": "3.5547540187835693"
+    },
+    "u334": {
+      "meta": {},
+      "source_id": "gfp-source-row-17886",
+      "target": "1.3183552026748657"
+    },
+    "u335": {
+      "meta": {},
+      "source_id": "gfp-source-row-17888",
+      "target": "1.467712163925171"
+    },
+    "u336": {
+      "meta": {},
+      "source_id": "gfp-source-row-18060",
+      "target": "3.671205997467041"
+    },
+    "u337": {
+      "meta": {},
+      "source_id": "gfp-source-row-18061",
+      "target": "3.5121142864227295"
+    },
+    "u338": {
+      "meta": {},
+      "source_id": "gfp-source-row-18140",
+      "target": "3.259354829788208"
+    },
+    "u339": {
+      "meta": {},
+      "source_id": "gfp-source-row-18144",
+      "target": "1.7094388008117676"
+    },
+    "u340": {
+      "meta": {},
+      "source_id": "gfp-source-row-18220",
+      "target": "3.4818007946014404"
+    },
+    "u341": {
+      "meta": {},
+      "source_id": "gfp-source-row-18356",
+      "target": "1.3792389631271362"
+    },
+    "u342": {
+      "meta": {},
+      "source_id": "gfp-source-row-18390",
+      "target": "3.774648904800415"
+    },
+    "u343": {
+      "meta": {},
+      "source_id": "gfp-source-row-18513",
+      "target": "1.3943885564804077"
+    },
+    "u344": {
+      "meta": {},
+      "source_id": "gfp-source-row-18535",
+      "target": "1.3010298013687134"
+    },
+    "u345": {
+      "meta": {},
+      "source_id": "gfp-source-row-18548",
+      "target": "3.3347322940826416"
+    },
+    "u346": {
+      "meta": {},
+      "source_id": "gfp-source-row-18581",
+      "target": "1.3010540008544922"
+    },
+    "u347": {
+      "meta": {},
+      "source_id": "gfp-source-row-18662",
+      "target": "1.7371242046356201"
+    },
+    "u348": {
+      "meta": {},
+      "source_id": "gfp-source-row-18722",
+      "target": "1.5185352563858032"
+    },
+    "u349": {
+      "meta": {},
+      "source_id": "gfp-source-row-18748",
+      "target": "1.3029264211654663"
+    },
+    "u350": {
+      "meta": {},
+      "source_id": "gfp-source-row-18755",
+      "target": "1.548964262008667"
+    },
+    "u351": {
+      "meta": {},
+      "source_id": "gfp-source-row-18770",
+      "target": "1.4809412956237793"
+    },
+    "u352": {
+      "meta": {},
+      "source_id": "gfp-source-row-18812",
+      "target": "1.3010300397872925"
+    },
+    "u353": {
+      "meta": {},
+      "source_id": "gfp-source-row-18838",
+      "target": "1.3015961647033691"
+    },
+    "u354": {
+      "meta": {},
+      "source_id": "gfp-source-row-18892",
+      "target": "1.3010311126708984"
+    },
+    "u355": {
+      "meta": {},
+      "source_id": "gfp-source-row-18960",
+      "target": "1.3043484687805176"
+    },
+    "u356": {
+      "meta": {},
+      "source_id": "gfp-source-row-19109",
+      "target": "1.5386825799942017"
+    },
+    "u357": {
+      "meta": {},
+      "source_id": "gfp-source-row-19132",
+      "target": "1.401289463043213"
+    },
+    "u358": {
+      "meta": {},
+      "source_id": "gfp-source-row-19200",
+      "target": "1.3010300397872925"
+    },
+    "u359": {
+      "meta": {},
+      "source_id": "gfp-source-row-19234",
+      "target": "3.6042981147766113"
+    },
+    "u360": {
+      "meta": {},
+      "source_id": "gfp-source-row-19335",
+      "target": "1.3010320663452148"
+    },
+    "u361": {
+      "meta": {},
+      "source_id": "gfp-source-row-19347",
+      "target": "1.3022774457931519"
+    },
+    "u362": {
+      "meta": {},
+      "source_id": "gfp-source-row-19380",
+      "target": "1.5986446142196655"
+    },
+    "u363": {
+      "meta": {},
+      "source_id": "gfp-source-row-19533",
+      "target": "1.3010318279266357"
+    },
+    "u364": {
+      "meta": {},
+      "source_id": "gfp-source-row-19555",
+      "target": "1.6353561878204346"
+    },
+    "u365": {
+      "meta": {},
+      "source_id": "gfp-source-row-19662",
+      "target": "3.328712224960327"
+    },
+    "u366": {
+      "meta": {},
+      "source_id": "gfp-source-row-19685",
+      "target": "3.275419235229492"
+    },
+    "u367": {
+      "meta": {},
+      "source_id": "gfp-source-row-19788",
+      "target": "3.4764719009399414"
+    },
+    "u368": {
+      "meta": {},
+      "source_id": "gfp-source-row-19878",
+      "target": "3.71779203414917"
+    },
+    "u369": {
+      "meta": {},
+      "source_id": "gfp-source-row-19886",
+      "target": "3.5117971897125244"
+    },
+    "u370": {
+      "meta": {},
+      "source_id": "gfp-source-row-19945",
+      "target": "3.0108606815338135"
+    },
+    "u371": {
+      "meta": {},
+      "source_id": "gfp-source-row-20047",
+      "target": "1.3013509511947632"
+    },
+    "u372": {
+      "meta": {},
+      "source_id": "gfp-source-row-20179",
+      "target": "1.3640555143356323"
+    },
+    "u373": {
+      "meta": {},
+      "source_id": "gfp-source-row-20213",
+      "target": "1.5999428033828735"
+    },
+    "u374": {
+      "meta": {},
+      "source_id": "gfp-source-row-20235",
+      "target": "1.327587366104126"
+    },
+    "u375": {
+      "meta": {},
+      "source_id": "gfp-source-row-20247",
+      "target": "1.4701635837554932"
+    },
+    "u376": {
+      "meta": {},
+      "source_id": "gfp-source-row-20265",
+      "target": "1.3010300397872925"
+    },
+    "u377": {
+      "meta": {},
+      "source_id": "gfp-source-row-20334",
+      "target": "1.6459227800369263"
+    },
+    "u378": {
+      "meta": {},
+      "source_id": "gfp-source-row-20411",
+      "target": "1.6328321695327759"
+    },
+    "u379": {
+      "meta": {},
+      "source_id": "gfp-source-row-20626",
+      "target": "3.5560381412506104"
+    },
+    "u380": {
+      "meta": {},
+      "source_id": "gfp-source-row-20636",
+      "target": "1.4567441940307617"
+    },
+    "u381": {
+      "meta": {},
+      "source_id": "gfp-source-row-20690",
+      "target": "2.1415348052978516"
+    },
+    "u382": {
+      "meta": {},
+      "source_id": "gfp-source-row-20718",
+      "target": "1.5357975959777832"
+    },
+    "u383": {
+      "meta": {},
+      "source_id": "gfp-source-row-20755",
+      "target": "1.5908771753311157"
+    },
+    "u384": {
+      "meta": {},
+      "source_id": "gfp-source-row-20782",
+      "target": "1.546939492225647"
+    },
+    "u385": {
+      "meta": {},
+      "source_id": "gfp-source-row-20797",
+      "target": "1.3010300397872925"
+    },
+    "u386": {
+      "meta": {},
+      "source_id": "gfp-source-row-20830",
+      "target": "1.7670241594314575"
+    },
+    "u387": {
+      "meta": {},
+      "source_id": "gfp-source-row-20838",
+      "target": "1.6075761318206787"
+    },
+    "u388": {
+      "meta": {},
+      "source_id": "gfp-source-row-20856",
+      "target": "1.301982045173645"
+    },
+    "u389": {
+      "meta": {},
+      "source_id": "gfp-source-row-20898",
+      "target": "3.530811309814453"
+    },
+    "u390": {
+      "meta": {},
+      "source_id": "gfp-source-row-20957",
+      "target": "3.4210598468780518"
+    },
+    "u391": {
+      "meta": {},
+      "source_id": "gfp-source-row-20967",
+      "target": "3.5175540447235107"
+    },
+    "u392": {
+      "meta": {},
+      "source_id": "gfp-source-row-21018",
+      "target": "3.3515329360961914"
+    },
+    "u393": {
+      "meta": {},
+      "source_id": "gfp-source-row-21130",
+      "target": "3.4795029163360596"
+    },
+    "u394": {
+      "meta": {},
+      "source_id": "gfp-source-row-21255",
+      "target": "3.4589643478393555"
+    },
+    "u395": {
+      "meta": {},
+      "source_id": "gfp-source-row-21331",
+      "target": "3.5979037284851074"
+    },
+    "u396": {
+      "meta": {},
+      "source_id": "gfp-source-row-21338",
+      "target": "1.701368808746338"
+    },
+    "u397": {
+      "meta": {},
+      "source_id": "gfp-source-row-21388",
+      "target": "3.66890549659729"
+    },
+    "u398": {
+      "meta": {},
+      "source_id": "gfp-source-row-21413",
+      "target": "3.6779959201812744"
+    },
+    "u399": {
+      "meta": {},
+      "source_id": "gfp-source-row-21457",
+      "target": "3.1415417194366455"
+    },
+    "u400": {
+      "meta": {},
+      "source_id": "gfp-source-row-21475",
+      "target": "1.4452720880508423"
+    },
+    "u401": {
+      "meta": {},
+      "source_id": "gfp-source-row-21492",
+      "target": "1.685219645500183"
+    },
+    "u402": {
+      "meta": {},
+      "source_id": "gfp-source-row-21530",
+      "target": "1.3010300397872925"
+    },
+    "u403": {
+      "meta": {},
+      "source_id": "gfp-source-row-21601",
+      "target": "3.595372200012207"
+    },
+    "u404": {
+      "meta": {},
+      "source_id": "gfp-source-row-21605",
+      "target": "1.3010315895080566"
+    },
+    "u405": {
+      "meta": {},
+      "source_id": "gfp-source-row-21679",
+      "target": "3.441021680831909"
+    },
+    "u406": {
+      "meta": {},
+      "source_id": "gfp-source-row-21688",
+      "target": "3.464390277862549"
+    },
+    "u407": {
+      "meta": {},
+      "source_id": "gfp-source-row-21756",
+      "target": "1.4086941480636597"
+    },
+    "u408": {
+      "meta": {},
+      "source_id": "gfp-source-row-21792",
+      "target": "1.301413893699646"
+    },
+    "u409": {
+      "meta": {},
+      "source_id": "gfp-source-row-21904",
+      "target": "1.6409783363342285"
+    },
+    "u410": {
+      "meta": {},
+      "source_id": "gfp-source-row-22019",
+      "target": "1.301029920578003"
+    },
+    "u411": {
+      "meta": {},
+      "source_id": "gfp-source-row-22023",
+      "target": "1.3010300397872925"
+    },
+    "u412": {
+      "meta": {},
+      "source_id": "gfp-source-row-22072",
+      "target": "1.4965828657150269"
+    },
+    "u413": {
+      "meta": {},
+      "source_id": "gfp-source-row-22119",
+      "target": "1.3010615110397339"
+    },
+    "u414": {
+      "meta": {},
+      "source_id": "gfp-source-row-22120",
+      "target": "1.4807533025741577"
+    },
+    "u415": {
+      "meta": {},
+      "source_id": "gfp-source-row-22127",
+      "target": "3.4361767768859863"
+    },
+    "u416": {
+      "meta": {},
+      "source_id": "gfp-source-row-22128",
+      "target": "1.441331148147583"
+    },
+    "u417": {
+      "meta": {},
+      "source_id": "gfp-source-row-22139",
+      "target": "1.5412814617156982"
+    },
+    "u418": {
+      "meta": {},
+      "source_id": "gfp-source-row-22187",
+      "target": "1.6403388977050781"
+    },
+    "u419": {
+      "meta": {},
+      "source_id": "gfp-source-row-22298",
+      "target": "1.3010308742523193"
+    },
+    "u420": {
+      "meta": {},
+      "source_id": "gfp-source-row-22303",
+      "target": "1.688448429107666"
+    },
+    "u421": {
+      "meta": {},
+      "source_id": "gfp-source-row-22308",
+      "target": "1.4504278898239136"
+    },
+    "u422": {
+      "meta": {},
+      "source_id": "gfp-source-row-22456",
+      "target": "1.5912798643112183"
+    },
+    "u423": {
+      "meta": {},
+      "source_id": "gfp-source-row-22607",
+      "target": "1.9084850549697876"
+    },
+    "u424": {
+      "meta": {},
+      "source_id": "gfp-source-row-22743",
+      "target": "1.3010300397872925"
+    },
+    "u425": {
+      "meta": {},
+      "source_id": "gfp-source-row-22753",
+      "target": "3.196789264678955"
+    },
+    "u426": {
+      "meta": {},
+      "source_id": "gfp-source-row-22785",
+      "target": "1.3010295629501343"
+    },
+    "u427": {
+      "meta": {},
+      "source_id": "gfp-source-row-22829",
+      "target": "3.2849531173706055"
+    },
+    "u428": {
+      "meta": {},
+      "source_id": "gfp-source-row-22878",
+      "target": "1.2981326580047607"
+    },
+    "u429": {
+      "meta": {},
+      "source_id": "gfp-source-row-22931",
+      "target": "3.727532148361206"
+    },
+    "u430": {
+      "meta": {},
+      "source_id": "gfp-source-row-22972",
+      "target": "1.300591230392456"
+    },
+    "u431": {
+      "meta": {},
+      "source_id": "gfp-source-row-22992",
+      "target": "3.2657227516174316"
+    },
+    "u432": {
+      "meta": {},
+      "source_id": "gfp-source-row-23133",
+      "target": "3.343691825866699"
+    },
+    "u433": {
+      "meta": {},
+      "source_id": "gfp-source-row-23146",
+      "target": "3.801832675933838"
+    },
+    "u434": {
+      "meta": {},
+      "source_id": "gfp-source-row-23189",
+      "target": "1.4249998331069946"
+    },
+    "u435": {
+      "meta": {},
+      "source_id": "gfp-source-row-23230",
+      "target": "1.301031470298767"
+    },
+    "u436": {
+      "meta": {},
+      "source_id": "gfp-source-row-23239",
+      "target": "3.2603507041931152"
+    },
+    "u437": {
+      "meta": {},
+      "source_id": "gfp-source-row-23287",
+      "target": "1.764301061630249"
+    },
+    "u438": {
+      "meta": {},
+      "source_id": "gfp-source-row-23496",
+      "target": "1.3010307550430298"
+    },
+    "u439": {
+      "meta": {},
+      "source_id": "gfp-source-row-23507",
+      "target": "1.683585524559021"
+    },
+    "u440": {
+      "meta": {},
+      "source_id": "gfp-source-row-23515",
+      "target": "1.6372648477554321"
+    },
+    "u441": {
+      "meta": {},
+      "source_id": "gfp-source-row-23747",
+      "target": "1.300352931022644"
+    },
+    "u442": {
+      "meta": {},
+      "source_id": "gfp-source-row-23769",
+      "target": "1.5823720693588257"
+    },
+    "u443": {
+      "meta": {},
+      "source_id": "gfp-source-row-23789",
+      "target": "1.9786169528961182"
+    },
+    "u444": {
+      "meta": {},
+      "source_id": "gfp-source-row-23812",
+      "target": "2.0123772621154785"
+    },
+    "u445": {
+      "meta": {},
+      "source_id": "gfp-source-row-23863",
+      "target": "1.6003175973892212"
+    },
+    "u446": {
+      "meta": {},
+      "source_id": "gfp-source-row-23915",
+      "target": "1.3010306358337402"
+    },
+    "u447": {
+      "meta": {},
+      "source_id": "gfp-source-row-23920",
+      "target": "1.5048779249191284"
+    },
+    "u448": {
+      "meta": {},
+      "source_id": "gfp-source-row-23988",
+      "target": "1.3010300397872925"
+    },
+    "u449": {
+      "meta": {},
+      "source_id": "gfp-source-row-24088",
+      "target": "1.3010307550430298"
+    },
+    "u450": {
+      "meta": {},
+      "source_id": "gfp-source-row-24149",
+      "target": "1.2995450496673584"
+    },
+    "u451": {
+      "meta": {},
+      "source_id": "gfp-source-row-24207",
+      "target": "1.611220359802246"
+    },
+    "u452": {
+      "meta": {},
+      "source_id": "gfp-source-row-24292",
+      "target": "2.8859078884124756"
+    },
+    "u453": {
+      "meta": {},
+      "source_id": "gfp-source-row-24523",
+      "target": "3.70119571685791"
+    },
+    "u454": {
+      "meta": {},
+      "source_id": "gfp-source-row-24545",
+      "target": "1.301696538925171"
+    },
+    "u455": {
+      "meta": {},
+      "source_id": "gfp-source-row-24612",
+      "target": "1.4303702116012573"
+    },
+    "u456": {
+      "meta": {},
+      "source_id": "gfp-source-row-24706",
+      "target": "1.7252384424209595"
+    },
+    "u457": {
+      "meta": {},
+      "source_id": "gfp-source-row-24739",
+      "target": "1.3010300397872925"
+    },
+    "u458": {
+      "meta": {},
+      "source_id": "gfp-source-row-24769",
+      "target": "3.4931485652923584"
+    },
+    "u459": {
+      "meta": {},
+      "source_id": "gfp-source-row-24796",
+      "target": "1.4226915836334229"
+    },
+    "u460": {
+      "meta": {},
+      "source_id": "gfp-source-row-24798",
+      "target": "1.3044066429138184"
+    },
+    "u461": {
+      "meta": {},
+      "source_id": "gfp-source-row-24843",
+      "target": "1.6149280071258545"
+    },
+    "u462": {
+      "meta": {},
+      "source_id": "gfp-source-row-24850",
+      "target": "1.5828723907470703"
+    },
+    "u463": {
+      "meta": {},
+      "source_id": "gfp-source-row-24875",
+      "target": "1.3010300397872925"
+    },
+    "u464": {
+      "meta": {},
+      "source_id": "gfp-source-row-24955",
+      "target": "1.3010300397872925"
+    },
+    "u465": {
+      "meta": {},
+      "source_id": "gfp-source-row-25107",
+      "target": "1.5741722583770752"
+    },
+    "u466": {
+      "meta": {},
+      "source_id": "gfp-source-row-25129",
+      "target": "1.301033616065979"
+    },
+    "u467": {
+      "meta": {},
+      "source_id": "gfp-source-row-25298",
+      "target": "1.6002005338668823"
+    },
+    "u468": {
+      "meta": {},
+      "source_id": "gfp-source-row-25453",
+      "target": "3.2904903888702393"
+    },
+    "u469": {
+      "meta": {},
+      "source_id": "gfp-source-row-25476",
+      "target": "1.301031231880188"
+    },
+    "u470": {
+      "meta": {},
+      "source_id": "gfp-source-row-25510",
+      "target": "1.3010300397872925"
+    },
+    "u471": {
+      "meta": {},
+      "source_id": "gfp-source-row-25545",
+      "target": "1.3020764589309692"
+    },
+    "u472": {
+      "meta": {},
+      "source_id": "gfp-source-row-25627",
+      "target": "3.397700309753418"
+    },
+    "u473": {
+      "meta": {},
+      "source_id": "gfp-source-row-25686",
+      "target": "3.263869047164917"
+    },
+    "u474": {
+      "meta": {},
+      "source_id": "gfp-source-row-25752",
+      "target": "1.3010300397872925"
+    },
+    "u475": {
+      "meta": {},
+      "source_id": "gfp-source-row-25769",
+      "target": "3.4933345317840576"
+    },
+    "u476": {
+      "meta": {},
+      "source_id": "gfp-source-row-25863",
+      "target": "1.6273471117019653"
+    },
+    "u477": {
+      "meta": {},
+      "source_id": "gfp-source-row-25914",
+      "target": "1.41214919090271"
+    },
+    "u478": {
+      "meta": {},
+      "source_id": "gfp-source-row-25922",
+      "target": "2.746152877807617"
+    },
+    "u479": {
+      "meta": {},
+      "source_id": "gfp-source-row-25979",
+      "target": "3.227830171585083"
+    },
+    "u480": {
+      "meta": {},
+      "source_id": "gfp-source-row-26146",
+      "target": "1.301030158996582"
+    },
+    "u481": {
+      "meta": {},
+      "source_id": "gfp-source-row-26149",
+      "target": "1.705909013748169"
+    },
+    "u482": {
+      "meta": {},
+      "source_id": "gfp-source-row-26198",
+      "target": "1.3047858476638794"
+    },
+    "u483": {
+      "meta": {},
+      "source_id": "gfp-source-row-26199",
+      "target": "1.3021692037582397"
+    },
+    "u484": {
+      "meta": {},
+      "source_id": "gfp-source-row-26216",
+      "target": "1.3264038562774658"
+    },
+    "u485": {
+      "meta": {},
+      "source_id": "gfp-source-row-26238",
+      "target": "1.6387104988098145"
+    },
+    "u486": {
+      "meta": {},
+      "source_id": "gfp-source-row-26297",
+      "target": "1.3010300397872925"
+    },
+    "u487": {
+      "meta": {},
+      "source_id": "gfp-source-row-26333",
+      "target": "1.498794674873352"
+    },
+    "u488": {
+      "meta": {},
+      "source_id": "gfp-source-row-26378",
+      "target": "1.6048924922943115"
+    },
+    "u489": {
+      "meta": {},
+      "source_id": "gfp-source-row-26435",
+      "target": "3.7006003856658936"
+    },
+    "u490": {
+      "meta": {},
+      "source_id": "gfp-source-row-26471",
+      "target": "1.3010302782058716"
+    },
+    "u491": {
+      "meta": {},
+      "source_id": "gfp-source-row-26589",
+      "target": "3.4840266704559326"
+    },
+    "u492": {
+      "meta": {},
+      "source_id": "gfp-source-row-26654",
+      "target": "3.2588682174682617"
+    },
+    "u493": {
+      "meta": {},
+      "source_id": "gfp-source-row-26670",
+      "target": "1.48103666305542"
+    },
+    "u494": {
+      "meta": {},
+      "source_id": "gfp-source-row-26673",
+      "target": "3.5268125534057617"
+    },
+    "u495": {
+      "meta": {},
+      "source_id": "gfp-source-row-26929",
+      "target": "1.3396449089050293"
+    },
+    "u496": {
+      "meta": {},
+      "source_id": "gfp-source-row-26982",
+      "target": "1.302891731262207"
+    },
+    "u497": {
+      "meta": {},
+      "source_id": "gfp-source-row-26986",
+      "target": "1.3010300397872925"
+    },
+    "u498": {
+      "meta": {},
+      "source_id": "gfp-source-row-27086",
+      "target": "3.3832175731658936"
+    },
+    "u499": {
+      "meta": {},
+      "source_id": "gfp-source-row-27188",
+      "target": "3.4911794662475586"
+    },
+    "u500": {
+      "meta": {},
+      "source_id": "gfp-source-row-27202",
+      "target": "1.7452547550201416"
+    }
+  },
+  "version": "1"
+}

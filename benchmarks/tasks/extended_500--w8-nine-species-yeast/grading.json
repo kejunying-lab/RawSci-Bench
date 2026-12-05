@@ -1,0 +1,2507 @@
+{
+  "seed": 20261123,
+  "task_id": "w8-nine-species-yeast",
+  "units": {
+    "u001": {
+      "meta": {},
+      "source_id": "yeast-psm-003855",
+      "target": "IGEEVHENSQNQIISK"
+    },
+    "u002": {
+      "meta": {},
+      "source_id": "yeast-psm-005889",
+      "target": "KVDDEIIVAR"
+    },
+    "u003": {
+      "meta": {},
+      "source_id": "yeast-psm-006609",
+      "target": "MDDPTVNWSK"
+    },
+    "u004": {
+      "meta": {},
+      "source_id": "yeast-psm-006959",
+      "target": "ISFEIGKADK"
+    },
+    "u005": {
+      "meta": {},
+      "source_id": "yeast-psm-007956",
+      "target": "VKQPVVEIDGDEMTR"
+    },
+    "u006": {
+      "meta": {},
+      "source_id": "yeast-psm-009678",
+      "target": "YNWIC(+57.02)DPVHK"
+    },
+    "u007": {
+      "meta": {},
+      "source_id": "yeast-psm-011640",
+      "target": "AQIPAGSNGIMIDYSHGNSNKDFR"
+    },
+    "u008": {
+      "meta": {},
+      "source_id": "yeast-psm-013226",
+      "target": "SASKETAPVIDTIAAGYGK"
+    },
+    "u009": {
+      "meta": {},
+      "source_id": "yeast-psm-014515",
+      "target": "VPQFSFPR"
+    },
+    "u010": {
+      "meta": {},
+      "source_id": "yeast-psm-020960",
+      "target": "AYPTQDIVFNIQR"
+    },
+    "u011": {
+      "meta": {},
+      "source_id": "yeast-psm-022727",
+      "target": "GQC(+57.02)IATIIGHNDWVSQVR"
+    },
+    "u012": {
+      "meta": {},
+      "source_id": "yeast-psm-024364",
+      "target": "SIGGEVFIDFTK"
+    },
+    "u013": {
+      "meta": {},
+      "source_id": "yeast-psm-035607",
+      "target": "SVMNDVDVSSQISREEIEEIVKPIIER"
+    },
+    "u014": {
+      "meta": {},
+      "source_id": "yeast-psm-035672",
+      "target": "TIQTQFYTQPTTIPAIIHIIQNGSDDSIK"
+    },
+    "u015": {
+      "meta": {},
+      "source_id": "yeast-psm-036952",
+      "target": "APSTFENR"
+    },
+    "u016": {
+      "meta": {},
+      "source_id": "yeast-psm-042818",
+      "target": "TIGIGQNDNSIER"
+    },
+    "u017": {
+      "meta": {},
+      "source_id": "yeast-psm-044845",
+      "target": "IIVQISK"
+    },
+    "u018": {
+      "meta": {},
+      "source_id": "yeast-psm-049468",
+      "target": "TIQFVIQEK"
+    },
+    "u019": {
+      "meta": {},
+      "source_id": "yeast-psm-050938",
+      "target": "IDKSQVDEIVIVGGSTR"
+    },
+    "u020": {
+      "meta": {},
+      "source_id": "yeast-psm-055641",
+      "target": "IISDFFDGKQIEK"
+    },
+    "u021": {
+      "meta": {},
+      "source_id": "yeast-psm-061166",
+      "target": "TIDTFIKIDGNPDEIIK"
+    },
+    "u022": {
+      "meta": {},
+      "source_id": "yeast-psm-061752",
+      "target": "VVITAPSSTAPM(+15.99)FVMGVNEEKYTSDIK"
+    },
+    "u023": {
+      "meta": {},
+      "source_id": "yeast-psm-064731",
+      "target": "INVINGGSHAGGAIAIQEFMIAPTGAK"
+    },
+    "u024": {
+      "meta": {},
+      "source_id": "yeast-psm-070691",
+      "target": "NWGAETDEISMIMEHFSQQ"
+    },
+    "u025": {
+      "meta": {},
+      "source_id": "yeast-psm-073462",
+      "target": "AEKGKDNAEGQGESIADQAR"
+    },
+    "u026": {
+      "meta": {},
+      "source_id": "yeast-psm-074088",
+      "target": "ITYKNQ(+.98)GDYNPQTGR"
+    },
+    "u027": {
+      "meta": {},
+      "source_id": "yeast-psm-075461",
+      "target": "FVQC(+57.02)PEGEIQKR"
+    },
+    "u028": {
+      "meta": {},
+      "source_id": "yeast-psm-085540",
+      "target": "NVSGQDVAAAIEANAK"
+    },
+    "u029": {
+      "meta": {},
+      "source_id": "yeast-psm-085783",
+      "target": "EAADVIINVPR"
+    },
+    "u030": {
+      "meta": {},
+      "source_id": "yeast-psm-085849",
+      "target": "SNPYVQNIC(+57.02)VYADENK"
+    },
+    "u031": {
+      "meta": {},
+      "source_id": "yeast-psm-086628",
+      "target": "TSSGNEMPPQDAEGWFYKR"
+    },
+    "u032": {
+      "meta": {},
+      "source_id": "yeast-psm-088349",
+      "target": "GVPFNGPNPQQMNPMGGM(+15.99)PK"
+    },
+    "u033": {
+      "meta": {},
+      "source_id": "yeast-psm-095323",
+      "target": "VIITGAPAAFSPTC(+57.02)TVS"
+    },
+    "u034": {
+      "meta": {},
+      "source_id": "yeast-psm-096463",
+      "target": "VPTVDVSVVDITVK"
+    },
+    "u035": {
+      "meta": {},
+      "source_id": "yeast-psm-098939",
+      "target": "RGAPAIC(+57.02)IITAAAR"
+    },
+    "u036": {
+      "meta": {},
+      "source_id": "yeast-psm-099224",
+      "target": "AVGIDIGTTYSC(+57.02)VAHFSNDRVDIIANDQGNR"
+    },
+    "u037": {
+      "meta": {},
+      "source_id": "yeast-psm-099355",
+      "target": "SNYNFEKPFIW"
+    },
+    "u038": {
+      "meta": {},
+      "source_id": "yeast-psm-105360",
+      "target": "EIQSIIGKDVTFINDC(+57.02)VGPEVEAAVK"
+    },
+    "u039": {
+      "meta": {},
+      "source_id": "yeast-psm-106539",
+      "target": "VAAQDFINAYASFIQR"
+    },
+    "u040": {
+      "meta": {},
+      "source_id": "yeast-psm-107784",
+      "target": "SIGFEIAVGDGVYWSGR"
+    },
+    "u041": {
+      "meta": {},
+      "source_id": "yeast-psm-000456",
+      "target": "IRDDIER"
+    },
+    "u042": {
+      "meta": {},
+      "source_id": "yeast-psm-001928",
+      "target": "AVPHYNRIDSYK"
+    },
+    "u043": {
+      "meta": {},
+      "source_id": "yeast-psm-002313",
+      "target": "EVHTNQDPIDVSASKTEEC(+57.02)EKASTK"
+    },
+    "u044": {
+      "meta": {},
+      "source_id": "yeast-psm-002527",
+      "target": "DINSSPDWGNAHR"
+    },
+    "u045": {
+      "meta": {},
+      "source_id": "yeast-psm-002866",
+      "target": "FDADAKEWK"
+    },
+    "u046": {
+      "meta": {},
+      "source_id": "yeast-psm-002961",
+      "target": "SIEVNEEQDRVVSAK"
+    },
+    "u047": {
+      "meta": {},
+      "source_id": "yeast-psm-003301",
+      "target": "EIKEYEPITK"
+    },
+    "u048": {
+      "meta": {},
+      "source_id": "yeast-psm-003645",
+      "target": "INIC(+57.02)AEYKDR"
+    },
+    "u049": {
+      "meta": {},
+      "source_id": "yeast-psm-003841",
+      "target": "QIEKIEDQVAEEERR"
+    },
+    "u050": {
+      "meta": {},
+      "source_id": "yeast-psm-003856",
+      "target": "GVVYHPSNNEIVR"
+    },
+    "u051": {
+      "meta": {},
+      "source_id": "yeast-psm-003925",
+      "target": "YTDTIRDPYDAR"
+    },
+    "u052": {
+      "meta": {},
+      "source_id": "yeast-psm-004097",
+      "target": "KYPENFQNIR"
+    },
+    "u053": {
+      "meta": {},
+      "source_id": "yeast-psm-004301",
+      "target": "IIDESNPNFK"
+    },
+    "u054": {
+      "meta": {},
+      "source_id": "yeast-psm-004420",
+      "target": "SITADEYKQQGNAAFTAK"
+    },
+    "u055": {
+      "meta": {},
+      "source_id": "yeast-psm-004484",
+      "target": "TIRYPDPNIK"
+    },
+    "u056": {
+      "meta": {},
+      "source_id": "yeast-psm-004591",
+      "target": "SIVPSGASTGVHE"
+    },
+    "u057": {
+      "meta": {},
+      "source_id": "yeast-psm-005727",
+      "target": "DNSQVFGVAR"
+    },
+    "u058": {
+      "meta": {},
+      "source_id": "yeast-psm-005764",
+      "target": "SSNITISNAVGR"
+    },
+    "u059": {
+      "meta": {},
+      "source_id": "yeast-psm-005886",
+      "target": "SC(+57.02)GVDAMSVDDIKK"
+    },
+    "u060": {
+      "meta": {},
+      "source_id": "yeast-psm-005891",
+      "target": "AENMIGEDRVNQFK"
+    },
+    "u061": {
+      "meta": {},
+      "source_id": "yeast-psm-006028",
+      "target": "ISVEEPSKEDGVPPTKVEYR"
+    },
+    "u062": {
+      "meta": {},
+      "source_id": "yeast-psm-006151",
+      "target": "ADIRPIQIK"
+    },
+    "u063": {
+      "meta": {},
+      "source_id": "yeast-psm-006181",
+      "target": "ITEC(+57.02)IIANK"
+    },
+    "u064": {
+      "meta": {},
+      "source_id": "yeast-psm-006227",
+      "target": "NKHGINDWIVGQK"
+    },
+    "u065": {
+      "meta": {},
+      "source_id": "yeast-psm-006612",
+      "target": "IYSDIMK"
+    },
+    "u066": {
+      "meta": {},
+      "source_id": "yeast-psm-006762",
+      "target": "VRVAIN(+.98)GFGR"
+    },
+    "u067": {
+      "meta": {},
+      "source_id": "yeast-psm-006963",
+      "target": "IDRISPGDGATFPK"
+    },
+    "u068": {
+      "meta": {},
+      "source_id": "yeast-psm-007220",
+      "target": "GKIEEEYAPFASDAEKTK"
+    },
+    "u069": {
+      "meta": {},
+      "source_id": "yeast-psm-007288",
+      "target": "VATTGEWDKITQDK"
+    },
+    "u070": {
+      "meta": {},
+      "source_id": "yeast-psm-007460",
+      "target": "IVTDYFN(+.98)GKEPNR"
+    },
+    "u071": {
+      "meta": {},
+      "source_id": "yeast-psm-007471",
+      "target": "AIENPTRPF"
+    },
+    "u072": {
+      "meta": {},
+      "source_id": "yeast-psm-007889",
+      "target": "VQPDAAVYIK"
+    },
+    "u073": {
+      "meta": {},
+      "source_id": "yeast-psm-007961",
+      "target": "GFGYAGSPFHR"
+    },
+    "u074": {
+      "meta": {},
+      "source_id": "yeast-psm-008123",
+      "target": "FIDISPNAK"
+    },
+    "u075": {
+      "meta": {},
+      "source_id": "yeast-psm-008350",
+      "target": "IGGIGTVPVGR"
+    },
+    "u076": {
+      "meta": {},
+      "source_id": "yeast-psm-008432",
+      "target": "AFWYR"
+    },
+    "u077": {
+      "meta": {},
+      "source_id": "yeast-psm-009266",
+      "target": "TTVTGIEMFRK"
+    },
+    "u078": {
+      "meta": {},
+      "source_id": "yeast-psm-009684",
+      "target": "SVEM(+15.99)HHEQIEQGVPGDNVGFNVK"
+    },
+    "u079": {
+      "meta": {},
+      "source_id": "yeast-psm-009698",
+      "target": "GNPTVEVEITTEK"
+    },
+    "u080": {
+      "meta": {},
+      "source_id": "yeast-psm-010628",
+      "target": "KIIQSIPPTIK"
+    },
+    "u081": {
+      "meta": {},
+      "source_id": "yeast-psm-010831",
+      "target": "IIFQVGPHPNER"
+    },
+    "u082": {
+      "meta": {},
+      "source_id": "yeast-psm-011002",
+      "target": "SVEMHHEQIEQGVPGDNVGFNVK"
+    },
+    "u083": {
+      "meta": {},
+      "source_id": "yeast-psm-011075",
+      "target": "TVAGGAYTVSTAAAATVR"
+    },
+    "u084": {
+      "meta": {},
+      "source_id": "yeast-psm-011647",
+      "target": "NMAGNIFGGAGAQSTDETPDNENKQ"
+    },
+    "u085": {
+      "meta": {},
+      "source_id": "yeast-psm-011781",
+      "target": "TVAGGAYTVSTAAAATVR"
+    },
+    "u086": {
+      "meta": {},
+      "source_id": "yeast-psm-011970",
+      "target": "GFGYAGSPFHR"
+    },
+    "u087": {
+      "meta": {},
+      "source_id": "yeast-psm-012197",
+      "target": "KVWIDPNETSEIAQANSR"
+    },
+    "u088": {
+      "meta": {},
+      "source_id": "yeast-psm-012209",
+      "target": "QEPMPEGDFINR"
+    },
+    "u089": {
+      "meta": {},
+      "source_id": "yeast-psm-012399",
+      "target": "VQSAVIGFPR"
+    },
+    "u090": {
+      "meta": {},
+      "source_id": "yeast-psm-012537",
+      "target": "AVC(+57.02)IAPGVVDTQMQK"
+    },
+    "u091": {
+      "meta": {},
+      "source_id": "yeast-psm-012782",
+      "target": "IQAITFAEAAK"
+    },
+    "u092": {
+      "meta": {},
+      "source_id": "yeast-psm-013005",
+      "target": "GQPFPFDQIKGK"
+    },
+    "u093": {
+      "meta": {},
+      "source_id": "yeast-psm-013234",
+      "target": "TTIINTIAQR"
+    },
+    "u094": {
+      "meta": {},
+      "source_id": "yeast-psm-013237",
+      "target": "EIIFYC(+57.02)ASGK"
+    },
+    "u095": {
+      "meta": {},
+      "source_id": "yeast-psm-013449",
+      "target": "QIGIGTNIYNAER"
+    },
+    "u096": {
+      "meta": {},
+      "source_id": "yeast-psm-013812",
+      "target": "TSSGNEMPPQDAEGWFYKR"
+    },
+    "u097": {
+      "meta": {},
+      "source_id": "yeast-psm-014499",
+      "target": "GSSSIYTIVIN(+.98)DAGKAK"
+    },
+    "u098": {
+      "meta": {},
+      "source_id": "yeast-psm-014519",
+      "target": "VIGIDGGEGKEEIFR"
+    },
+    "u099": {
+      "meta": {},
+      "source_id": "yeast-psm-014524",
+      "target": "QFWIGPR"
+    },
+    "u100": {
+      "meta": {},
+      "source_id": "yeast-psm-014888",
+      "target": "IGANAIIGVSM(+15.99)AAAR"
+    },
+    "u101": {
+      "meta": {},
+      "source_id": "yeast-psm-014960",
+      "target": "FVDDEWIK"
+    },
+    "u102": {
+      "meta": {},
+      "source_id": "yeast-psm-015541",
+      "target": "C(+57.02)ITDDC(+57.02)DTITAFPPGHVYDSK"
+    },
+    "u103": {
+      "meta": {},
+      "source_id": "yeast-psm-015581",
+      "target": "YNNDIISEEEIMR"
+    },
+    "u104": {
+      "meta": {},
+      "source_id": "yeast-psm-015628",
+      "target": "IIIPGEIAK"
+    },
+    "u105": {
+      "meta": {},
+      "source_id": "yeast-psm-015675",
+      "target": "GFHIHEFGDATN(+.98)GC(+57.02)VSAGPHFNPFKK"
+    },
+    "u106": {
+      "meta": {},
+      "source_id": "yeast-psm-015905",
+      "target": "SATTEDVEYAIEC(+57.02)ADR"
+    },
+    "u107": {
+      "meta": {},
+      "source_id": "yeast-psm-016076",
+      "target": "IVKEEIFGPV"
+    },
+    "u108": {
+      "meta": {},
+      "source_id": "yeast-psm-016584",
+      "target": "IC(+57.02)EMVDYIDATAK"
+    },
+    "u109": {
+      "meta": {},
+      "source_id": "yeast-psm-016623",
+      "target": "AGEVN(+.98)GKDYNFVSVDEFK"
+    },
+    "u110": {
+      "meta": {},
+      "source_id": "yeast-psm-016766",
+      "target": "TGTTTNDVDYPIPPNHEMIFTTDDKYAK"
+    },
+    "u111": {
+      "meta": {},
+      "source_id": "yeast-psm-017027",
+      "target": "VGVQVAAQHNTSVFYGIPQEK"
+    },
+    "u112": {
+      "meta": {},
+      "source_id": "yeast-psm-017305",
+      "target": "FHVSISNPEFIAK"
+    },
+    "u113": {
+      "meta": {},
+      "source_id": "yeast-psm-017805",
+      "target": "IANGDITPEFIATC(+57.02)DAK"
+    },
+    "u114": {
+      "meta": {},
+      "source_id": "yeast-psm-017999",
+      "target": "YWIAAATATGIK"
+    },
+    "u115": {
+      "meta": {},
+      "source_id": "yeast-psm-018204",
+      "target": "AADAIIIKV"
+    },
+    "u116": {
+      "meta": {},
+      "source_id": "yeast-psm-019145",
+      "target": "TFFVGGNFKIN(+.98)GSK"
+    },
+    "u117": {
+      "meta": {},
+      "source_id": "yeast-psm-019646",
+      "target": "YVFFIC(+57.02)K"
+    },
+    "u118": {
+      "meta": {},
+      "source_id": "yeast-psm-020103",
+      "target": "IIC(+57.02)DEYEADPFIR"
+    },
+    "u119": {
+      "meta": {},
+      "source_id": "yeast-psm-020328",
+      "target": "SISDPKQIETEPDIFIR"
+    },
+    "u120": {
+      "meta": {},
+      "source_id": "yeast-psm-020753",
+      "target": "IGIDC(+57.02)ASSEFFKDGKYDIDFKNPNSDK"
+    },
+    "u121": {
+      "meta": {},
+      "source_id": "yeast-psm-020965",
+      "target": "ANKPMYVDGVN(+.98)VAPEVDSVIK"
+    },
+    "u122": {
+      "meta": {},
+      "source_id": "yeast-psm-020970",
+      "target": "TAVVDGVFDEVSIDKYK"
+    },
+    "u123": {
+      "meta": {},
+      "source_id": "yeast-psm-021014",
+      "target": "DAN(+.98)EEPFVFVDPQHEAIK"
+    },
+    "u124": {
+      "meta": {},
+      "source_id": "yeast-psm-021406",
+      "target": "FSYDIMQIPK"
+    },
+    "u125": {
+      "meta": {},
+      "source_id": "yeast-psm-021705",
+      "target": "YGIFDFQAAR"
+    },
+    "u126": {
+      "meta": {},
+      "source_id": "yeast-psm-022133",
+      "target": "NIDDISVIMDHVK"
+    },
+    "u127": {
+      "meta": {},
+      "source_id": "yeast-psm-022188",
+      "target": "TKDN(+.98)NIIGKFEISGIPPAPR"
+    },
+    "u128": {
+      "meta": {},
+      "source_id": "yeast-psm-022350",
+      "target": "IATIQPTWHPTSEEIAIGNIK"
+    },
+    "u129": {
+      "meta": {},
+      "source_id": "yeast-psm-022501",
+      "target": "FIQNSNIGDIIPTATR"
+    },
+    "u130": {
+      "meta": {},
+      "source_id": "yeast-psm-022738",
+      "target": "EIWQPVDPSREDIVIVSPNNEK"
+    },
+    "u131": {
+      "meta": {},
+      "source_id": "yeast-psm-023503",
+      "target": "IHFPIVSYSPVISK"
+    },
+    "u132": {
+      "meta": {},
+      "source_id": "yeast-psm-023993",
+      "target": "NAEIKEQITNIN(+.98)SMTASIQSQINEK"
+    },
+    "u133": {
+      "meta": {},
+      "source_id": "yeast-psm-024353",
+      "target": "ISIETIFNR"
+    },
+    "u134": {
+      "meta": {},
+      "source_id": "yeast-psm-024356",
+      "target": "TFTVDVSSPTENGVFDPASYAK"
+    },
+    "u135": {
+      "meta": {},
+      "source_id": "yeast-psm-024376",
+      "target": "VIPDFMIQGGDFTAGNGTGGK"
+    },
+    "u136": {
+      "meta": {},
+      "source_id": "yeast-psm-024507",
+      "target": "AIEYIAESFVNDKSEIIK"
+    },
+    "u137": {
+      "meta": {},
+      "source_id": "yeast-psm-024641",
+      "target": "FVPSKPMC(+57.02)VEAFSEYPPIGR"
+    },
+    "u138": {
+      "meta": {},
+      "source_id": "yeast-psm-024832",
+      "target": "AEVSSMPTIIFYK"
+    },
+    "u139": {
+      "meta": {},
+      "source_id": "yeast-psm-025265",
+      "target": "NIPGIDNTKEEGEIIGTSSTFIPKDTISIKHEQDMIAK"
+    },
+    "u140": {
+      "meta": {},
+      "source_id": "yeast-psm-025689",
+      "target": "EQVGC(+57.02)KEEKPIFIVF"
+    },
+    "u141": {
+      "meta": {},
+      "source_id": "yeast-psm-026008",
+      "target": "EITDIKQFIEITR"
+    },
+    "u142": {
+      "meta": {},
+      "source_id": "yeast-psm-026053",
+      "target": "GGIIKNPIAISPEQIAQQDPETIEEFRR"
+    },
+    "u143": {
+      "meta": {},
+      "source_id": "yeast-psm-026411",
+      "target": "KIEKEIPGAVIIDQYNNMMNPEAHYFGTGR"
+    },
+    "u144": {
+      "meta": {},
+      "source_id": "yeast-psm-026495",
+      "target": "YNNIPYIVDC(+57.02)VSNTETIQQVYK"
+    },
+    "u145": {
+      "meta": {},
+      "source_id": "yeast-psm-027524",
+      "target": "EIVTAPIDGTIIEGVTR"
+    },
+    "u146": {
+      "meta": {},
+      "source_id": "yeast-psm-027591",
+      "target": "GTIYDPFDFSMGR"
+    },
+    "u147": {
+      "meta": {},
+      "source_id": "yeast-psm-027906",
+      "target": "GIEIAGGEAEIFQVPDVSYK"
+    },
+    "u148": {
+      "meta": {},
+      "source_id": "yeast-psm-028132",
+      "target": "IIIAEGWIPRDEIATIQAR"
+    },
+    "u149": {
+      "meta": {},
+      "source_id": "yeast-psm-028219",
+      "target": "GIYPPINVIPSISR"
+    },
+    "u150": {
+      "meta": {},
+      "source_id": "yeast-psm-028264",
+      "target": "IGIIQFQISPPKPDTENNIIVNDYR"
+    },
+    "u151": {
+      "meta": {},
+      "source_id": "yeast-psm-029117",
+      "target": "TFTPEEISSMIITK"
+    },
+    "u152": {
+      "meta": {},
+      "source_id": "yeast-psm-029234",
+      "target": "IIFYPDEYEQI"
+    },
+    "u153": {
+      "meta": {},
+      "source_id": "yeast-psm-029292",
+      "target": "MAAMDQ(+.98)WIEM(+15.99)EIGITGGEEDGVNNENADKEDIYTKPEQVYNVYK"
+    },
+    "u154": {
+      "meta": {},
+      "source_id": "yeast-psm-029415",
+      "target": "IPDSAIDIVDISC(+57.02)AGVAVAR"
+    },
+    "u155": {
+      "meta": {},
+      "source_id": "yeast-psm-029833",
+      "target": "NNIISGYGGSNFFANKIEEIAGINQEASRR"
+    },
+    "u156": {
+      "meta": {},
+      "source_id": "yeast-psm-030035",
+      "target": "ISIHEPYTVEGVSPDDIMITAC(+57.02)IAASR"
+    },
+    "u157": {
+      "meta": {},
+      "source_id": "yeast-psm-030575",
+      "target": "NSGANNGGGENSAPVGAAIANFIEPQAIER"
+    },
+    "u158": {
+      "meta": {},
+      "source_id": "yeast-psm-030849",
+      "target": "IATYQERDPANIPWGSSNVDIAIDSTGVFK"
+    },
+    "u159": {
+      "meta": {},
+      "source_id": "yeast-psm-030951",
+      "target": "IIYGGSAN(+.98)GSNAVTFKDKADVDGFIVGGASIKPEFVDIINSRN"
+    },
+    "u160": {
+      "meta": {},
+      "source_id": "yeast-psm-031202",
+      "target": "AMDYAISIENIV"
+    },
+    "u161": {
+      "meta": {},
+      "source_id": "yeast-psm-031702",
+      "target": "KNVFVIGATNRPDQIDPAIIRPGRIDQIIYVPIPDENAR"
+    },
+    "u162": {
+      "meta": {},
+      "source_id": "yeast-psm-031876",
+      "target": "TQITGIQDDINEFITGR"
+    },
+    "u163": {
+      "meta": {},
+      "source_id": "yeast-psm-032167",
+      "target": "VANAHGVETSFTNDIINDIPQIIKENTK"
+    },
+    "u164": {
+      "meta": {},
+      "source_id": "yeast-psm-032616",
+      "target": "VN(+.98)IFIADINHFAEFNSVYAK"
+    },
+    "u165": {
+      "meta": {},
+      "source_id": "yeast-psm-032685",
+      "target": "IADEIESQIDIVSSIEAIDNGK"
+    },
+    "u166": {
+      "meta": {},
+      "source_id": "yeast-psm-032712",
+      "target": "TVDESNVDPDEIIFDTEIADEDIITHDAR"
+    },
+    "u167": {
+      "meta": {},
+      "source_id": "yeast-psm-032969",
+      "target": "NWGAETDEISM(+15.99)IMEHFSQQ"
+    },
+    "u168": {
+      "meta": {},
+      "source_id": "yeast-psm-033189",
+      "target": "QFRPPVEGVC(+57.02)IEMPAGIIDAGEDIDTAAIR"
+    },
+    "u169": {
+      "meta": {},
+      "source_id": "yeast-psm-034040",
+      "target": "IGANAIIGVSMAAAR"
+    },
+    "u170": {
+      "meta": {},
+      "source_id": "yeast-psm-034114",
+      "target": "TGIWAGVDASQPPATVWADIINK"
+    },
+    "u171": {
+      "meta": {},
+      "source_id": "yeast-psm-034215",
+      "target": "ENSKPFVINFSAPFIPHVFKDAIAR"
+    },
+    "u172": {
+      "meta": {},
+      "source_id": "yeast-psm-034545",
+      "target": "TIVWNGPPGVFEFEKFAAGTK"
+    },
+    "u173": {
+      "meta": {},
+      "source_id": "yeast-psm-034654",
+      "target": "AVGDNDPIDVIEIGETIAYTGQVK"
+    },
+    "u174": {
+      "meta": {},
+      "source_id": "yeast-psm-034742",
+      "target": "TVPFVPISGWNGDNMIEATTNAPWYKGWEKETK"
+    },
+    "u175": {
+      "meta": {},
+      "source_id": "yeast-psm-035127",
+      "target": "IIDITQFPAFVTPMGK"
+    },
+    "u176": {
+      "meta": {},
+      "source_id": "yeast-psm-035258",
+      "target": "VINDAFGIEEGIMTTVHSITATQK"
+    },
+    "u177": {
+      "meta": {},
+      "source_id": "yeast-psm-035423",
+      "target": "IATYQERDPANIPWGSSNVDIAIDSTGVFKEIDTAQK"
+    },
+    "u178": {
+      "meta": {},
+      "source_id": "yeast-psm-035494",
+      "target": "VTAFVPN(+.98)DGC(+57.02)INFVDEN(+.98)DEVIIAGFGR"
+    },
+    "u179": {
+      "meta": {},
+      "source_id": "yeast-psm-035616",
+      "target": "FAIPAINVTSSSTAVAAIEAAR"
+    },
+    "u180": {
+      "meta": {},
+      "source_id": "yeast-psm-035620",
+      "target": "SGETEDTFIADIVVGIR"
+    },
+    "u181": {
+      "meta": {},
+      "source_id": "yeast-psm-035686",
+      "target": "ITQITIEPGVDVEVVVASN"
+    },
+    "u182": {
+      "meta": {},
+      "source_id": "yeast-psm-036267",
+      "target": "TIIQIVQAFASPDNQIR"
+    },
+    "u183": {
+      "meta": {},
+      "source_id": "yeast-psm-036921",
+      "target": "GVAMNPVDHPHGGGNHQHIGK"
+    },
+    "u184": {
+      "meta": {},
+      "source_id": "yeast-psm-036967",
+      "target": "HYGDIQGKDKAETIK"
+    },
+    "u185": {
+      "meta": {},
+      "source_id": "yeast-psm-037149",
+      "target": "HVGDMGNVKTDEN(+.98)GVAK"
+    },
+    "u186": {
+      "meta": {},
+      "source_id": "yeast-psm-037515",
+      "target": "TNNVQQPAGNTNISSANAGAK"
+    },
+    "u187": {
+      "meta": {},
+      "source_id": "yeast-psm-037702",
+      "target": "VQISTEQAETTQK"
+    },
+    "u188": {
+      "meta": {},
+      "source_id": "yeast-psm-037737",
+      "target": "GATYGKPTNQGVN(+.98)EIK"
+    },
+    "u189": {
+      "meta": {},
+      "source_id": "yeast-psm-037747",
+      "target": "AFTSYDR"
+    },
+    "u190": {
+      "meta": {},
+      "source_id": "yeast-psm-037903",
+      "target": "THAQITPEQERDIPK"
+    },
+    "u191": {
+      "meta": {},
+      "source_id": "yeast-psm-038092",
+      "target": "GYKPVAVPAR"
+    },
+    "u192": {
+      "meta": {},
+      "source_id": "yeast-psm-038162",
+      "target": "M(+15.99)KETAESYIGAK"
+    },
+    "u193": {
+      "meta": {},
+      "source_id": "yeast-psm-038624",
+      "target": "GIVEDANAAAKDDAEKK"
+    },
+    "u194": {
+      "meta": {},
+      "source_id": "yeast-psm-039072",
+      "target": "GIGKPDQVYDGSKIR"
+    },
+    "u195": {
+      "meta": {},
+      "source_id": "yeast-psm-039205",
+      "target": "ENPTIRPAEISK"
+    },
+    "u196": {
+      "meta": {},
+      "source_id": "yeast-psm-039250",
+      "target": "KIDVN(+.98)GGNEDPVYK"
+    },
+    "u197": {
+      "meta": {},
+      "source_id": "yeast-psm-039377",
+      "target": "SYYQDGEDAYAMKK"
+    },
+    "u198": {
+      "meta": {},
+      "source_id": "yeast-psm-039528",
+      "target": "NIATVEDVAKK"
+    },
+    "u199": {
+      "meta": {},
+      "source_id": "yeast-psm-039620",
+      "target": "EIIREDDQFSR"
+    },
+    "u200": {
+      "meta": {},
+      "source_id": "yeast-psm-039737",
+      "target": "TVMIAAHGNSIR"
+    },
+    "u201": {
+      "meta": {},
+      "source_id": "yeast-psm-040128",
+      "target": "AFSGGQVSADIHR"
+    },
+    "u202": {
+      "meta": {},
+      "source_id": "yeast-psm-040161",
+      "target": "YVVIASHIGRPN(+.98)GERNEK"
+    },
+    "u203": {
+      "meta": {},
+      "source_id": "yeast-psm-040281",
+      "target": "DYIM(+15.99)SPVGNPEGPEKPNKK"
+    },
+    "u204": {
+      "meta": {},
+      "source_id": "yeast-psm-040426",
+      "target": "TVMIAAHGN(+.98)SIR"
+    },
+    "u205": {
+      "meta": {},
+      "source_id": "yeast-psm-040524",
+      "target": "MINEDEIR"
+    },
+    "u206": {
+      "meta": {},
+      "source_id": "yeast-psm-041178",
+      "target": "HVMIDQNQEPMVR"
+    },
+    "u207": {
+      "meta": {},
+      "source_id": "yeast-psm-041517",
+      "target": "YFDINR"
+    },
+    "u208": {
+      "meta": {},
+      "source_id": "yeast-psm-041605",
+      "target": "VIPEIQGK"
+    },
+    "u209": {
+      "meta": {},
+      "source_id": "yeast-psm-041657",
+      "target": "INSIDHDMNNNKFGSGEIK"
+    },
+    "u210": {
+      "meta": {},
+      "source_id": "yeast-psm-041719",
+      "target": "EQ(+.98)C(+57.02)IQIAEFYK"
+    },
+    "u211": {
+      "meta": {},
+      "source_id": "yeast-psm-042179",
+      "target": "WAASSWAK"
+    },
+    "u212": {
+      "meta": {},
+      "source_id": "yeast-psm-042398",
+      "target": "IFNPDIK"
+    },
+    "u213": {
+      "meta": {},
+      "source_id": "yeast-psm-042496",
+      "target": "EIGQGTISNTETIR"
+    },
+    "u214": {
+      "meta": {},
+      "source_id": "yeast-psm-042610",
+      "target": "KAAAEDTAKDNYGKIPIIQSR"
+    },
+    "u215": {
+      "meta": {},
+      "source_id": "yeast-psm-042834",
+      "target": "YIPEMAASYSHPK"
+    },
+    "u216": {
+      "meta": {},
+      "source_id": "yeast-psm-043195",
+      "target": "MITGDAVGIAKETC(+57.02)R"
+    },
+    "u217": {
+      "meta": {},
+      "source_id": "yeast-psm-043272",
+      "target": "YN(+.98)KEGDIIFSC(+57.02)SK"
+    },
+    "u218": {
+      "meta": {},
+      "source_id": "yeast-psm-043326",
+      "target": "SNFNNNIIDNSSQDKISTEEK"
+    },
+    "u219": {
+      "meta": {},
+      "source_id": "yeast-psm-043542",
+      "target": "VVPNEKADDDSVTIISAGNDK"
+    },
+    "u220": {
+      "meta": {},
+      "source_id": "yeast-psm-043706",
+      "target": "SIAEFAYK"
+    },
+    "u221": {
+      "meta": {},
+      "source_id": "yeast-psm-043835",
+      "target": "ASGEIVSINQINEAHPTKVK"
+    },
+    "u222": {
+      "meta": {},
+      "source_id": "yeast-psm-043848",
+      "target": "NFGIGQAVQPK"
+    },
+    "u223": {
+      "meta": {},
+      "source_id": "yeast-psm-044113",
+      "target": "IAPPAAASYSQAMK"
+    },
+    "u224": {
+      "meta": {},
+      "source_id": "yeast-psm-044511",
+      "target": "GITIKEGNEIIK"
+    },
+    "u225": {
+      "meta": {},
+      "source_id": "yeast-psm-044862",
+      "target": "GNPTVEVEITTEK"
+    },
+    "u226": {
+      "meta": {},
+      "source_id": "yeast-psm-046087",
+      "target": "IVSDFFNGKEPNR"
+    },
+    "u227": {
+      "meta": {},
+      "source_id": "yeast-psm-046209",
+      "target": "YNWIC(+57.02)DPVHK"
+    },
+    "u228": {
+      "meta": {},
+      "source_id": "yeast-psm-046412",
+      "target": "AADAIIIK"
+    },
+    "u229": {
+      "meta": {},
+      "source_id": "yeast-psm-046458",
+      "target": "VKDEDPNEYNEFPIR"
+    },
+    "u230": {
+      "meta": {},
+      "source_id": "yeast-psm-046735",
+      "target": "IIAADFAPR"
+    },
+    "u231": {
+      "meta": {},
+      "source_id": "yeast-psm-047243",
+      "target": "SIEEQEYAIEMK"
+    },
+    "u232": {
+      "meta": {},
+      "source_id": "yeast-psm-047321",
+      "target": "FFFGSDSAPHPVQNK"
+    },
+    "u233": {
+      "meta": {},
+      "source_id": "yeast-psm-047386",
+      "target": "IVSDFFN(+.98)GKEPNR"
+    },
+    "u234": {
+      "meta": {},
+      "source_id": "yeast-psm-047491",
+      "target": "INIIVDPNQRPVK"
+    },
+    "u235": {
+      "meta": {},
+      "source_id": "yeast-psm-048194",
+      "target": "IYIDPISNDEK"
+    },
+    "u236": {
+      "meta": {},
+      "source_id": "yeast-psm-048491",
+      "target": "IETGNFSWASEGISKK"
+    },
+    "u237": {
+      "meta": {},
+      "source_id": "yeast-psm-049178",
+      "target": "NQIYAIEKPEVFR"
+    },
+    "u238": {
+      "meta": {},
+      "source_id": "yeast-psm-049486",
+      "target": "IIDVDGKPQIQVEFKGETK"
+    },
+    "u239": {
+      "meta": {},
+      "source_id": "yeast-psm-049546",
+      "target": "GDITWIPVRR"
+    },
+    "u240": {
+      "meta": {},
+      "source_id": "yeast-psm-050021",
+      "target": "TAANAMQAVAHIA"
+    },
+    "u241": {
+      "meta": {},
+      "source_id": "yeast-psm-050151",
+      "target": "ISTC(+57.02)PSTASTAGVVDNATIIQK"
+    },
+    "u242": {
+      "meta": {},
+      "source_id": "yeast-psm-050396",
+      "target": "ISPPVVAYRETVESESSQTAISK"
+    },
+    "u243": {
+      "meta": {},
+      "source_id": "yeast-psm-050689",
+      "target": "WDGSIIQYK"
+    },
+    "u244": {
+      "meta": {},
+      "source_id": "yeast-psm-050733",
+      "target": "VDFNVPIDGK"
+    },
+    "u245": {
+      "meta": {},
+      "source_id": "yeast-psm-050844",
+      "target": "DAPGC(+57.02)VIEN(+.98)GTKIY"
+    },
+    "u246": {
+      "meta": {},
+      "source_id": "yeast-psm-050957",
+      "target": "DITPDIIHEAAQQHAIR"
+    },
+    "u247": {
+      "meta": {},
+      "source_id": "yeast-psm-051134",
+      "target": "IVSWYDNEYGYSTR"
+    },
+    "u248": {
+      "meta": {},
+      "source_id": "yeast-psm-051138",
+      "target": "ASGVFDDIVR"
+    },
+    "u249": {
+      "meta": {},
+      "source_id": "yeast-psm-051529",
+      "target": "IWIPVNR"
+    },
+    "u250": {
+      "meta": {},
+      "source_id": "yeast-psm-051558",
+      "target": "TFFVGGNFK"
+    },
+    "u251": {
+      "meta": {},
+      "source_id": "yeast-psm-051589",
+      "target": "ASGVFDDIVR"
+    },
+    "u252": {
+      "meta": {},
+      "source_id": "yeast-psm-051782",
+      "target": "SSQSPETVYFASEIK"
+    },
+    "u253": {
+      "meta": {},
+      "source_id": "yeast-psm-051869",
+      "target": "EHFIPYVEQSIK"
+    },
+    "u254": {
+      "meta": {},
+      "source_id": "yeast-psm-051925",
+      "target": "IIVDAYGGASSVGGGAFSGK"
+    },
+    "u255": {
+      "meta": {},
+      "source_id": "yeast-psm-052736",
+      "target": "IVSWYDNEYGYSTR"
+    },
+    "u256": {
+      "meta": {},
+      "source_id": "yeast-psm-052779",
+      "target": "AQEPPVASNSFTPFPR"
+    },
+    "u257": {
+      "meta": {},
+      "source_id": "yeast-psm-052806",
+      "target": "KNWGPEEIYPN(+.98)PTVYNSVK"
+    },
+    "u258": {
+      "meta": {},
+      "source_id": "yeast-psm-052829",
+      "target": "DKGNSAIIEYTEKFDGVK"
+    },
+    "u259": {
+      "meta": {},
+      "source_id": "yeast-psm-052954",
+      "target": "SAYNIISTGIEAQK"
+    },
+    "u260": {
+      "meta": {},
+      "source_id": "yeast-psm-053021",
+      "target": "EITTSEEIAQVATISANGDSHVGK"
+    },
+    "u261": {
+      "meta": {},
+      "source_id": "yeast-psm-053371",
+      "target": "MAYIDKTGETTIISMSK"
+    },
+    "u262": {
+      "meta": {},
+      "source_id": "yeast-psm-053560",
+      "target": "DSKSPIIIQTSN(+.98)GGAAYFAGK"
+    },
+    "u263": {
+      "meta": {},
+      "source_id": "yeast-psm-053726",
+      "target": "AGQIVGINVIR"
+    },
+    "u264": {
+      "meta": {},
+      "source_id": "yeast-psm-054199",
+      "target": "IQAIIMVPTR"
+    },
+    "u265": {
+      "meta": {},
+      "source_id": "yeast-psm-054309",
+      "target": "KDFAC(+57.02)NGNIVKDPEMGEIIQIQGDQR"
+    },
+    "u266": {
+      "meta": {},
+      "source_id": "yeast-psm-054885",
+      "target": "STSGNTHIGGQDFDTNIIEHFK"
+    },
+    "u267": {
+      "meta": {},
+      "source_id": "yeast-psm-054953",
+      "target": "TAVFYGGTPISKDAEIIK"
+    },
+    "u268": {
+      "meta": {},
+      "source_id": "yeast-psm-055001",
+      "target": "DITDYIMK"
+    },
+    "u269": {
+      "meta": {},
+      "source_id": "yeast-psm-055259",
+      "target": "QITVVGATSGDTGSAAIYGIR"
+    },
+    "u270": {
+      "meta": {},
+      "source_id": "yeast-psm-055386",
+      "target": "IIVEDPIIK"
+    },
+    "u271": {
+      "meta": {},
+      "source_id": "yeast-psm-055661",
+      "target": "QC(+57.02)FNEMAIFR"
+    },
+    "u272": {
+      "meta": {},
+      "source_id": "yeast-psm-055826",
+      "target": "SFDVPPPPIDASSPFSQKGDER"
+    },
+    "u273": {
+      "meta": {},
+      "source_id": "yeast-psm-056122",
+      "target": "ATYAGFIIADPK"
+    },
+    "u274": {
+      "meta": {},
+      "source_id": "yeast-psm-056721",
+      "target": "FTVTIIPGDGVGK"
+    },
+    "u275": {
+      "meta": {},
+      "source_id": "yeast-psm-056803",
+      "target": "IAYEIEIGDGIPK"
+    },
+    "u276": {
+      "meta": {},
+      "source_id": "yeast-psm-057122",
+      "target": "IWTIIPEDK"
+    },
+    "u277": {
+      "meta": {},
+      "source_id": "yeast-psm-057144",
+      "target": "TKDNNIIGKFEISGIPPAPR"
+    },
+    "u278": {
+      "meta": {},
+      "source_id": "yeast-psm-057641",
+      "target": "DAWEC(+57.02)EKEIINGQ(+.98)SAQGIITC(+57.02)K"
+    },
+    "u279": {
+      "meta": {},
+      "source_id": "yeast-psm-057749",
+      "target": "IIQIAGVEDVYTQSN(+.98)GK"
+    },
+    "u280": {
+      "meta": {},
+      "source_id": "yeast-psm-058697",
+      "target": "IATIQPTWHPTSEEIAIGNIK"
+    },
+    "u281": {
+      "meta": {},
+      "source_id": "yeast-psm-058716",
+      "target": "IGRIEFEIYDNVVPK"
+    },
+    "u282": {
+      "meta": {},
+      "source_id": "yeast-psm-058728",
+      "target": "KVVITAPSSTAPMFVMGVN(+.98)EEKYTSDIK"
+    },
+    "u283": {
+      "meta": {},
+      "source_id": "yeast-psm-058849",
+      "target": "AGNTGIATAFFNSENSNIVK"
+    },
+    "u284": {
+      "meta": {},
+      "source_id": "yeast-psm-059843",
+      "target": "YPTAGSSANSEAQPFYVNSPYGINIAHN(+.98)GNIVNTASIKR"
+    },
+    "u285": {
+      "meta": {},
+      "source_id": "yeast-psm-060634",
+      "target": "HATRPPIPTIDTPSWNANSAVSSIIYETPAPSRQPR"
+    },
+    "u286": {
+      "meta": {},
+      "source_id": "yeast-psm-060877",
+      "target": "IIFIHGFIQN(+.98)GK"
+    },
+    "u287": {
+      "meta": {},
+      "source_id": "yeast-psm-061187",
+      "target": "IIPETIEEEQ(+.98)EDAEKEGVIMEDEGN(+.98)EEYTKDIEEAANK"
+    },
+    "u288": {
+      "meta": {},
+      "source_id": "yeast-psm-061370",
+      "target": "AVDDFIISIDGTANK"
+    },
+    "u289": {
+      "meta": {},
+      "source_id": "yeast-psm-061392",
+      "target": "EVSDGVIAPGYEPEAIAIISKK"
+    },
+    "u290": {
+      "meta": {},
+      "source_id": "yeast-psm-061753",
+      "target": "VIPDFMIQGGDFTAGN(+.98)GTGGK"
+    },
+    "u291": {
+      "meta": {},
+      "source_id": "yeast-psm-061774",
+      "target": "FAPDFADEEYVNKIEGEIPEKYGEHSIEVPGAVK"
+    },
+    "u292": {
+      "meta": {},
+      "source_id": "yeast-psm-061896",
+      "target": "VIN(+.98)GGSHAGGAIAIQEFMIAPTGAK"
+    },
+    "u293": {
+      "meta": {},
+      "source_id": "yeast-psm-062570",
+      "target": "QFGYVIITTSAGIMDHEEAR"
+    },
+    "u294": {
+      "meta": {},
+      "source_id": "yeast-psm-063749",
+      "target": "IFEVNPSQTIFSISYKPPTQK"
+    },
+    "u295": {
+      "meta": {},
+      "source_id": "yeast-psm-063789",
+      "target": "ISSEEIEKMVNQAEEFKAADEAFAK"
+    },
+    "u296": {
+      "meta": {},
+      "source_id": "yeast-psm-064119",
+      "target": "FN(+.98)EQINKIK"
+    },
+    "u297": {
+      "meta": {},
+      "source_id": "yeast-psm-064255",
+      "target": "IAWTVIFR"
+    },
+    "u298": {
+      "meta": {},
+      "source_id": "yeast-psm-064566",
+      "target": "NAGIAITDTFGTDDFIK"
+    },
+    "u299": {
+      "meta": {},
+      "source_id": "yeast-psm-064704",
+      "target": "IVTEDC(+57.02)FIQIDQSAITGESIAVDK"
+    },
+    "u300": {
+      "meta": {},
+      "source_id": "yeast-psm-064754",
+      "target": "DGKAPEAEQVISAAATFPIAQPATDVEAR"
+    },
+    "u301": {
+      "meta": {},
+      "source_id": "yeast-psm-064846",
+      "target": "TAATTSQPAFSPDQVSVIFVIGGPGAGKGTQC(+57.02)EK"
+    },
+    "u302": {
+      "meta": {},
+      "source_id": "yeast-psm-065065",
+      "target": "IIRPIVEQITSSIQEASE"
+    },
+    "u303": {
+      "meta": {},
+      "source_id": "yeast-psm-065082",
+      "target": "SPVTVEDVGC(+57.02)TGAITAIIR"
+    },
+    "u304": {
+      "meta": {},
+      "source_id": "yeast-psm-065825",
+      "target": "VFTGPC(+57.02)IDNVIITMK"
+    },
+    "u305": {
+      "meta": {},
+      "source_id": "yeast-psm-065955",
+      "target": "SHIPMTVPIKIPN(+.98)GIEYEQPTGIFINNK"
+    },
+    "u306": {
+      "meta": {},
+      "source_id": "yeast-psm-066118",
+      "target": "GVIIAADIGGTNFRI"
+    },
+    "u307": {
+      "meta": {},
+      "source_id": "yeast-psm-066293",
+      "target": "ENEMTISGHDIPKPITTFDEAGFPDYVIN(+.98)EVK"
+    },
+    "u308": {
+      "meta": {},
+      "source_id": "yeast-psm-066450",
+      "target": "IIYGGSANGSNAVTFKDKADVDGFIVGGASIKPEFVDIINSR"
+    },
+    "u309": {
+      "meta": {},
+      "source_id": "yeast-psm-066860",
+      "target": "ANQEVIEWIFK"
+    },
+    "u310": {
+      "meta": {},
+      "source_id": "yeast-psm-067164",
+      "target": "EYIFSENSGVIGDVAAGKEQTFGTIFAR"
+    },
+    "u311": {
+      "meta": {},
+      "source_id": "yeast-psm-067713",
+      "target": "AIVIFVPVPAISAYHK"
+    },
+    "u312": {
+      "meta": {},
+      "source_id": "yeast-psm-067939",
+      "target": "VIVIQINDMKEGADIQAAIYEINGQR"
+    },
+    "u313": {
+      "meta": {},
+      "source_id": "yeast-psm-067987",
+      "target": "AAQDSFAANWGVMVSHR"
+    },
+    "u314": {
+      "meta": {},
+      "source_id": "yeast-psm-068000",
+      "target": "NNQFINPDNITYIFTSPR"
+    },
+    "u315": {
+      "meta": {},
+      "source_id": "yeast-psm-068813",
+      "target": "GVETIAEAVAATIGPK"
+    },
+    "u316": {
+      "meta": {},
+      "source_id": "yeast-psm-069280",
+      "target": "YIVIDEADRMIDMGFEPQIR"
+    },
+    "u317": {
+      "meta": {},
+      "source_id": "yeast-psm-069294",
+      "target": "IGANAIIGVSMAAAR"
+    },
+    "u318": {
+      "meta": {},
+      "source_id": "yeast-psm-070101",
+      "target": "IATYQERDPANIPWGSSNVDIAIDSTGVFK"
+    },
+    "u319": {
+      "meta": {},
+      "source_id": "yeast-psm-070461",
+      "target": "IWIDEPFNIDFDPR"
+    },
+    "u320": {
+      "meta": {},
+      "source_id": "yeast-psm-070715",
+      "target": "TISSVTQTTVEVDSIFDGEDFESSITR"
+    },
+    "u321": {
+      "meta": {},
+      "source_id": "yeast-psm-070813",
+      "target": "ADPIVSIMMVEKVPDSTYDMVGGITK"
+    },
+    "u322": {
+      "meta": {},
+      "source_id": "yeast-psm-071266",
+      "target": "IEEDPFENIEDTDDIFQNEFGINTTVQER"
+    },
+    "u323": {
+      "meta": {},
+      "source_id": "yeast-psm-071280",
+      "target": "IWEPIIDVIVQTKDEEIR"
+    },
+    "u324": {
+      "meta": {},
+      "source_id": "yeast-psm-071473",
+      "target": "FAIPAINVTSSSTAVAAIEAAR"
+    },
+    "u325": {
+      "meta": {},
+      "source_id": "yeast-psm-071480",
+      "target": "YGIPQISEEAFDEISDKIVIESK"
+    },
+    "u326": {
+      "meta": {},
+      "source_id": "yeast-psm-072168",
+      "target": "FISQPFAVAEVFTGIPGKIVR"
+    },
+    "u327": {
+      "meta": {},
+      "source_id": "yeast-psm-072175",
+      "target": "FAIPAINVTSSSTAVAAIEAAR"
+    },
+    "u328": {
+      "meta": {},
+      "source_id": "yeast-psm-072488",
+      "target": "AAN(+.98)AIKDIYGWTQ(+.98)TSIDDYPIKIVPAEDGSGAGAAVIAAIAQK"
+    },
+    "u329": {
+      "meta": {},
+      "source_id": "yeast-psm-072505",
+      "target": "INIPTGIPIVFEIDENIKPSKPSYYIDPEAAAAGAAAVANQGK"
+    },
+    "u330": {
+      "meta": {},
+      "source_id": "yeast-psm-072808",
+      "target": "AIETTDFMTADWFPFEHSFIK"
+    },
+    "u331": {
+      "meta": {},
+      "source_id": "yeast-psm-073355",
+      "target": "YAGEVSHDDK"
+    },
+    "u332": {
+      "meta": {},
+      "source_id": "yeast-psm-073487",
+      "target": "TGAPNN(+.98)GQYGADNGNPN(+.98)GER"
+    },
+    "u333": {
+      "meta": {},
+      "source_id": "yeast-psm-073978",
+      "target": "EAGISDSKQTEQDNVEKENQIK"
+    },
+    "u334": {
+      "meta": {},
+      "source_id": "yeast-psm-074062",
+      "target": "EFTPK"
+    },
+    "u335": {
+      "meta": {},
+      "source_id": "yeast-psm-074114",
+      "target": "GYTNYNN(+.98)GSNYTQK"
+    },
+    "u336": {
+      "meta": {},
+      "source_id": "yeast-psm-074247",
+      "target": "YAGEVSHDDKHIIVDGK"
+    },
+    "u337": {
+      "meta": {},
+      "source_id": "yeast-psm-074572",
+      "target": "APVASPRPAATPNISKDK"
+    },
+    "u338": {
+      "meta": {},
+      "source_id": "yeast-psm-074812",
+      "target": "NEFSEEDGDHNGEFSGK"
+    },
+    "u339": {
+      "meta": {},
+      "source_id": "yeast-psm-074916",
+      "target": "AGNRPTSAATSIVNR"
+    },
+    "u340": {
+      "meta": {},
+      "source_id": "yeast-psm-074944",
+      "target": "TQWPSDQPSDGR"
+    },
+    "u341": {
+      "meta": {},
+      "source_id": "yeast-psm-075003",
+      "target": "YQPQQQPSAAIR"
+    },
+    "u342": {
+      "meta": {},
+      "source_id": "yeast-psm-075171",
+      "target": "IAEAVNNYNSIKK"
+    },
+    "u343": {
+      "meta": {},
+      "source_id": "yeast-psm-075276",
+      "target": "N(+.98)NYNYYQTQNGQ(+.98)EQQSPNQGVAQHSEDSQQK"
+    },
+    "u344": {
+      "meta": {},
+      "source_id": "yeast-psm-075488",
+      "target": "YDVYSGESQVSK"
+    },
+    "u345": {
+      "meta": {},
+      "source_id": "yeast-psm-075761",
+      "target": "ADDHASVQINVAK"
+    },
+    "u346": {
+      "meta": {},
+      "source_id": "yeast-psm-076356",
+      "target": "GSIDITTTNSYEKEK"
+    },
+    "u347": {
+      "meta": {},
+      "source_id": "yeast-psm-076450",
+      "target": "VTGGGHVSQVYAIR"
+    },
+    "u348": {
+      "meta": {},
+      "source_id": "yeast-psm-076722",
+      "target": "WDESRFQ"
+    },
+    "u349": {
+      "meta": {},
+      "source_id": "yeast-psm-076856",
+      "target": "IDPTSYEAYQHQTQQK"
+    },
+    "u350": {
+      "meta": {},
+      "source_id": "yeast-psm-077259",
+      "target": "RVNDIPTAIR"
+    },
+    "u351": {
+      "meta": {},
+      "source_id": "yeast-psm-077308",
+      "target": "WSEYQATEVC(+57.02)K"
+    },
+    "u352": {
+      "meta": {},
+      "source_id": "yeast-psm-077441",
+      "target": "ISDYDKDITQIKK"
+    },
+    "u353": {
+      "meta": {},
+      "source_id": "yeast-psm-078052",
+      "target": "AFHDTEWATQD"
+    },
+    "u354": {
+      "meta": {},
+      "source_id": "yeast-psm-078142",
+      "target": "IVQQIQSIR"
+    },
+    "u355": {
+      "meta": {},
+      "source_id": "yeast-psm-078570",
+      "target": "YTTATEGN(+.98)GGADIAIQR"
+    },
+    "u356": {
+      "meta": {},
+      "source_id": "yeast-psm-078659",
+      "target": "KVISEIITR"
+    },
+    "u357": {
+      "meta": {},
+      "source_id": "yeast-psm-079072",
+      "target": "TYAAEIAHNISAK"
+    },
+    "u358": {
+      "meta": {},
+      "source_id": "yeast-psm-079431",
+      "target": "EC(+57.02)GSIITTQQSVPR"
+    },
+    "u359": {
+      "meta": {},
+      "source_id": "yeast-psm-079464",
+      "target": "NTISEAGDKIEQADKDAVTK"
+    },
+    "u360": {
+      "meta": {},
+      "source_id": "yeast-psm-079701",
+      "target": "VATTGEWDKITQDK"
+    },
+    "u361": {
+      "meta": {},
+      "source_id": "yeast-psm-080109",
+      "target": "AIAN(+.98)GQVDGFPTQ(+.98)EEC(+57.02)R"
+    },
+    "u362": {
+      "meta": {},
+      "source_id": "yeast-psm-080637",
+      "target": "RFVNVTIVNGK"
+    },
+    "u363": {
+      "meta": {},
+      "source_id": "yeast-psm-080773",
+      "target": "HVVFGEVIQGK"
+    },
+    "u364": {
+      "meta": {},
+      "source_id": "yeast-psm-080862",
+      "target": "FFKQDFEENGSIER"
+    },
+    "u365": {
+      "meta": {},
+      "source_id": "yeast-psm-080910",
+      "target": "IIAVGTPSVR"
+    },
+    "u366": {
+      "meta": {},
+      "source_id": "yeast-psm-080979",
+      "target": "VMPGAVDFK"
+    },
+    "u367": {
+      "meta": {},
+      "source_id": "yeast-psm-081256",
+      "target": "VVPNEKADDDSVTIISAGNDK"
+    },
+    "u368": {
+      "meta": {},
+      "source_id": "yeast-psm-081566",
+      "target": "SADEPMTTFYK"
+    },
+    "u369": {
+      "meta": {},
+      "source_id": "yeast-psm-082423",
+      "target": "MIISTC(+57.02)IR"
+    },
+    "u370": {
+      "meta": {},
+      "source_id": "yeast-psm-082463",
+      "target": "VTIQEAPGTVPPGRIPR"
+    },
+    "u371": {
+      "meta": {},
+      "source_id": "yeast-psm-082680",
+      "target": "EDDVRDFVIR"
+    },
+    "u372": {
+      "meta": {},
+      "source_id": "yeast-psm-082794",
+      "target": "FAAIFDN(+.98)GDKEQVAK"
+    },
+    "u373": {
+      "meta": {},
+      "source_id": "yeast-psm-082940",
+      "target": "GAMIFFRR"
+    },
+    "u374": {
+      "meta": {},
+      "source_id": "yeast-psm-083050",
+      "target": "IIADSEIEISSEK"
+    },
+    "u375": {
+      "meta": {},
+      "source_id": "yeast-psm-083107",
+      "target": "IIASFDEIRR"
+    },
+    "u376": {
+      "meta": {},
+      "source_id": "yeast-psm-083240",
+      "target": "AHSSMVGFDIPQR"
+    },
+    "u377": {
+      "meta": {},
+      "source_id": "yeast-psm-083273",
+      "target": "SANEIVETISK"
+    },
+    "u378": {
+      "meta": {},
+      "source_id": "yeast-psm-083346",
+      "target": "GTYAAVSPEKITEGIKR"
+    },
+    "u379": {
+      "meta": {},
+      "source_id": "yeast-psm-083513",
+      "target": "YSIKENDAIIVDAK"
+    },
+    "u380": {
+      "meta": {},
+      "source_id": "yeast-psm-083747",
+      "target": "IIYGGSANGSNAVTFK"
+    },
+    "u381": {
+      "meta": {},
+      "source_id": "yeast-psm-083788",
+      "target": "DGYIQNNATEGDAEHITPDNIR"
+    },
+    "u382": {
+      "meta": {},
+      "source_id": "yeast-psm-083993",
+      "target": "YRPNC(+57.02)PIIIVTR"
+    },
+    "u383": {
+      "meta": {},
+      "source_id": "yeast-psm-084442",
+      "target": "TVAGGAYTVSTAAAATVR"
+    },
+    "u384": {
+      "meta": {},
+      "source_id": "yeast-psm-084941",
+      "target": "IPAASIGDM(+15.99)VM(+15.99)ATVK"
+    },
+    "u385": {
+      "meta": {},
+      "source_id": "yeast-psm-085244",
+      "target": "VTFQPGDRIEVINGEQR"
+    },
+    "u386": {
+      "meta": {},
+      "source_id": "yeast-psm-085271",
+      "target": "TM(+15.99)SVFDN(+.98)VSPFKK"
+    },
+    "u387": {
+      "meta": {},
+      "source_id": "yeast-psm-085468",
+      "target": "IVNHFIQEFK"
+    },
+    "u388": {
+      "meta": {},
+      "source_id": "yeast-psm-085568",
+      "target": "TVTDKEGIPAGWQGIDNGPESR"
+    },
+    "u389": {
+      "meta": {},
+      "source_id": "yeast-psm-085742",
+      "target": "YWVHPDNITEIK"
+    },
+    "u390": {
+      "meta": {},
+      "source_id": "yeast-psm-085812",
+      "target": "ATIIGHNDWVSQVR"
+    },
+    "u391": {
+      "meta": {},
+      "source_id": "yeast-psm-085879",
+      "target": "QIIENAGEEGSVIIGK"
+    },
+    "u392": {
+      "meta": {},
+      "source_id": "yeast-psm-086030",
+      "target": "ITDAEVDDMIR"
+    },
+    "u393": {
+      "meta": {},
+      "source_id": "yeast-psm-086315",
+      "target": "IAVISYYKVDAEGK"
+    },
+    "u394": {
+      "meta": {},
+      "source_id": "yeast-psm-086333",
+      "target": "WAGNANEINAAYAADGYAR"
+    },
+    "u395": {
+      "meta": {},
+      "source_id": "yeast-psm-086624",
+      "target": "NFENSIFVR"
+    },
+    "u396": {
+      "meta": {},
+      "source_id": "yeast-psm-086659",
+      "target": "GIVVMTIGSR"
+    },
+    "u397": {
+      "meta": {},
+      "source_id": "yeast-psm-086931",
+      "target": "ITSIEDKADNIAVSAQGFK"
+    },
+    "u398": {
+      "meta": {},
+      "source_id": "yeast-psm-087077",
+      "target": "VNDREFFSPEMYAR"
+    },
+    "u399": {
+      "meta": {},
+      "source_id": "yeast-psm-087526",
+      "target": "YIEWISSPK"
+    },
+    "u400": {
+      "meta": {},
+      "source_id": "yeast-psm-087984",
+      "target": "KFFTIFEK"
+    },
+    "u401": {
+      "meta": {},
+      "source_id": "yeast-psm-088000",
+      "target": "KVEDGNIIVFQVSM(+15.99)K"
+    },
+    "u402": {
+      "meta": {},
+      "source_id": "yeast-psm-088197",
+      "target": "SIAPAYGIPVVIHSDHC(+57.02)AK"
+    },
+    "u403": {
+      "meta": {},
+      "source_id": "yeast-psm-088381",
+      "target": "TVSQADFPGIEGVAK"
+    },
+    "u404": {
+      "meta": {},
+      "source_id": "yeast-psm-088386",
+      "target": "VVYVPINPPKEIDQR"
+    },
+    "u405": {
+      "meta": {},
+      "source_id": "yeast-psm-088413",
+      "target": "KSIAC(+57.02)VITVINEQQR"
+    },
+    "u406": {
+      "meta": {},
+      "source_id": "yeast-psm-088418",
+      "target": "GYIRPETAQGQFINFNK"
+    },
+    "u407": {
+      "meta": {},
+      "source_id": "yeast-psm-088462",
+      "target": "GIAIIIK"
+    },
+    "u408": {
+      "meta": {},
+      "source_id": "yeast-psm-088655",
+      "target": "VIGIDGGEGKEEIFR"
+    },
+    "u409": {
+      "meta": {},
+      "source_id": "yeast-psm-089096",
+      "target": "IYSISIDC(+57.02)GPNYPDSPPK"
+    },
+    "u410": {
+      "meta": {},
+      "source_id": "yeast-psm-089118",
+      "target": "EFNIYAEM(+15.99)IPC(+57.02)TQK"
+    },
+    "u411": {
+      "meta": {},
+      "source_id": "yeast-psm-089137",
+      "target": "TVPNIYINGKHIGGNDDIQEIR"
+    },
+    "u412": {
+      "meta": {},
+      "source_id": "yeast-psm-089729",
+      "target": "TSAVAAITEVRAEDEAAIAK"
+    },
+    "u413": {
+      "meta": {},
+      "source_id": "yeast-psm-090334",
+      "target": "ETAPVIDTIAAGYGK"
+    },
+    "u414": {
+      "meta": {},
+      "source_id": "yeast-psm-090877",
+      "target": "FTQAGSEVSAIIGR"
+    },
+    "u415": {
+      "meta": {},
+      "source_id": "yeast-psm-090918",
+      "target": "VDQININITDDQIKEVTAK"
+    },
+    "u416": {
+      "meta": {},
+      "source_id": "yeast-psm-091046",
+      "target": "IIAWIC(+57.02)DR"
+    },
+    "u417": {
+      "meta": {},
+      "source_id": "yeast-psm-091222",
+      "target": "RSFDVPPPPIDASSPFSQK"
+    },
+    "u418": {
+      "meta": {},
+      "source_id": "yeast-psm-091416",
+      "target": "IVSWYDNEYGYSTR"
+    },
+    "u419": {
+      "meta": {},
+      "source_id": "yeast-psm-091630",
+      "target": "IASDFGVINDAHNGIIK"
+    },
+    "u420": {
+      "meta": {},
+      "source_id": "yeast-psm-091793",
+      "target": "TMVGGNDYEIFVDER"
+    },
+    "u421": {
+      "meta": {},
+      "source_id": "yeast-psm-091874",
+      "target": "VVITAPSSTAPM(+15.99)FVM(+15.99)GVN(+.98)EEKYTSDIK"
+    },
+    "u422": {
+      "meta": {},
+      "source_id": "yeast-psm-092436",
+      "target": "IAMFITDSNTIR"
+    },
+    "u423": {
+      "meta": {},
+      "source_id": "yeast-psm-092491",
+      "target": "IYGGADGSGAADYDDEDEDDDGDYFEHDEI"
+    },
+    "u424": {
+      "meta": {},
+      "source_id": "yeast-psm-092661",
+      "target": "AYTEQ(+.98)N(+.98)VETAHVAKESEEGESEPIEEDWIVIDDAEETKESH"
+    },
+    "u425": {
+      "meta": {},
+      "source_id": "yeast-psm-092824",
+      "target": "KVDPFSSIFSTAK"
+    },
+    "u426": {
+      "meta": {},
+      "source_id": "yeast-psm-092863",
+      "target": "IDGYSGPEIGEIMEK"
+    },
+    "u427": {
+      "meta": {},
+      "source_id": "yeast-psm-093052",
+      "target": "VADFGVIHRNEFSGAISGITR"
+    },
+    "u428": {
+      "meta": {},
+      "source_id": "yeast-psm-093888",
+      "target": "TIVDITKDFEIEETDEEKAER"
+    },
+    "u429": {
+      "meta": {},
+      "source_id": "yeast-psm-093933",
+      "target": "SVESVIAHI"
+    },
+    "u430": {
+      "meta": {},
+      "source_id": "yeast-psm-093965",
+      "target": "SVGFGIVYNSVAEAK"
+    },
+    "u431": {
+      "meta": {},
+      "source_id": "yeast-psm-094894",
+      "target": "NGVHMVFASF"
+    },
+    "u432": {
+      "meta": {},
+      "source_id": "yeast-psm-094981",
+      "target": "TGVIVGEDVHNIFTYAK"
+    },
+    "u433": {
+      "meta": {},
+      "source_id": "yeast-psm-095063",
+      "target": "DRTYDDAIGEVPHSFDPDNHPAFPEYPMR"
+    },
+    "u434": {
+      "meta": {},
+      "source_id": "yeast-psm-095153",
+      "target": "NTIIGEFDIK"
+    },
+    "u435": {
+      "meta": {},
+      "source_id": "yeast-psm-095356",
+      "target": "INYREDGTTPFVAIWK"
+    },
+    "u436": {
+      "meta": {},
+      "source_id": "yeast-psm-095564",
+      "target": "YIQTEQQIEIPEGVTVSIK"
+    },
+    "u437": {
+      "meta": {},
+      "source_id": "yeast-psm-095584",
+      "target": "VVM(+15.99)FYIDIK"
+    },
+    "u438": {
+      "meta": {},
+      "source_id": "yeast-psm-095853",
+      "target": "EVGAENIIISSIPESTTEKDIPQR"
+    },
+    "u439": {
+      "meta": {},
+      "source_id": "yeast-psm-096254",
+      "target": "VC(+57.02)GGDTDFAEVIQVSYNPK"
+    },
+    "u440": {
+      "meta": {},
+      "source_id": "yeast-psm-096497",
+      "target": "SFDVPPPPIDASSPFSQK"
+    },
+    "u441": {
+      "meta": {},
+      "source_id": "yeast-psm-096726",
+      "target": "VSVFIIYPTGR"
+    },
+    "u442": {
+      "meta": {},
+      "source_id": "yeast-psm-097069",
+      "target": "SIDFINQSFIQQK"
+    },
+    "u443": {
+      "meta": {},
+      "source_id": "yeast-psm-097990",
+      "target": "ASINVGNVIPIGSVPEGTIVSNVEEKPGDRGA"
+    },
+    "u444": {
+      "meta": {},
+      "source_id": "yeast-psm-098079",
+      "target": "TIEEGVEM(+15.99)ANSSEFGIGSGIETESISTGIK"
+    },
+    "u445": {
+      "meta": {},
+      "source_id": "yeast-psm-098349",
+      "target": "FINNTYENPFMNASGVHC(+57.02)M(+15.99)TTQEIDEIANSK"
+    },
+    "u446": {
+      "meta": {},
+      "source_id": "yeast-psm-098723",
+      "target": "NINDIINKDFYHATPAAFDVQTTTANGIK"
+    },
+    "u447": {
+      "meta": {},
+      "source_id": "yeast-psm-098851",
+      "target": "VVITAPSSTAPMFVMGVNEEKYTSDIK"
+    },
+    "u448": {
+      "meta": {},
+      "source_id": "yeast-psm-098974",
+      "target": "IPEIYVGAIIGR"
+    },
+    "u449": {
+      "meta": {},
+      "source_id": "yeast-psm-099081",
+      "target": "VVITAPSSTAPMFVMGVNEEKYTSDIK"
+    },
+    "u450": {
+      "meta": {},
+      "source_id": "yeast-psm-099088",
+      "target": "VPTVDVSVVDITVK"
+    },
+    "u451": {
+      "meta": {},
+      "source_id": "yeast-psm-099260",
+      "target": "GNVGFVFTNEPITEIK"
+    },
+    "u452": {
+      "meta": {},
+      "source_id": "yeast-psm-099291",
+      "target": "IIVEEIGGDFTIR"
+    },
+    "u453": {
+      "meta": {},
+      "source_id": "yeast-psm-099392",
+      "target": "VDQFPIQSTAIPNMVNFESEKVNR"
+    },
+    "u454": {
+      "meta": {},
+      "source_id": "yeast-psm-099710",
+      "target": "DNNIIGKFEITGIPPAPR"
+    },
+    "u455": {
+      "meta": {},
+      "source_id": "yeast-psm-100319",
+      "target": "Q(+.98)VIDMTYEIIQFM(+15.99)WDTRDKQIIWHK"
+    },
+    "u456": {
+      "meta": {},
+      "source_id": "yeast-psm-100406",
+      "target": "KQ(+.98)Q(+.98)AIQNYEAQFYQMIM(+15.99)TINK"
+    },
+    "u457": {
+      "meta": {},
+      "source_id": "yeast-psm-101083",
+      "target": "EIASQSFINWIGEEK"
+    },
+    "u458": {
+      "meta": {},
+      "source_id": "yeast-psm-101702",
+      "target": "EVDIGIPDATGRIEVI"
+    },
+    "u459": {
+      "meta": {},
+      "source_id": "yeast-psm-101795",
+      "target": "NISNPENC(+57.02)YDSSIPSDITSRFDAIIAK"
+    },
+    "u460": {
+      "meta": {},
+      "source_id": "yeast-psm-101932",
+      "target": "VFVFDIGSIPR"
+    },
+    "u461": {
+      "meta": {},
+      "source_id": "yeast-psm-102070",
+      "target": "ADVEVSC(+57.02)FSYEGIDAIKDAIK"
+    },
+    "u462": {
+      "meta": {},
+      "source_id": "yeast-psm-102397",
+      "target": "AGITWIGPPAEVIDSVGDK"
+    },
+    "u463": {
+      "meta": {},
+      "source_id": "yeast-psm-102635",
+      "target": "MAAMDQWIEM(+15.99)EIGITGGEEDGVNNENADKEDIYTKPEQVYNVYK"
+    },
+    "u464": {
+      "meta": {},
+      "source_id": "yeast-psm-102898",
+      "target": "VNDVVC(+57.02)EQIANGENAITGVMIESNINEGNQGIPAEGK"
+    },
+    "u465": {
+      "meta": {},
+      "source_id": "yeast-psm-102967",
+      "target": "IYHPNINAN(+.98)GNIC(+57.02)IDIIKDQWSPAITISK"
+    },
+    "u466": {
+      "meta": {},
+      "source_id": "yeast-psm-103548",
+      "target": "NMIIVPEM(+15.99)IGSVVGIYNGK"
+    },
+    "u467": {
+      "meta": {},
+      "source_id": "yeast-psm-103578",
+      "target": "IIVKIENQQGVNNFDEIIKVTDGVMVAR"
+    },
+    "u468": {
+      "meta": {},
+      "source_id": "yeast-psm-103806",
+      "target": "ARIPN(+.98)QTIGEIWAIC(+57.02)DRDASGVIDKSEFI"
+    },
+    "u469": {
+      "meta": {},
+      "source_id": "yeast-psm-104473",
+      "target": "NFIQASYFAGEFIK"
+    },
+    "u470": {
+      "meta": {},
+      "source_id": "yeast-psm-104488",
+      "target": "IGANAIIGVSMAAAR"
+    },
+    "u471": {
+      "meta": {},
+      "source_id": "yeast-psm-104684",
+      "target": "MAAMDQWIEMEIGITGGEEDGVNNENADKEDIYTKPEQVYNVYK"
+    },
+    "u472": {
+      "meta": {},
+      "source_id": "yeast-psm-104687",
+      "target": "AIVVSPQAPIEIVITPEAK"
+    },
+    "u473": {
+      "meta": {},
+      "source_id": "yeast-psm-104754",
+      "target": "DAGISTSDISEVIIVGGMSR"
+    },
+    "u474": {
+      "meta": {},
+      "source_id": "yeast-psm-104842",
+      "target": "FSEQYPQADFYKIDVDEIGDVAQKNEVSAM(+15.99)PTII"
+    },
+    "u475": {
+      "meta": {},
+      "source_id": "yeast-psm-105077",
+      "target": "NNQFINPDNITYIFTSPR"
+    },
+    "u476": {
+      "meta": {},
+      "source_id": "yeast-psm-105222",
+      "target": "IQSHWSTFYQEQDFANIASQGFNIVR"
+    },
+    "u477": {
+      "meta": {},
+      "source_id": "yeast-psm-105398",
+      "target": "MAAMDQWIEMEIGITGGEEDGVNNENADKEDIYTKPEQVYNVYK"
+    },
+    "u478": {
+      "meta": {},
+      "source_id": "yeast-psm-105629",
+      "target": "VVSIPDFFTFDKQPIEYR"
+    },
+    "u479": {
+      "meta": {},
+      "source_id": "yeast-psm-105771",
+      "target": "IVPSRGPTTFGWDSIFEPFDSHGITYAEMSK"
+    },
+    "u480": {
+      "meta": {},
+      "source_id": "yeast-psm-106244",
+      "target": "GIHEIITEANQEVPSFIKDAMM(+15.99)SAPGSR"
+    },
+    "u481": {
+      "meta": {},
+      "source_id": "yeast-psm-106498",
+      "target": "FSINPFDDIAVEEAIR"
+    },
+    "u482": {
+      "meta": {},
+      "source_id": "yeast-psm-106565",
+      "target": "SQEDAEKEYIAIVDQIIAK"
+    },
+    "u483": {
+      "meta": {},
+      "source_id": "yeast-psm-106578",
+      "target": "NQSPDIIESIHQ(+.98)AIPNMAIIAYPNSGEVYDTEKK"
+    },
+    "u484": {
+      "meta": {},
+      "source_id": "yeast-psm-107600",
+      "target": "YIPQAGIPPGVINIVSGFGK"
+    },
+    "u485": {
+      "meta": {},
+      "source_id": "yeast-psm-107809",
+      "target": "IDFKDIINWTIVSER"
+    },
+    "u486": {
+      "meta": {},
+      "source_id": "yeast-psm-107824",
+      "target": "FSEQYPQADFYKIDVDEIGDVAQKNEVSAMPTII"
+    },
+    "u487": {
+      "meta": {},
+      "source_id": "yeast-psm-108226",
+      "target": "M(+15.99)AAMDQWIEMEIGITGGEEDGVNNENADKEDIYTKPEQ(+.98)VYNVYK"
+    },
+    "u488": {
+      "meta": {},
+      "source_id": "yeast-psm-108635",
+      "target": "GVIGYTEDAVVSSDFIGDSHSSIFDASAGIQISPK"
+    },
+    "u489": {
+      "meta": {},
+      "source_id": "yeast-psm-108690",
+      "target": "SDAFAEFAEPIVNSAYEAIKTDSAR"
+    },
+    "u490": {
+      "meta": {},
+      "source_id": "yeast-psm-108899",
+      "target": "DNSPFFVINSDVIC(+57.02)EYPFK"
+    },
+    "u491": {
+      "meta": {},
+      "source_id": "yeast-psm-109062",
+      "target": "VGDQVIIPQFGGSTIKIGNDDEVIIFRDAEIIAK"
+    },
+    "u492": {
+      "meta": {},
+      "source_id": "yeast-psm-109304",
+      "target": "GGFATVQPDSQIC(+57.02)VTAIEAFPIESFSQENIK"
+    },
+    "u493": {
+      "meta": {},
+      "source_id": "yeast-psm-109388",
+      "target": "SIGFEIAVGDGVYWSGR"
+    },
+    "u494": {
+      "meta": {},
+      "source_id": "yeast-psm-109511",
+      "target": "FAIPAINVTSSSTAVAAIEAAR"
+    },
+    "u495": {
+      "meta": {},
+      "source_id": "yeast-psm-109787",
+      "target": "RDGQTNWYNITVFNEPQINFI"
+    },
+    "u496": {
+      "meta": {},
+      "source_id": "yeast-psm-109907",
+      "target": "IKGVIGYTEDAVVSSDFIGDSHSSIFDASAGIQISPK"
+    },
+    "u497": {
+      "meta": {},
+      "source_id": "yeast-psm-110155",
+      "target": "DVFQSIVSDSIRDIIEKEETK"
+    },
+    "u498": {
+      "meta": {},
+      "source_id": "yeast-psm-110541",
+      "target": "ETNPGTDVTVSSVESVIAHI"
+    },
+    "u499": {
+      "meta": {},
+      "source_id": "yeast-psm-110622",
+      "target": "FAIPAINVTSSSTAVAAIEAAR"
+    },
+    "u500": {
+      "meta": {},
+      "source_id": "yeast-psm-110650",
+      "target": "AQEDVPYIIPYIIEAEAAAK"
+    }
+  },
+  "version": "1"
+}

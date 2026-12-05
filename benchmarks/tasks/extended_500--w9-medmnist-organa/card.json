@@ -1,0 +1,90 @@
+{
+  "bars": {
+    "floor": {
+      "answers": {
+        "strategy": "constant",
+        "value": "liver"
+      },
+      "kind": "majority class"
+    },
+    "human": null,
+    "specialist": {
+      "locator": "predictions.zip / organamnist_test_[AUC]0.997_[ACC]0.934@resnet50_28_1.csv",
+      "name": "ResNet-50 (28x28), run 1",
+      "predictions_column": "spec_pred",
+      "score": 0.934,
+      "snippet": "ResNet-50 (28x28) ACC 0.934",
+      "url": "https://zenodo.org/records/7782114"
+    }
+  },
+  "comparability": "same units",
+  "context": "Each image is an axial slice centered on one abdominal organ from clinical CT imaging.",
+  "domain": "Signals and images",
+  "id": "w9-medmnist-organa",
+  "metric": {
+    "direction": "higher",
+    "id": "accuracy"
+  },
+  "observations": [
+    {
+      "column": "image_path",
+      "describe": "28 by 28 grayscale axial abdominal CT slice.",
+      "kind": "image",
+      "name": "Medical image"
+    }
+  ],
+  "question": "infer",
+  "question_text": "Which abdominal organ is shown in this axial CT slice?",
+  "record_type": "med_image",
+  "source": {
+    "access": "public",
+    "data_url": "https://zenodo.org/api/records/10519652/files/organamnist.npz/content",
+    "files": [
+      {
+        "path": "source/test_labels.npy",
+        "sha256": "ecfca5118b9cef6ab5e50780bc495d05e9ddc9e68eec71dcf0fbc6710efd3a0f"
+      },
+      {
+        "path": "source/organamnist_test_[AUC]0.997_[ACC]0.934@resnet50_28_1.csv",
+        "sha256": "b7a428459bed2b65aa47ac89a65ac2a7debaff2aca3a5ed133810414ba07fd8a"
+      },
+      {
+        "path": "source/upstream-license",
+        "sha256": "efb6c96c8faf57e482d4704c9737a240a87af56ca3b6d4c58bd6b343efe933a6"
+      }
+    ],
+    "licence": "CC BY 4.0",
+    "name": "MedMNIST v2 organamnist",
+    "retrieved": "2026-11-25",
+    "url": "https://arxiv.org/html/2110.14795"
+  },
+  "split": {
+    "description": "Official MedMNIST v2 organamnist held-out test split (17778 images).",
+    "kind": "official",
+    "sample": 40,
+    "seed": 20261125,
+    "strata": "label",
+    "test_units_total": 17778
+  },
+  "target": {
+    "column": "label",
+    "labels": {
+      "0": "bladder",
+      "1": "femur-left",
+      "10": "spleen",
+      "2": "femur-right",
+      "3": "heart",
+      "4": "kidney-left",
+      "5": "kidney-right",
+      "6": "liver",
+      "7": "lung-left",
+      "8": "lung-right",
+      "9": "pancreas"
+    },
+    "type": "label"
+  },
+  "title": "Abdominal CT organ classification (OrganAMNIST)",
+  "track": "direct",
+  "unit": "One 28 by 28 grayscale axial abdominal CT slice",
+  "version": "1"
+}

@@ -1,0 +1,68 @@
+{
+  "bars": {
+    "floor": {
+      "kind": "chance by definition",
+      "score": 0.5
+    },
+    "human": null,
+    "specialist": {
+      "locator": "TDC hERG leaderboard rank 1 AUROC column",
+      "name": "MapLight + GNN",
+      "score": 0.88,
+      "snippet": "MapLight + GNN 0.880 ± 0.002",
+      "url": "https://tdcommons.ai/benchmark/admet_group/14herg/"
+    }
+  },
+  "comparability": "same split, sampled",
+  "context": "The compound is given as a SMILES string. Positive (1) indicates a hERG blocker associated with cardiotoxicity; negative (0) indicates non-blocker.",
+  "domain": "Health records and society",
+  "id": "w9-tdc-herg",
+  "metric": {
+    "direction": "higher",
+    "id": "auroc"
+  },
+  "observations": [
+    {
+      "column": "smiles",
+      "kind": "text",
+      "name": "Compound SMILES"
+    }
+  ],
+  "question": "infer",
+  "question_text": "What probability do you assign to this compound being a hERG potassium channel blocker?",
+  "record_type": "small_molecule",
+  "source": {
+    "access": "public",
+    "data_url": "https://dataverse.harvard.edu/api/access/datafile/4426004",
+    "files": [
+      {
+        "path": "source/admet_group.zip",
+        "sha256": "bd0005246cb6f1672333c28ad202112a8bf071ab65d847848715030308faf1f1"
+      },
+      {
+        "path": "source/tdc-LICENSE",
+        "sha256": "72e5316186039779896dc7a9f19170478847195e97b9c5300aa25297c67a0773"
+      }
+    ],
+    "licence": "Official TDC ADMET benchmark archive CC0 1.0 in Harvard Dataverse; PyTDC code MIT.",
+    "name": "TDC ADMET hERG Blockers",
+    "retrieved": "2026-11-25",
+    "url": "https://tdcommons.ai/benchmark/admet_group/14herg/"
+  },
+  "split": {
+    "description": "herg official TDC ADMET group scaffold-held-out test split (132 rows).",
+    "kind": "official",
+    "sample": 40,
+    "seed": 20261125,
+    "strata": "herg_blocker",
+    "test_units_total": 132
+  },
+  "target": {
+    "column": "herg_blocker",
+    "type": "probability"
+  },
+  "title": "Cardiac hERG channel blockade",
+  "track": "direct",
+  "unit": "One compound tested for human ether-a-go-go-related gene (hERG) potassium channel blockade",
+  "version": "1"
+}

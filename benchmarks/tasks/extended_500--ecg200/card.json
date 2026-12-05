@@ -1,0 +1,74 @@
+{
+  "bars": {
+    "floor": {
+      "kind": "predict the training majority class on each test unit",
+      "score": 0.64
+    },
+    "human": null,
+    "specialist": {
+      "locator": "Li et al., Table 3, ECG200 row, RPMCNN column. Table 2 lists 100 training and 100 test units.",
+      "name": "RPMCNN",
+      "score": 1.0,
+      "snippet": "ECG200 | 0.768 | 0.878 | 0.859 | 0.985 | 0.91 | 1 | 0.860",
+      "url": "https://link.springer.com/article/10.1007/s40747-021-00296-y#Tab3"
+    }
+  },
+  "comparability": "Same official UCR test split. RPMCNN is a baseline reported in the published comparison.",
+  "context": "The amplitude samples trace the electrical activity recorded during one heartbeat in time order.",
+  "domain": "Signals and images",
+  "id": "ecg200",
+  "metric": {
+    "direction": "higher",
+    "id": "accuracy"
+  },
+  "observations": [
+    {
+      "columns": {
+        "count": 96,
+        "prefix": "t",
+        "start": 1
+      },
+      "kind": "series",
+      "name": "amplitude"
+    }
+  ],
+  "question": "infer",
+  "question_text": "Is this heartbeat normal, or does it show a myocardial infarction?",
+  "record_type": "physio_signal",
+  "source": {
+    "access": "public",
+    "data_url": "https://zenodo.org/records/11186675/files/ECG200_TEST.ts?download=1",
+    "files": [
+      {
+        "path": "ECG200_TEST.ts",
+        "sha256": "526d18e133ea51ac13dc528fa2bb13f63b4f93473bc329f0fb8a03d4ec92c235"
+      },
+      {
+        "path": "ECG200_TRAIN.ts",
+        "sha256": "6b855dbcbae2d968937c2416d22bdc2dc74be90d5ce6345f56950fa7e754b3fe"
+      }
+    ],
+    "licence": "CC-BY-4.0 (TSML Archive Maintainers, https://doi.org/10.5281/zenodo.11186675)",
+    "name": "UCR ECG200",
+    "retrieved": "2026-11-23",
+    "url": "https://www.timeseriesclassification.com/description.php?Dataset=ECG200"
+  },
+  "split": {
+    "description": "The official UCR ECG200 test file, ECG200_TEST.ts.",
+    "sample": 40,
+    "seed": 20261123,
+    "strata": "class",
+    "test_units_total": 100
+  },
+  "target": {
+    "column": "class",
+    "labels": {
+      "-1": "myocardial infarction",
+      "1": "normal"
+    },
+    "type": "label"
+  },
+  "title": "ECG200 heartbeat class",
+  "unit": "One heartbeat",
+  "version": "1"
+}

@@ -1,0 +1,167 @@
+{
+  "seed": 20261126,
+  "task_id": "w10-brain-tumor-mri",
+  "units": {
+    "u001": {
+      "source_id": "mri_001",
+      "target": "pituitary tumor"
+    },
+    "u002": {
+      "source_id": "mri_002",
+      "target": "glioma"
+    },
+    "u003": {
+      "source_id": "mri_003",
+      "target": "glioma"
+    },
+    "u004": {
+      "source_id": "mri_004",
+      "target": "glioma"
+    },
+    "u005": {
+      "source_id": "mri_005",
+      "target": "glioma"
+    },
+    "u006": {
+      "source_id": "mri_006",
+      "target": "meningioma"
+    },
+    "u007": {
+      "source_id": "mri_007",
+      "target": "glioma"
+    },
+    "u008": {
+      "source_id": "mri_008",
+      "target": "pituitary tumor"
+    },
+    "u009": {
+      "source_id": "mri_009",
+      "target": "glioma"
+    },
+    "u010": {
+      "source_id": "mri_010",
+      "target": "glioma"
+    },
+    "u011": {
+      "source_id": "mri_011",
+      "target": "glioma"
+    },
+    "u012": {
+      "source_id": "mri_012",
+      "target": "glioma"
+    },
+    "u013": {
+      "source_id": "mri_013",
+      "target": "pituitary tumor"
+    },
+    "u014": {
+      "source_id": "mri_014",
+      "target": "meningioma"
+    },
+    "u015": {
+      "source_id": "mri_015",
+      "target": "pituitary tumor"
+    },
+    "u016": {
+      "source_id": "mri_016",
+      "target": "pituitary tumor"
+    },
+    "u017": {
+      "source_id": "mri_017",
+      "target": "pituitary tumor"
+    },
+    "u018": {
+      "source_id": "mri_018",
+      "target": "glioma"
+    },
+    "u019": {
+      "source_id": "mri_019",
+      "target": "glioma"
+    },
+    "u020": {
+      "source_id": "mri_020",
+      "target": "meningioma"
+    },
+    "u021": {
+      "source_id": "mri_021",
+      "target": "pituitary tumor"
+    },
+    "u022": {
+      "source_id": "mri_022",
+      "target": "glioma"
+    },
+    "u023": {
+      "source_id": "mri_023",
+      "target": "pituitary tumor"
+    },
+    "u024": {
+      "source_id": "mri_024",
+      "target": "glioma"
+    },
+    "u025": {
+      "source_id": "mri_025",
+      "target": "pituitary tumor"
+    },
+    "u026": {
+      "source_id": "mri_026",
+      "target": "meningioma"
+    },
+    "u027": {
+      "source_id": "mri_027",
+      "target": "pituitary tumor"
+    },
+    "u028": {
+      "source_id": "mri_028",
+      "target": "pituitary tumor"
+    },
+    "u029": {
+      "source_id": "mri_029",
+      "target": "glioma"
+    },
+    "u030": {
+      "source_id": "mri_030",
+      "target": "pituitary tumor"
+    },
+    "u031": {
+      "source_id": "mri_031",
+      "target": "glioma"
+    },
+    "u032": {
+      "source_id": "mri_032",
+      "target": "glioma"
+    },
+    "u033": {
+      "source_id": "mri_033",
+      "target": "glioma"
+    },
+    "u034": {
+      "source_id": "mri_034",
+      "target": "pituitary tumor"
+    },
+    "u035": {
+      "source_id": "mri_035",
+      "target": "meningioma"
+    },
+    "u036": {
+      "source_id": "mri_036",
+      "target": "meningioma"
+    },
+    "u037": {
+      "source_id": "mri_037",
+      "target": "meningioma"
+    },
+    "u038": {
+      "source_id": "mri_038",
+      "target": "meningioma"
+    },
+    "u039": {
+      "source_id": "mri_039",
+      "target": "glioma"
+    },
+    "u040": {
+      "source_id": "mri_040",
+      "target": "pituitary tumor"
+    }
+  },
+  "version": "1"
+}

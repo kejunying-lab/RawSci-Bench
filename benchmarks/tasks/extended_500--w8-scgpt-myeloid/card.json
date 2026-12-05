@@ -1,0 +1,137 @@
+{
+  "bars": {
+    "floor": {
+      "answers": {
+        "strategy": "constant",
+        "value": "Macro_C1QC"
+      },
+      "kind": "Majority class of the complete eligible query split"
+    },
+    "human": null,
+    "specialist": {
+      "locator": "Table 4, accuracy panel, scDiVa row and Myeloid column",
+      "name": "ScDiVa",
+      "score": 0.683,
+      "snippet": "scDiVa | 98.6 | 84.4 | 68.3% | 96.0",
+      "url": "https://github.com/wangmingxuan666/ScDiVa#table-4-cell-type-annotation-fine-tuning"
+    }
+  },
+  "comparability": "ScDiVa reports on the complete query set, which matches the independently retrieved scGPT release. scMMGPT reports 69.0% on nominally the same dataset, but its paper does not identify the query membership. The prompt preserves all nonzero float32 values in the released 3,000-gene panel at round-trip precision. The direct score will use the sampled query cells, with the full reference/query label vocabulary. Invalid answers and abstentions count as wrong. Majority and matched replacement use the same sampled cells and keys. Classification accuracy is exploratory. Upstream dataset: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE154763",
+  "context": "Each line contains a gene symbol followed by its stored expression value, separated by a tab. All nonzero values from the supplied gene panel are listed in alphabetical gene order. Unlisted genes in the panel have zero measured expression.",
+  "domain": "Cells and omics",
+  "id": "w8-scgpt-myeloid",
+  "metric": {
+    "best": 1.0,
+    "direction": "higher",
+    "id": "native",
+    "missing": 0.0,
+    "name": "Accuracy",
+    "scorer": {
+      "aggregation": "mean",
+      "argv": [
+        ".venv/bin/python",
+        "-B",
+        "scorer.py"
+      ]
+    }
+  },
+  "observations": [
+    {
+      "column": "profile",
+      "kind": "text",
+      "name": "Gene expression"
+    }
+  ],
+  "question": "infer",
+  "question_text": "What is the cell type?",
+  "record_type": "sc_omics",
+  "source": {
+    "access": "public",
+    "data_url": "https://drive.usercontent.google.com/download?export=download&confirm=t&id=1iZ5Am1uS2keIdXqnsZh4Do6y1v_LlWGd",
+    "files": [
+      {
+        "path": "source/myeloid_processed.h5ad",
+        "sha256": "7b380fd35b8fea55043f0824f748acd0f59dd7e8f37320348c8bca00d0440da4"
+      },
+      {
+        "path": "source/origins.json",
+        "sha256": "93247dcb69777d141ede7b5e8c0e1dae1a8b4803cf43aabe8af8f198e6074e83"
+      },
+      {
+        "path": "source/query_adata.h5ad",
+        "sha256": "69890605d058840ef93cc1920638bdb6b9296a6b80fa98f5f0cff7b33afb6c2c"
+      },
+      {
+        "path": "source/reference_adata.h5ad",
+        "sha256": "8d35f5259c2377f17acbabcb7b842818b77918557012194187adde6950053462"
+      },
+      {
+        "path": "source/scdiva-model-readme.md",
+        "sha256": "536257c95ce06c05c1170d02642b28a34d5d21a0954ba32a0b365a59bff34130"
+      },
+      {
+        "path": "source/scdiva-paper.html",
+        "sha256": "36d06ccfc0968ad1f93a00c0bae804e4b0c6bebc3873115481bcec3d8d22fb11"
+      },
+      {
+        "path": "source/scdiva-readme.md",
+        "sha256": "2665ca8053463d44aeb3911f75193a583de8c8efe2f4dfb8b0adc0fe64717591"
+      },
+      {
+        "path": "source/scgpt-annotation.html",
+        "sha256": "1bcd6d3fa6a1663b185aea0d31f04961ac2d2a6b29c84466df891addb64c6dff"
+      },
+      {
+        "path": "source/scgpt-data.md",
+        "sha256": "17a8fe579ffabbc1365b977838291995a358e40eed942f78bdfb89f32020c0a2"
+      },
+      {
+        "path": "source/scgpt-score-table.pdf",
+        "sha256": "830754d5ab0d84f839d85eee79f8ae1603c75c9699040d45d3c014dd9f53ff3a"
+      }
+    ],
+    "licence": "The equivalent ScDiVa data release declares “license: apache-2.0”. The scGPT Drive files do not specify separate terms. Retain attribution to the original source and verify upstream terms before distributing the derived prompts.",
+    "name": "scGPT myeloid fixed cell type annotation evaluation",
+    "retrieved": "2026-11-25",
+    "url": "https://www.nature.com/articles/s41592-024-02201-0"
+  },
+  "split": {
+    "description": "All cells in the released cross-tissue query matrix; the reference matrix is excluded.",
+    "kind": "official",
+    "sample": 40,
+    "seed": 20261123,
+    "strata": "celltype",
+    "test_units_total": 3430
+  },
+  "target": {
+    "column": "celltype",
+    "labels": {
+      "Macro_C1QC": "Macro_C1QC",
+      "Macro_FN1": "Macro_FN1",
+      "Macro_GPNMB": "Macro_GPNMB",
+      "Macro_IL1B": "Macro_IL1B",
+      "Macro_INHBA": "Macro_INHBA",
+      "Macro_ISG15": "Macro_ISG15",
+      "Macro_LYVE1": "Macro_LYVE1",
+      "Macro_NLRP3": "Macro_NLRP3",
+      "Macro_SPP1": "Macro_SPP1",
+      "Mono_CD14": "Mono_CD14",
+      "Mono_CD16": "Mono_CD16",
+      "cDC1_CLEC9A": "cDC1_CLEC9A",
+      "cDC2_CD1A": "cDC2_CD1A",
+      "cDC2_CD1C": "cDC2_CD1C",
+      "cDC2_CXCL9": "cDC2_CXCL9",
+      "cDC2_CXCR4hi": "cDC2_CXCR4hi",
+      "cDC2_FCN1": "cDC2_FCN1",
+      "cDC2_IL1B": "cDC2_IL1B",
+      "cDC2_ISG15": "cDC2_ISG15",
+      "cDC3_LAMP3": "cDC3_LAMP3",
+      "pDC_LILRA4": "pDC_LILRA4"
+    },
+    "type": "label"
+  },
+  "title": "Myeloid cell type annotation",
+  "track": "direct",
+  "unit": "One cell with single-cell RNA sequencing measurements",
+  "version": "1"
+}

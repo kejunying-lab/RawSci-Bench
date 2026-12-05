@@ -1,0 +1,68 @@
+{
+  "bars": {
+    "floor": {
+      "kind": "Published Table 2 Random EC prediction at level 4 on the same split",
+      "score": 0.0
+    },
+    "human": null,
+    "specialist": {
+      "locator": "Table 2, <30% Identity, CLEAN, Level 4 Accuracy",
+      "name": "CLEAN",
+      "predictions_column": "clean_top1",
+      "score": 0.551,
+      "snippet": "CLEAN 55.1 68.8 74.8 84.5 [level 4 accuracy 55.1%]",
+      "url": "https://arxiv.org/html/2406.15669#S4.T2"
+    }
+  },
+  "comparability": "Table 2 reports 0.551 top-1 complete EC accuracy on all 432 proteins in the <30% identity split. The CLEAN release scores 0.550925926 on those 432 proteins and 0.675000000 on the 40 frozen proteins with the conversion scorer.",
+  "context": "The sequence uses one-letter amino acid codes. An Enzyme Commission number specifies the reaction an enzyme catalyzes. Its four levels progress from the broad reaction class to the specific activity.",
+  "domain": "Sequences",
+  "id": "care-enzyme-class",
+  "metric": {
+    "direction": "higher",
+    "id": "accuracy"
+  },
+  "observations": [
+    {
+      "column": "amino_acids",
+      "kind": "text",
+      "name": "Amino acid sequence"
+    }
+  ],
+  "question": "infer",
+  "question_text": "What four-part Enzyme Commission number identifies the activity of this enzyme?",
+  "record_type": "protein_seq",
+  "source": {
+    "access": "public",
+    "data_url": "https://raw.githubusercontent.com/jsunn-y/CARE/main/splits/task1/30_protein_test.csv",
+    "files": [
+      {
+        "path": "30_protein_test.csv",
+        "sha256": "3a5ee217d18caa10bccbf4162bf5de7dd5b72cc58f6347839562b408d50ca949"
+      },
+      {
+        "path": "specialist-30_protein_test_results_df.csv",
+        "sha256": "82f0b7bb798efa4add91c30fc6582a7fad33025c92e6aa809ce59aba70d20074"
+      }
+    ],
+    "licence": "CC BY 4.0 (CARE data release 14004425)",
+    "name": "CARE",
+    "retrieved": "2026-11-23",
+    "url": "https://arxiv.org/html/2406.15669"
+  },
+  "split": {
+    "description": "The official test split with less than 30% sequence identity to the training sequences. The sample is stratified by the complete EC number.",
+    "sample": 40,
+    "seed": 20261123,
+    "strata": "ec_number",
+    "test_units_total": 432
+  },
+  "target": {
+    "column": "ec_number",
+    "normalize": "none",
+    "type": "text_exact"
+  },
+  "title": "CARE enzyme classification",
+  "unit": "One protein sequence",
+  "version": "2"
+}

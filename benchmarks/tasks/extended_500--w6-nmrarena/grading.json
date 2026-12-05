@@ -1,0 +1,532 @@
+{
+  "seed": 20261123,
+  "task_id": "w6-nmrarena",
+  "units": {
+    "u001": {
+      "meta": {},
+      "source_id": "042d7f2f-8396-42dc-88c3-2eb416516ce0",
+      "target": "Cc1ccc(S(=O)(=O)NC(C(c2ccccc2)C(F)=C)c2ccc(C(OC)=O)cc2)cc1"
+    },
+    "u002": {
+      "meta": {},
+      "source_id": "056fabd8-a3c1-4aa5-b845-c50df3081ec4",
+      "target": "c1cc2C(=O)c3c(C(=O)c2cc1)cc(C=O)cc3"
+    },
+    "u003": {
+      "meta": {},
+      "source_id": "089a74d1-2754-4148-9a12-ea28a1991d94",
+      "target": "C[C@H](O)c1[n](Cc2[n]oc(c2)C#Cc2ccc(OC3CN(C3)CCO)cc2)cc[n]1"
+    },
+    "u004": {
+      "meta": {},
+      "source_id": "091c51ea-4bad-4b6b-9617-4d7bd0855053",
+      "target": "CCOC(=O)C1C(C(OC)=O)(c2ccc(C(C)(C)C)cc2)C/C(=C(/c2ccccc2)\\c2ccccc2)/C=1"
+    },
+    "u005": {
+      "meta": {},
+      "source_id": "0d3bd551-3b06-4eda-8b42-a56c7c303833",
+      "target": "Cc1cc(C[n]2c3c(cc(-c4c5[n](c([n]c4)NCc4occc4)c[n][n]5)cc3)cc2)ccc1"
+    },
+    "u006": {
+      "meta": {},
+      "source_id": "0f9dbf8c-0394-4d5b-84b0-87e8e8a754cb",
+      "target": "COc1ccc(P(=O)(c2ccc(-c3[s]c4c([n]3)cccc4)cc2)c2ccccc2)cc1"
+    },
+    "u007": {
+      "meta": {},
+      "source_id": "1bb7a00d-8bd2-4c90-bfb0-049b8cc9aa31",
+      "target": "CC1(N(/C=C/C(=O)c2c(O)cccc2)CCC1)C"
+    },
+    "u008": {
+      "meta": {},
+      "source_id": "26735968-ab60-42a7-9f22-5d58875bba80",
+      "target": "Cc1c(C(=O)N(C#N)Cc2ccccc2)cccc1"
+    },
+    "u009": {
+      "meta": {},
+      "source_id": "314519b6-b5d0-486c-92a1-dc966123ee70",
+      "target": "N(CC1N(c2ccccc2)N=C(c2[s]ccc2)C1(C)C)=[N+]=[N-]"
+    },
+    "u010": {
+      "meta": {},
+      "source_id": "34c7e83c-657a-41f3-8cdd-9651f4bbe5bf",
+      "target": "COC(=O)c1c2c([n](C3OC(=O)c4c(C=3)cccc4)c1)cccc2"
+    },
+    "u011": {
+      "meta": {},
+      "source_id": "3679f156-d99c-4e32-b1e7-afa212f02a47",
+      "target": "COc1ccc2c(-c3[n]c4ccccc4[n]3C3CCCCN32)c1"
+    },
+    "u012": {
+      "meta": {},
+      "source_id": "3c3a941f-a104-400a-9d47-4418663d5bfd",
+      "target": "C1C(=O)N(C(=O)C=1)CCOCCOCCOCCO"
+    },
+    "u013": {
+      "meta": {},
+      "source_id": "4feb14ef-d100-49d7-9010-f6ac61ff50d3",
+      "target": "c1ccc(C2=CC(=O)[C@]3(C(=O)N(N=C3c3ccccc3)c3ccccc3)C(c3ccc(Br)cc3)=C2)cc1"
+    },
+    "u014": {
+      "meta": {},
+      "source_id": "5c1d24fb-ec9f-40f9-a006-32da6277f998",
+      "target": "CC1([C@H](C(OC)=O)[C@@H]1CN1CCCC1)C"
+    },
+    "u015": {
+      "meta": {},
+      "source_id": "5ec2ebb4-ec9f-4c8d-983a-ec4e1d9957ef",
+      "target": "C#CCN1C(=O)c2c(N=C1c1[n](Cc3ccccc3)ccc1)cccc2"
+    },
+    "u016": {
+      "meta": {},
+      "source_id": "6c2f80c8-37d0-43da-936c-4e2166516f52",
+      "target": "CC[C@H]1OC(O[C@H](C1)C[C@H](O)C[C@H](O)C(C)(C)C)(C)C"
+    },
+    "u017": {
+      "meta": {},
+      "source_id": "73c7a2bf-addf-4357-9bde-225f8632bc63",
+      "target": "CC(c1cc(c(C(=O)N(OC)C)cc1)/C=C/S(=O)(=O)N1CCCC1)(C)C"
+    },
+    "u018": {
+      "meta": {},
+      "source_id": "7905c418-11ab-4de1-b164-13e3bce1c4aa",
+      "target": "CCc1c(O)c(CN(Cc2ccccc2)C)ccc1"
+    },
+    "u019": {
+      "meta": {},
+      "source_id": "79b6dc89-eb91-4681-ab20-9f4b2935c26d",
+      "target": "c1ccc(C(=O)Nc2c3[n]cccc3c(P(=O)(c3ccccc3)c3ccccc3)cc2)cc1"
+    },
+    "u020": {
+      "meta": {},
+      "source_id": "79ec2028-872c-4698-8f7a-3b3c62885342",
+      "target": "C=CCP(=S)(c1ccccc1)c1c(C)cccc1OC"
+    },
+    "u021": {
+      "meta": {},
+      "source_id": "876ae02c-9945-489c-9931-4fde15be9ede",
+      "target": "N(CCC(C1CCCCC1)=O)=[N+]=[N-]"
+    },
+    "u022": {
+      "meta": {},
+      "source_id": "8a9b85c2-2773-4fec-9cfb-9e991331ee8c",
+      "target": "CC([Si](OCC#C[C@@H](O)C(Cl)(Cl)CCCCO[Si](C(C)(C)C)(c1ccccc1)c1ccccc1)(C)C)(C)C"
+    },
+    "u023": {
+      "meta": {},
+      "source_id": "996fd63f-65bd-4916-b8c2-2a804259063c",
+      "target": "Brc1ccc2c([C@@H]3CC(c4ccco4)=C[C@@H]3c3ccccc3OCCCO2)c1"
+    },
+    "u024": {
+      "meta": {},
+      "source_id": "9f72c002-f8bb-4f1f-8969-147a88afc4ae",
+      "target": "CC(=O)NC1(C(OC)=O)CC(=O)CC1"
+    },
+    "u025": {
+      "meta": {},
+      "source_id": "a0217bfa-bb11-44c2-a232-5f150985e217",
+      "target": "CC(C)(C)S(=O)/N=C/c1cc(Cl)cc(Br)c1O"
+    },
+    "u026": {
+      "meta": {},
+      "source_id": "a923380e-3546-43f2-bd99-c9a6ad98612f",
+      "target": "CC(c1c(NC(=O)C2CCCC2)cccc1)(C)C"
+    },
+    "u027": {
+      "meta": {},
+      "source_id": "ac3a50b2-fd51-4609-af8e-310b6dee27c1",
+      "target": "CCOC(=O)/C=C1/N(S(=O)(=O)C(C)(C)C)[C@@]2(C(=O)N(c3c2cc(OC)cc3)Cc2ccccc2)C/1"
+    },
+    "u028": {
+      "meta": {},
+      "source_id": "af2f8cb5-33ff-46e1-9111-9a872c100eda",
+      "target": "CCC12C(OC/C(/C1)=C\\c1ccccc1)(O)CCC2=O"
+    },
+    "u029": {
+      "meta": {},
+      "source_id": "b2ebc112-19de-4d34-8d80-9cf1cda620e1",
+      "target": "CC(=O)N[C@H](C(O)=O)CSCc1c(O)c2C(=O)C(=C(OC)C(=O)c2cc1OC)CSC[C@H](NC(=O)C)C(O)=O"
+    },
+    "u030": {
+      "meta": {},
+      "source_id": "b44ccbe6-c983-4b47-b0a0-e7862f545084",
+      "target": "CCOC(=O)[C@@H]1N(NC(=O)c2ccc(Br)cc2)C(=O)C[C@H]1c1ccccc1"
+    },
+    "u031": {
+      "meta": {},
+      "source_id": "b61d2465-2cc2-46b9-8ca6-a0f3b312de39",
+      "target": "CC(c1[n][n](c([n]1)CCCC(O)=O)-c1ccccc1)(C)C"
+    },
+    "u032": {
+      "meta": {},
+      "source_id": "b9e5e7b8-3d1f-4805-85cf-4ff9de67531d",
+      "target": "CCCCCCC[C@@H]1N(S(=O)(=O)c2ccc(cc2)C)C(=C(c2ccccc2)C1)c1ccccc1"
+    },
+    "u033": {
+      "meta": {},
+      "source_id": "c70c1367-7a48-4c59-a729-06128247a7c3",
+      "target": "OC(C1[C@@H](C2(C)OCCO2)C[C@@H]2N(CCc3c4c(cccc4)[n](C(OC(C)(C)C)=O)c32)C1=O)C"
+    },
+    "u034": {
+      "meta": {},
+      "source_id": "d3dc602d-d505-4d63-bf22-b9e20680450b",
+      "target": "CC(CCI)C"
+    },
+    "u035": {
+      "meta": {},
+      "source_id": "d3ec5719-d9d6-4521-976b-843959ff24e3",
+      "target": "CCOC(=O)c1[n][n](-c2[s]cc([n]2)-c2ccccc2)c(-c2c(Cl)cc(Cl)cc2)c1C"
+    },
+    "u036": {
+      "meta": {},
+      "source_id": "d90c1bf5-0bf2-4937-b32e-dd4f7bab24a5",
+      "target": "c1ccc(COc2ccc([C@H]3N(C(=O)[C@@H]3CCC(=O)C3CCCCC3)c3ccc(F)cc3)cc2)cc1"
+    },
+    "u037": {
+      "meta": {},
+      "source_id": "ddb4ef8b-b36f-4e1f-a7cc-aaa044adc60e",
+      "target": "COc1cccc([C@H]2NC(=O)CC[C@@H]2O[Si](C)(C)C(C)(C)C)c1"
+    },
+    "u038": {
+      "meta": {},
+      "source_id": "e3483523-a8ab-4504-844f-610df9b27854",
+      "target": "N(c1ccccc1C#Cc1ccc2c(cccc2)c1O)=[N+]=[N-]"
+    },
+    "u039": {
+      "meta": {},
+      "source_id": "eb7d9507-b791-4937-a883-728479de3331",
+      "target": "CC(CCCC(CCCBr)CCCC(C)C)C"
+    },
+    "u040": {
+      "meta": {},
+      "source_id": "fc1194d7-e544-4b89-9a86-f3037c3fac04",
+      "target": "Cc1c2N(C(=O)[C@@](c2ccc1)(c1c2c(c(O)cc1)cccc2)CO)Cc1ccccc1"
+    },
+    "u041": {
+      "meta": {},
+      "source_id": "025b83bd-a469-431b-9ee9-0f146e1a1786",
+      "target": "CC([Si](Oc1cc(-c2c(O)ccc3c2cccc3)ccc1)(C)C)(C)C"
+    },
+    "u042": {
+      "meta": {},
+      "source_id": "03d88e69-5ff0-48f6-80d0-73eb1465473c",
+      "target": "COc1ccccc1[C@H](N1CCC(=O)N1)P(=O)(c1ccccc1)c1ccccc1"
+    },
+    "u043": {
+      "meta": {},
+      "source_id": "03de2707-3dab-4bc8-bf65-1b3de4672270",
+      "target": "COc1c(O)c(c(/C=C/C(O)=O)cc1)CC(O)=O"
+    },
+    "u044": {
+      "meta": {},
+      "source_id": "05232ae1-482c-4d4f-a7db-97f61b594568",
+      "target": "COc1ccc(C(=O)C#CCCCCC2=CN(S(=O)(=O)c3ccc(C)cc3)CCC2)cc1OC"
+    },
+    "u045": {
+      "meta": {},
+      "source_id": "0c961887-3a3a-4c73-aa38-782c635994e7",
+      "target": "C=CS(=O)(=O)N([C@H](C(OC)=O)CC(C)C)Cc1ccc(Br)cc1"
+    },
+    "u046": {
+      "meta": {},
+      "source_id": "0e864416-9d5c-4d90-ad80-066dc58808ae",
+      "target": "CCCC1CCC(c2ccc(C#N)cc2)CC1"
+    },
+    "u047": {
+      "meta": {},
+      "source_id": "22f9f87e-6e91-46cd-a04e-02f7dc9bc99a",
+      "target": "C#CCC(NC(=O)C)(C(OC)=O)C"
+    },
+    "u048": {
+      "meta": {},
+      "source_id": "2b831631-702d-45ac-9960-6fe51248e0ad",
+      "target": "C=CCN1S(=O)(=O)N(C(C(C(OCC)=O)=C1)c1ccccc1)Cc1ccccc1"
+    },
+    "u049": {
+      "meta": {},
+      "source_id": "2c5f8364-7442-4b92-b9ec-acf10a81912c",
+      "target": "COc1ccc(Cc2ccccc2N2CCCC2C(=O)NCS(=O)(=O)c2ccc(C)cc2)c(C)c1"
+    },
+    "u050": {
+      "meta": {},
+      "source_id": "2db46753-27e1-4c2e-a8e5-1fc33e631943",
+      "target": "C=C([C@H]1[C@@]2(OC[C@@H](COC(=O)C)C2)CC(C(OC)=O)(C(OC)=O)CC1)C"
+    },
+    "u051": {
+      "meta": {},
+      "source_id": "2f091922-0242-40c6-bb49-7503b31b1ef2",
+      "target": "N(C1c2ccccc2C(=O)CCCCC1)=[N+]=[N-]"
+    },
+    "u052": {
+      "meta": {},
+      "source_id": "2f6bd0ad-9dfe-4bd6-9a55-ccc5c06f91cd",
+      "target": "Ic1[n]c(CN2C(=O)c3c(cccc3)C2=O)ccc1"
+    },
+    "u053": {
+      "meta": {},
+      "source_id": "342aacc8-5694-44c5-87b8-d1140313d9dc",
+      "target": "CCOC(=O)c1cc(C(OCC)=O)cc(C(=O)c2c(O)ccc(c2)C)c1"
+    },
+    "u054": {
+      "meta": {},
+      "source_id": "39a26c0f-bb1b-48bc-a0e8-3b24366d31d1",
+      "target": "Cc1ccc(N2C(=O)COc3c2cc(C(OC)=O)cc3)cc1"
+    },
+    "u055": {
+      "meta": {},
+      "source_id": "3cea72d5-8709-4dc8-9c63-fd40fe828473",
+      "target": "COc1ccc(C(=O)C2CCC[n]3c(C=O)c(Cl)c(C=O)c23)cc1"
+    },
+    "u056": {
+      "meta": {},
+      "source_id": "41a1ac40-2749-4b81-bf05-0eb00a4e6ec6",
+      "target": "c1ccc(C(=O)N=P(c2ccccc2)(c2ccccc2)c2ccccc2)cc1"
+    },
+    "u057": {
+      "meta": {},
+      "source_id": "44aaa478-1f5a-4445-8394-86e3403d0453",
+      "target": "N(c1ccccc1C(OCc1ccc(OC)cc1)=O)=[N+]=[N-]"
+    },
+    "u058": {
+      "meta": {},
+      "source_id": "48cb15d0-5bae-4a3c-ae97-1c641b5c9ce9",
+      "target": "COC(C#Cc1cc(C#CC(O)(C)C)cc(N)c1)(C)C"
+    },
+    "u059": {
+      "meta": {},
+      "source_id": "50421d1b-c9a0-4de1-a9dd-5f983336bc9f",
+      "target": "COC(=O)[C@](C)(C/C=C\\c1ccc(CO[Si](C)(C)C(C)(C)C)cc1)NCc1ccccc1"
+    },
+    "u060": {
+      "meta": {},
+      "source_id": "5525d769-153f-4677-b435-5e45307fd4c7",
+      "target": "COc1c(OC)cc2[n]c([n]c(S(=O)(=O)c3ccccc3)c2c1)Cl"
+    },
+    "u061": {
+      "meta": {},
+      "source_id": "5bde01e5-ae18-4b9e-a53b-733690f3fa4d",
+      "target": "CC(NS(Oc1cc2c([C@@H]3[C@H]([C@H]4[C@@](C(=O)CC4)(CC3)C)CC2)cc1)(=O)=O)(C)C"
+    },
+    "u062": {
+      "meta": {},
+      "source_id": "5e5af292-1f6b-4d25-95bc-25c284984a1e",
+      "target": "CSCc1ccc(-c2cc3c(cc2)cccc3)cc1"
+    },
+    "u063": {
+      "meta": {},
+      "source_id": "61f121e6-2e80-4be7-af15-abd8cb536b6a",
+      "target": "CCOC(=O)c1c(NCCc2c3c([nH]c2)ccc(O)c3)cc(C(OCC)=O)c(O)c1"
+    },
+    "u064": {
+      "meta": {},
+      "source_id": "65b76833-f991-4f49-970c-c5eac054ba6f",
+      "target": "C=CCCCCOCCOC"
+    },
+    "u065": {
+      "meta": {},
+      "source_id": "66505c01-e8ee-4a29-94ef-8666ef76cf2c",
+      "target": "C[Si](C)(C(=C=CC1(CO)CC1)CCc1ccccc1)c1ccccc1"
+    },
+    "u066": {
+      "meta": {},
+      "source_id": "67235832-0ca6-416a-a734-0c842aea1356",
+      "target": "Cc1ccc(C2=N[C@]3(C=CC(=O)C=C3c3ccccc3)c3c(C)cccc23)cc1"
+    },
+    "u067": {
+      "meta": {},
+      "source_id": "6ea1876a-be18-4a5b-b082-b3bcb8a6a314",
+      "target": "O=S(=O)(c1ccc2ccccc2[n]1)C1CC1"
+    },
+    "u068": {
+      "meta": {},
+      "source_id": "74707fc8-de87-4fec-847f-52310a45b33d",
+      "target": "COc1c(C)c(C)c2c(CC[C@@](CBr)(C(C)C)O2)c1C"
+    },
+    "u069": {
+      "meta": {},
+      "source_id": "7812aff1-470d-437c-b0f6-9323e09ba16a",
+      "target": "C(OC(=O)C(OC(=O)C)(C(=O)C)C/C=C(/C)\\CCC[C@@H](C)CO)(C)(C)C"
+    },
+    "u070": {
+      "meta": {},
+      "source_id": "785da3d4-ec2b-40e5-8437-7ff34741256e",
+      "target": "CN(C(=O)N(C(C(=O)c1c(Cl)cccc1)(C#N)Cc1ccccc1)C)C"
+    },
+    "u071": {
+      "meta": {},
+      "source_id": "7eaa4402-c550-4b75-8f75-4199cb650453",
+      "target": "CC(C(Br)C(F)(F)F)(C)C"
+    },
+    "u072": {
+      "meta": {},
+      "source_id": "95bc161f-5378-4038-913b-1937cff18c1b",
+      "target": "CC1CCN(c2ccc(S(=O)(=O)C)cc2)CC1"
+    },
+    "u073": {
+      "meta": {},
+      "source_id": "9a8b32b6-56e1-48cf-b4d8-d0f2d755f201",
+      "target": "CC(NC(=O)CCCOC)(c1[n]cccc1)C"
+    },
+    "u074": {
+      "meta": {},
+      "source_id": "9c3b34e9-3369-42bd-ac40-6fda21852260",
+      "target": "c1ccc(CO[C@@H]([C@H](OCc2ccccc2)[C@H](OCc2ccccc2)COC(c2ccccc2)(c2ccccc2)c2ccccc2)C=O)cc1"
+    },
+    "u075": {
+      "meta": {},
+      "source_id": "9dc0e86d-d10c-4ee4-920a-c6bf61486073",
+      "target": "CC(C)(C)OC(=O)N(Cc1ccccc1)c1ccc2c(Oc3cc(N(Cc4ccccc4)C(=O)OC(C)(C)C)ccc3C32OC(=O)c2ccccc32)c1"
+    },
+    "u076": {
+      "meta": {},
+      "source_id": "9ee7b3a9-8645-4ece-9d32-538c93a64d37",
+      "target": "N(CCCC[C@H](CCc1ccccc1)[C@H]([Si](CN1CCC[C@@H]1COC)(C)C)B1OC(C)(C)C(C)(C)O1)=[N+]=[N-]"
+    },
+    "u077": {
+      "meta": {},
+      "source_id": "ab84d281-ae70-44cf-9ad7-2336a8728d11",
+      "target": "C(C(F)(Cl)C(F)(F)F)C(Cl)Cl"
+    },
+    "u078": {
+      "meta": {},
+      "source_id": "ac4d093d-f937-4ffa-a0f4-e113cd07a251",
+      "target": "CC(C(Oc1c(OC)cc([C@H](OC(=O)C(C)(C)C)C(O)=O)c(c1)/C=C/C(OC)=O)=O)(C)C"
+    },
+    "u079": {
+      "meta": {},
+      "source_id": "aef940b3-9ad9-45c5-9b8d-31660024e999",
+      "target": "c1cc2c(c3c([C@H](C=O)CCC3)cc2)cc1"
+    },
+    "u080": {
+      "meta": {},
+      "source_id": "b0263ac4-ca41-4d82-9215-bae005549600",
+      "target": "CC1=CC=C2[C@H]1[C@H]1OC(=O)[C@@H](C)[C@@H]1CC[C@]2(C)O"
+    },
+    "u081": {
+      "meta": {},
+      "source_id": "b17e9919-7024-46d4-9ea8-686ae61fb593",
+      "target": "CC(C(O)=O)(Cc1cc(OC)[n]cc1)C"
+    },
+    "u082": {
+      "meta": {},
+      "source_id": "b42feefd-6ebc-470a-8a69-82ef4e3165bd",
+      "target": "CC1(OCC#CCOC(=O)/C=C/c2ccccc2)C=CC(=O)C=C1"
+    },
+    "u083": {
+      "meta": {},
+      "source_id": "bda8fad3-c0c6-40ea-b8f9-66cd34e78250",
+      "target": "CCOC(=O)C(O)(C(OCC)=O)C1CN(c2cc3c(cc2)cccc3)CC1"
+    },
+    "u084": {
+      "meta": {},
+      "source_id": "bed47e6d-5501-412e-808b-d43616b3fde0",
+      "target": "Cc1ccc(C(=O)CC2C3C(c4c2cccc4)(c2ccccc2)CC3=O)cc1"
+    },
+    "u085": {
+      "meta": {},
+      "source_id": "c028e2a6-8e62-477b-8cfa-01143bc52092",
+      "target": "c1ccc(CCCS(=O)(=O)c2c[n]c3c(c2)cccc3)cc1"
+    },
+    "u086": {
+      "meta": {},
+      "source_id": "c059720c-b09c-4ce5-88b7-99d271aed117",
+      "target": "c1ccc(/C(/Cl)=C2\\C(OC(c3c(Cl)cccc3)C\\2)=O)cc1"
+    },
+    "u087": {
+      "meta": {},
+      "source_id": "c4ffead1-3d6b-439d-b6a7-60b95ef48a69",
+      "target": "Cc1cccc(N2CCC3(OCCO3)CC2)c1C#N"
+    },
+    "u088": {
+      "meta": {},
+      "source_id": "c5f1b294-025d-459e-9d81-3c73a153729d",
+      "target": "O=C1NC[C@@H](c2ccccc2)[C@@H]1C(=O)c1cccc(Br)c1"
+    },
+    "u089": {
+      "meta": {},
+      "source_id": "cf09f006-1fb1-4278-ac73-b5763dd4b44d",
+      "target": "c1cc2c(cc(C3[n]4c(-c5c(N3)cccc5)ccc4)cc2)cc1"
+    },
+    "u090": {
+      "meta": {},
+      "source_id": "d153d1aa-829d-491b-b399-ae3d84bc79fb",
+      "target": "CC(c1o[n]c(C(=O)N2C3C2CCCC3)c1)(C)C"
+    },
+    "u091": {
+      "meta": {},
+      "source_id": "dfaefe4e-b572-4e11-9cf1-45a7ae83e61a",
+      "target": "CC(C(=O)C[C@H]1C([C@]2(O[C@@H](c3c2cccc3)CC(=O)C(C)(C)C)CC1)(C#N)C#N)(C)C"
+    },
+    "u092": {
+      "meta": {},
+      "source_id": "dfb0ca9b-1dbd-4a8a-a1e3-483b736209d8",
+      "target": "CCCCCCCCCCCCCCCCCCC"
+    },
+    "u093": {
+      "meta": {},
+      "source_id": "e2750698-8bb7-487a-aa80-f56428bbc02f",
+      "target": "COC(=O)c1ccc(OC)c(O)c1-c1oc2c(OC)cc3ccccc3c2c2cc3ccccc3c1-2"
+    },
+    "u094": {
+      "meta": {},
+      "source_id": "e316246f-afac-4fa6-9556-d46f350b709c",
+      "target": "c1ccc(-c2[n]c3[n](c2C(F)(F)C(=O)c2cc4OCOc4cc2)cccc3)cc1"
+    },
+    "u095": {
+      "meta": {},
+      "source_id": "e463e6d3-15af-432b-b8df-78f2d63475c6",
+      "target": "CC1C2(C(N=C1)(c1c(OC2)cccc1)C)C=O"
+    },
+    "u096": {
+      "meta": {},
+      "source_id": "e7fd4c85-a1f8-423d-80d2-49cd87dd9fa6",
+      "target": "CC(=O)C(Br)(Br)C(=O)C"
+    },
+    "u097": {
+      "meta": {},
+      "source_id": "e82602b2-b65b-4edb-a53d-202f0e69a450",
+      "target": "C[C@@H]1[C@H](NC(=O)c2ccccc2)[C@H](C)[C@H](c2ccc(Cl)cc2)O[C@H]1NC(=O)c1ccccc1"
+    },
+    "u098": {
+      "meta": {},
+      "source_id": "ea3ef006-a5bc-4584-bcc8-5bbaeb4d50c6",
+      "target": "Cc1c(C(=O)N[C@@H](c2c3c(ccc2)cccc3)C)cc(NC(=O)C2CCNCC2)cc1"
+    },
+    "u099": {
+      "meta": {},
+      "source_id": "ed8449f7-160e-463b-a38f-4a26036d146e",
+      "target": "CC(OC(OCOC(=O)c1ccc(CC(C(O)=O)CCC(=O)NOCc2ccc(OC(=O)C)cc2)cc1)=O)C"
+    },
+    "u100": {
+      "meta": {},
+      "source_id": "efe231f2-ea52-4920-bdd4-79a718ab26ce",
+      "target": "C[C@H]1[C@@H](OCc2ccccc2)[C@@H](C#C)O[C@H](COS(=O)(=O)C)[C@@H]1O"
+    },
+    "u101": {
+      "meta": {},
+      "source_id": "f9b7c5b3-d9dc-4037-9ba1-96c4ae4e2c73",
+      "target": "CC(OC/C=C(/c1ccc(Cl)cc1)\\CO)=O"
+    },
+    "u102": {
+      "meta": {},
+      "source_id": "fb69a6f0-9a2b-4736-8969-df7a01fa6c20",
+      "target": "CC(NC(=O)CN(c1c(I)cccc1)C)(C)C"
+    },
+    "u103": {
+      "meta": {},
+      "source_id": "fba5e5e9-70c2-482f-9952-f6408fe6c9f0",
+      "target": "CCCCCC(OCC=O)/C=C/C=C"
+    },
+    "u104": {
+      "meta": {},
+      "source_id": "fe653c03-4a57-4bbb-a44d-df7193babdcd",
+      "target": "COc1ccc(C(Nc2ccc(OC)cc2)CCCCC#N)cc1"
+    },
+    "u105": {
+      "meta": {},
+      "source_id": "feaaddc0-5a01-45e4-950c-2b1ef619886d",
+      "target": "[N+](c1ccc2[n]3cc(P(=O)(OCC)OCC)[n]c3[s]c2c1)([O-])=O"
+    }
+  },
+  "version": "1"
+}

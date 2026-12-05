@@ -1,0 +1,167 @@
+{
+  "seed": 20261123,
+  "task_id": "matbench-discovery-stability-k8",
+  "units": {
+    "u001": {
+      "source_id": "wbm-1-23353",
+      "target": "0"
+    },
+    "u002": {
+      "source_id": "wbm-1-29269",
+      "target": "0"
+    },
+    "u003": {
+      "source_id": "wbm-1-30425",
+      "target": "0"
+    },
+    "u004": {
+      "source_id": "wbm-1-32012",
+      "target": "0"
+    },
+    "u005": {
+      "source_id": "wbm-1-32889",
+      "target": "0"
+    },
+    "u006": {
+      "source_id": "wbm-1-35958",
+      "target": "0"
+    },
+    "u007": {
+      "source_id": "wbm-1-4196",
+      "target": "0"
+    },
+    "u008": {
+      "source_id": "wbm-1-467",
+      "target": "1"
+    },
+    "u009": {
+      "source_id": "wbm-1-49037",
+      "target": "0"
+    },
+    "u010": {
+      "source_id": "wbm-1-54718",
+      "target": "0"
+    },
+    "u011": {
+      "source_id": "wbm-1-58852",
+      "target": "0"
+    },
+    "u012": {
+      "source_id": "wbm-1-60008",
+      "target": "0"
+    },
+    "u013": {
+      "source_id": "wbm-2-22973",
+      "target": "0"
+    },
+    "u014": {
+      "source_id": "wbm-2-259",
+      "target": "1"
+    },
+    "u015": {
+      "source_id": "wbm-2-28758",
+      "target": "0"
+    },
+    "u016": {
+      "source_id": "wbm-2-34824",
+      "target": "0"
+    },
+    "u017": {
+      "source_id": "wbm-2-36152",
+      "target": "1"
+    },
+    "u018": {
+      "source_id": "wbm-2-39537",
+      "target": "1"
+    },
+    "u019": {
+      "source_id": "wbm-2-39555",
+      "target": "0"
+    },
+    "u020": {
+      "source_id": "wbm-3-10733",
+      "target": "0"
+    },
+    "u021": {
+      "source_id": "wbm-3-25437",
+      "target": "0"
+    },
+    "u022": {
+      "source_id": "wbm-3-25648",
+      "target": "0"
+    },
+    "u023": {
+      "source_id": "wbm-3-29189",
+      "target": "0"
+    },
+    "u024": {
+      "source_id": "wbm-3-47215",
+      "target": "0"
+    },
+    "u025": {
+      "source_id": "wbm-3-4897",
+      "target": "0"
+    },
+    "u026": {
+      "source_id": "wbm-3-51060",
+      "target": "1"
+    },
+    "u027": {
+      "source_id": "wbm-3-55732",
+      "target": "0"
+    },
+    "u028": {
+      "source_id": "wbm-3-68694",
+      "target": "0"
+    },
+    "u029": {
+      "source_id": "wbm-3-71591",
+      "target": "0"
+    },
+    "u030": {
+      "source_id": "wbm-3-75817",
+      "target": "0"
+    },
+    "u031": {
+      "source_id": "wbm-3-78900",
+      "target": "0"
+    },
+    "u032": {
+      "source_id": "wbm-4-11635",
+      "target": "0"
+    },
+    "u033": {
+      "source_id": "wbm-4-13653",
+      "target": "0"
+    },
+    "u034": {
+      "source_id": "wbm-4-18537",
+      "target": "0"
+    },
+    "u035": {
+      "source_id": "wbm-4-20936",
+      "target": "0"
+    },
+    "u036": {
+      "source_id": "wbm-4-22476",
+      "target": "1"
+    },
+    "u037": {
+      "source_id": "wbm-4-40247",
+      "target": "0"
+    },
+    "u038": {
+      "source_id": "wbm-4-5907",
+      "target": "0"
+    },
+    "u039": {
+      "source_id": "wbm-4-8947",
+      "target": "0"
+    },
+    "u040": {
+      "source_id": "wbm-5-8122",
+      "target": "0"
+    }
+  },
+  "version": "2"
+}

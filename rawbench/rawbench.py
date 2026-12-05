@@ -32,6 +32,7 @@ import tempfile
 import threading
 import time
 from urllib.parse import urlsplit
+import zipfile
 
 
 VIEWS = ("record", "metadata")
@@ -65,7 +66,7 @@ FINAL_LINE = (
     "Give your best estimate even when you are uncertain. "
     "Finish with one line: ANSWER: <value>"
 )
-WORK_ROOT = Path(os.environ.get("RAWBENCH_WORK", "~/.cache/rawbench")).expanduser().resolve()
+WORK_ROOT = Path(os.environ.get("RAWBENCH_WORK", Path(__file__).resolve().parents[1] / "experiment")).expanduser().resolve()
 # Clients read instruction files (CLAUDE.md, AGENTS.md, GEMINI.md, project memory) from the
 # working directory and every folder above it, so calls run outside any project or repository.
 RUNNER_HOME = Path(tempfile.gettempdir()).resolve() / "rawbench-runner"
@@ -90,6 +91,11 @@ ANSWER = re.compile(r"^[ \t]*ANSWER[ \t]*:([^\r\n]*)", re.I | re.M)
 STRUCTURED_ANSWER = re.compile(r"^ANSWER:[ \t]*", re.M)
 STRUCTURED_END = re.compile(r"^END\r?$", re.M)
 CODE_FENCE = re.compile(r"(`{3,}|~{3,})[^\r\n]*\r?\n(.*?)\r?\n\1", re.S)
+JSON_ANSWER_MARKER = re.compile(
+    r"^(?:ANSWER:|(?P<mark>\*{1,3}|_{1,3}|`+)(?:ANSWER:(?P=mark)|ANSWER(?P=mark):))", re.M
+)
+OPEN_CODE_FENCE = r"(?:`{3,}[^`\r\n]*|~{3,}[^\r\n]*)\r?\n"
+JSON_ANSWER_PREFIX = re.compile(rf"[\s*_`]*?(?:{OPEN_CODE_FENCE}\s*|(?=[^\s*_`]|$))")
 JSON_NULL = object()  # Distinguish parsed JSON null from missing or malformed answers.
 TARGET_FIELD_ALIASES = ("target", "target value", "label", "class", "answer", "ground truth", "ground_truth",
                         "gold", "gold label", "gold_label", "correct answer", "true label", "true_label")
@@ -675,16 +681,22 @@ def structured_payload(value):
     return fence[2].strip() if fence else value
 
 
-def decode_structured(value, target):
+def decode_structured(value, target, *, prefix=False):
     if target["format"] == "file":
         return value if len(value.encode("utf-8")) <= target.get("max_bytes", ANSWER_FILE_LIMIT) else None
-    value = structured_payload(value)
-    if not value or len(value) > target.get("max_chars", 20000):
+    limit = target.get("max_chars", 20000)
+    if not prefix:
+        value = structured_payload(value)
+    if not value or (not prefix and len(value) > limit):
         return None
     if target["format"] == "text":
         return value
     try:
-        parsed = json.loads(value, object_pairs_hook=unique_object)
+        decoder = json.JSONDecoder(object_pairs_hook=unique_object)
+        if prefix:
+            parsed, _ = decoder.raw_decode(value[:limit])
+        else:
+            parsed = decoder.decode(value)
         json_text(parsed)  # Reject values that cannot travel through the scorer's JSON protocol.
     except (ValueError, RecursionError):
         return None
@@ -1475,7 +1487,7 @@ def command_scores(folder, metric, entries, resamples=None):
     env = {**os.environ, "PYTHONPATH": os.pathsep.join(filter(None, [helper_dir, os.environ.get("PYTHONPATH")]))}
     stderr = ""
     try:
-        with tempfile.TemporaryDirectory(prefix=".rawbench-score-", dir=folder) as temporary:
+        with tempfile.TemporaryDirectory(prefix="rawbench-score-") as temporary:
             input_path = Path(temporary).resolve() / "input.json"
             output_path = input_path.with_name("output.json")
             input_path.write_bytes(json_bytes(payload))
@@ -1486,8 +1498,10 @@ def command_scores(folder, metric, entries, resamples=None):
             require(result.returncode == 0, f"exited with status {result.returncode}")
             data = load_json(output_path)
             fields(data, "scorer output", ("score",), ("per_unit", "resample_scores"))
-            require(finite_number(data["score"]), "score must be a finite number")
-            if scorer["aggregation"] == "mean":
+            mean = scorer["aggregation"] == "mean"
+            require(finite_number(data["score"]) or (not mean and data["score"] is None),
+                    "score must be finite or undefined for a pooled scorer")
+            if mean:
                 ids = {entry["item_id"] for entry in entries}
                 per_unit = data.get("per_unit")
                 require(isinstance(per_unit, dict) and per_unit.keys() == ids and
@@ -1496,7 +1510,8 @@ def command_scores(folder, metric, entries, resamples=None):
             if resamples:
                 draws = data.get("resample_scores")
                 require(isinstance(draws, list) and len(draws) == len(resamples) and
-                        all(map(finite_number, draws)), "expected one finite resample_scores value per resample")
+                        all(value is None or finite_number(value) for value in draws),
+                        "expected one finite or undefined resample_scores value per resample")
             return data
     except (OSError, ValueError, subprocess.TimeoutExpired) as error:
         if isinstance(error, subprocess.TimeoutExpired):
@@ -1720,7 +1735,15 @@ def parse_answer(response, target, metric=None, candidates=()):
         markers = list(STRUCTURED_ANSWER.finditer(response))
         start = markers[-1].end() if markers else 0
         end = STRUCTURED_END.search(response, start)
-        return decode_structured(response[start:end.start() if end else None], target)
+        parsed = decode_structured(response[start:end.start() if end else None], target)
+        if parsed is not None or target["format"] != "json" or os.environ.get("RAWBENCH_STRICT_STRUCTURED") == "1":
+            return parsed
+        markers = list(JSON_ANSWER_MARKER.finditer(response))
+        start = markers[-1].end() if markers else 0
+        start = JSON_ANSWER_PREFIX.match(response, start).end()
+        if response[start:start + 1] in ("{", "["):
+            return decode_structured(response[start:], target, prefix=True)
+        return None
     lines = ANSWER.findall(response)
     if not lines:
         return None
@@ -1733,6 +1756,8 @@ def parse_answer(response, target, metric=None, candidates=()):
 
 
 def parse_prediction(row, target, metric, candidates=()):
+    if row.get("rejected"):
+        return None if row.get("excluded") else row.get("imputed_answer")
     if target.get("format") == "file":
         value = row.get("file_answer")
         return decode_structured(value, target) if isinstance(value, str) else None
@@ -1805,14 +1830,21 @@ def client_directory():
         yield Path(folder)
 
 
-def run_client(command, prompt, cancel, timeout, *, codex=False, cwd=None):
+# Claude Code asks a Haiku model for a session title unless non-essential traffic is off. That call adds a second
+# model to modelUsage, which the served-model check would read as another model answering.
+CLAUDE_ENVIRONMENT = {"CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1"}
+
+
+def run_client(command, prompt, cancel, timeout, *, codex=False, claude=False, cwd=None):
     if cwd is None:
         with client_directory() as folder:
-            return run_client(command, prompt, cancel, timeout, codex=codex, cwd=folder)
+            return run_client(command, prompt, cancel, timeout, codex=codex, claude=claude, cwd=folder)
     env = None
     if codex:
         prepare_codex_home()
         env = {**os.environ, "CODEX_HOME": str(CODEX_LOGIN_HOME)}
+    elif claude:
+        env = {**os.environ, **CLAUDE_ENVIRONMENT}
     with subprocess.Popen(command, cwd=cwd, env=env, stdin=subprocess.PIPE,
                           stdout=subprocess.PIPE, stderr=subprocess.PIPE, encoding="utf-8",
                           errors="replace", start_new_session=True) as process:
@@ -1876,7 +1908,14 @@ def forbidden_tool(name):
                      name, re.I) is not None
 
 
-def decode_client(client, code, stdout, stderr, *, track="direct", file_answer=False, alias=None):
+def served_model_matches(alias, name):
+    """A served model counts as the requested one only when it is that alias, optionally with a date or a
+    bracketed variant such as [1m]; claude-opus-5-5 does not match a request for claude-opus-5."""
+    return re.fullmatch(re.escape(alias) + r"(?:-\d{8})?(?:\[[^\]]*\])?", name) is not None
+
+
+def decode_client(client, code, stdout, stderr, *, track="direct", file_answer=False,
+                  alias=None, client_metadata=None):
     """Return the answer, usage, tool flag, failure, pause reason, and tool count."""
     response = None
     usage, tool_use, error = {}, False, ""
@@ -1930,16 +1969,31 @@ def decode_client(client, code, stdout, stderr, *, track="direct", file_answer=F
                         tool(f'{block["type"]} {block.get("name", "")}', tool_identity(block, "id"))
             elif event.get("type") == "result" or "result" in event:
                 data = event
-        usage = usage_counts(data.get("usage"))
+        reported_usage = data.get("usage")
+        usage = usage_counts(reported_usage)
+        if isinstance(reported_usage, dict) and isinstance(reported_usage.get("cache_creation"), dict):
+            usage["cache_creation"] = usage_counts(reported_usage["cache_creation"])
         response = data.get("result")
         if data.get("is_error"):
             error = str(response or data.get("error") or data.get("errors") or "Claude reported an error")
             response = None
         # The client answers an unknown or retired model name with another model; the usage table names it.
         served = data.get("modelUsage")
-        if alias and isinstance(served, dict) and served and not any(name.startswith(alias) for name in served):
-            error = f"Claude served {', '.join(sorted(served))} instead of {alias}"
-            response = None
+        served_models = sorted(served) if isinstance(served, dict) else []
+        if client_metadata is not None:
+            client_metadata["served_models"] = served_models
+        if alias and any(not served_model_matches(alias, name) for name in served_models):
+            message = f"Claude served {', '.join(served_models)} instead of {alias}"
+            return None, usage, tool_use or (bool(steps) if track == "direct" else any(steps.values())), message, None, len(steps)
+        # The safety classifier stopped the requested model and no other model answered: the model declined the
+        # unit. It is stored with an empty answer and scored like a rejected unit, not repeated as a failure.
+        stops = data.get("safety_stops")
+        if (data.get("stop_reason") == "refusal" and type(stops) is int and stops > 0 and served_models
+                and client_metadata is not None):
+            found = re.search(r"Details: `\[([A-Za-z_-]+)\]`", str(data.get("result") or ""))
+            client_metadata["declined"] = {"stop_reason": "refusal", "safety_stops": stops,
+                                           "category": found.group(1) if found else None}
+            return "", usage, tool_use or (bool(steps) if track == "direct" else any(steps.values())), None, None, len(steps)
     tool_use |= (bool(steps) if track == "direct" else any(steps.values()))
     if code or error or not isinstance(response, str):
         if not code and not error and (tool_use or file_answer):
@@ -1947,7 +2001,7 @@ def decode_client(client, code, stdout, stderr, *, track="direct", file_answer=F
         reason = pause_reason("\n".join((error, stderr, stdout if not isinstance(response, str) else "")))
         message = (f"{client} reported {reason}" if reason else
                    f"{client} exited with status {code}" if code else
-                   (error if error.startswith("Claude served") else f"{client} reported a failed turn") if error else
+                   f"{client} reported a failed turn" if error else
                    f"{client} returned no readable response")
         # A tool event is still reported when the turn failed, including when it paused.
         return None, usage, tool_use, message, reason, len(steps)
@@ -1956,7 +2010,8 @@ def decode_client(client, code, stdout, stderr, *, track="direct", file_answer=F
 
 def client_version(alias, cancel):
     client = MODELS[alias]
-    code, stdout, stderr = run_client([client, "--version"], None, cancel, 30, codex=client == "codex")
+    code, stdout, stderr = run_client([client, "--version"], None, cancel, 30, codex=client == "codex",
+                                      claude=client == "claude")
     if code or not (stdout.strip() or stderr.strip()):
         reason = pause_reason(stdout + "\n" + stderr)
         raise BenchError(f"{client} --version failed" + (f" ({reason})" if reason else ""))
@@ -2023,16 +2078,18 @@ def run_request(alias, command, row, cancel, conversion, track, target):
                     command = [*command[:-1], *image_args]
                 elif client == "claude":
                     prompt = claude_image_prompt(prompt, row["attachments"], paths)
-                result = run_client(command, prompt, cancel, 300, codex=client == "codex", cwd=working)
-            return decode_client(client, *result, alias=alias), answer_fields
+                result = run_client(command, prompt, cancel, 300, codex=client == "codex", claude=client == "claude",
+                                    cwd=working)
+            return decode_client(client, *result, alias=alias, client_metadata=answer_fields), answer_fields
         elif client == "claude" and "--input-format" in command:
             prompt = claude_image_prompt(prompt, (), ())
         if client == "agy":
             command = [*command[:2], prompt, *command[3:]]
             prompt = None
         result = run_client(command, prompt, cancel, 900 if workbench else int(os.environ.get("RAWBENCH_DIRECT_TIMEOUT", "300")),
-                            codex=client == "codex", cwd=working)
-        outcome = decode_client(client, *result, track=track, file_answer=file_answer, alias=alias)
+                            codex=client == "codex", claude=client == "claude", cwd=working)
+        outcome = decode_client(client, *result, track=track, file_answer=file_answer, alias=alias,
+                                client_metadata=answer_fields)
         if file_answer and outcome[3] is None and not outcome[2]:
             try:
                 answer_fields["file_answer"] = read_answer_file(working, target)
@@ -2056,7 +2113,8 @@ def invoke(alias, command, row, cancel, *, conversion=None, track="direct", targ
         else:
             error = f"{client} call failed ({type(exc).__name__})"
         response, usage, tool_use, pause, tool_steps = None, {}, False, None, 0
-    return {"prediction": response, "usage": usage, "tool_use": tool_use, "tool_steps": tool_steps, "error": error,
+    return {"prediction": response, "usage": usage, "served_models": [], "tool_use": tool_use,
+            "tool_steps": tool_steps, "error": error,
             "pause": pause, "seconds": round(time.monotonic() - started, 6), "completed_utc": utcnow(),
             "prompt_sha256": sha_bytes(row["prompt"].encode()), "model": alias,
             **answer_fields,
@@ -2087,12 +2145,14 @@ def snapshot_run(database, folder, metadata, state, views, limit, reason):
     predictions = jsonl_bytes(rows)
     tokens = Counter()
     for row in attempts:
-        tokens.update(row["usage"])
+        tokens.update(usage_counts(row["usage"]))
     stats = {
         **metadata, "state": state, "reason": reason, "last_views": views, "last_limit": limit,
         "ended_utc": None if state == "running" else utcnow(),
         "counts": {
-            "answered": len(rows), "unparseable": sum(row["unparseable"] for row in rows),
+            "answered": len(rows),
+            "unparseable": sum(row["unparseable"] and not row.get("declined") for row in rows),
+            "declined": sum(bool(row.get("declined")) for row in rows),
             "tool_flagged": sum(row["tool_use"] for row in attempts),
             "failed": sum(row["error"] is not None for row in attempts),
             "tool_steps": sum(row.get("tool_steps", 0) for row in attempts),
@@ -2141,7 +2201,7 @@ def save_attempts(database, active, completed, parse, errors, paused):
     for job in sorted(completed, key=active.get):
         attempt, index = active[job]
         row = job.result()
-        row["unparseable"] = row["prediction"] is not None and parse(row) is None
+        row["unparseable"] = row["prediction"] is not None and not row.get("declined") and parse(row) is None
         payload = json_text(row)
         with database:
             database.execute("INSERT OR IGNORE INTO attempt VALUES (?, ?, ?)", (attempt, index, payload))
@@ -2190,10 +2250,14 @@ def run_model(folder, alias, views, workers, limit):
             raise BenchError(f"run already active: {directory}") from error
         config["client_version"] = client_version(alias, cancel)
         signature = sha_bytes(json_text(config).encode())
+        if client == "claude":  # recorded, but outside the signature, so that runs started before it resume
+            config["client_environment"] = dict(CLAUDE_ENVIRONMENT)
         checkpoint = directory / "predictions.jsonl.checkpoint.sqlite3"
         require(checkpoint.is_file() or not (directory / "predictions.jsonl").exists(),
                 f"cannot resume existing predictions without {checkpoint}")
         database, metadata = open_checkpoint(checkpoint, signature, config)
+        if "client_environment" in config:  # also recorded on a resume of a run begun before it was kept
+            metadata["client_environment"] = config["client_environment"]
         try:
             done = {index for index, in database.execute("SELECT idx FROM result")}
             pending = [(index, row) for index, row in selected if index not in done]
@@ -2538,6 +2602,113 @@ def estimate(metric, truth, predicted, labels, second=None, *, groups=None, scal
             "interval": [percentile(draws, 0.025), percentile(draws, 0.975)] if draws else None}
 
 
+def training_positive_rate(folder, card):
+    archive_name = "source/admet_group.zip"
+    members = {
+        "w9-tdc-ames": "admet_group/ames/train_val.csv",
+        "w9-tdc-herg": "admet_group/herg/train_val.csv",
+    }
+    member = members.get(card["id"])
+    source = next((item for item in card["source"]["files"] if item["path"] == archive_name), None)
+    require(member and source, f"{folder}: no declared official training source for the AUROC floor")
+    path = folder / archive_name
+    locator = f"{path}!{member}"
+    check_sources(folder, {"files": [source]})
+    try:
+        with zipfile.ZipFile(path) as archive:
+            require(member in archive.namelist(), f"Cannot proceed - required data file not found: {locator}")
+            with archive.open(member) as binary, io.TextIOWrapper(binary, encoding="utf-8-sig", newline="") as stream:
+                reader = csv.DictReader(stream, strict=True)
+                require(reader.fieldnames and reader.fieldnames.count("Y") == 1, f"{locator}: expected a Y column")
+                counts = Counter()
+                for row in reader:
+                    value = probability(row["Y"] or "", binary=True)
+                    require(value is not None, f"{locator}:{reader.line_num}: invalid binary label")
+                    counts[value] += 1
+    except (zipfile.BadZipFile, csv.Error) as error:
+        raise BenchError(f"{locator}: {error}") from error
+    total = sum(counts.values())
+    require(total, f"{locator}: empty official training split")
+    return counts[1] / total, f"source.files[{archive_name}]!{member} (Y: {counts[1]}/{total})"
+
+
+def rejection_floor(folder, card, units):
+    floor = card["bars"]["floor"] or {}
+    plan = floor.get("answers", {})
+    strategy = plan.get("strategy")
+    if strategy in {"constant", "shuffled_key", "column"}:
+        selected = ()
+        if strategy == "shuffled_key":
+            # The serialized key sorts unit IDs lexically, unlike make_bundle after u999.
+            units = dict(sorted(units.items(), key=lambda item: int(item[0][1:])))
+        elif strategy == "column":
+            path = folder / "records.csv"
+            require(path.is_file(), f"Cannot proceed - required data file not found: {path}")
+            records = {row["id"]: row for row in read_records(path, card)}
+            selected = [records[entry["source_id"]] for entry in units.values()]
+        field = {"constant": "value", "shuffled_key": "seed", "column": "column"}[strategy]
+        return (floor_predictions(floor, card, units, selected, stored_keys(card, units)),
+                f"bars.floor.answers.{field} ({strategy}: {plan[field]})")
+    if floor.get("kind") == "chance by definition" and card["metric"]["id"] == "auroc":
+        rate, source = training_positive_rate(folder, card)
+        return dict.fromkeys(units, rate), f"bars.floor.kind (chance by definition); {source}"
+    raise BenchError(f"{folder}: unsupported floor for rejected predictions: {floor}")
+
+
+def read_predictions(directory, *, raw=None, include_excluded=False):
+    """Read stored rows with the run's rejections applied in memory."""
+    path = directory / "predictions.jsonl"
+    if raw is None:
+        raw = path.read_bytes()
+    rows = [json.loads(line, object_pairs_hook=unique_object) for line in raw.split(b"\n") if line.strip()]
+    sidecar = directory / "rejected.jsonl"
+    declined = {(row["view"], row["item_id"]): {"view": row["view"], "item_id": row["item_id"],
+                                                "reason": "the safety classifier stopped the requested model",
+                                                "served_models": row.get("served_models", []),
+                                                "evidence": row["declined"]}
+                for row in rows if row.get("declined")}
+    if not sidecar.is_file() and not declined:
+        return rows
+
+    rejections = {}
+    for line in (sidecar.read_bytes() if sidecar.is_file() else b"").split(b"\n"):
+        if not line.strip():
+            continue
+        entry = json.loads(line, object_pairs_hook=unique_object)
+        require(isinstance(entry, dict) and all(key in entry for key in
+                ("view", "item_id", "reason", "served_models", "evidence")), f"{sidecar}: invalid rejection")
+        key = (entry["view"], entry["item_id"])
+        require(key not in rejections, f"{sidecar}: repeated rejection {key}")
+        rejections[key] = entry
+    unknown = rejections.keys() - {(row["view"], row["item_id"]) for row in rows}
+    require(not unknown, f"{sidecar}: rejections without predictions: {sorted(unknown)}")
+    for key, entry in declined.items():
+        rejections.setdefault(key, entry)
+
+    exclude = os.environ.get("RAWBENCH_REJECTED") == "exclude"
+    if rejections and not exclude:
+        conversion = directory.parent.parent
+        card = load_json(conversion / "card.json")
+        units = load_json(conversion / "grading.json")["units"]
+        answers, source = rejection_floor(conversion, card, units)
+        for _, unit in rejections:
+            require(unit in answers and answers[unit] is not None,
+                    f"{sidecar}: no valid floor answer for {unit} from {source}")
+
+    result = []
+    for row in rows:
+        entry = rejections.get((row["view"], row["item_id"]))
+        if entry is None:
+            result.append(row)
+        elif not exclude or include_excluded:
+            rejected = {**row, "prediction": "", "file_answer": None, "unparseable": False,
+                        "rejected": True, "excluded": exclude}
+            if not exclude:
+                rejected.update(imputed_answer=answers[row["item_id"]], imputed_source=source)
+            result.append(rejected)
+    return result
+
+
 def read_run(directory, prompts, grading):
     metadata_path = directory / "run.json"
     metadata = load_json(metadata_path)
@@ -2549,10 +2720,7 @@ def read_run(directory, prompts, grading):
     require(metadata["predictions_sha256"] == sha_bytes(raw), f"{metadata_path}: predictions SHA-256 mismatch")
     rows = {}
     expected = {(row["view"], row["item_id"]): row for row in prompts}
-    for line in raw.split(b"\n"):
-        if not line:
-            continue
-        row = json.loads(line, object_pairs_hook=unique_object)
+    for row in read_predictions(directory, raw=raw, include_excluded=True):
         key = (row["view"], row["item_id"])
         require(key in expected and key not in rows, f"{directory}: invalid or repeated prediction {key}")
         spec = expected[key]
@@ -2601,11 +2769,14 @@ def native_run_scorer(folder, metric, units, keys):
                       for unit in items}
             value = defined_mean(values.values())
             draws = [defined_mean(values[unit] for unit in draw) for draw in resamples]
+        elif first_value is None or (second is not None and second_value is None):
+            return native_estimate(None, [], len(items))
         elif second is not None:
             value = first_value - second_value
-            draws = [a - b for a, b in zip(first_data, second_data)]
+            draws = [a - b for a, b in zip(first_data, second_data, strict=True)
+                     if a is not None and b is not None]
         else:
-            value, draws = first_value, first_data
+            value, draws = first_value, [draw for draw in first_data if draw is not None]
         require(finite_number(value) and all(map(finite_number, draws)),
                 "native score difference or bootstrap is outside the finite number range")
         return native_estimate(value, draws, len(items))
@@ -2613,9 +2784,21 @@ def native_run_scorer(folder, metric, units, keys):
     return score
 
 
+def scoring_answers(card, units, group):
+    """Return parsed values and the subset accepted by the configured scorer."""
+    target, metric = card["target"], card["metric"]
+    parsed = {unit: parse_prediction(row, target, metric, units[unit].get("candidates", ()))
+              for unit, row in group.items()
+              if not row.get("excluded") and (not row["tool_use"] or row.get("rejected"))}
+    if "scorer" in metric:
+        accepted = {unit: parsed.get(unit) for unit in units if unit not in group or unit in parsed} if group else {}
+    else:
+        keep_missing = includes_unparseable(target)
+        accepted = {unit: answer for unit, answer in parsed.items() if keep_missing or answer is not None}
+    return parsed, accepted
+
+
 def score_run(card, units, metadata, rows, folder=None):
-    target = card["target"]
-    wrong_if_unparseable = includes_unparseable(target)
     metric = card["metric"]
     gold = stored_keys(card, units)
     native = "scorer" in metric
@@ -2630,28 +2813,19 @@ def score_run(card, units, metadata, rows, folder=None):
     total = len(gold)
     for view in VIEWS:
         group = {unit: row for (key, unit), row in rows.items() if key == view}
-        parsed = {unit: parse_prediction(row, target, metric, units[unit].get("candidates", ()))
-                  for unit, row in group.items()
-                  if not row["tool_use"]}
-        good = sum(answer is not None for answer in parsed.values())
-        if not group:
-            accepted[view] = {}
-            result = {"value": None, "interval": None, "units": 0, "bootstrap_defined": 0}
-            score_cov = 0.0
-        else:
-            if native:
-                data = accepted[view] = {unit: parsed.get(unit) for unit in units
-                                         if unit not in group or not group[unit]["tool_use"]}
-            else:
-                data = accepted[view] = {unit: answer for unit, answer in parsed.items()
-                                         if wrong_if_unparseable or answer is not None}
-            result = score(data, data)
-            score_cov = len(data) / total
+        parsed, data = scoring_answers(card, units, group)
+        accepted[view] = data
+        rejected = sum(bool(row.get("rejected")) for row in group.values())
+        parseable_calls = sum(not row["tool_use"] and not row.get("rejected") for row in group.values())
+        good = sum(answer is not None and not group[unit].get("rejected") for unit, answer in parsed.items())
+        result = (score(data, data) if group else
+                  {"value": None, "interval": None, "units": 0, "bootstrap_defined": 0})
         by_view[view] = {
-            **result, "sampled": total, "answered": len(group), "parsed": good,
-            "unparseable": len(parsed) - good, "tool_flagged": len(group) - len(parsed),
-            "parse_coverage": good / len(parsed) if parsed else None,
-            "score_coverage": score_cov,
+            **result, "sampled": total, "answered": len(group) - rejected, "parsed": good,
+            "unparseable": parseable_calls - good, "rejected": rejected,
+            "tool_flagged": sum(row["tool_use"] for row in group.values()),
+            "parse_coverage": good / parseable_calls if parseable_calls else None,
+            "score_coverage": len(data) / total if total else 0.0,
         }
     common = accepted["record"].keys() & accepted["metadata"].keys()
     pair = [unit for unit in units if unit in common] if native else sorted(common)

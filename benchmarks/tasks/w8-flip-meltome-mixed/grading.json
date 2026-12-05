@@ -1,0 +1,287 @@
+{
+  "seed": 20261123,
+  "task_id": "w8-flip-meltome-mixed",
+  "units": {
+    "u001": {
+      "meta": {
+        "training_median": "49.3922690688848"
+      },
+      "source_id": "meltome-row-01546",
+      "target": "49.3394046371407"
+    },
+    "u002": {
+      "meta": {
+        "training_median": "49.3922690688848"
+      },
+      "source_id": "meltome-row-02327",
+      "target": "43.7311158317291"
+    },
+    "u003": {
+      "meta": {
+        "training_median": "49.3922690688848"
+      },
+      "source_id": "meltome-row-02495",
+      "target": "38.7629941828402"
+    },
+    "u004": {
+      "meta": {
+        "training_median": "49.3922690688848"
+      },
+      "source_id": "meltome-row-02565",
+      "target": "45.31199771088"
+    },
+    "u005": {
+      "meta": {
+        "training_median": "49.3922690688848"
+      },
+      "source_id": "meltome-row-02852",
+      "target": "42.9484667232435"
+    },
+    "u006": {
+      "meta": {
+        "training_median": "49.3922690688848"
+      },
+      "source_id": "meltome-row-03360",
+      "target": "46.0480739290639"
+    },
+    "u007": {
+      "meta": {
+        "training_median": "49.3922690688848"
+      },
+      "source_id": "meltome-row-03912",
+      "target": "42.3491056848346"
+    },
+    "u008": {
+      "meta": {
+        "training_median": "49.3922690688848"
+      },
+      "source_id": "meltome-row-04656",
+      "target": "65.9044792891933"
+    },
+    "u009": {
+      "meta": {
+        "training_median": "49.3922690688848"
+      },
+      "source_id": "meltome-row-05207",
+      "target": "66.449553958098"
+    },
+    "u010": {
+      "meta": {
+        "training_median": "49.3922690688848"
+      },
+      "source_id": "meltome-row-07549",
+      "target": "50.8549453693822"
+    },
+    "u011": {
+      "meta": {
+        "training_median": "49.3922690688848"
+      },
+      "source_id": "meltome-row-07997",
+      "target": "47.4972049763535"
+    },
+    "u012": {
+      "meta": {
+        "training_median": "49.3922690688848"
+      },
+      "source_id": "meltome-row-08401",
+      "target": "41.8392424227264"
+    },
+    "u013": {
+      "meta": {
+        "training_median": "49.3922690688848"
+      },
+      "source_id": "meltome-row-08783",
+      "target": "56.5551831618194"
+    },
+    "u014": {
+      "meta": {
+        "training_median": "49.3922690688848"
+      },
+      "source_id": "meltome-row-09959",
+      "target": "89.480888852745"
+    },
+    "u015": {
+      "meta": {
+        "training_median": "49.3922690688848"
+      },
+      "source_id": "meltome-row-11072",
+      "target": "39.6225042174487"
+    },
+    "u016": {
+      "meta": {
+        "training_median": "49.3922690688848"
+      },
+      "source_id": "meltome-row-11093",
+      "target": "34.8462674131028"
+    },
+    "u017": {
+      "meta": {
+        "training_median": "49.3922690688848"
+      },
+      "source_id": "meltome-row-11392",
+      "target": "50.7188529250634"
+    },
+    "u018": {
+      "meta": {
+        "training_median": "49.3922690688848"
+      },
+      "source_id": "meltome-row-13151",
+      "target": "74.1203283702153"
+    },
+    "u019": {
+      "meta": {
+        "training_median": "49.3922690688848"
+      },
+      "source_id": "meltome-row-13638",
+      "target": "87.1851962145711"
+    },
+    "u020": {
+      "meta": {
+        "training_median": "49.3922690688848"
+      },
+      "source_id": "meltome-row-14755",
+      "target": "52.4869307821833"
+    },
+    "u021": {
+      "meta": {
+        "training_median": "49.3922690688848"
+      },
+      "source_id": "meltome-row-15235",
+      "target": "49.6233705572547"
+    },
+    "u022": {
+      "meta": {
+        "training_median": "49.3922690688848"
+      },
+      "source_id": "meltome-row-16793",
+      "target": "38.776260813174"
+    },
+    "u023": {
+      "meta": {
+        "training_median": "49.3922690688848"
+      },
+      "source_id": "meltome-row-18367",
+      "target": "46.8448962893609"
+    },
+    "u024": {
+      "meta": {
+        "training_median": "49.3922690688848"
+      },
+      "source_id": "meltome-row-18487",
+      "target": "39.5896463444108"
+    },
+    "u025": {
+      "meta": {
+        "training_median": "49.3922690688848"
+      },
+      "source_id": "meltome-row-19108",
+      "target": "40.699469468809"
+    },
+    "u026": {
+      "meta": {
+        "training_median": "49.3922690688848"
+      },
+      "source_id": "meltome-row-20456",
+      "target": "47.9318148559883"
+    },
+    "u027": {
+      "meta": {
+        "training_median": "49.3922690688848"
+      },
+      "source_id": "meltome-row-21221",
+      "target": "47.0137214890737"
+    },
+    "u028": {
+      "meta": {
+        "training_median": "49.3922690688848"
+      },
+      "source_id": "meltome-row-21370",
+      "target": "65.8964448461085"
+    },
+    "u029": {
+      "meta": {
+        "training_median": "49.3922690688848"
+      },
+      "source_id": "meltome-row-21724",
+      "target": "48.2041288424661"
+    },
+    "u030": {
+      "meta": {
+        "training_median": "49.3922690688848"
+      },
+      "source_id": "meltome-row-24259",
+      "target": "53.903792499742"
+    },
+    "u031": {
+      "meta": {
+        "training_median": "49.3922690688848"
+      },
+      "source_id": "meltome-row-24313",
+      "target": "62.8310249021368"
+    },
+    "u032": {
+      "meta": {
+        "training_median": "49.3922690688848"
+      },
+      "source_id": "meltome-row-24332",
+      "target": "49.5253053342599"
+    },
+    "u033": {
+      "meta": {
+        "training_median": "49.3922690688848"
+      },
+      "source_id": "meltome-row-24475",
+      "target": "48.2702512675864"
+    },
+    "u034": {
+      "meta": {
+        "training_median": "49.3922690688848"
+      },
+      "source_id": "meltome-row-24885",
+      "target": "54.7597727070488"
+    },
+    "u035": {
+      "meta": {
+        "training_median": "49.3922690688848"
+      },
+      "source_id": "meltome-row-26795",
+      "target": "48.9093042508574"
+    },
+    "u036": {
+      "meta": {
+        "training_median": "49.3922690688848"
+      },
+      "source_id": "meltome-row-26813",
+      "target": "48.5390482283236"
+    },
+    "u037": {
+      "meta": {
+        "training_median": "49.3922690688848"
+      },
+      "source_id": "meltome-row-27084",
+      "target": "54.1660852538484"
+    },
+    "u038": {
+      "meta": {
+        "training_median": "49.3922690688848"
+      },
+      "source_id": "meltome-row-27612",
+      "target": "48.6762558204963"
+    },
+    "u039": {
+      "meta": {
+        "training_median": "49.3922690688848"
+      },
+      "source_id": "meltome-row-27677",
+      "target": "49.7444846203109"
+    },
+    "u040": {
+      "meta": {
+        "training_median": "49.3922690688848"
+      },
+      "source_id": "meltome-row-27698",
+      "target": "48.7785275081464"
+    }
+  },
+  "version": "1"
+}

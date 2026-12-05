@@ -1,0 +1,109 @@
+{
+  "bars": {
+    "floor": {
+      "answers": {
+        "strategy": "constant",
+        "value": "NV"
+      },
+      "kind": "Training majority class (melanocytic nevus)"
+    },
+    "human": null,
+    "specialist": {
+      "locator": "Sun et al. (2021), Table 1, Our ensemble model row, BMCA column",
+      "name": "Sun et al. embedding ensemble",
+      "score": 0.895,
+      "snippet": "89.5% for the embedding solution",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8055397/#tab1"
+    }
+  },
+  "comparability": "Same official held-out test split and seven-class decision. The specialist score uses the full split and the direct sample has 40 units. The scorer wraps the official balanced multiclass accuracy function, with hard labels expressed as one-hot predictions and abstentions as undecided ties. Bootstrap is disabled because resamples can omit a class and the official mean then drops that class. Noncommercial redistribution requires the source attribution and licence notice. The specialist uses image-derived augmentation metadata. Per-image specialist predictions were not located.",
+  "context": "This image shows a skin lesion photographed through a dermatoscope.",
+  "domain": "Signals and images",
+  "id": "w8-isic2018-task3",
+  "metric": {
+    "best": 1.0,
+    "direction": "higher",
+    "id": "native",
+    "missing": 0.0,
+    "name": "Balanced multiclass accuracy",
+    "scorer": {
+      "aggregation": "pooled",
+      "argv": [
+        ".venv/bin/python",
+        "-B",
+        "scorer.py"
+      ],
+      "bootstrap": 0
+    }
+  },
+  "observations": [
+    {
+      "column": "image",
+      "describe": "Original dermoscopic photograph.",
+      "kind": "image",
+      "name": "Dermoscopy image"
+    }
+  ],
+  "question": "infer",
+  "question_text": "Which diagnosis best fits the lesion in this image?",
+  "record_type": "med_image",
+  "source": {
+    "access": "public",
+    "data_url": "https://isic-archive.s3.amazonaws.com/challenges/2018/ISIC2018_Task3_Test_Input.zip",
+    "files": [
+      {
+        "path": "source/ISIC2018_Task3_Test_GroundTruth.zip",
+        "sha256": "461561de4d490b9f44bd6f2efd87046cd91ac7ee430ef8e97443c7c33b2912ce"
+      },
+      {
+        "path": "source/ISIC2018_Task3_Test_Input.zip",
+        "sha256": "aa90bd5308259bf5fdcc6048b09dd70416d527d1200e5148aef8ae94f8678b60"
+      },
+      {
+        "path": "source/isic-scoring.tar.gz",
+        "sha256": "cb65d8e8d5539d7c17eeb4e4bb94d1b35a51e1d7ba687a6938c373256e65891a"
+      },
+      {
+        "path": "source/isic_challenge_scoring/metrics.py",
+        "sha256": "becfdf5462e07afa82aeda266e2c0516c2902bef76c3b5fbe3db8f6c90565c84"
+      },
+      {
+        "path": "source/source-attribution.txt",
+        "sha256": "fbd1d7340ff82d363b0f53c9af130ffa73d9c5e6ab7054085eabf84d5d86f85b"
+      },
+      {
+        "path": "source/source-licence.txt",
+        "sha256": "c099de4e7ae71269a11d9e331a42653772e7f24fee54137c7118d00af40d208d"
+      }
+    ],
+    "licence": "Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)",
+    "name": "ISIC 2018 Challenge Task 3",
+    "retrieved": "2026-11-25",
+    "url": "https://challenge.isic-archive.com/data/#2018"
+  },
+  "split": {
+    "description": "Official challenge test set with internal and external partitions combined.",
+    "kind": "official",
+    "sample": 40,
+    "seed": 20261123,
+    "strata": "class",
+    "test_units_total": 1512
+  },
+  "target": {
+    "column": "class",
+    "labels": {
+      "AKIEC": "actinic keratosis or intraepithelial carcinoma",
+      "BCC": "basal cell carcinoma",
+      "BKL": "benign keratosis",
+      "DF": "dermatofibroma",
+      "MEL": "melanoma",
+      "NV": "melanocytic nevus",
+      "VASC": "vascular lesion"
+    },
+    "type": "label"
+  },
+  "title": "Dermoscopy lesion diagnosis",
+  "track": "direct",
+  "unit": "One dermoscopic image",
+  "version": "1"
+}

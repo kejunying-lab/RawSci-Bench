@@ -40,6 +40,53 @@
           "interval": null,
           "parse_coverage": null,
           "parsed": 0,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 0.0,
+          "tool_flagged": 0,
+          "units": 0,
+          "unparseable": 0,
+          "value": null
+        },
+        "record": {
+          "answered": 10,
+          "bootstrap_defined": 200,
+          "interval": [
+            0.43400330712500007,
+            0.757444733375
+          ],
+          "parse_coverage": 1.0,
+          "parsed": 10,
+          "rejected": 30,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 0,
+          "value": 0.59236086
+        }
+      }
+    },
+    "claude-opus-5": {
+      "predictions_sha256": "b45e5bd7476409f309564decc75c8a23d442b0d85748d304c99859cef2056586",
+      "record_minus_metadata": {
+        "bootstrap_defined": 0,
+        "interval": null,
+        "units": 0,
+        "value": null
+      },
+      "run_fingerprint": "2faae8b9f52acc9a5ef5a55b91d98827d5145c8a05dbe44fab6b28324648d451",
+      "state": "completed",
+      "tool_flagged": 0,
+      "track": "direct",
+      "views": {
+        "metadata": {
+          "answered": 0,
+          "bootstrap_defined": 0,
+          "interval": null,
+          "parse_coverage": null,
+          "parsed": 0,
+          "rejected": 0,
           "sampled": 40,
           "score_coverage": 0.0,
           "tool_flagged": 0,
@@ -51,17 +98,18 @@
           "answered": 40,
           "bootstrap_defined": 200,
           "interval": [
-            0.3965406727500002,
-            0.6125822458125
+            0.38248692831250014,
+            0.6165691134999999
           ],
           "parse_coverage": 1.0,
           "parsed": 40,
+          "rejected": 0,
           "sampled": 40,
           "score_coverage": 1.0,
           "tool_flagged": 0,
           "units": 40,
           "unparseable": 0,
-          "value": 0.492732805
+          "value": 0.49271846
         }
       }
     },
@@ -70,11 +118,11 @@
       "record_minus_metadata": {
         "bootstrap_defined": 200,
         "interval": [
-          -0.48509582926762834,
-          -0.02754004869551301
+          -0.32786994625000027,
+          -0.09919531750000021
         ],
         "units": 40,
-        "value": -0.24683499315789464
+        "value": -0.2154292200000001
       },
       "run_fingerprint": "9c35842727071f6e93b10bc69e3caaf124c5693adffa3246ac96d2a02ee04f13",
       "state": "completed",
@@ -82,36 +130,38 @@
       "track": "direct",
       "views": {
         "metadata": {
-          "answered": 40,
+          "answered": 22,
           "bootstrap_defined": 200,
           "interval": [
-            0.545341539324324,
-            0.8771678507328489
-          ],
-          "parse_coverage": 0.95,
-          "parsed": 38,
-          "sampled": 40,
-          "score_coverage": 1.0,
-          "tool_flagged": 0,
-          "units": 40,
-          "unparseable": 2,
-          "value": 0.6895678131578947
-        },
-        "record": {
-          "answered": 40,
-          "bootstrap_defined": 200,
-          "interval": [
-            0.3442985605625,
-            0.5608428596250002
+            0.5124355992500003,
+            0.7979396158750003
           ],
           "parse_coverage": 1.0,
-          "parsed": 40,
+          "parsed": 22,
+          "rejected": 18,
           "sampled": 40,
           "score_coverage": 1.0,
           "tool_flagged": 0,
           "units": 40,
           "unparseable": 0,
-          "value": 0.4427328200000001
+          "value": 0.6408300800000001
+        },
+        "record": {
+          "answered": 21,
+          "bootstrap_defined": 200,
+          "interval": [
+            0.3131235670624999,
+            0.5817632515
+          ],
+          "parse_coverage": 1.0,
+          "parsed": 21,
+          "rejected": 19,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 0,
+          "value": 0.42540086
         }
       }
     },
@@ -134,6 +184,7 @@
           "interval": null,
           "parse_coverage": null,
           "parsed": 0,
+          "rejected": 0,
           "sampled": 40,
           "score_coverage": 0.0,
           "tool_flagged": 0,
@@ -150,6 +201,7 @@
           ],
           "parse_coverage": 1.0,
           "parsed": 40,
+          "rejected": 0,
           "sampled": 40,
           "score_coverage": 1.0,
           "tool_flagged": 0,
@@ -178,6 +230,7 @@
           "interval": null,
           "parse_coverage": null,
           "parsed": 0,
+          "rejected": 0,
           "sampled": 40,
           "score_coverage": 0.0,
           "tool_flagged": 0,
@@ -194,6 +247,7 @@
           ],
           "parse_coverage": 1.0,
           "parsed": 40,
+          "rejected": 0,
           "sampled": 40,
           "score_coverage": 1.0,
           "tool_flagged": 0,
@@ -228,6 +282,7 @@
           ],
           "parse_coverage": 1.0,
           "parsed": 40,
+          "rejected": 0,
           "sampled": 40,
           "score_coverage": 1.0,
           "tool_flagged": 0,
@@ -244,6 +299,7 @@
           ],
           "parse_coverage": 1.0,
           "parsed": 40,
+          "rejected": 0,
           "sampled": 40,
           "score_coverage": 1.0,
           "tool_flagged": 0,
@@ -272,6 +328,7 @@
           "interval": null,
           "parse_coverage": null,
           "parsed": 0,
+          "rejected": 0,
           "sampled": 40,
           "score_coverage": 0.0,
           "tool_flagged": 0,
@@ -288,6 +345,7 @@
           ],
           "parse_coverage": 1.0,
           "parsed": 40,
+          "rejected": 0,
           "sampled": 40,
           "score_coverage": 1.0,
           "tool_flagged": 0,
@@ -322,6 +380,7 @@
           ],
           "parse_coverage": 1.0,
           "parsed": 40,
+          "rejected": 0,
           "sampled": 40,
           "score_coverage": 1.0,
           "tool_flagged": 0,
@@ -338,6 +397,7 @@
           ],
           "parse_coverage": 1.0,
           "parsed": 40,
+          "rejected": 0,
           "sampled": 40,
           "score_coverage": 1.0,
           "tool_flagged": 0,

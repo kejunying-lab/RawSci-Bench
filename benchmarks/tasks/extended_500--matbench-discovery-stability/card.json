@@ -1,0 +1,81 @@
+{
+  "bars": {
+    "floor": {
+      "kind": "Published Table 1 Dummy stratified by the training prevalence",
+      "score": 0.185
+    },
+    "human": null,
+    "specialist": {
+      "locator": "Table 1, eqV2 S DeNS row, F1 column",
+      "name": "EquiformerV2 + DeNS",
+      "predictions_column": "eqv2_dens_stability",
+      "score": 0.815,
+      "snippet": "eqV2 S DeNS 0.815 5.042 0.771 0.941",
+      "url": "https://arxiv.org/pdf/2308.14920"
+    }
+  },
+  "comparability": "Table 1 reports stable-class F1 0.815 for EquiformerV2 + DeNS on the WBM unique-prototype split. Using the conversion scorer and its frozen reference hull, the same model’s released formation energies give F1 0.813238298 across all 215,488 unique prototypes and 0.833333333 on the 40 frozen materials. The full-split difference is -0.001761702 F1. The current leaderboard configuration lists 0.819 for its unique-prototype evaluation.",
+  "context": "The lattice vectors are in ångströms. Each site row gives element occupancies, then three fractional coordinates. The reference convex hull is built from known competing phases.",
+  "domain": "Molecules and materials",
+  "id": "matbench-discovery-stability",
+  "metric": {
+    "direction": "higher",
+    "id": "f1",
+    "positive": "1"
+  },
+  "observations": [
+    {
+      "column": "lattice",
+      "kind": "text",
+      "name": "Lattice vectors"
+    },
+    {
+      "column": "sites",
+      "kind": "text",
+      "name": "Atomic sites"
+    }
+  ],
+  "question": "infer",
+  "question_text": "After relaxation, would this crystal lie on or below the reference convex hull of formation energies?",
+  "record_type": "materials",
+  "source": {
+    "access": "public",
+    "data_url": "https://figshare.com/articles/dataset/22715158",
+    "files": [
+      {
+        "path": "2022-10-19-wbm-init-structs.json.bz2",
+        "sha256": "4cc43e87c1ddfe97edc7445f62ab14c11e1f261fba3a2709805ec1812f842b7d"
+      },
+      {
+        "path": "2023-12-13-wbm-summary.csv.gz",
+        "sha256": "ff19e59d74115de9762fbc868c9f35900ae099c18f23e9c89d10589af1418225"
+      },
+      {
+        "path": "specialist-2024-10-18-discovery.csv.gz",
+        "sha256": "bce95bddfafcfa1d8b031451ec73c6277085be26dd199518ff21b79424265ed3"
+      }
+    ],
+    "licence": "CC BY 4.0",
+    "name": "Matbench Discovery v1",
+    "retrieved": "2026-11-23",
+    "url": "https://doi.org/10.1038/s42256-025-01055-1"
+  },
+  "split": {
+    "description": "The official WBM unique-prototype test subset, sample of 5,000 stratified by stability followed by a 40-unit sample with the same strata.",
+    "sample": 40,
+    "seed": 20261123,
+    "strata": "stability",
+    "test_units_total": 215488
+  },
+  "target": {
+    "column": "stability",
+    "labels": {
+      "0": "above the reference convex hull",
+      "1": "on or below the reference convex hull"
+    },
+    "type": "label"
+  },
+  "title": "Matbench Discovery crystal stability",
+  "unit": "One unrelaxed inorganic crystal structure",
+  "version": "2"
+}

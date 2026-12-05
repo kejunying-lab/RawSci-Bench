@@ -1,0 +1,167 @@
+{
+  "seed": 20261123,
+  "task_id": "w8-galaxy10-decals",
+  "units": {
+    "u001": {
+      "source_id": "row_0080",
+      "target": "5"
+    },
+    "u002": {
+      "source_id": "row_0105",
+      "target": "0"
+    },
+    "u003": {
+      "source_id": "row_0107",
+      "target": "3"
+    },
+    "u004": {
+      "source_id": "row_0128",
+      "target": "4"
+    },
+    "u005": {
+      "source_id": "row_0133",
+      "target": "3"
+    },
+    "u006": {
+      "source_id": "row_0147",
+      "target": "9"
+    },
+    "u007": {
+      "source_id": "row_0155",
+      "target": "5"
+    },
+    "u008": {
+      "source_id": "row_0243",
+      "target": "2"
+    },
+    "u009": {
+      "source_id": "row_0251",
+      "target": "5"
+    },
+    "u010": {
+      "source_id": "row_0388",
+      "target": "7"
+    },
+    "u011": {
+      "source_id": "row_0483",
+      "target": "1"
+    },
+    "u012": {
+      "source_id": "row_0542",
+      "target": "2"
+    },
+    "u013": {
+      "source_id": "row_0543",
+      "target": "3"
+    },
+    "u014": {
+      "source_id": "row_0553",
+      "target": "1"
+    },
+    "u015": {
+      "source_id": "row_0836",
+      "target": "5"
+    },
+    "u016": {
+      "source_id": "row_0869",
+      "target": "8"
+    },
+    "u017": {
+      "source_id": "row_0897",
+      "target": "6"
+    },
+    "u018": {
+      "source_id": "row_0943",
+      "target": "6"
+    },
+    "u019": {
+      "source_id": "row_0953",
+      "target": "8"
+    },
+    "u020": {
+      "source_id": "row_1048",
+      "target": "0"
+    },
+    "u021": {
+      "source_id": "row_1062",
+      "target": "8"
+    },
+    "u022": {
+      "source_id": "row_1082",
+      "target": "7"
+    },
+    "u023": {
+      "source_id": "row_1241",
+      "target": "2"
+    },
+    "u024": {
+      "source_id": "row_1248",
+      "target": "7"
+    },
+    "u025": {
+      "source_id": "row_1254",
+      "target": "2"
+    },
+    "u026": {
+      "source_id": "row_1273",
+      "target": "1"
+    },
+    "u027": {
+      "source_id": "row_1296",
+      "target": "5"
+    },
+    "u028": {
+      "source_id": "row_1323",
+      "target": "9"
+    },
+    "u029": {
+      "source_id": "row_1347",
+      "target": "2"
+    },
+    "u030": {
+      "source_id": "row_1363",
+      "target": "9"
+    },
+    "u031": {
+      "source_id": "row_1365",
+      "target": "7"
+    },
+    "u032": {
+      "source_id": "row_1374",
+      "target": "7"
+    },
+    "u033": {
+      "source_id": "row_1396",
+      "target": "6"
+    },
+    "u034": {
+      "source_id": "row_1413",
+      "target": "1"
+    },
+    "u035": {
+      "source_id": "row_1423",
+      "target": "8"
+    },
+    "u036": {
+      "source_id": "row_1486",
+      "target": "2"
+    },
+    "u037": {
+      "source_id": "row_1597",
+      "target": "6"
+    },
+    "u038": {
+      "source_id": "row_1614",
+      "target": "9"
+    },
+    "u039": {
+      "source_id": "row_1713",
+      "target": "3"
+    },
+    "u040": {
+      "source_id": "row_1732",
+      "target": "7"
+    }
+  },
+  "version": "1"
+}

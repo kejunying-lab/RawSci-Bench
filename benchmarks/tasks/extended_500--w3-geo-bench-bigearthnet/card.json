@@ -1,0 +1,134 @@
+{
+  "bars": {
+    "floor": {
+      "answers": {
+        "strategy": "constant",
+        "value": []
+      },
+      "kind": "no positive labels"
+    },
+    "human": null,
+    "specialist": {
+      "locator": "Official baseline CSV row ID 2048 for seed 0 and 1.00x train",
+      "name": "SwinV2-T-timm",
+      "score": 0.7006583213806152,
+      "snippet": "0.7006583213806152",
+      "url": "https://github.com/ServiceNow/geo-bench/blob/main/baseline_classification_results.csv"
+    }
+  },
+  "comparability": "The specialist bar is row 2048 test F1 for SwinV2-T-timm, seed 0, trained with the 1.00x partition and evaluated on classification v0.8.5. The conversion scores global micro-averaged multilabel F1 on 40 RGB tiles from the public classification v1.0 test partition. The CSV gives one aggregate and provides no tile IDs to establish version or sample equivalence. Treat the specialist bar as a historical reference. The conversion preserves the original RGB values and supplies a second view at standard display gain. Invalid answers receive no credit on any of the 43 label decisions.",
+  "context": "Each 120 by 120 pixel tile has red, green, and blue bands at 10 m spatial resolution. More than one land-cover class can occur in a tile.",
+  "domain": "Earth, space and physical systems",
+  "id": "w3-geo-bench-bigearthnet",
+  "metric": {
+    "best": 1,
+    "direction": "higher",
+    "id": "native",
+    "missing": 0,
+    "name": "Global micro-averaged multilabel F1",
+    "scorer": {
+      "aggregation": "pooled",
+      "argv": [
+        ".venv/bin/python",
+        "scorer.py"
+      ]
+    }
+  },
+  "observations": [
+    {
+      "column": "tile",
+      "describe": "Red, green, and blue bands stored as 16-bit RGB pixels.",
+      "kind": "image",
+      "name": "Sentinel-2 RGB tile"
+    },
+    {
+      "column": "display",
+      "describe": "The same pixels rendered for visual inspection.",
+      "kind": "image",
+      "name": "Contrast-adjusted view"
+    }
+  ],
+  "question": "infer",
+  "question_text": "Which land-cover classes occur in this tile?",
+  "record_type": "geoscience",
+  "source": {
+    "access": "public",
+    "data_url": "https://huggingface.co/datasets/recursix/geo-bench-1.0/resolve/main/classification_v1.0/m-bigearthnet.zip",
+    "files": [
+      {
+        "path": "source/band_stats.json",
+        "sha256": "785cbf59eda69f2ef5e2bfddda3a740e3bd7ebfc2b550a97c15a7a2d6d3168f7"
+      },
+      {
+        "path": "source/baseline_classification_results.csv",
+        "sha256": "3d8d3231dff1caca67e809006ba95a01e1b7540b443622587bb6a152e51aa9ee"
+      },
+      {
+        "path": "source/baseline_results.ipynb",
+        "sha256": "52642b08eb5bca9760e94e370ed219e6cde072aea0d9a81ede52ad0a83eff081"
+      },
+      {
+        "path": "source/dataset-1.00x_train_partition.json",
+        "sha256": "30a8502944e552d24d6286d75b91fc567a7b87a399f5cd7bde894eb92df2d6cc"
+      },
+      {
+        "path": "source/dataset-LICENSE",
+        "sha256": "52aa39b7c72a3712b1e1ab0b2d6b9d790f443f985407672b9df8edab9eb64712"
+      },
+      {
+        "path": "source/dataset-README",
+        "sha256": "9399c325274973512f5e471637e2a55c90bb3eecbd26d9c130abf337d2abb868"
+      },
+      {
+        "path": "source/dataset-tree.json",
+        "sha256": "69ff96c435bbdfdbe456fbd9676326678a2912673835eef6e626b14230725bc5"
+      },
+      {
+        "path": "source/default_partition.json",
+        "sha256": "06c254f020107ae07a31be23cd5b28bfef3a691c754cf2eb8558255fa7573724"
+      },
+      {
+        "path": "source/geobench_exp__torch_toolbox__model.py",
+        "sha256": "c7f1ffa8be819f17e0172bfb93b8e9a66101c57e405fe7ca7ae18531fe8c43ab"
+      },
+      {
+        "path": "source/label_stats.json",
+        "sha256": "b4b473faeb217b902c240a46ebd88aab0b90e19ad5b327cd7649e94eca70ab07"
+      },
+      {
+        "path": "source/paper.html",
+        "sha256": "03f91f5162274464ca85cced2d130370d729708f1f0190492d653cc5c3ca2c49"
+      },
+      {
+        "path": "source/source_manifest.json",
+        "sha256": "408b88864f8dc8b87d27e8eebcc2dc80f067964471f095fcf17ddf2544526490"
+      },
+      {
+        "path": "source/task_specs.pkl",
+        "sha256": "a3340324e4b9fcf22f613f1a04c1941ffd30d0185a15e58837e092b8376c1efb"
+      }
+    ],
+    "licence": "CDLA-Permissive-1.0",
+    "name": "GEO-Bench m-BigEarthNet",
+    "retrieved": "2026-11-23",
+    "url": "https://arxiv.org/html/2306.03831"
+  },
+  "split": {
+    "description": "The published m-BigEarthNet test partition",
+    "kind": "official",
+    "sample": 40,
+    "seed": 20261123,
+    "strata": "classes",
+    "test_units_total": 1000
+  },
+  "target": {
+    "column": "classes",
+    "format": "json",
+    "instructions": "Return a JSON array of the numbers of all classes that apply. Include each class at most once.\n1. Agro-forestry areas\n2. Airports\n3. Annual crops associated with permanent crops\n4. Bare rock\n5. Beaches, dunes, sands\n6. Broad-leaved forest\n7. Burnt areas\n8. Coastal lagoons\n9. Complex cultivation patterns\n10. Coniferous forest\n11. Construction sites\n12. Continuous urban fabric\n13. Discontinuous urban fabric\n14. Dump sites\n15. Estuaries\n16. Fruit trees and berry plantations\n17. Green urban areas\n18. Industrial or commercial units\n19. Inland marshes\n20. Intertidal flats\n21. Land principally occupied by agriculture, with significant areas of natural vegetation\n22. Mineral extraction sites\n23. Mixed forest\n24. Moors and heathland\n25. Natural grassland\n26. Non-irrigated arable land\n27. Olive groves\n28. Pastures\n29. Peatbogs\n30. Permanently irrigated land\n31. Port areas\n32. Rice fields\n33. Road and rail networks and associated land\n34. Salines\n35. Salt marshes\n36. Sclerophyllous vegetation\n37. Sea and ocean\n38. Sparsely vegetated areas\n39. Sport and leisure facilities\n40. Transitional woodland/shrub\n41. Vineyards\n42. Water bodies\n43. Water courses",
+    "type": "structured"
+  },
+  "title": "GEO-Bench land cover classification",
+  "track": "direct",
+  "unit": "One Sentinel-2 image tile",
+  "version": "1"
+}

@@ -29,6 +29,7 @@
           "interval": null,
           "parse_coverage": null,
           "parsed": 0,
+          "rejected": 0,
           "sampled": 40,
           "score_coverage": 0.0,
           "tool_flagged": 0,
@@ -45,12 +46,59 @@
           ],
           "parse_coverage": 1.0,
           "parsed": 40,
+          "rejected": 0,
           "sampled": 40,
           "score_coverage": 1.0,
           "tool_flagged": 0,
           "units": 40,
           "unparseable": 0,
           "value": 0.6386666666666667
+        }
+      }
+    },
+    "claude-opus-5": {
+      "predictions_sha256": "059185f007362c3f51df49f42bf9635c9c22c742dd0aba9b641320911058acf8",
+      "record_minus_metadata": {
+        "bootstrap_defined": 0,
+        "interval": null,
+        "units": 0,
+        "value": null
+      },
+      "run_fingerprint": "a6ed9c9e8a71ccdcad8e1fa893eb446af4530ea42749f2774bdf099300f6e866",
+      "state": "completed",
+      "tool_flagged": 0,
+      "track": "direct",
+      "views": {
+        "metadata": {
+          "answered": 0,
+          "bootstrap_defined": 0,
+          "interval": null,
+          "parse_coverage": null,
+          "parsed": 0,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 0.0,
+          "tool_flagged": 0,
+          "units": 0,
+          "unparseable": 0,
+          "value": null
+        },
+        "record": {
+          "answered": 40,
+          "bootstrap_defined": 2000,
+          "interval": [
+            0.4835628787878788,
+            0.8495340955739662
+          ],
+          "parse_coverage": 1.0,
+          "parsed": 40,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 0,
+          "value": 0.676
         }
       }
     },
@@ -79,6 +127,7 @@
           ],
           "parse_coverage": 1.0,
           "parsed": 40,
+          "rejected": 0,
           "sampled": 40,
           "score_coverage": 1.0,
           "tool_flagged": 0,
@@ -95,6 +144,7 @@
           ],
           "parse_coverage": 1.0,
           "parsed": 40,
+          "rejected": 0,
           "sampled": 40,
           "score_coverage": 1.0,
           "tool_flagged": 0,
@@ -123,6 +173,7 @@
           "interval": null,
           "parse_coverage": null,
           "parsed": 0,
+          "rejected": 0,
           "sampled": 40,
           "score_coverage": 0.0,
           "tool_flagged": 0,
@@ -139,6 +190,7 @@
           ],
           "parse_coverage": 1.0,
           "parsed": 40,
+          "rejected": 0,
           "sampled": 40,
           "score_coverage": 1.0,
           "tool_flagged": 0,
@@ -173,6 +225,7 @@
           ],
           "parse_coverage": 1.0,
           "parsed": 40,
+          "rejected": 0,
           "sampled": 40,
           "score_coverage": 1.0,
           "tool_flagged": 0,
@@ -189,6 +242,7 @@
           ],
           "parse_coverage": 1.0,
           "parsed": 40,
+          "rejected": 0,
           "sampled": 40,
           "score_coverage": 1.0,
           "tool_flagged": 0,

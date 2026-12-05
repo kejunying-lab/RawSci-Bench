@@ -11,9 +11,9 @@ when exp1/STOP exists.
 import json, os, subprocess, sys, threading, time
 from pathlib import Path
 
-X = Path(__file__).resolve().parent
+X = Path(os.environ.get("RAWSCI_EXPERIMENT", Path(os.environ.get("RAWSCI_ROOT", Path(__file__).resolve().parents[2])) / "experiment/exp1"))
 os.environ["RAWBENCH_WORK"] = str(X.parent)
-RB = X / "tool" / "rawbench.py"
+RB = Path(os.environ.get("RAWSCI_TOOL", Path(os.environ.get("RAWSCI_ROOT", Path(__file__).resolve().parents[2])) / "rawbench")) / "rawbench.py"
 OLD = ["ecg200", "llm4mat-mp-fepa", "longebench-nhanes-mortality", "matbench-bulk-modulus", "matbench-discovery-stability",
        "genomic-benchmarks-mouse-enhancers", "care-enzyme-class", "chemllmbench-iupac", "g3-w2-hint-phase-i",
        "g4-german-covid-nowcast", "monash-m1-yearly"]

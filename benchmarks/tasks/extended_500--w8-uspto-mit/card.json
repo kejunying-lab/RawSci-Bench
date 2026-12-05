@@ -1,0 +1,108 @@
+{
+  "bars": {
+    "floor": {
+      "answers": {
+        "strategy": "constant",
+        "value": "CCO"
+      },
+      "kind": "Always predict ethanol"
+    },
+    "human": null,
+    "specialist": {
+      "locator": "Tetko et al., Section 2.18 and abstract, USPTO-MIT Mixed",
+      "name": "Augmented Transformer",
+      "score": 0.906,
+      "snippet": "Our model achieved 90.6% Top-1 and 96.1% Top-5 accuracy for its challenging mixed set",
+      "url": "https://arxiv.org/html/2003.02804#S2.SS18"
+    }
+  },
+  "comparability": "Use the public 40,000-row mixed-reactant-and-reagent version. The Augmented Transformer result includes all 40,000 units and uses test-time augmentation. Chemformer simplifies multi-product targets and ChemFM reports its higher result on a reduced cohort (doi:10.1038/s42004-025-01793-8). The scorer executes the scoring section of Graph2SMILES predict.py and its stereochemistry-aware canonicalizer. The official specialist score uses the full split. The sampled denominator is fixed across views, and empty or invalid answers score zero. Prompts can be redistributed with the MIT attribution and notice.",
+  "context": "The dot-separated SMILES list the input compounds in one recorded reaction. Reactants and reagents are mixed.",
+  "domain": "Molecules and materials",
+  "id": "w8-uspto-mit",
+  "metric": {
+    "best": 1,
+    "direction": "higher",
+    "id": "native",
+    "missing": 0,
+    "name": "Top-1 exact canonical SMILES accuracy",
+    "scorer": {
+      "aggregation": "pooled",
+      "argv": [
+        ".venv/bin/python",
+        "-B",
+        "scorer.py"
+      ],
+      "bootstrap": 200
+    }
+  },
+  "observations": [
+    {
+      "column": "molecule_input",
+      "kind": "text",
+      "name": "Input compound SMILES"
+    }
+  ],
+  "question": "infer",
+  "question_text": "Which products were recorded for this reaction?",
+  "record_type": "reaction",
+  "source": {
+    "access": "public",
+    "data_url": "https://drive.google.com/uc?id=10t6pHj9yR8Tp3kDvG0KMHl7Bt_TUbQ8W",
+    "files": [
+      {
+        "path": "source/g2s-mit-src-test.txt",
+        "sha256": "ec772af808693833c1886315872168efa22697cc9bc66b75f2c40c80654c0b15"
+      },
+      {
+        "path": "source/g2s-mit-tgt-test.txt",
+        "sha256": "8b67f16513b1dfbc43814c9617a1dc99f617f7f1ee8f58daa187ad481d94ed9b"
+      },
+      {
+        "path": "source/uspto-mit.zip",
+        "sha256": "6d94a136e11f76fe464430cb95d1ae6db37b6ca352161ca4edddd9e6fe76a88a"
+      },
+      {
+        "path": "source/jin-LICENSE",
+        "sha256": "816fa6da6b296b54f22a2d7c96d7defeaf4e47e43390df8cc6978a92330d5b10"
+      },
+      {
+        "path": "source/g2s-data-utils.py",
+        "sha256": "647418e0d5eda4dad922cc3b4674bb900c4f9110ce308057db55df8590ccff05"
+      },
+      {
+        "path": "source/g2s-predict.py",
+        "sha256": "8224228f5c9dc949b526b9907b04b657004e9cd2087d2a6ad328533229c547db"
+      },
+      {
+        "path": "source/g2s-download-manifest.py",
+        "sha256": "8fca46472b94e431f94ed8e1f26989a7091733b0cd77ead4d1bc9de0b8164d14"
+      },
+      {
+        "path": "source/g2s-LICENSE",
+        "sha256": "908b0b66698be2e563bd25a505b373257ac54bf90d616bc839118ef2b463ffb5"
+      }
+    ],
+    "licence": "MIT. The tagged scorer and source distribution include permission to use, copy and distribute, with the copyright and permission notice.",
+    "name": "USPTO-MIT Mixed",
+    "retrieved": "2026-11-25",
+    "url": "https://arxiv.org/html/2110.09681"
+  },
+  "split": {
+    "description": "Graph2SMILES released USPTO_480k mixed test source and target files, paired in source order.",
+    "kind": "official",
+    "sample": 40,
+    "seed": 20261123,
+    "test_units_total": 40000
+  },
+  "target": {
+    "column": "molecule_key",
+    "format": "text",
+    "instructions": "Give one dot-separated SMILES string for all recorded products.",
+    "type": "structured"
+  },
+  "title": "Patent reaction product",
+  "track": "direct",
+  "unit": "One single-step patent reaction",
+  "version": "1"
+}

@@ -1,0 +1,105 @@
+{
+  "bars": {
+    "floor": {
+      "answers": {
+        "strategy": "constant",
+        "value": 7.045027426267077
+      },
+      "kind": "Mean pKi of all 525 official training compounds"
+    },
+    "human": null,
+    "specialist": {
+      "locator": "Corrected authors' results CSV line 243, cliff_rmse",
+      "name": "KNN with ECFP",
+      "score": 0.817005709,
+      "snippet": "CHEMBL1871_Ki,KNN,ECFP,0,0.649790028,0.817005709",
+      "url": "https://github.com/molML/MoleculeACE/blob/7e6de0bd2968c56589c580f2a397f01c531ede26/MoleculeACE/Data/results/MoleculeACE_results.csv#L243"
+    }
+  },
+  "comparability": "The abstract leads with potency prediction on activity cliffs across multiple targets. Androgen receptor is the first endpoint in corrected Table 1. Equation 2 and the released code score the 32 flagged test compounds. The prompt and floor use the released pKi column. Its nine-unit translation from the original training target leaves RMSE invariant. The 31-compound original cliff split differs from this correction. Per-compound predictions for the best verified corrected-split score were not located. Every scored arm requires all 32 finite answers. Prompt redistribution requires ChEMBL v29 attribution and CC BY-SA 3.0 terms.",
+  "context": "The target is the human androgen receptor. Report pKi, the negative base-10 logarithm of the inhibition constant in molar units.",
+  "domain": "Molecules and materials",
+  "id": "w6-moleculeace-ar",
+  "metric": {
+    "best": 0.0,
+    "direction": "lower",
+    "id": "native",
+    "missing": 0.0,
+    "name": "Activity-cliff RMSE",
+    "scorer": {
+      "aggregation": "pooled",
+      "argv": [
+        ".venv/bin/python",
+        "-B",
+        "scorer.py"
+      ]
+    }
+  },
+  "observations": [
+    {
+      "column": "smiles",
+      "kind": "text",
+      "name": "Compound SMILES"
+    }
+  ],
+  "question": "intervene",
+  "question_text": "What pKi do you predict for this compound against the human androgen receptor?",
+  "record_type": "small_molecule",
+  "source": {
+    "access": "public",
+    "data_url": "https://raw.githubusercontent.com/molML/MoleculeACE/7e6de0bd2968c56589c580f2a397f01c531ede26/MoleculeACE/Data/benchmark_data/CHEMBL1871_Ki.csv",
+    "files": [
+      {
+        "path": "source/CHEMBL1871_Ki.csv",
+        "sha256": "49d7f824fdbbc1c87fc69e239934558ac7e8612ca4c7e034314600b0b7c51821"
+      },
+      {
+        "path": "source/official_utils.py",
+        "sha256": "32ae8dbe732c4bde8430dc1df973a89132736dfe8430b207215f932abd3675a6"
+      },
+      {
+        "path": "source/MoleculeACE_results.csv",
+        "sha256": "6aa88c897f16bbb328793a2917289e3972b3fc8b50cc56be840f6714ea9baae5"
+      },
+      {
+        "path": "source/README.md",
+        "sha256": "8cb715de999b704214e4a0ef273ddb7cb0bf8c4046e0b21674abdeb7a92e4f39"
+      },
+      {
+        "path": "source/LICENCE",
+        "sha256": "80318d8dd1069e1ba338d662221e98d6f8ae2e33223bc9a35bf99b74a0be60bc"
+      },
+      {
+        "path": "source/paper.xml",
+        "sha256": "9a16482ba18b613aa10fd70d26a5047c8a4740c4d077fa0b9730f9b8d68921d5"
+      },
+      {
+        "path": "source/correction.html",
+        "sha256": "95c094719362e150b89c191961cb47e98502e23a4a1873182300aa8f5d4b4eec"
+      },
+      {
+        "path": "source/chembl-licensing.html",
+        "sha256": "3258b553d50bb181db5012b2e7fada667a7969d58c5da1f3ab2795bfbab44577"
+      }
+    ],
+    "licence": "Underlying ChEMBL v29 data “CC Attribution-ShareAlike 3.0 Unported license”. MoleculeACE scorer under the repository MIT licence.",
+    "name": "MoleculeACE androgen receptor",
+    "retrieved": "2026-11-25",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9749029/"
+  },
+  "split": {
+    "description": "All 32 activity-cliff rows in the corrected official androgen receptor test split of 134 compounds.",
+    "kind": "official",
+    "sample": 32,
+    "seed": 20261123,
+    "test_units_total": 32
+  },
+  "target": {
+    "column": "pki",
+    "type": "number"
+  },
+  "title": "Androgen receptor inhibitor potency",
+  "track": "direct",
+  "unit": "One compound with an experimentally measured androgen receptor inhibition constant",
+  "version": "1"
+}

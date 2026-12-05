@@ -1,0 +1,96 @@
+{
+  "bars": {
+    "floor": {
+      "answers": {
+        "strategy": "constant",
+        "value": 0
+      },
+      "kind": "Always predict the training majority inactive class",
+      "score": 0.5
+    },
+    "human": null,
+    "specialist": {
+      "locator": "OGB leaderboard, rank 1, Test ROC-AUC",
+      "name": "Multi-RF Fusion + Multi-GNN",
+      "score": 0.8476,
+      "snippet": "0.8476 ± 0.0002",
+      "url": "https://ogb.stanford.edu/docs/leader_graphprop/#ogbg-molhiv"
+    }
+  },
+  "comparability": "Use the official OGB ROC-AUC function. Assign a probability of zero to invalid or empty answers before scoring, keeping the full sampled label distribution. The shipped bootstrap is disabled because ordinary resamples can omit the rare active class. Compare views on same IDs with the same key. A paired matched replacement uses different SMILES of similar string length, matched blind to label. The leaderboard score uses the full test split. Prompts can be redistributed with MIT attribution and notice.",
+  "context": "The string encodes the molecular structure in SMILES format.",
+  "domain": "Molecules and materials",
+  "id": "w8-ogbg-molhiv",
+  "metric": {
+    "best": 1,
+    "direction": "higher",
+    "id": "native",
+    "missing": 0,
+    "name": "ROC-AUC",
+    "scorer": {
+      "aggregation": "pooled",
+      "argv": [
+        ".venv/bin/python",
+        "-B",
+        "scorer.py"
+      ],
+      "bootstrap": 0
+    }
+  },
+  "observations": [
+    {
+      "column": "smiles",
+      "kind": "text",
+      "name": "Molecular SMILES"
+    }
+  ],
+  "question": "infer",
+  "question_text": "What probability would you assign to this compound being active in the HIV replication inhibition assay?",
+  "record_type": "small_molecule",
+  "source": {
+    "access": "public",
+    "data_url": "https://snap.stanford.edu/ogb/data/graphproppred/csv_mol_download/hiv.zip",
+    "files": [
+      {
+        "path": "source/hiv.zip",
+        "sha256": "47d747664b9e1653de5aac99bf26c015d88a3daa474f5a32f3fe5c014111375b"
+      },
+      {
+        "path": "source/ogb_evaluate.py",
+        "sha256": "8e44ccd738eaaa0b15a9f85d27a419756ad160af40ee4649f36b39714fe4502d"
+      },
+      {
+        "path": "source/ogb-LICENSE",
+        "sha256": "cc897d3de688195da430b99bdf818892f52b18747067bbe9ae5ad5d0f9fe0fde"
+      },
+      {
+        "path": "source/molhiv-dataset-card.md",
+        "sha256": "91058639e6f3f0da6b1e37e03d30e79eaa67350496297006588e402b459ed4b8"
+      },
+      {
+        "path": "source/ogb-graph-leaderboard.html",
+        "sha256": "e4534a354397b608d22485ff5fcd4d0e37c640bc6acecac1415691f70781bfeb"
+      }
+    ],
+    "licence": "MIT, as declared in the Open Graph Benchmark dataset card.",
+    "name": "Open Graph Benchmark ogbg-molhiv",
+    "retrieved": "2026-11-25",
+    "url": "https://ogb.stanford.edu/docs/graphprop/"
+  },
+  "split": {
+    "description": "Release v1 official scaffold-disjoint test indices joined to released labels and SMILES by zero-based source position.",
+    "kind": "official",
+    "sample": 40,
+    "seed": 20261123,
+    "strata": "assay_activity",
+    "test_units_total": 4113
+  },
+  "target": {
+    "column": "assay_activity",
+    "type": "probability"
+  },
+  "title": "Molecular activity in the HIV replication assay",
+  "track": "direct",
+  "unit": "One small molecule",
+  "version": "1"
+}

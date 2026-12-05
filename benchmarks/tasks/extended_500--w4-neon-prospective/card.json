@@ -1,0 +1,79 @@
+{
+  "bars": {
+    "floor": {
+      "answers": {
+        "column": "persistence",
+        "strategy": "column"
+      },
+      "kind": "last measured temperature at every horizon"
+    },
+    "human": null,
+    "specialist": null
+  },
+  "comparability": "Temperature-only option of the headline Aquatics task on post-June targets. The source archive contains finalized observations. The 3-day gap approximates documented target latency. The score re-implements the published empirical CRPS formula of Jordan et al. (2019), equations 2–3, as documented in EFI Evaluation §6.1.1. Average equally across 30 complete horizons, then sites and origins. Invalid responses receive the adapter penalty of 100 °C. EFI submissions may use additional inputs. No team submission covers a complete 30-day sampled unit.",
+  "context": "The observations are daily mean near-surface water temperatures in degrees Celsius. Day 0 is the first day to forecast. The last measurement available is from day −4.",
+  "domain": "Earth, space and physical systems",
+  "id": "w4-neon-prospective",
+  "metric": {
+    "best": 0,
+    "direction": "lower",
+    "id": "native",
+    "missing": 100.0,
+    "name": "Mean ensemble CRPS",
+    "scorer": {
+      "aggregation": "mean",
+      "argv": [
+        "python3",
+        "scorer.py"
+      ]
+    }
+  },
+  "observations": [
+    {
+      "column": "origin",
+      "kind": "value",
+      "name": "First forecast date"
+    },
+    {
+      "column": "history",
+      "kind": "text",
+      "name": "Daily measurements"
+    }
+  ],
+  "question": "forecast",
+  "question_text": "What are the forecast distributions for daily mean water temperature at this site on days 0 through 29?",
+  "record_type": "ecology",
+  "source": {
+    "access": "public",
+    "data_url": "https://sdsc.osn.xsede.org/bio230014-bucket01/challenges/targets/project_id=neon4cast/duration=P1D/aquatics-targets.csv.gz",
+    "files": [
+      {
+        "path": "source/aquatics-targets.csv.gz",
+        "sha256": "7b7773240fed368dcd80b60c26b6b32a84fad6772eac16678458d06181d44714"
+      }
+    ],
+    "licence": "NEON data use policy CC BY 4.0 with NEON attribution",
+    "name": "EFI NEON Ecological Forecasting Challenge",
+    "retrieved": "2026-11-25",
+    "url": "https://projects.ecoforecast.org/neon4cast-docs/Aquatics.html"
+  },
+  "split": {
+    "description": "Fixed aquatic temperature windows after June 2026",
+    "kind": "adapter_defined",
+    "rule": "For each site consider origins 2026-07-29 and 2026-10-01. Require observed daily temperature on all offsets -33 to -4 and 0 to 29. Sample without replacement when more than 40 site-origins qualify.",
+    "sample": 40,
+    "seed": 20261123,
+    "test_units_total": 43
+  },
+  "target": {
+    "column": "future",
+    "format": "json",
+    "instructions": "Return a JSON array of 30 daily ensembles, ordered from day 0 to day 29. Each ensemble is an array of at least two equally weighted temperature values in degrees Celsius.",
+    "max_chars": 20000,
+    "type": "structured"
+  },
+  "title": "NEON aquatic water temperature forecasts",
+  "track": "direct",
+  "unit": "A 30-day forecast at one freshwater site",
+  "version": "1"
+}

@@ -1,0 +1,207 @@
+{
+  "seed": 20261123,
+  "task_id": "w8-deepstarr-dev",
+  "units": {
+    "u001": {
+      "meta": {},
+      "source_id": "chr2R_11126501_11126749_-_Other_DHSs",
+      "target": "-0.514694482121781"
+    },
+    "u002": {
+      "meta": {},
+      "source_id": "chr2R_11418639_11418887_+_peak_849bp_region",
+      "target": "-0.577888308608975"
+    },
+    "u003": {
+      "meta": {},
+      "source_id": "chr2R_11506701_11506949_+_Other_DHSs",
+      "target": "-0.525420888714839"
+    },
+    "u004": {
+      "meta": {},
+      "source_id": "chr2R_11567372_11567620_-_peak_849bp_region",
+      "target": "-0.881564698940114"
+    },
+    "u005": {
+      "meta": {},
+      "source_id": "chr2R_11686901_11687149_+_Other_enhancers",
+      "target": "-0.59835241116869"
+    },
+    "u006": {
+      "meta": {},
+      "source_id": "chr2R_11898827_11899075_-_positive_peaks",
+      "target": "4.45095480721496"
+    },
+    "u007": {
+      "meta": {},
+      "source_id": "chr2R_12073184_12073432_+_peak_849bp_region",
+      "target": "-1.82798365873527"
+    },
+    "u008": {
+      "meta": {},
+      "source_id": "chr2R_12287401_12287649_-_Other_DHSs",
+      "target": "-0.13637859796894"
+    },
+    "u009": {
+      "meta": {},
+      "source_id": "chr2R_12468709_12468957_-_peak_849bp_region",
+      "target": "-1.45142030727106"
+    },
+    "u010": {
+      "meta": {},
+      "source_id": "chr2R_12500364_12500612_-_peak_849bp_region",
+      "target": "-0.486426757098975"
+    },
+    "u011": {
+      "meta": {},
+      "source_id": "chr2R_13306720_13306968_+_peak_849bp_region",
+      "target": "-1.73400751052626"
+    },
+    "u012": {
+      "meta": {},
+      "source_id": "chr2R_13491786_13492034_-_peak_849bp_region",
+      "target": "-0.176525746227207"
+    },
+    "u013": {
+      "meta": {},
+      "source_id": "chr2R_13683601_13683849_+_Other_DHSs",
+      "target": "0.586289498782178"
+    },
+    "u014": {
+      "meta": {},
+      "source_id": "chr2R_13880901_13881149_+_negative",
+      "target": "1.30346719489241"
+    },
+    "u015": {
+      "meta": {},
+      "source_id": "chr2R_14500423_14500671_+_positive_peaks",
+      "target": "2.05216208164072"
+    },
+    "u016": {
+      "meta": {},
+      "source_id": "chr2R_15033479_15033727_-_peak_849bp_region",
+      "target": "-2.37341779526979"
+    },
+    "u017": {
+      "meta": {},
+      "source_id": "chr2R_15037793_15038041_+_peak_849bp_region",
+      "target": "-0.940458387993683"
+    },
+    "u018": {
+      "meta": {},
+      "source_id": "chr2R_15164932_15165180_+_peak_849bp_region",
+      "target": "-2.26238648288105"
+    },
+    "u019": {
+      "meta": {},
+      "source_id": "chr2R_15975901_15976149_+_negative",
+      "target": "0.0819094250347717"
+    },
+    "u020": {
+      "meta": {},
+      "source_id": "chr2R_16095001_16095249_-_negative",
+      "target": "0.74101209358082"
+    },
+    "u021": {
+      "meta": {},
+      "source_id": "chr2R_16376311_16376559_+_positive_peaks",
+      "target": "4.82577180067772"
+    },
+    "u022": {
+      "meta": {},
+      "source_id": "chr2R_16897019_16897267_-_peak_849bp_region",
+      "target": "1.4118433559372"
+    },
+    "u023": {
+      "meta": {},
+      "source_id": "chr2R_17015632_17015880_+_peak_849bp_region",
+      "target": "0.118435301059886"
+    },
+    "u024": {
+      "meta": {},
+      "source_id": "chr2R_17150819_17151067_-_peak_849bp_region",
+      "target": "-0.669156366176289"
+    },
+    "u025": {
+      "meta": {},
+      "source_id": "chr2R_17222301_17222549_-_Other_DHSs",
+      "target": "-0.1294922123837"
+    },
+    "u026": {
+      "meta": {},
+      "source_id": "chr2R_17383973_17384221_-_peak_849bp_region",
+      "target": "-0.788455294548633"
+    },
+    "u027": {
+      "meta": {},
+      "source_id": "chr2R_17439997_17440245_-_peak_849bp_region",
+      "target": "1.40492867971767"
+    },
+    "u028": {
+      "meta": {},
+      "source_id": "chr2R_17570647_17570895_-_peak_849bp_region",
+      "target": "0.514736237757144"
+    },
+    "u029": {
+      "meta": {},
+      "source_id": "chr2R_17651967_17652215_+_peak_849bp_region",
+      "target": "-0.300354333080066"
+    },
+    "u030": {
+      "meta": {},
+      "source_id": "chr2R_18366943_18367191_-_peak_849bp_region",
+      "target": "-2.29095563507782"
+    },
+    "u031": {
+      "meta": {},
+      "source_id": "chr2R_18444523_18444771_+_peak_849bp_region",
+      "target": "0.0595416120063168"
+    },
+    "u032": {
+      "meta": {},
+      "source_id": "chr2R_18529045_18529293_+_peak_849bp_region",
+      "target": "0.514736237757144"
+    },
+    "u033": {
+      "meta": {},
+      "source_id": "chr2R_18816301_18816549_-_negative",
+      "target": "-0.459832547087262"
+    },
+    "u034": {
+      "meta": {},
+      "source_id": "chr2R_19324801_19325049_+_negative",
+      "target": "0.501763940611391"
+    },
+    "u035": {
+      "meta": {},
+      "source_id": "chr2R_19632207_19632455_-_peak_849bp_region",
+      "target": "2.13211023795696"
+    },
+    "u036": {
+      "meta": {},
+      "source_id": "chr2R_19935111_19935359_-_peak_849bp_region",
+      "target": "-2.14209224916333"
+    },
+    "u037": {
+      "meta": {},
+      "source_id": "chr2R_20005701_20005949_+_negative",
+      "target": "-0.476511288233893"
+    },
+    "u038": {
+      "meta": {},
+      "source_id": "chr2R_20194575_20194823_+_peak_849bp_region",
+      "target": "-0.669156366176289"
+    },
+    "u039": {
+      "meta": {},
+      "source_id": "chr2R_20287601_20287849_+_peak_849bp_region",
+      "target": "-0.788455294548633"
+    },
+    "u040": {
+      "meta": {},
+      "source_id": "chr2R_20438901_20439149_+_Other_DHSs",
+      "target": "-1.20349279382748"
+    }
+  },
+  "version": "1"
+}

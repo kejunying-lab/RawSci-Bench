@@ -1,0 +1,157 @@
+{
+  "allow_missing_specialist": false,
+  "card_sha256": "8254dc832dcb79deb610b4ec2cff5e6e7fa2fae40c89a2d70e50997b00705607",
+  "floor": {
+    "score": 0.0
+  },
+  "gates": {
+    "floor": {
+      "status": "pass"
+    },
+    "no_identifiers": {
+      "status": "pass"
+    },
+    "no_labelled_target": {
+      "status": "pass"
+    },
+    "no_scoring_columns": {
+      "status": "pass"
+    },
+    "observation_roundtrip": {
+      "status": "pass"
+    },
+    "oracle": {
+      "status": "pass"
+    },
+    "records": {
+      "status": "pass"
+    },
+    "schema": {
+      "status": "pass"
+    },
+    "source_sha256": {
+      "status": "pass"
+    },
+    "specialist_evidence": {
+      "status": "pass"
+    },
+    "target_not_observed": {
+      "status": "pass"
+    },
+    "token_budget": {
+      "status": "pass"
+    }
+  },
+  "grading_sha256": "44847dc0164fbc5b1a49402a9d2aad6f1c066d3b8f3da191c9fee42d7b1bd323",
+  "max_estimated_tokens": 2337.143,
+  "oracle": {
+    "score": 1.0
+  },
+  "prompts_sha256": "a5f67240cd56d56b527f87b9816524fafed91f0f7746c10aeb49e284d0386df4",
+  "records_sha256": "0096b680660ddcae3faf1017b4d9b2212071f62b38bc1e635fc81d76b7830f79",
+  "seed": 20261123,
+  "source_files": [
+    {
+      "path": "source/README.md",
+      "sha256": "19a944edee852b0710e109dc9320cb0255d9d8d7e8958975d41033884fc439dc"
+    },
+    {
+      "path": "source/benchmark.jsonl",
+      "sha256": "164743831dabd27ef9fabef132eb32953915c6b85f05b879b2b8516abbc8ee77"
+    },
+    {
+      "path": "source/classical.py",
+      "sha256": "4aaacf8f6f0d3781642fd19a46f40750e4291531caf9b80c08971e40aceab115"
+    },
+    {
+      "path": "source/paper.html",
+      "sha256": "9155a682ac2788d4e75d8687bc1c64e2596b548a03abf97923fc5465ed13ec69"
+    },
+    {
+      "path": "source/results.html",
+      "sha256": "c776270cc670fec4b20aeeb20164b1ff8002088709b1cdb291d9f63f870808ac"
+    },
+    {
+      "path": "stargazer/LICENSE",
+      "sha256": "dd587bb5c7056a0070b5d211bb57de1ec9270fbd7fd5ce7cae35d7500cce77a1"
+    },
+    {
+      "path": "stargazer/bank.py",
+      "sha256": "d630342fe2dc6771d6fbc196e6c3739d8ddf0ad50efbde20c0c6c4dbf84c2c15"
+    },
+    {
+      "path": "stargazer/config.py",
+      "sha256": "2e7aa9675d4a5d91177d51cdd0a16c7441da671168aae23771731773761b67c2"
+    },
+    {
+      "path": "stargazer/engine_rebound.py",
+      "sha256": "5c4372c076cddde9c11ff42e280ec3a23b49a9d79c969354b9d98b2033a26a53"
+    },
+    {
+      "path": "stargazer/env.py",
+      "sha256": "8dcee9496501974beb7a6921b330b30316d90bacf355c574d2dafd7c6f905a8f"
+    },
+    {
+      "path": "stargazer/evaluator.py",
+      "sha256": "8a69ac5d7548a73a14d63a6cadb265bef6dbd0335f746c678a5be63d2bd29de8"
+    },
+    {
+      "path": "stargazer/forward_keplerian.py",
+      "sha256": "ecbc43b0205ae87b370db9bb7b4108a33eac2a475b9c13398f3fb52fff93cf31"
+    },
+    {
+      "path": "stargazer/matching.py",
+      "sha256": "7a2839fd3e56ab69831ced8973b98cbd8e18129d317d07988bd9d0ce1c3dbc1c"
+    },
+    {
+      "path": "stargazer/noise.py",
+      "sha256": "2ecd952b1d5e797c84a0fea3bbcc2ebe36543e73be3b1a7d60c88bf19622acc5"
+    },
+    {
+      "path": "stargazer/priors.py",
+      "sha256": "375466907a9503a21a39bfe9d6769ec676a4047c802f859ef8158e2d53cf3b5e"
+    },
+    {
+      "path": "stargazer/schedule.py",
+      "sha256": "a902943c649508610e975c122a3f7f95bc87302ba2cc645690429d033dcef0e0"
+    },
+    {
+      "path": "stargazer/seed_utils.py",
+      "sha256": "8c7d7a372aff4e99081e999971192b73f2be25d4dc77ab5806ca876ff1caf80c"
+    },
+    {
+      "path": "stargazer/task_factory.py",
+      "sha256": "355da0fd009109ceb73829430862b90f9c68a98060bc4b03d849747cab37038e"
+    },
+    {
+      "path": "stargazer/utils_time.py",
+      "sha256": "86126f2b9081950ba66a26b4c8d4b06370fac184ff358e797d7c5f2065b07f36"
+    },
+    {
+      "path": "stargazer/utils_units.py",
+      "sha256": "2d979b4a1d76ee8c6aae18e065d1b913c802285aae689b99cdf1c336ec61162e"
+    }
+  ],
+  "units": [
+    "u001",
+    "u002",
+    "u003",
+    "u004",
+    "u005",
+    "u006",
+    "u007",
+    "u008",
+    "u009",
+    "u010",
+    "u011",
+    "u012",
+    "u013",
+    "u014",
+    "u015",
+    "u016",
+    "u017",
+    "u018",
+    "u019",
+    "u020"
+  ]
+}

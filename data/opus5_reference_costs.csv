@@ -1,0 +1,59 @@
+benchmark,in_suite,state,group,calls,declined,calls_with_recorded_cache_split,total_cost_usd,median_cost_usd,median_seconds,median_output_tokens,failed_attempts,failed_attempts_output_limit,failed_attempt_cost_usd,output_limit_attempt_cost_usd
+w8-proteingym-substitutions,True,completed,completed runs of the suite,40,0,40,7.75231,0.1856825,45.152588,4297.0,0,0,0.0,0.0
+w9-proteingym-clinical,True,completed,completed runs of the suite,40,0,40,3.457155,0.07511,28.6866195,2425.0,0,0,0.0,0.0
+w5-protein-stability,True,completed,completed runs of the suite,40,0,0,3.66719,0.0865225,30.787877,2756.0,0,0,0.0,0.0
+w4-tu-next-residue,True,completed,completed runs of the suite,40,0,0,1.100245,0.0239325,9.989215999999999,591.0,0,0,0.0,0.0
+care-enzyme-class,True,completed,completed runs of the suite,40,0,0,6.96601,0.0318925,15.615485,879.0,0,0,0.0,0.0
+w8-cafa3-mfo-nk,True,completed,completed runs of the suite,40,0,40,2.093375,0.0399075,14.373865,1087.5,0,0,0.0,0.0
+w6-tape,True,completed,completed runs of the suite,40,1,40,7.362725,0.1844775,66.42324450000001,6904.0,2,0,0.21239,0.0
+w8-bernett-human-ppi,True,completed,completed runs of the suite,40,0,40,3.991025,0.0697825,30.1772765,1971.0,1,0,0.0,0.0
+w8-flip-meltome-mixed,True,completed,completed runs of the suite,40,0,40,0.81942,0.01896,6.099306500000001,299.0,0,0,0.0,0.0
+w6-peer,True,completed,completed runs of the suite,40,0,40,2.351765,0.05504,25.520402500000003,1803.0,0,0,0.0,0.0
+w8-archiveii-full,True,completed,completed runs of the suite,40,0,40,27.131665,0.7018775,336.786522,27674.5,11,0,0.0,0.0
+w6-eternabench,True,completed,completed runs of the suite,40,0,40,19.292875,0.4012325,175.293157,15670.5,0,0,0.0,0.0
+w8-deepstarr-dev,True,completed,completed runs of the suite,40,0,40,0.805105,0.0189125,6.619536999999999,350.5,0,0,0.0,0.0
+genomic-benchmarks-mouse-enhancers,True,completed,completed runs of the suite,40,0,0,1.972075,0.0457375,9.4692475,547.0,0,0,0.0,0.0
+w6-gue,True,completed,completed runs of the suite,40,0,40,1.506735,0.030405,12.4557655,882.0,0,0,0.0,0.0
+w8-jarvis-dft,True,completed,completed runs of the suite,40,0,40,1.193825,0.0246675,7.733809,546.5,0,0,0.0,0.0
+matbench-bulk-modulus,True,completed,completed runs of the suite,40,0,0,1.058585,0.02188,7.8866685,458.5,0,0,0.0,0.0
+matbench-discovery-stability,True,completed,completed runs of the suite,40,0,0,3.420225,0.0566875,25.748928499999998,1810.5,0,0,0.0,0.0
+w5-protein-proteinshake,True,completed,completed runs of the suite,40,0,0,3.57477,0.07199,8.434785999999999,505.5,0,0,0.0,0.0
+w6-nmrarena,True,failed,incomplete runs,38,2,38,73.08777,0.7774075,371.1230135,30583.5,17,17,109.826315,109.826315
+w3-massspecgym,True,running,incomplete runs,10,0,2,24.246975,1.884195,903.3119565,74640.0,53,18,150.669445,118.377945
+w8-nine-species-yeast,True,failed,incomplete runs,39,0,39,56.5871645,1.032625,595.979293,39479,4,4,26.2045555,26.2045555
+w6-rxnmapper-v2,True,completed,completed runs of the suite,40,0,40,2.73095,0.0551125,17.835395,1835.5,0,0,0.0,0.0
+w8-uspto-50k,True,completed,completed runs of the suite,40,0,40,0.90548,0.0196425,6.152046,450.5,0,0,0.0,0.0
+w8-uspto-mit,True,completed,completed runs of the suite,40,0,40,0.721325,0.0154225,3.8025645,275.5,0,0,0.0,0.0
+w6-tdc-caco2,True,completed,completed runs of the suite,40,0,40,0.857425,0.0202675,7.2743785,464.5,0,0,0.0,0.0
+w9-tdc-lipophilicity,True,completed,completed runs of the suite,40,0,40,0.794815,0.0195275,6.6511765,435.5,0,0,0.0,0.0
+w6-moleculeace-ar,True,completed,completed runs of the suite,32,0,32,0.630145,0.01934,6.881653,433.5,0,0,0.0,0.0
+w8-scgpt-ms,True,completed,completed runs of the suite,40,0,40,3.14972,0.07333,14.518018999999999,1002.5,0,0,0.0,0.0
+w8-scgpt-myeloid,True,completed,completed runs of the suite,40,0,40,4.139005,0.10118,14.904782,1125.0,0,0,0.0,0.0
+w9-medmnist-blood,True,completed,completed runs of the suite,40,0,40,0.832795,0.0209675,7.4923145,434.5,0,0,0.0,0.0
+w6-ptb-xl,True,completed,completed runs of the suite,40,0,40,17.09662,0.39325,48.610703,3250.0,0,0,0.0,0.0
+w6-neuro-sleep-edf20,True,completed,completed runs of the suite,40,0,40,8.356635,0.14654,34.7164935,2465.0,0,0,0.0,0.0
+w8-bci-iv-2a,True,completed,completed runs of the suite,40,0,40,38.73698,0.7347025,65.15722550000001,4346.5,0,0,0.0,0.0
+w5-neuro-bci2b,True,completed,completed runs of the suite,40,0,0,16.986545,0.189265,52.730031499999996,3449.0,0,0,0.0,0.0
+w10-brain-tumor-mri,True,completed,completed runs of the suite,40,0,40,1.14614,0.027205,8.885963499999999,512.0,0,0,0.0,0.0
+w8-uci-har,True,completed,completed runs of the suite,40,0,40,6.621765,0.15396,21.9777195,1515.0,0,0,0.0,0.0
+w3-pathmnist,True,completed,completed runs of the suite,40,0,0,0.602545,0.0144775,4.6841365,178.5,0,0,0.0,0.0
+w8-isic2018-task3,True,completed,completed runs of the suite,40,0,40,1.366925,0.0334375,13.4229165,797.5,0,0,0.0,0.0
+w9-medmnist-organa,True,completed,completed runs of the suite,40,0,40,0.820825,0.0197425,7.4993605,393.5,0,0,0.0,0.0
+w8-physionet-2012-mortality,True,completed,completed runs of the suite,40,0,40,3.09752,0.0777275,11.935896,772.5,0,0,0.0,0.0
+monash-m1-yearly,True,completed,completed runs of the suite,40,0,0,1.025305,0.0237775,9.1697815,602.0,0,0,0.0,0.0
+w9-medmnist-pneumonia,True,completed,completed runs of the suite,40,0,40,0.78098,0.0191725,6.796717,384.5,0,0,0.0,0.0
+w9-tdc-ames,True,completed,completed runs of the suite,40,0,40,1.217895,0.029275,11.972529000000002,831.0,0,0,0.0,0.0
+w9-tdc-herg,True,completed,completed runs of the suite,40,0,40,1.05234,0.0249125,9.8247365,644.0,0,0,0.0,0.0
+w6-flusight,True,completed,completed runs of the suite,40,0,40,1.11322,0.0248025,6.4545205,469.5,0,0,0.0,0.0
+w3-geo-bench-bigearthnet,True,completed,completed runs of the suite,40,0,0,0.850565,0.0205425,3.8024705,168.5,0,0,0.0,0.0
+w8-geobench-eurosat-rgb,True,completed,completed runs of the suite,40,0,40,0.739755,0.017665,5.694464,291.0,0,0,0.0,0.0
+w8-galaxy10-decals,True,completed,completed runs of the suite,40,0,40,0.85678,0.02006,6.662580999999999,350.0,0,0,0.0,0.0
+w3-stargazer-easy,True,completed,completed runs of the suite,20,0,0,30.58711,0.9969325,533.4168005,38549.5,4,0,0.0,0.0
+w3-bh-hte-ood,True,completed,completed runs of the suite,40,0,0,1.78949,0.044135,19.227808500000002,1339.0,0,0,0.0,0.0
+chemllmbench-iupac,True,completed,completed runs of the suite,40,0,0,2.19458,0.03439,13.370833999999999,1047.0,0,0,0.0,0.0
+g3-w2-hint-phase-i,True,completed,completed runs of the suite,40,0,0,2.033845,0.0492925,16.139552000000002,1055.5,0,0,0.0,0.0
+w4-neon-prospective,False,completed,tests after training,40,0,40,5.036735,0.124745,44.6420655,4507.0,0,0,0.0,0.0
+w7-protein-post-contacts,False,completed,tests after training,40,0,40,20.83397,0.371095,173.796073,14383.0,0,0,0.0,0.0
+all completed runs of the suite,,,completed runs of the suite,1972,1,1392,253.353105,0.03757,12.330117000000001,826.0,18,0,0.21239,0.0
+all tests after training,,,tests after training,80,0,80,25.870705,0.1421725,53.673736500000004,5199.5,0,0,0.0,0.0
+all incomplete runs,,,incomplete runs,87,2,79,153.9219095,1.11645,579.762569,44120,74,39,286.7003155,254.4088155

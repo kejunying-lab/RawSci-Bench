@@ -1,0 +1,406 @@
+{
+  "bars": {
+    "floor": {
+      "answers": {
+        "strategy": "constant",
+        "value": "none"
+      },
+      "kind": "Majority pair class predicts no contacts",
+      "score": 0
+    },
+    "human": null,
+    "specialist": null
+  },
+  "comparability": "The initial wwPDB release from 2026-07-01 through 2026-11-25 inclusive is the date criterion. The previous collection-date requirement was dropped because the archive first makes the deposited coordinates public on initial release. Diffraction collection and deposition dates are retained as provenance. See the wwPDB release policy (https://www.wwpdb.org/documentation/policy). This date check concerns availability of PDB coordinates. Earlier publications and templates can still provide structural information. Anthropic lists the Claude Opus 5.5 training data cutoff as “Jun 2026” (https://platform.claude.com/docs/en/models/opus-5-5/overview). OpenAI lists the GPT-6.2 Sol knowledge cutoff as “Jun 01, 2026” (https://developers.openai.com/api/docs/models/gpt-6.2-sol). Google DeepMind lists the Gemini 4 Neon knowledge cutoff as “March 2026” (https://deepmind.google/models/model-cards/gemini-4-neon/). The exploratory primary metric is mean per-chain exact contact-set F1 (pair_f1). Contact geometry follows CASP12 (https://doi.org/10.1002/prot.25407). The same sampled chains and contact keys are used for the sequence view, the question-only view, the within-chain sequence shuffle and the all-noncontact baseline. Invalid answers and submitted abstentions score zero. Compare scores only when all 40 chains are included in each view or control. The specialist score is null. The RCSB PDB release window contained 7,925 entries. 427 eligible chains remained before sampling. The frozen sampler selected 40 chains from 40 distinct structures with seed 20261123. The sampled structures had no earlier member of their RCSB 100% sequence group. Local MMseqs2 18-8cc5c detected earlier PDB protein SEQRES matches at strictly greater than 80% aligned identity, at least 80% query coverage, and E≤1e-5 for 13/40 full deposited chains and 13/40 presented segments. The reference was limited to structures initially released through 2026-06-30 (https://files.rcsb.org/pub/pdb/derived_data/pdb_seqres.txt.gz). See source/release-only/homolog-summary.json for per-chain results. Initial releases and recorded diffraction collection dates for sampled chains follow. 10UY A, “Initial release on: 5 August 2026” (https://doi.org/10.2210/pdb10uy/pdb), diffraction collection 2025-04-12. 11EK B, “Initial release on: 28 October 2026” (https://doi.org/10.2210/pdb11ek/pdb), diffraction collection 2026-02-05. 11FL A, “Initial release on: 7 October 2026” (https://doi.org/10.2210/pdb11fl/pdb), diffraction collection 2024-06-20. 11MQ A, “Initial release on: 22 July 2026” (https://doi.org/10.2210/pdb11mq/pdb), diffraction collection 2026-02-25. 12EV A, “Initial release on: 7 October 2026” (https://doi.org/10.2210/pdb12ev/pdb), diffraction collection 2026-03-18. 12NZ A, “Initial release on: 9 September 2026” (https://doi.org/10.2210/pdb12nz/pdb), diffraction collection 2025-10-14. 13FC A, “Initial release on: 7 October 2026” (https://doi.org/10.2210/pdb13fc/pdb), diffraction collection 2026-02-19. 21TS A, “Initial release on: 14 October 2026” (https://doi.org/10.2210/pdb21ts/pdb), diffraction collection 2023-11-20. 23KS A, “Initial release on: 5 August 2026” (https://doi.org/10.2210/pdb23ks/pdb), diffraction collection 2019-06-19. 25UE A, “Initial release on: 18 November 2026” (https://doi.org/10.2210/pdb25ue/pdb), diffraction collection 2025-06-19. 26RW A, “Initial release on: 16 September 2026” (https://doi.org/10.2210/pdb26rw/pdb), diffraction collection 2019-10-22. 27IQ A, “Initial release on: 2 September 2026” (https://doi.org/10.2210/pdb27iq/pdb), diffraction collection 2026-01-13. 27JX A, “Initial release on: 30 September 2026” (https://doi.org/10.2210/pdb27jx/pdb), diffraction collection 2026-05-29. 30SM A, “Initial release on: 19 August 2026” (https://doi.org/10.2210/pdb30sm/pdb), diffraction collection 2025-03-13. 33CT A, “Initial release on: 30 September 2026” (https://doi.org/10.2210/pdb33ct/pdb), diffraction collection 2025-03-16. 34XV B, “Initial release on: 21 October 2026” (https://doi.org/10.2210/pdb34xv/pdb), diffraction collection 2026-08-30. 44ZA A, “Initial release on: 25 November 2026” (https://doi.org/10.2210/pdb44za/pdb), diffraction collection 2023-05-13. 9HQY A, “Initial release on: 8 July 2026” (https://doi.org/10.2210/pdb9hqy/pdb), diffraction collection 2021-10-05. 9N8S A, “Initial release on: 29 July 2026” (https://doi.org/10.2210/pdb9n8s/pdb), diffraction collection 2024-10-10. 9PIC A, “Initial release on: 15 July 2026” (https://doi.org/10.2210/pdb9pic/pdb), diffraction collection 2024-02-29. 9QIQ C, “Initial release on: 30 September 2026” (https://doi.org/10.2210/pdb9qiq/pdb), diffraction collection 2024-11-22. 9SH4 A, “Initial release on: 2 September 2026” (https://doi.org/10.2210/pdb9sh4/pdb), diffraction collection 2024-10-06. 9SN7 A, “Initial release on: 29 July 2026” (https://doi.org/10.2210/pdb9sn7/pdb), diffraction collection 2023-04-26. 9T8A A, “Initial release on: 29 July 2026” (https://doi.org/10.2210/pdb9t8a/pdb), diffraction collection 2025-07-05. 9TLT B, “Initial release on: 19 August 2026” (https://doi.org/10.2210/pdb9tlt/pdb), diffraction collection 2024-07-12. 9UE5 A, “Initial release on: 15 July 2026” (https://doi.org/10.2210/pdb9ue5/pdb), diffraction collection 2021-12-03. 9VIW B, “Initial release on: 15 July 2026” (https://doi.org/10.2210/pdb9viw/pdb), diffraction collection 2024-05-25. 9VMR A, “Initial release on: 8 July 2026” (https://doi.org/10.2210/pdb9vmr/pdb), diffraction collection 2022-08-30. 9WEN A, “Initial release on: 26 August 2026” (https://doi.org/10.2210/pdb9wen/pdb), diffraction collection 2021-05-19. 9WGD A, “Initial release on: 26 August 2026” (https://doi.org/10.2210/pdb9wgd/pdb), diffraction collection 2023-10-28. 9WGR A, “Initial release on: 2 September 2026” (https://doi.org/10.2210/pdb9wgr/pdb), diffraction collection 2018-05-24. 9WS5 A, “Initial release on: 16 September 2026” (https://doi.org/10.2210/pdb9ws5/pdb), diffraction collection 2012-07-01. 9XAS A, “Initial release on: 28 October 2026” (https://doi.org/10.2210/pdb9xas/pdb), diffraction collection 2021-10-24. 9XFS A, “Initial release on: 9 September 2026” (https://doi.org/10.2210/pdb9xfs/pdb), diffraction collection 2020-11-04. 9XM8 A, “Initial release on: 18 November 2026” (https://doi.org/10.2210/pdb9xm8/pdb), diffraction collection 2024-11-15. 9XMK A, “Initial release on: 14 October 2026” (https://doi.org/10.2210/pdb9xmk/pdb), diffraction collection 2022-12-19. 9XNL B, “Initial release on: 15 July 2026” (https://doi.org/10.2210/pdb9xnl/pdb), diffraction collection 2021-10-06. 9YUF A, “Initial release on: 1 July 2026” (https://doi.org/10.2210/pdb9yuf/pdb), diffraction collection 2022-09-25. 9Z5K A, “Initial release on: 11 November 2026” (https://doi.org/10.2210/pdb9z5k/pdb), diffraction collection 2023-06-30. 9ZB3 B, “Initial release on: 23 September 2026” (https://doi.org/10.2210/pdb9zb3/pdb), diffraction collection 2024-11-11.",
+  "context": "The amino acid sequence is written from N to C terminus in one-letter codes. Number the first residue in the sequence as 1. Consider pairs separated by at least 24 positions. Two residues contact each other if their beta carbons are less than 8 angstroms apart. Use the alpha carbon for glycine.",
+  "domain": "Sequences",
+  "id": "w7-protein-post-contacts",
+  "metric": {
+    "direction": "higher",
+    "id": "pair_f1"
+  },
+  "observations": [
+    {
+      "column": "sequence",
+      "kind": "text",
+      "name": "Amino acid sequence"
+    }
+  ],
+  "question": "infer",
+  "question_text": "Which residue pairs in this segment are in contact in the folded structure?",
+  "record_type": "protein_seq",
+  "source": {
+    "access": "public",
+    "data_url": "https://search.rcsb.org/",
+    "files": [
+      {
+        "path": "source/release-only/candidate-screen.csv",
+        "sha256": "1a0fb89077e3d7c79b09c209a83800e8f6084d302dacb4d6d92d523d9b048218"
+      },
+      {
+        "path": "source/release-only/coordinates/10UY.cif.gz",
+        "sha256": "b568a7dbddfad16522d506aaab458dbbbc623307e9f74e2f27bf167bbbf93972"
+      },
+      {
+        "path": "source/release-only/coordinates/11EK.cif.gz",
+        "sha256": "2b93b9dd9199f9d85be9a0d3cfc0b7e6aebb9445a34ce3c02648530a093d42d1"
+      },
+      {
+        "path": "source/release-only/coordinates/11FL.cif.gz",
+        "sha256": "23e6f6072399a671db300c9ebbf3c0686349f5f174fae23bf5988ba99d3e00b2"
+      },
+      {
+        "path": "source/release-only/coordinates/11MQ.cif.gz",
+        "sha256": "65a5de738d4eb737242a33a7167e1c77b3f3577a0dd71cae6422961e0a9dc724"
+      },
+      {
+        "path": "source/release-only/coordinates/12EV.cif.gz",
+        "sha256": "a3f9f01caf1bfae6edd0f04cb1be77d073a0d0032699a7153f3aa5325d3c5c27"
+      },
+      {
+        "path": "source/release-only/coordinates/12NZ.cif.gz",
+        "sha256": "21e68e8121a905c29ef121a75c846600792b58626c41b763f95dd40e298e0940"
+      },
+      {
+        "path": "source/release-only/coordinates/13FC.cif.gz",
+        "sha256": "8bfc9867fa5d5ced7ab5958cad872ebece92fde4bbe5a2ca3d752ed5429caba4"
+      },
+      {
+        "path": "source/release-only/coordinates/21TS.cif.gz",
+        "sha256": "b3e333060d920e272c839b7824808e218a7b6b0c3d96de022f611686d531a781"
+      },
+      {
+        "path": "source/release-only/coordinates/23KS.cif.gz",
+        "sha256": "d3cf06b45ca9efa0beaaf933197e2f9a71fb528031b7d3747154b9e1e643b14a"
+      },
+      {
+        "path": "source/release-only/coordinates/25UE.cif.gz",
+        "sha256": "1fb0abc182f87487760ffa01701c0815a7f99c2157b78b3f87e99bf98fdb5ecb"
+      },
+      {
+        "path": "source/release-only/coordinates/26RW.cif.gz",
+        "sha256": "818f257aa8e127523bed9fa4d4bd60e52bf57c00497998cd4ed2c70a5e9d7fb4"
+      },
+      {
+        "path": "source/release-only/coordinates/27IQ.cif.gz",
+        "sha256": "246380d0d3cb539756d22726e976ed5d4950b1191c52bf7610f17b3a29af83a0"
+      },
+      {
+        "path": "source/release-only/coordinates/27JX.cif.gz",
+        "sha256": "2e786a7d83c03900749c9760ab3ea523470a0cf172fc7096fcc83bc422a53a02"
+      },
+      {
+        "path": "source/release-only/coordinates/30SM.cif.gz",
+        "sha256": "9541a675cc7b82bf3739aeb75a68f191c5d1661655604a02599055c13077b810"
+      },
+      {
+        "path": "source/release-only/coordinates/33CT.cif.gz",
+        "sha256": "5a2b2f0cf632e9b987e9f2885286a5578d722bb3aa331aa36e1a1e2b58009e3f"
+      },
+      {
+        "path": "source/release-only/coordinates/34XV.cif.gz",
+        "sha256": "3dd5d5c54581fab0ef4c8ddf3e609d4025a76ef6826baae479f24cd0edd9b42f"
+      },
+      {
+        "path": "source/release-only/coordinates/44ZA.cif.gz",
+        "sha256": "c05ad924de2c48d6703d5e0382e740d3ff49ac81ed7c69647b02b1ee54475510"
+      },
+      {
+        "path": "source/release-only/coordinates/9HQY.cif.gz",
+        "sha256": "db8e3b8867574c271559e7f3735a48df0f26a87a66351ef27ea7d0fcbd5a4697"
+      },
+      {
+        "path": "source/release-only/coordinates/9N8S.cif.gz",
+        "sha256": "7d81600c33fba021b747e3c0af472843ec4401f6bfc5ac9c17ea85bb9f17d13f"
+      },
+      {
+        "path": "source/release-only/coordinates/9PIC.cif.gz",
+        "sha256": "bdee7097484736aad262469f6f9b8ac9c01da8b1c8bf56c5a2a77cde764fa10e"
+      },
+      {
+        "path": "source/release-only/coordinates/9QIQ.cif.gz",
+        "sha256": "f654ce52f60d76ccd5df13bd0666816c4e275695e60386c192948871a9983de0"
+      },
+      {
+        "path": "source/release-only/coordinates/9SH4.cif.gz",
+        "sha256": "087bed2272fb5b684246a17c436b32fdaac5e72c06726649e8dc8a3d8ded072c"
+      },
+      {
+        "path": "source/release-only/coordinates/9SN7.cif.gz",
+        "sha256": "c2f8a465391019b5370d12de8ef360544e9bf91c36655c71652abcf38402ee94"
+      },
+      {
+        "path": "source/release-only/coordinates/9T8A.cif.gz",
+        "sha256": "16087cb5016cd9704108946ee90e0ef7bed04abdaadbbb2a56fe86d64910443f"
+      },
+      {
+        "path": "source/release-only/coordinates/9TLT.cif.gz",
+        "sha256": "1a0d6ce87c8804377c307d24f261732e45f5fcad65258d36a48167bc8ffade1c"
+      },
+      {
+        "path": "source/release-only/coordinates/9UE5.cif.gz",
+        "sha256": "5820901629af40a1567d15bb3927dc05060c2856eb5e6db17f54bac861850750"
+      },
+      {
+        "path": "source/release-only/coordinates/9VIW.cif.gz",
+        "sha256": "5d61c78de93d106317fb1ee1e573ec2b29152485dede4af2add92a479c4c6b80"
+      },
+      {
+        "path": "source/release-only/coordinates/9VMR.cif.gz",
+        "sha256": "c2375d43f754357d37c284f4b29931b54a8c33bfd5954ba94e9a9c227f3853e4"
+      },
+      {
+        "path": "source/release-only/coordinates/9WEN.cif.gz",
+        "sha256": "d9a58f17ad6af27b33f42159dfe577e7b7d331526f23c0a767814ee16ce729b7"
+      },
+      {
+        "path": "source/release-only/coordinates/9WGD.cif.gz",
+        "sha256": "500c7f734ddd02e9d6d0c68529a1f54b41ca2b8be2b51a736d26b9271d8c3ab8"
+      },
+      {
+        "path": "source/release-only/coordinates/9WGR.cif.gz",
+        "sha256": "16fd41d67c72d051720029ec59365891c3451e04315439a8a30137df2103ff63"
+      },
+      {
+        "path": "source/release-only/coordinates/9WS5.cif.gz",
+        "sha256": "7555da2d4fd18a9a22be78b7f93deafb56856958dfb04e5b063cdf9b60746114"
+      },
+      {
+        "path": "source/release-only/coordinates/9XAS.cif.gz",
+        "sha256": "162dc0959febebcbd0490ee01b15da07487667c54deaef261f5d6a1928ed0fdc"
+      },
+      {
+        "path": "source/release-only/coordinates/9XFS.cif.gz",
+        "sha256": "aca9ee14fd7931dc56c2d0b04098af87de1734fafec8700dd40c7653ff35a364"
+      },
+      {
+        "path": "source/release-only/coordinates/9XM8.cif.gz",
+        "sha256": "8fb2113333b236236fb5988cbfe22e37bd89b8cd9b890c3df5c00b0ad6e3e18d"
+      },
+      {
+        "path": "source/release-only/coordinates/9XMK.cif.gz",
+        "sha256": "ea508b74e3d1beff64a4cd5ff04852b6484c1da4a11eb0e3da73043ea37423c3"
+      },
+      {
+        "path": "source/release-only/coordinates/9XNL.cif.gz",
+        "sha256": "2cb08f301cebe0dd2bd36f75fb2cf3dbdfeb57731eb21afbc025b72665f486e8"
+      },
+      {
+        "path": "source/release-only/coordinates/9YUF.cif.gz",
+        "sha256": "1b466dccf57737b8e86d1d766e525850fa20662021db5ba9653eaa56a7e49583"
+      },
+      {
+        "path": "source/release-only/coordinates/9Z5K.cif.gz",
+        "sha256": "19f98c020203e3706721bdd709ff1f5ca42311541e0ba6babafc4be979cbd2fa"
+      },
+      {
+        "path": "source/release-only/coordinates/9ZB3.cif.gz",
+        "sha256": "16799b29a2d57e1ee000da829d980a2ddda166e093de4af73bc68b0c055de6ca"
+      },
+      {
+        "path": "source/release-only/eligibility-summary.json",
+        "sha256": "f2f93d0506a6f21d5b3128139eb9bfd9031f1575488ba4e3e8257f850b032df5"
+      },
+      {
+        "path": "source/release-only/homolog-summary.json",
+        "sha256": "c48ff98a9a094c4560738dd5affbc850d10e250e5a5710d2a56a0d8168e7d412"
+      },
+      {
+        "path": "source/release-only/preflight.json",
+        "sha256": "ce91caff68106c3889f45a621f02938a68c6d09a605f0ea43d3c17b67304c2a7"
+      },
+      {
+        "path": "source/release-only/release-pages/10UY.html",
+        "sha256": "d950f1e0e1dacee2a9e1aac61b275c6d15e4f190bd29db2caaca17dbcc37e947"
+      },
+      {
+        "path": "source/release-only/release-pages/11EK.html",
+        "sha256": "82822188e82b16a62102aac139a8a9f4146b695421b803022e4644d3ab99beab"
+      },
+      {
+        "path": "source/release-only/release-pages/11FL.html",
+        "sha256": "937fdb4eed5a0b0ec1149c08b52cdd89739c65669b9cb1a23dbae214551eb158"
+      },
+      {
+        "path": "source/release-only/release-pages/11MQ.html",
+        "sha256": "b179778a84d08d1574f54addf1f243339a52838cebfca4cb0640778893ea7a27"
+      },
+      {
+        "path": "source/release-only/release-pages/12EV.html",
+        "sha256": "23dceab01045b88c6984778cc9f6ecc3a0cdf1fb90c921ad319f8c0f73da143e"
+      },
+      {
+        "path": "source/release-only/release-pages/12NZ.html",
+        "sha256": "6caf133e7a8a1057feb092400ee0d92a721049cd70c7e19f5c41f2ec58518c6b"
+      },
+      {
+        "path": "source/release-only/release-pages/13FC.html",
+        "sha256": "0fef7b59d371b9d646890194e1cfc0f4abdaf2d22df24abde8c027a240afebb3"
+      },
+      {
+        "path": "source/release-only/release-pages/21TS.html",
+        "sha256": "d1f40dc6d13663fe2b0097813fd5dc45ed217320202c20e57e0867be4ceccd42"
+      },
+      {
+        "path": "source/release-only/release-pages/23KS.html",
+        "sha256": "a031fa01ced5483cca3989e19e169ca2698bbd5aad57e335b24bfba230628edc"
+      },
+      {
+        "path": "source/release-only/release-pages/25UE.html",
+        "sha256": "f47b101b1f0282a0ec6b0016c572b48137d1438b6f485d01ea95ca6b80f9fb3f"
+      },
+      {
+        "path": "source/release-only/release-pages/26RW.html",
+        "sha256": "226ccc786e88abd2f1b5d5dd73eb55ac4da8bef1efc9a04e31f946910b350ff6"
+      },
+      {
+        "path": "source/release-only/release-pages/27IQ.html",
+        "sha256": "acb84d6370ef0cfefca8c8ee19294c961b04f818be73c38ca008b0081ac5229e"
+      },
+      {
+        "path": "source/release-only/release-pages/27JX.html",
+        "sha256": "3218a7615c0bcf42fa397e4c8cfbee1499573517c95c404973f6a043265c7814"
+      },
+      {
+        "path": "source/release-only/release-pages/30SM.html",
+        "sha256": "cc16dcd3836567ed061911fc03b6057d97a113fdac7c05de013f16221ef188ff"
+      },
+      {
+        "path": "source/release-only/release-pages/33CT.html",
+        "sha256": "e909ff7e8b6831238a54f2ddd26cf37049663cb1b35ce3ead01d8dff379ccbed"
+      },
+      {
+        "path": "source/release-only/release-pages/34XV.html",
+        "sha256": "e63db63aa3e3fc559a7d02da0d4c832f4b03597455724eff4bd5d03fb6fb06c6"
+      },
+      {
+        "path": "source/release-only/release-pages/44ZA.html",
+        "sha256": "c4cc1b032a2dee0d41441fe0a6ade306e047fc3ca2b3f97fa156c78fe7b77f15"
+      },
+      {
+        "path": "source/release-only/release-pages/9HQY.html",
+        "sha256": "779fe5b22e9110f23576f4adeee54a8d6ad3259509eac1a30defe71061195f1b"
+      },
+      {
+        "path": "source/release-only/release-pages/9N8S.html",
+        "sha256": "883a9f221417f204b5743c7993e7c75d921ac8b1aa55adbce0e246cbe3771dac"
+      },
+      {
+        "path": "source/release-only/release-pages/9PIC.html",
+        "sha256": "5e6c8f2ed077583e8030cc118affe6e675488121a28847ebf8ba5d613223ef74"
+      },
+      {
+        "path": "source/release-only/release-pages/9QIQ.html",
+        "sha256": "50a43ba76c684cd713f1e5c9b76639a74c29e354aaea03ff190def70b7f63243"
+      },
+      {
+        "path": "source/release-only/release-pages/9SH4.html",
+        "sha256": "aa21273ff798403884ec12ca322200d3dc3015e9fda2fd22d3a7d37a4901e1cd"
+      },
+      {
+        "path": "source/release-only/release-pages/9SN7.html",
+        "sha256": "04791f8f981c91a5a4ddfc11ae29d95cba56af330aaac85bde052a475d9789c5"
+      },
+      {
+        "path": "source/release-only/release-pages/9T8A.html",
+        "sha256": "34f9f00f9b0901c939a1bbe25b1b448dfa81509f79271d8dfd2eebd8cd001e7c"
+      },
+      {
+        "path": "source/release-only/release-pages/9TLT.html",
+        "sha256": "90d58f31d4cf4920055528ce384b94c405638ec5a53206b7bc1b244721c053c2"
+      },
+      {
+        "path": "source/release-only/release-pages/9UE5.html",
+        "sha256": "6689fec459eb5a30732d141bf2adb975abe7942b8aa185eaa5c1b1c8a843ec7b"
+      },
+      {
+        "path": "source/release-only/release-pages/9VIW.html",
+        "sha256": "b8541c5ba53df2c7aee85baef7b6d98eaa309efa0296d9f4356528c7e43709d9"
+      },
+      {
+        "path": "source/release-only/release-pages/9VMR.html",
+        "sha256": "324c58ac5fea75e006e318ca11f2db9cd9404ea5db78857af3302707f355cfb3"
+      },
+      {
+        "path": "source/release-only/release-pages/9WEN.html",
+        "sha256": "8b3fb19a3445f8f042bc5564d88f077425756c4f9b82229065931edd54fd2606"
+      },
+      {
+        "path": "source/release-only/release-pages/9WGD.html",
+        "sha256": "3944f83310c096de77f8250b237fd4d84e3bc27b85fafc4f13f3ab77503108ef"
+      },
+      {
+        "path": "source/release-only/release-pages/9WGR.html",
+        "sha256": "5263fe9ad7bcc560ce4feb3fbc3c5fc7b6e95a8fe6a9b71a1c9bcaf6baea3001"
+      },
+      {
+        "path": "source/release-only/release-pages/9WS5.html",
+        "sha256": "205919733472ea767b39939de2c8d8d5d7cf5312d48683d2ee2de65904106e10"
+      },
+      {
+        "path": "source/release-only/release-pages/9XAS.html",
+        "sha256": "9a241c63e01f6e7596c643284c49e1e9e24adc22563e90713073e97b741dc4a9"
+      },
+      {
+        "path": "source/release-only/release-pages/9XFS.html",
+        "sha256": "6ddc7171bd9abde8a50231571f8d2fe2bec257df425ecaf45120e3e6c9e9b9a8"
+      },
+      {
+        "path": "source/release-only/release-pages/9XM8.html",
+        "sha256": "61887dc1690531cfc957c75eaa6c91aafdfa7f00e28951c33a3a2032e65b7dbe"
+      },
+      {
+        "path": "source/release-only/release-pages/9XMK.html",
+        "sha256": "b0b9bf382043d355c95461cb6d47481acac243928ed3fd7db6380f9316079306"
+      },
+      {
+        "path": "source/release-only/release-pages/9XNL.html",
+        "sha256": "c12d3428a0828fa3ff191d9a36e093afbc8bff30512d82ed2f7653b7b0bf097b"
+      },
+      {
+        "path": "source/release-only/release-pages/9YUF.html",
+        "sha256": "f918920fa70129c622f41fd456be8498a4cf70a37627ae249262a8538413d804"
+      },
+      {
+        "path": "source/release-only/release-pages/9Z5K.html",
+        "sha256": "5bdee5626683aab623f10a932f156e1fd304ef8335b506dfdd85947514fbfd78"
+      },
+      {
+        "path": "source/release-only/release-pages/9ZB3.html",
+        "sha256": "414a7da4fe91b9c1ed445375ecb1edd488885a3ce38971b3861468c646ae4eb1"
+      },
+      {
+        "path": "source/release-only/release-xray-search.url",
+        "sha256": "3b5b12c08dc7e24801334e4da96da6c46d7964a2b931a1752e360943b7a6bfdf"
+      },
+      {
+        "path": "source/release-only/sampled-chain-evidence.json",
+        "sha256": "5a90cb8ebee625d34bca4e8db9b6a440a6f8c1060111f2ffa7f8982849be3bbb"
+      },
+      {
+        "path": "source/release-only/weekly-window.url",
+        "sha256": "7d3284d46218ffd998d163a7eb308f1d07ab280d910e16fbeb951ee8baef89fd"
+      }
+    ],
+    "licence": "Data files contained in the PDB archive are available under the CC0 1.0 Universal (CC0 1.0) Public Domain Dedication.",
+    "name": "Worldwide Protein Data Bank",
+    "retrieved": "2026-11-25",
+    "url": "https://www.wwpdb.org/"
+  },
+  "split": {
+    "description": "Eligible protein chain segments from PDB structures first released after June 2026",
+    "kind": "adapter_defined",
+    "rule": "Require PDB initial release 2026-07-01 through 2026-11-25 inclusive. Use single-polypeptide-entity X-ray entries with resolution at most 2.5 angstroms and full deposited sequence length 70 to 400. Exclude pathogenic, viral and venom or toxin sources, and entries with earlier members of their RCSB 100% sequence group. Use the longest contiguous segment with all contact atoms, then the lowest label asym ID and start position. Retain one record per distinct presented sequence, ordered by PDB ID. Draw 40 entries without replacement using the frozen sampler and seed 20261123.",
+    "sample": 40,
+    "seed": 20261123,
+    "test_units_total": 427
+  },
+  "target": {
+    "column": "contacts",
+    "type": "index_pairs"
+  },
+  "title": "Long-range protein contacts from sequence",
+  "track": "direct",
+  "unit": "One resolved segment of a protein chain",
+  "version": "2"
+}

@@ -1,0 +1,122 @@
+{
+  "id": "w6-scgpt-hpancreas-allgenes",
+  "version": "2",
+  "title": "Cell type annotation from gene expression",
+  "domain": "Cells and omics",
+  "record_type": "sc_omics",
+  "question": "infer",
+  "track": "direct",
+  "target": {
+    "column": "celltype",
+    "type": "label",
+    "labels": {
+      "MHC class II": "MHC class II",
+      "PP": "PP",
+      "PSC": "PSC",
+      "acinar": "acinar",
+      "alpha": "alpha",
+      "beta": "beta",
+      "delta": "delta",
+      "ductal": "ductal",
+      "endothelial": "endothelial",
+      "epsilon": "epsilon",
+      "macrophage": "macrophage",
+      "mast": "mast",
+      "schwann": "schwann",
+      "t_cell": "t_cell"
+    }
+  },
+  "metric": {
+    "id": "native",
+    "name": "Accuracy",
+    "direction": "higher",
+    "best": 1.0,
+    "missing": 0.0,
+    "scorer": {
+      "argv": [
+        ".venv/bin/python",
+        "-B",
+        "scorer.py"
+      ],
+      "aggregation": "mean"
+    }
+  },
+  "split": {
+    "kind": "official",
+    "test_units_total": 4218,
+    "sample": 40,
+    "seed": 20261123,
+    "strata": "celltype",
+    "description": "All cells of the released query matrix with Xin, Segerstolpe and Lawlor cells; the Baron and Muraro reference is excluded."
+  },
+  "bars": {
+    "specialist": {
+      "name": "ScDiVa",
+      "score": 0.986,
+      "locator": "§4.4 and Figure 4a, hPancreas cross-batch fine-tuning accuracy",
+      "snippet": "On hPancreas, it achieves 0.986 accuracy and 0.7919 Macro-F1",
+      "url": "https://arxiv.org/html/2602.03477v1#S4.SS4"
+    },
+    "floor": {
+      "kind": "Majority class of the complete eligible test split",
+      "answers": {
+        "strategy": "constant",
+        "value": "alpha"
+      }
+    },
+    "human": null
+  },
+  "source": {
+    "name": "scGPT hPancreas annotation benchmark",
+    "url": "https://github.com/bowang-lab/scGPT/blob/main/data/README.md",
+    "data_url": "https://drive.google.com/drive/folders/1s9XjcSiPC-FYV3VeHrEa7SeZetrthQVV?usp=sharing",
+    "licence": "ScDiVa’s exact matching dataset release declares “license: apache-2.0”. The scGPT Drive files state no separate data licence. Preserve attribution to the five original studies and verify their terms before redistributing the prompts.",
+    "access": "public",
+    "retrieved": "2026-11-25",
+    "files": [
+      {
+        "path": "source/demo_test.h5ad",
+        "sha256": "1977b28260cf8eec8e9dc67266e39ba052f22e96fea4cba57fb2b0564d33f465"
+      },
+      {
+        "path": "source/demo_train.h5ad",
+        "sha256": "660e120cb991d47e101ef1259f763bdd64f2de0a51f1778336cc4322458c94e2"
+      },
+      {
+        "path": "source/README.md",
+        "sha256": "17a8fe579ffabbc1365b977838291995a358e40eed942f78bdfb89f32020c0a2"
+      },
+      {
+        "path": "source/tutorial.ipynb",
+        "sha256": "59eb77c8bee454ad99e764c68ed51e34f2ad0b4cd0740b1cd241c246ce154655"
+      },
+      {
+        "path": "source/scdiva-paper.html",
+        "sha256": "36d06ccfc0968ad1f93a00c0bae804e4b0c6bebc3873115481bcec3d8d22fb11"
+      },
+      {
+        "path": "source/scdiva-readme.md",
+        "sha256": "2665ca8053463d44aeb3911f75193a583de8c8efe2f4dfb8b0adc0fe64717591"
+      },
+      {
+        "path": "source/scdiva-tree.json",
+        "sha256": "a7b66784aecbbdb5bb4db0218fda64004a1036483f15cc7614345ecb37d12006"
+      },
+      {
+        "path": "source/origins.json",
+        "sha256": "5957631bb8722817b0926c977298703dfbd7f6ff6f012954c960b9dd1b7e4f34"
+      }
+    ]
+  },
+  "unit": "One cell with single-cell RNA sequencing measurements",
+  "context": "Each line contains a gene symbol followed by its stored normalized expression value, separated by a tab. All nonzero values from the supplied 3,000-gene panel are listed in descending expression order, with ties ordered alphabetically by gene symbol. Unlisted genes in the panel have zero measured expression.",
+  "question_text": "What is the cell type?",
+  "observations": [
+    {
+      "name": "Gene expression",
+      "kind": "text",
+      "column": "profile"
+    }
+  ],
+  "comparability": "The scGPT paper leads its downstream tasks with cell-type annotation. Its official query contains 4,218 cells and 11 observed classes. All 14 labels from the combined reference/query vocabulary are allowed; the 40-cell sample does not cover every query class. The record displays stored positive X values at the shortest precision that round-trips to float32, without applying another normalization. ScDiVa's released test and train partitions match scGPT exactly after the documented concatenation suffix, including every label, gene and expression value. The specialist uses the full released gene matrix and reports performance on all query cells. No per-cell ScDiVa predictions were located. Keep derived prompts local pending confirmation of the original data terms. This conversion gives the complete sparse query record. The 40 sampled IDs, answer key, question and complete-split majority class are inherited from version 1."
+}

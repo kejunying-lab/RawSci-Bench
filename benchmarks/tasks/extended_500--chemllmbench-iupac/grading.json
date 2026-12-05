@@ -1,0 +1,407 @@
+{
+  "seed": 20261123,
+  "task_id": "chemllmbench-iupac",
+  "units": {
+    "u001": {
+      "source_id": "pubchem-cid-102829552",
+      "target": "(4-bromo-5-methylthiophen-2-yl)-(2-methylpyrazol-3-yl)methanol"
+    },
+    "u002": {
+      "source_id": "pubchem-cid-105769007",
+      "target": "4-[(cyclopropylamino)methyl]-N-[(2,2-dimethylcyclopropyl)methyl]thiophene-2-sulfonamide"
+    },
+    "u003": {
+      "source_id": "pubchem-cid-106422301",
+      "target": "3-[2-(3-methyl-1,2,4-oxadiazol-5-yl)ethyl]-1H-imidazol-2-one"
+    },
+    "u004": {
+      "source_id": "pubchem-cid-109273757",
+      "target": "N,N-diethyl-5-pyrrolidin-1-ylpyrazine-2-carboxamide"
+    },
+    "u005": {
+      "source_id": "pubchem-cid-111900293",
+      "target": "3-[[[N-ethyl-N'-[(3-methylphenyl)methyl]carbamimidoyl]amino]methyl]-N-methylbenzamide"
+    },
+    "u006": {
+      "source_id": "pubchem-cid-116763350",
+      "target": "1-(1-methoxycyclohexyl)-N-propyloctan-1-amine"
+    },
+    "u007": {
+      "source_id": "pubchem-cid-120479370",
+      "target": "N-[(1,1-dioxothiolan-3-yl)methyl]-3-imidazol-1-yl-4-methyl-N'-(2-methylprop-2-enyl)piperidine-1-carboximidamide"
+    },
+    "u008": {
+      "source_id": "pubchem-cid-122409162",
+      "target": "(2R)-N-[[4-[(2S,4S,5R,6S)-4-[(4-acetamidophenyl)sulfanylmethyl]-6-[4-(hydroxymethyl)phenyl]-5-methyl-1,3-dioxan-2-yl]phenyl]methyl]-2-[(4-methylphenyl)sulfonylamino]-3-phenylpropanamide"
+    },
+    "u009": {
+      "source_id": "pubchem-cid-131236675",
+      "target": "N-[(Z)-2-methylpropylideneamino]furan-3-carboxamide"
+    },
+    "u010": {
+      "source_id": "pubchem-cid-134109772",
+      "target": "potassium;2-anilino-4-(2-hydroxyethylamino)-5-nitrobenzenesulfonate"
+    },
+    "u011": {
+      "source_id": "pubchem-cid-135892256",
+      "target": "N-[5-cyclopropyl-2-(4-oxo-3,5,6,7-tetrahydrocyclopenta[d]pyrimidin-2-yl)pyrazol-3-yl]-2-(3-methylphenyl)acetamide"
+    },
+    "u012": {
+      "source_id": "pubchem-cid-13651404",
+      "target": "5-prop-2-ynoxy-2-benzofuran-1,3-dione"
+    },
+    "u013": {
+      "source_id": "pubchem-cid-141306585",
+      "target": "2-[4-[[3-[(2,4-difluorophenyl)methoxy]phenyl]methyl]piperazin-1-yl]pyridine-3-carboxylic acid"
+    },
+    "u014": {
+      "source_id": "pubchem-cid-144399020",
+      "target": "N-(1-cyanocyclopropyl)-2-[5-[[6-[3-(difluoromethoxy)phenyl]-7-fluoro-1,3-benzothiazol-2-yl]methyl]-1,3,4-oxadiazol-2-yl]acetamide"
+    },
+    "u015": {
+      "source_id": "pubchem-cid-148571765",
+      "target": "(2R)-2-[1,6-bis(4-chlorophenyl)-3-methylnaphthalen-2-yl]-2-[(2-methylpropan-2-yl)oxy]acetic acid"
+    },
+    "u016": {
+      "source_id": "pubchem-cid-149881055",
+      "target": "1-azido-3-[4-[(2,5-dimethylphenyl)methoxy]phenyl]-3-methylpyrrolidin-2-one"
+    },
+    "u017": {
+      "source_id": "pubchem-cid-155963208",
+      "target": "N-(3,3-dimethylhex-5-enyl)-3-[3-(oxolan-2-yl)pyrrolidin-1-yl]sulfonylpyridin-4-amine"
+    },
+    "u018": {
+      "source_id": "pubchem-cid-157981013",
+      "target": "(Z)-but-2-enedioic acid;1-[2-(3,5-dichlorophenoxy)ethyl]-3-[2-(methylamino)ethyl]-1-propan-2-ylurea"
+    },
+    "u019": {
+      "source_id": "pubchem-cid-22534475",
+      "target": "4-N-(6-methyl-1,3-benzothiazol-2-yl)-5-nitro-6-N-[4-(trifluoromethoxy)phenyl]pyrimidine-4,6-diamine"
+    },
+    "u020": {
+      "source_id": "pubchem-cid-232905",
+      "target": "9,10-bis(4-ethoxyphenyl)phenanthrene-9,10-diol"
+    },
+    "u021": {
+      "source_id": "pubchem-cid-24194994",
+      "target": "1-carboxyethylazanide;cobalt(3+)"
+    },
+    "u022": {
+      "source_id": "pubchem-cid-291604",
+      "target": "ethyl 2-acetyl-3-aminobut-2-enoate"
+    },
+    "u023": {
+      "source_id": "pubchem-cid-29870959",
+      "target": "(2R)-2-(1-cyclopropyl-5-phenylimidazol-2-yl)sulfanyl-N-(2-methylpropylcarbamoyl)propanamide"
+    },
+    "u024": {
+      "source_id": "pubchem-cid-30424126",
+      "target": "[(2S)-1-[[(1R)-1-(2,5-dimethoxyphenyl)ethyl]amino]-1-oxopropan-2-yl] 2-chloropyridine-3-carboxylate"
+    },
+    "u025": {
+      "source_id": "pubchem-cid-35372313",
+      "target": "N-cyclopropyl-2-[4-[4-(methylamino)-3-nitrobenzoyl]piperazin-1-ium-1-yl]acetamide"
+    },
+    "u026": {
+      "source_id": "pubchem-cid-38218091",
+      "target": "methyl-[2-(2-methylsulfanylanilino)-2-oxoethyl]-[(2S)-1-oxo-1-[2-propoxy-5-(trifluoromethyl)anilino]propan-2-yl]azanium"
+    },
+    "u027": {
+      "source_id": "pubchem-cid-38351801",
+      "target": "(3R,4S,4aR,5S,8aR)-3-hydroxy-4-(hydroxymethyl)-3,4a,8,8-tetramethyl-5-[(2R,3R,4S,5S,6R)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy-2,4,5,6,7,8a-hexahydronaphthalen-1-one"
+    },
+    "u028": {
+      "source_id": "pubchem-cid-38942000",
+      "target": "[(2R)-4-(4-bromophenyl)sulfonyl-2,3-dihydro-1,4-benzoxazin-2-yl]-piperidin-1-ylmethanone"
+    },
+    "u029": {
+      "source_id": "pubchem-cid-45436920",
+      "target": "3-[[2-(4-ethoxyphenyl)sulfanylacetyl]amino]-3-(4-methoxyphenyl)propanoic acid"
+    },
+    "u030": {
+      "source_id": "pubchem-cid-5037135",
+      "target": "N-benzyl-5-[[tert-butyl-[(4-methylphenyl)methyl]amino]methyl]furan-2-carboxamide"
+    },
+    "u031": {
+      "source_id": "pubchem-cid-54526621",
+      "target": "5-cyano-N-(2-cyanoethyl)-2-hydroxybenzamide"
+    },
+    "u032": {
+      "source_id": "pubchem-cid-58521181",
+      "target": "1-(2-acetyl-5-ethyl-6-methyl-3-prop-2-enoxyphenyl)ethanone"
+    },
+    "u033": {
+      "source_id": "pubchem-cid-6201153",
+      "target": "3-[(5Z)-5-[(3-bromophenyl)methylidene]-4-oxo-2-sulfanylidene-1,3-thiazolidin-3-yl]-N-(2,3-dichlorophenyl)propanamide"
+    },
+    "u034": {
+      "source_id": "pubchem-cid-65130402",
+      "target": "5-(2,3-dihydro-1H-indol-5-yl)-3-(ethylsulfanylmethyl)-1,2,4-oxadiazole"
+    },
+    "u035": {
+      "source_id": "pubchem-cid-68495040",
+      "target": "3-cyclopentyl-2-[(2-methylpropan-2-yl)oxycarbonylamino]but-2-enoic acid"
+    },
+    "u036": {
+      "source_id": "pubchem-cid-68699057",
+      "target": "N-[3-[2-[3-(dimethylamino)propyl]-5-methoxyanilino]quinoxalin-2-yl]-1-methylimidazole-4-sulfonamide;hydrochloride"
+    },
+    "u037": {
+      "source_id": "pubchem-cid-68784894",
+      "target": "4-(hydroxymethyl)-1,3,8-triazatricyclo[8.4.0.02,7]tetradeca-2(7),3,5-trien-9-one"
+    },
+    "u038": {
+      "source_id": "pubchem-cid-77578958",
+      "target": "N-[4-[3-[[2-amino-3-(1H-imidazol-5-yl)propanoyl]amino]phenyl]-6-(4-chloro-6-oxocyclohexa-2,4-dien-1-ylidene)-3-cyanopiperidin-2-yl]furan-2-carboxamide"
+    },
+    "u039": {
+      "source_id": "pubchem-cid-96051850",
+      "target": "(1R)-1-[(4-fluorophenoxy)methyl]-1,2,3,4-tetrahydroisoquinolin-7-amine"
+    },
+    "u040": {
+      "source_id": "pubchem-cid-96714044",
+      "target": "methyl (2R)-2-[2-(4-bromophenyl)imidazol-1-yl]propanoate"
+    },
+    "u041": {
+      "source_id": "pubchem-cid-100680228",
+      "target": "(1R,5R)-3-hydroxy-N-[4-(1H-indol-3-yl)butyl]-8-azabicyclo[3.2.1]octane-8-carboxamide"
+    },
+    "u042": {
+      "source_id": "pubchem-cid-101022077",
+      "target": "methyl (2R)-3-(4-chlorophenyl)-2-[[(2R)-2-[[(2R)-2-(3,5-dihydroxy-4-methoxyphenyl)-2-[[(2S)-2-[(2-methylpropan-2-yl)oxycarbonylamino]-2-phenylacetyl]amino]acetyl]amino]-2-phenylacetyl]amino]propanoate"
+    },
+    "u043": {
+      "source_id": "pubchem-cid-101807912",
+      "target": "4-acetyl-3-(4-chlorophenyl)-5-hydroxy-5-methyl-1H-pyrrol-2-one"
+    },
+    "u044": {
+      "source_id": "pubchem-cid-104192022",
+      "target": "N-(4-methoxy-3-nitrophenyl)-1-methylpiperidin-3-amine"
+    },
+    "u045": {
+      "source_id": "pubchem-cid-109289369",
+      "target": "methyl 3-[[5-(azepan-1-yl)pyrazine-2-carbonyl]amino]benzoate"
+    },
+    "u046": {
+      "source_id": "pubchem-cid-11218477",
+      "target": "5-(dimethylamino)-3-methyl-1-pyridin-2-ylpyrazole-4-carbaldehyde"
+    },
+    "u047": {
+      "source_id": "pubchem-cid-120789109",
+      "target": "2-amino-N-[2-[4-[2-(cyclopropylamino)-2-oxoethoxy]phenyl]ethyl]-2-(oxan-4-yl)acetamide;hydrochloride"
+    },
+    "u048": {
+      "source_id": "pubchem-cid-125278296",
+      "target": "[(2S,3S,4R,5S)-5-(2-amino-6-oxo-8H-purin-9-yl)-3,4-dihydroxyoxolan-2-yl]methyl [(2R,3R,4R,5S,6S)-3,4,5-trihydroxy-6-methyloxan-2-yl] hydrogen phosphate"
+    },
+    "u049": {
+      "source_id": "pubchem-cid-126231111",
+      "target": "[2-nitro-6-[(E)-[(4-nitrobenzoyl)hydrazinylidene]methyl]phenyl] 4-acetyloxy-3-methoxybenzoate"
+    },
+    "u050": {
+      "source_id": "pubchem-cid-127060696",
+      "target": "1-[4-chloro-3-(trifluoromethyl)phenyl]-3-(4-hydroxyphenyl)thiourea"
+    },
+    "u051": {
+      "source_id": "pubchem-cid-128075891",
+      "target": "2-ethyl-N-[3-fluoro-4-(oxolan-2-ylmethylamino)phenyl]oxane-3-carboxamide"
+    },
+    "u052": {
+      "source_id": "pubchem-cid-128487191",
+      "target": "2,2-dimethyl-N-[2-(2-methyloxan-4-yl)ethyl]-6-(trifluoromethyl)morpholine-4-carboxamide"
+    },
+    "u053": {
+      "source_id": "pubchem-cid-133094599",
+      "target": "2-[5-(bromomethyl)-6-methyl-3-(trifluoromethoxy)pyridin-2-yl]acetonitrile"
+    },
+    "u054": {
+      "source_id": "pubchem-cid-1363003",
+      "target": "2-[[2-(2-bromo-4-methylphenoxy)acetyl]amino]benzamide"
+    },
+    "u055": {
+      "source_id": "pubchem-cid-138488372",
+      "target": "2-[5-(2-hydroxyethoxy)pyrimidin-2-yl]-6-(3-methoxy-2-methylphenyl)-5,6,7,8-tetrahydrophthalazin-1-one"
+    },
+    "u056": {
+      "source_id": "pubchem-cid-139771024",
+      "target": "5-(2-fluorophenyl)-N,N-dimethyl-4,5,6,7-tetrahydro-2,1-benzoxazol-3-amine"
+    },
+    "u057": {
+      "source_id": "pubchem-cid-139954973",
+      "target": "butyl-hexyl-(3-hydroxypropyl)-pentylazanium;iodide"
+    },
+    "u058": {
+      "source_id": "pubchem-cid-140990497",
+      "target": "2-(4-fluorophenyl)benzo[f][1,3]benzothiazole"
+    },
+    "u059": {
+      "source_id": "pubchem-cid-141678016",
+      "target": "N-[(3S,4S)-1-cyclopentyl-3-[[(1S)-1-(1H-pyrazol-5-yl)ethyl]carbamoyl]piperidin-4-yl]-5-(2,4-difluorophenyl)-1,2-oxazole-3-carboxamide"
+    },
+    "u060": {
+      "source_id": "pubchem-cid-142576119",
+      "target": "1-[2-(2-fluorophenyl)ethyl]-4-(furan-2-yl)pyrazolo[3,4-d]pyrimidin-6-amine"
+    },
+    "u061": {
+      "source_id": "pubchem-cid-143986142",
+      "target": "9-naphthalen-1-yl-1,5-diphenyl-10-(2-phenylphenyl)anthracene"
+    },
+    "u062": {
+      "source_id": "pubchem-cid-145788955",
+      "target": "tert-butyl N-[1-[2-[(3R)-3-[(6-chloro-9H-pyrido[3,4-b]indol-8-yl)carbamoyl]morpholin-4-yl]acetyl]piperidin-4-yl]carbamate"
+    },
+    "u063": {
+      "source_id": "pubchem-cid-150854636",
+      "target": "2-azido-N-(4-cyclohexylbutyl)-3-hydroxypropanamide"
+    },
+    "u064": {
+      "source_id": "pubchem-cid-151952938",
+      "target": "(2-amino-2-hydroxy-2-methoxyethyl) N-diazocarbamoperoxoate"
+    },
+    "u065": {
+      "source_id": "pubchem-cid-154253819",
+      "target": "2-[(3R)-1-azabicyclo[2.2.2]octan-3-yl]-2-(phenylmethoxymethyl)-3H-1,4-benzodioxine-6-carboxamide"
+    },
+    "u066": {
+      "source_id": "pubchem-cid-156203484",
+      "target": "9-[5-(4-dibenzothiophen-1-yl-6-phenyl-1,3,5-triazin-2-yl)naphtho[1,2-b][1]benzofuran-7-yl]carbazole"
+    },
+    "u067": {
+      "source_id": "pubchem-cid-159278126",
+      "target": "benzo[a]phenazin-7-ium-10-sulfonic acid;hydroxide"
+    },
+    "u068": {
+      "source_id": "pubchem-cid-21334023",
+      "target": "1-(10,10-dimethyl-3,3-dioxo-3lambda6-thia-4-azatricyclo[5.2.1.01,5]decan-4-yl)-3-hydroxy-3-(2-methyl-1,3-benzoxazol-5-yl)propan-1-one"
+    },
+    "u069": {
+      "source_id": "pubchem-cid-22007254",
+      "target": "trimethyl-(1,2,3,4-tetramethylcyclopenta-2,4-dien-1-yl)silane"
+    },
+    "u070": {
+      "source_id": "pubchem-cid-27827058",
+      "target": "[4-(2,3-dimethylphenyl)piperazin-1-yl]-[4-(2-methoxyethylamino)-3-nitrophenyl]methanone"
+    },
+    "u071": {
+      "source_id": "pubchem-cid-29885208",
+      "target": "[(2S)-1-(N-(2-ethoxy-2-oxoethyl)-4-fluoroanilino)-1-oxopropan-2-yl] (2S)-2-benzamidopropanoate"
+    },
+    "u072": {
+      "source_id": "pubchem-cid-3311793",
+      "target": "4-[[4-(1,3-benzodioxol-5-ylmethoxy)-3-methoxy-5-prop-2-enylphenyl]methylidene]-1-phenylpyrazolidine-3,5-dione"
+    },
+    "u073": {
+      "source_id": "pubchem-cid-35484228",
+      "target": "(2R)-N-(4-chloro-2-nitrophenyl)-2-(6,7-dihydro-4H-thieno[3,2-c]pyridin-5-yl)propanamide"
+    },
+    "u074": {
+      "source_id": "pubchem-cid-36372305",
+      "target": "(2S)-N-[2-[(2R,6R)-2,6-dimethylmorpholin-4-yl]sulfonylethyl]-1-(thiophene-2-carbonyl)pyrrolidine-2-carboxamide"
+    },
+    "u075": {
+      "source_id": "pubchem-cid-41104744",
+      "target": "N-[(2R)-1-[(3S,5S)-3,5-dimethylpiperidin-1-yl]-1-oxopropan-2-yl]-2-(trifluoromethyl)benzenesulfonamide"
+    },
+    "u076": {
+      "source_id": "pubchem-cid-46226507",
+      "target": "2-methoxy-5-[(2,3,4-trimethoxyphenyl)methyl]phenol"
+    },
+    "u077": {
+      "source_id": "pubchem-cid-46993594",
+      "target": "N-(3-phenylprop-2-ynyl)-N-propylimidazo[1,2-a]pyridine-3-carboxamide"
+    },
+    "u078": {
+      "source_id": "pubchem-cid-51957144",
+      "target": "N-[[(3S)-2,3-dihydro-1,4-benzodioxin-3-yl]methyl]-4-(5,6-dimethylbenzimidazol-1-yl)-N-methylbutanamide"
+    },
+    "u079": {
+      "source_id": "pubchem-cid-53103243",
+      "target": "N-[3-[3-(4-phenoxyphenyl)-1,2,4-oxadiazol-5-yl]phenyl]acetamide"
+    },
+    "u080": {
+      "source_id": "pubchem-cid-56391991",
+      "target": "[3-[3-(3-fluorophenyl)-1,2,4-oxadiazol-5-yl]piperidin-1-yl]-[3-(pyrrolidin-1-ylmethyl)phenyl]methanone"
+    },
+    "u081": {
+      "source_id": "pubchem-cid-61769875",
+      "target": "N-methyl-3-propoxyoxan-4-amine"
+    },
+    "u082": {
+      "source_id": "pubchem-cid-62695424",
+      "target": "2-[(4-bromophenyl)methylamino]-2-cyclopropylacetic acid"
+    },
+    "u083": {
+      "source_id": "pubchem-cid-62757634",
+      "target": "1-[2-[butan-2-yl(ethyl)amino]-1,3-thiazol-5-yl]ethanone"
+    },
+    "u084": {
+      "source_id": "pubchem-cid-66203568",
+      "target": "1-[1-[1-(1-ethyl-3,5-dimethylpyrazol-4-yl)ethyl]azetidin-3-yl]piperazine"
+    },
+    "u085": {
+      "source_id": "pubchem-cid-6631893",
+      "target": "(4-nitrophenyl) N-[(1S,9S,10S,15R,16R,17S)-12-ethoxyimino-4-[(2-fluorophenyl)methoxy]-15,16-bis(4-hydroxybutyl)-9-prop-2-enoxy-8-oxatetracyclo[7.7.1.02,7.013,17]heptadeca-2(7),3,5,13-tetraen-10-yl]-N-(naphthalen-1-ylmethyl)carbamate"
+    },
+    "u086": {
+      "source_id": "pubchem-cid-66349636",
+      "target": "N-[[3-(3-methylbutylsulfanyl)phenyl]methyl]propan-2-amine"
+    },
+    "u087": {
+      "source_id": "pubchem-cid-79194971",
+      "target": "3-(cyanocarbamoyl)-2,2-dimethylcyclopropane-1-carboxylic acid"
+    },
+    "u088": {
+      "source_id": "pubchem-cid-82591640",
+      "target": "2-[1-(2-methyl-5-nitrophenyl)-4,5,6,7-tetrahydroindazol-4-yl]acetic acid"
+    },
+    "u089": {
+      "source_id": "pubchem-cid-83899060",
+      "target": "2-(6-bromo-1,3-benzoxazol-5-yl)ethanamine"
+    },
+    "u090": {
+      "source_id": "pubchem-cid-839963",
+      "target": "(7R)-5-amino-2-methyl-7-(4-methylphenyl)-1,7-dihydropyrano[2,3-d]imidazole-6-carbonitrile"
+    },
+    "u091": {
+      "source_id": "pubchem-cid-84957124",
+      "target": "2-(3-oxo-4H-1,4-benzoxazin-2-yl)-N-phenylmethoxyacetamide"
+    },
+    "u092": {
+      "source_id": "pubchem-cid-86135669",
+      "target": "N-(oxomethylidene)prop-2-ene-1-sulfonamide"
+    },
+    "u093": {
+      "source_id": "pubchem-cid-88530998",
+      "target": "(2S)-N-(4-tert-butyl-1,3-thiazol-2-yl)-1-[5-(trifluoromethyl)pyridin-2-yl]pyrrolidine-2-carboxamide"
+    },
+    "u094": {
+      "source_id": "pubchem-cid-89044170",
+      "target": "N-[1-(4-bromo-2-fluorophenyl)-2-phenylprop-2-enyl]-6-methoxy-5-methyl-1,2,3,6-tetrahydropyridin-4-amine"
+    },
+    "u095": {
+      "source_id": "pubchem-cid-89917129",
+      "target": "(E)-1-ethoxycarbonyloxyethoxyimino-[(2S)-2-[[4-[5-(4-methylphenyl)-3-(trifluoromethyl)pyrazol-1-yl]phenyl]sulfonylcarbamoyl]pyrrolidin-1-yl]-oxidoazanium"
+    },
+    "u096": {
+      "source_id": "pubchem-cid-91355086",
+      "target": "(2S)-6-amino-N-[(2S,3R)-1-[[(2R)-1-amino-1-oxo-3-sulfanylpropan-2-yl]-[(3R)-1,3-dihydroxybutan-2-yl]amino]-3-hydroxy-1-oxobutan-2-yl]-2-[[(2R)-2-[[(2S)-2-[[(2R)-2-[[(2R)-2-amino-3-phenylpropanoyl]amino]-3-sulfanylpropanoyl]amino]-3-phenylpropanoyl]amino]-3-(1H-indol-3-yl)propanoyl]amino]hexanamide"
+    },
+    "u097": {
+      "source_id": "pubchem-cid-91622410",
+      "target": "1-(4-methylsulfanylphenyl)butan-2-amine;hydrochloride"
+    },
+    "u098": {
+      "source_id": "pubchem-cid-92677506",
+      "target": "N-[4-(pyrimidin-2-ylsulfamoyl)phenyl]benzo[e][1]benzofuran-2-carboxamide"
+    },
+    "u099": {
+      "source_id": "pubchem-cid-98982246",
+      "target": "4-bromo-2-chloro-N-[(2S)-2-(3-fluorophenyl)-2-hydroxyethyl]benzamide"
+    },
+    "u100": {
+      "source_id": "pubchem-cid-99131662",
+      "target": "4-(3-chloro-N-methylsulfonylanilino)-N-[(1S)-1-(2,4-dimethylphenyl)ethyl]butanamide"
+    }
+  },
+  "version": "2"
+}

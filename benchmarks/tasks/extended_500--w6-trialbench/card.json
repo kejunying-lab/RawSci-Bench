@@ -1,0 +1,361 @@
+{
+  "bars": {
+    "floor": {
+      "answers": {
+        "strategy": "constant",
+        "value": 0.8164383561643835
+      },
+      "kind": "Phase I training median in years"
+    },
+    "human": null,
+    "specialist": {
+      "locator": "Chen et al., Table 6, trial duration prediction, Phase I, MAE column",
+      "name": "TrialBench multimodal model",
+      "score": 0.8334,
+      "snippet": "0.8334 ± 0.0133",
+      "url": "https://arxiv.org/html/2407.00631#Sx5.T6"
+    }
+  },
+  "comparability": "Trial duration is first in the abstract and phase I is first in the task table. The 40-trial sample comes from the official phase I holdout, with feature and target files that match the authors' public code repository byte for byte. Table 6 reports 0.8334 MAE for the full phase I evaluation. Per-trial predictions are unavailable, and the public regression loader does not select the year column before converting its outcome table to a scalar list, so the published result remains unreproduced. The adapter takes the year field, as defined in the paper, and calls the same scikit-learn MAE function as the official evaluator. All released observation fields other than the registry join key are retained. The source snapshot may include descriptions written after initiation. Both views use the same 40 trial records. Missing or invalid answers receive the official phase I training median before scoring. A comparable direct run requires all 40 units to be scored without tool-use exclusions. The converted prompts may be redistributed under the Zenodo deposit's CC BY 4.0 terms with attribution and a description of the changes. Third-party material retains its own rights.",
+  "context": "The observations describe a registered phase I clinical trial. Blank fields indicate missing values.",
+  "domain": "Health records and society",
+  "id": "w6-trialbench",
+  "metric": {
+    "best": 0.0,
+    "direction": "lower",
+    "id": "native",
+    "missing": 0.0,
+    "name": "Mean absolute error in years",
+    "scorer": {
+      "aggregation": "pooled",
+      "argv": [
+        ".venv/bin/python",
+        "-B",
+        "scorer.py"
+      ],
+      "columns": [
+        "training_median_years"
+      ]
+    }
+  },
+  "observations": [
+    {
+      "column": "Active Comparator Arm Number",
+      "kind": "text",
+      "name": "Active comparator arm number"
+    },
+    {
+      "column": "Behavioral intervention Number",
+      "kind": "text",
+      "name": "Behavioral intervention number"
+    },
+    {
+      "column": "Biological intervention Number",
+      "kind": "text",
+      "name": "Biological intervention number"
+    },
+    {
+      "column": "Combination Product intervention Number",
+      "kind": "text",
+      "name": "Combination product intervention number"
+    },
+    {
+      "column": "Device intervention Number",
+      "kind": "text",
+      "name": "Device intervention number"
+    },
+    {
+      "column": "Diagnostic Test intervention Number",
+      "kind": "text",
+      "name": "Diagnostic test intervention number"
+    },
+    {
+      "column": "Dietary Supplement intervention Number",
+      "kind": "text",
+      "name": "Dietary supplement intervention number"
+    },
+    {
+      "column": "Drug intervention Number",
+      "kind": "text",
+      "name": "Drug intervention number"
+    },
+    {
+      "column": "Experimental Arm Number",
+      "kind": "text",
+      "name": "Experimental arm number"
+    },
+    {
+      "column": "Genetic intervention Number",
+      "kind": "text",
+      "name": "Genetic intervention number"
+    },
+    {
+      "column": "MaskingType-Care Provider",
+      "kind": "text",
+      "name": "Maskingtype-care provider"
+    },
+    {
+      "column": "MaskingType-Investigator",
+      "kind": "text",
+      "name": "Maskingtype-investigator"
+    },
+    {
+      "column": "MaskingType-Outcomes Assessor",
+      "kind": "text",
+      "name": "Maskingtype-outcomes assessor"
+    },
+    {
+      "column": "MaskingType-Participant",
+      "kind": "text",
+      "name": "Maskingtype-participant"
+    },
+    {
+      "column": "No Intervention Arm Number",
+      "kind": "text",
+      "name": "No intervention arm number"
+    },
+    {
+      "column": "Other Arm Number",
+      "kind": "text",
+      "name": "Other arm number"
+    },
+    {
+      "column": "Other intervention Number",
+      "kind": "text",
+      "name": "Other intervention number"
+    },
+    {
+      "column": "Placebo Comparator Arm Number",
+      "kind": "text",
+      "name": "Placebo comparator arm number"
+    },
+    {
+      "column": "Procedure intervention Number",
+      "kind": "text",
+      "name": "Procedure intervention number"
+    },
+    {
+      "column": "Radiation intervention Number",
+      "kind": "text",
+      "name": "Radiation intervention number"
+    },
+    {
+      "column": "Sham Comparator Arm Number",
+      "kind": "text",
+      "name": "Sham comparator arm number"
+    },
+    {
+      "column": "brief_summary/textblock",
+      "kind": "text",
+      "name": "Brief summary"
+    },
+    {
+      "column": "brief_title",
+      "kind": "text",
+      "name": "Study title"
+    },
+    {
+      "column": "condition",
+      "kind": "text",
+      "name": "Condition"
+    },
+    {
+      "column": "condition_browse/mesh_term",
+      "kind": "text",
+      "name": "Condition MeSH terms"
+    },
+    {
+      "column": "eligibility/criteria/textblock",
+      "kind": "text",
+      "name": "Eligibility criteria"
+    },
+    {
+      "column": "eligibility/gender",
+      "kind": "text",
+      "name": "Eligibility gender"
+    },
+    {
+      "column": "eligibility/healthy_volunteers",
+      "kind": "text",
+      "name": "Eligibility healthy volunteers"
+    },
+    {
+      "column": "eligibility/maximum_age",
+      "kind": "text",
+      "name": "Eligibility maximum age"
+    },
+    {
+      "column": "eligibility/minimum_age",
+      "kind": "text",
+      "name": "Eligibility minimum age"
+    },
+    {
+      "column": "has_expanded_access",
+      "kind": "text",
+      "name": "Has expanded access"
+    },
+    {
+      "column": "icdcode",
+      "kind": "text",
+      "name": "Condition ICD codes"
+    },
+    {
+      "column": "intervention/description",
+      "kind": "text",
+      "name": "Intervention description"
+    },
+    {
+      "column": "intervention/intervention_name",
+      "kind": "text",
+      "name": "Intervention intervention name"
+    },
+    {
+      "column": "intervention_browse/mesh_term",
+      "kind": "text",
+      "name": "Intervention MeSH terms"
+    },
+    {
+      "column": "keyword",
+      "kind": "text",
+      "name": "Keyword"
+    },
+    {
+      "column": "location/facility/address/city",
+      "kind": "text",
+      "name": "Location facility address city"
+    },
+    {
+      "column": "number_of_arms",
+      "kind": "text",
+      "name": "Number of arms"
+    },
+    {
+      "column": "phase",
+      "kind": "text",
+      "name": "Phase"
+    },
+    {
+      "column": "responsible_party/responsible_party_type",
+      "kind": "text",
+      "name": "Responsible party responsible party type"
+    },
+    {
+      "column": "smiless",
+      "kind": "text",
+      "name": "Intervention SMILES"
+    },
+    {
+      "column": "sponsors/lead_sponsor/agency_class",
+      "kind": "text",
+      "name": "Sponsors lead sponsor agency class"
+    },
+    {
+      "column": "study_design_info/allocation",
+      "kind": "text",
+      "name": "Study design allocation"
+    },
+    {
+      "column": "study_design_info/intervention_model",
+      "kind": "text",
+      "name": "Study design intervention model"
+    },
+    {
+      "column": "study_design_info/intervention_model_description",
+      "kind": "text",
+      "name": "Study design intervention model description"
+    },
+    {
+      "column": "study_design_info/masking",
+      "kind": "text",
+      "name": "Study design masking"
+    },
+    {
+      "column": "study_design_info/masking_description",
+      "kind": "text",
+      "name": "Study design masking description"
+    },
+    {
+      "column": "study_design_info/masking_num",
+      "kind": "text",
+      "name": "Number of masked roles"
+    },
+    {
+      "column": "study_design_info/primary_purpose",
+      "kind": "text",
+      "name": "Study design primary purpose"
+    },
+    {
+      "column": "study_type",
+      "kind": "text",
+      "name": "Study type"
+    }
+  ],
+  "question": "forecast",
+  "question_text": "How many years elapsed between the start and completion of this trial? Estimate the total duration in years.",
+  "record_type": "trial",
+  "source": {
+    "access": "public",
+    "data_url": "https://zenodo.org/records/15455785/files/trial-duration-forecasting.zip?download=1",
+    "files": [
+      {
+        "path": "source/duration.zip",
+        "sha256": "01d3ced72d6581245ff81827dd7bff1aaaca3ea79dc141f98ec1ed8f8b848065"
+      },
+      {
+        "path": "source/zenodo.json",
+        "sha256": "8869f547a23142623408977e3fe4ce19a38a7f68395fdcafbafcf33130719b06"
+      },
+      {
+        "path": "source/cc-by-4.0.html",
+        "sha256": "2c31f90b734f0e2dd5dc017737eb2094e133be99a188396659c9cdb3bd3d0625"
+      },
+      {
+        "path": "source/paper.html",
+        "sha256": "fdc66f35a14b416a21d0885fc8a3002ba19713e464fdae550fc04c88d5932ba6"
+      },
+      {
+        "path": "source/model_multi.py",
+        "sha256": "210455e7b10a2f25354f240d61146d6b55ec408025fc341d0fa3941e608911d1"
+      },
+      {
+        "path": "source/code-license.txt",
+        "sha256": "2b8b80fac093e691d236fdbc25f6e92624377d00081c3e316d6d8f1060cec54f"
+      },
+      {
+        "path": "source/tree.json",
+        "sha256": "a36b41bc478fac01976e37d051d9a7b9180e2ddd2fb6c546ccf9b42adb5a2604"
+      },
+      {
+        "path": "source/dataset.py",
+        "sha256": "f027675c1f9ade64489f9cec2a4173b4c902306e57853e88ec02442a130c081a"
+      },
+      {
+        "path": "source/dataset_utils.py",
+        "sha256": "3a603560876ad7a5fe6d731bb1bb5e0d63d145f370d5a1be6a596e540fb8b32e"
+      },
+      {
+        "path": "source/learn_multi_model.py",
+        "sha256": "df0726dde90724cf2cf0f63e7b77100ddfde02db3d8923dbda652a028e7f4aea"
+      }
+    ],
+    "licence": "Zenodo release licence cc-by-4.0. Creative Commons Attribution 4.0 permits you to ‘Share — copy and redistribute the material in any medium or format’ under its attribution terms.",
+    "name": "TrialBench trial duration forecasting",
+    "retrieved": "2026-11-25",
+    "url": "https://zenodo.org/records/15455785"
+  },
+  "split": {
+    "description": "The released phase I clinical trial duration holdout.",
+    "kind": "official",
+    "sample": 40,
+    "seed": 20261123,
+    "test_units_total": 3016
+  },
+  "target": {
+    "column": "duration_years",
+    "type": "number"
+  },
+  "title": "Phase I clinical trial duration",
+  "track": "direct",
+  "unit": "One phase I clinical trial",
+  "version": "1"
+}

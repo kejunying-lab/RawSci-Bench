@@ -1,0 +1,97 @@
+{
+  "bars": {
+    "floor": {
+      "answers": {
+        "seed": 20261123,
+        "strategy": "shuffled_key"
+      },
+      "kind": "Seeded permutation of measured answers"
+    },
+    "human": null,
+    "specialist": {
+      "locator": "PLMFit Table 2, Meltome mixed row",
+      "name": "ProGen2-XL with LoRA (PLMFit)",
+      "score": 0.7232,
+      "snippet": "Meltome mixed | 0.7232 | Spearman’s Corr. | ProGen2-xlarge | LoRA",
+      "url": "https://academic.oup.com/view-large/527622598"
+    }
+  },
+  "comparability": "Meltome is the thermostability task in FLIP and Mixed is its first reported split. The published specialist result uses the whole Mixed test split. The scorer calls the same SciPy coefficient and applies the same two-decimal rounding as FLIP regression_eval. Specialist results retain their authors' published precision. Abstentions receive the fixed training-only median to retain every sampled unit. A constant vector has undefined correlation and stores zero in the frozen tool's finite-score interface, with parse coverage reported separately. A record-reading claim requires a length- and composition-matched replacement and an organism-level baseline if species labels are available. Mixed-species Spearman can reflect between-species differences. Redistributable with AFL-3.0 notices and attribution to FLIP and Meltome.",
+  "context": "The amino acid sequence is given from its amino terminus to its carboxyl terminus. Melting temperature is the midpoint of the measured thermal transition.",
+  "domain": "Sequences",
+  "id": "w8-flip-meltome-mixed",
+  "metric": {
+    "best": 1.0,
+    "best_tolerance": 1e-09,
+    "direction": "higher",
+    "id": "native",
+    "missing": 0.0,
+    "name": "Pooled Spearman rank correlation",
+    "scorer": {
+      "aggregation": "pooled",
+      "argv": [
+        ".venv/bin/python",
+        "-B",
+        "scorer.py"
+      ],
+      "columns": [
+        "training_median"
+      ]
+    }
+  },
+  "observations": [
+    {
+      "column": "sequence",
+      "kind": "text",
+      "name": "Amino acid sequence"
+    }
+  ],
+  "question": "infer",
+  "question_text": "What is the melting temperature of this protein in degrees Celsius?",
+  "record_type": "protein_seq",
+  "source": {
+    "access": "public",
+    "data_url": "https://raw.githubusercontent.com/J-SNACKKB/FLIP/62cace8735f5610e2743cf06ce0f944b37fffaa6/splits/meltome/splits.zip",
+    "files": [
+      {
+        "path": "source/flip-evals.py",
+        "sha256": "15e04369efb7a299929245d692ff3b9bb74b5e1890bc001a6ce9f3c2e420bea9"
+      },
+      {
+        "path": "source/flip-license.txt",
+        "sha256": "969cb4ec48c8472b30d0f982d7264193101975fda882a086b08823d88950acfb"
+      },
+      {
+        "path": "source/flip-meltome-readme.txt",
+        "sha256": "044f50baafbc27c500e624ea244ee439cc2c84fe3cac847f1bf535c22cf1237e"
+      },
+      {
+        "path": "source/flip-train-all.py",
+        "sha256": "e073cdf3cdf979ac1b6cbdd910fbbd0ff873e20b3ab1ecae06d08f1dc1bc2642"
+      },
+      {
+        "path": "source/mixed_split.csv.gz",
+        "sha256": "b457843df4b29571a54825a664493a0a784076afcd70d435ba110bd600fde52a"
+      }
+    ],
+    "licence": "The FLIP Meltome README states that its modified data “falls under” AFL-3.0. Meltome creators request acknowledgment. See the original source notices for wording.",
+    "name": "FLIP Meltome thermostability Mixed split",
+    "retrieved": "2026-11-25",
+    "url": "https://openreview.net/pdf?id=p2dMLEwL8tF"
+  },
+  "split": {
+    "description": "The released FLIP Meltome Mixed held-out cluster representatives (mixed_split.csv, rows marked test).",
+    "kind": "official",
+    "sample": 40,
+    "seed": 20261123,
+    "test_units_total": 3134
+  },
+  "target": {
+    "column": "melting_temperature",
+    "type": "number"
+  },
+  "title": "Protein melting temperature from sequence",
+  "track": "direct",
+  "unit": "One protein with a measured melting temperature",
+  "version": "1"
+}

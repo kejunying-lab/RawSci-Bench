@@ -1,0 +1,207 @@
+{
+  "seed": 20261123,
+  "task_id": "w6-ptb-xl",
+  "units": {
+    "u001": {
+      "meta": {},
+      "source_id": "ecg-00758",
+      "target": "[1, 0, 0, 0, 0]"
+    },
+    "u002": {
+      "meta": {},
+      "source_id": "ecg-00805",
+      "target": "[1, 0, 0, 0, 0]"
+    },
+    "u003": {
+      "meta": {},
+      "source_id": "ecg-00892",
+      "target": "[1, 0, 0, 0, 0]"
+    },
+    "u004": {
+      "meta": {},
+      "source_id": "ecg-01016",
+      "target": "[1, 0, 0, 0, 0]"
+    },
+    "u005": {
+      "meta": {},
+      "source_id": "ecg-01775",
+      "target": "[1, 0, 0, 0, 0]"
+    },
+    "u006": {
+      "meta": {},
+      "source_id": "ecg-02606",
+      "target": "[0, 1, 0, 1, 0]"
+    },
+    "u007": {
+      "meta": {},
+      "source_id": "ecg-04362",
+      "target": "[0, 1, 0, 0, 0]"
+    },
+    "u008": {
+      "meta": {},
+      "source_id": "ecg-04755",
+      "target": "[0, 1, 1, 0, 0]"
+    },
+    "u009": {
+      "meta": {},
+      "source_id": "ecg-04820",
+      "target": "[1, 0, 0, 0, 0]"
+    },
+    "u010": {
+      "meta": {},
+      "source_id": "ecg-05067",
+      "target": "[1, 0, 0, 0, 0]"
+    },
+    "u011": {
+      "meta": {},
+      "source_id": "ecg-05911",
+      "target": "[0, 0, 0, 0, 1]"
+    },
+    "u012": {
+      "meta": {},
+      "source_id": "ecg-05973",
+      "target": "[1, 0, 0, 0, 0]"
+    },
+    "u013": {
+      "meta": {},
+      "source_id": "ecg-06200",
+      "target": "[1, 0, 0, 0, 0]"
+    },
+    "u014": {
+      "meta": {},
+      "source_id": "ecg-06353",
+      "target": "[0, 1, 1, 0, 1]"
+    },
+    "u015": {
+      "meta": {},
+      "source_id": "ecg-07374",
+      "target": "[0, 0, 1, 0, 0]"
+    },
+    "u016": {
+      "meta": {},
+      "source_id": "ecg-08195",
+      "target": "[0, 1, 0, 0, 0]"
+    },
+    "u017": {
+      "meta": {},
+      "source_id": "ecg-09744",
+      "target": "[1, 0, 0, 0, 0]"
+    },
+    "u018": {
+      "meta": {},
+      "source_id": "ecg-09850",
+      "target": "[1, 0, 0, 0, 0]"
+    },
+    "u019": {
+      "meta": {},
+      "source_id": "ecg-11020",
+      "target": "[0, 0, 0, 1, 1]"
+    },
+    "u020": {
+      "meta": {},
+      "source_id": "ecg-12126",
+      "target": "[0, 0, 1, 0, 0]"
+    },
+    "u021": {
+      "meta": {},
+      "source_id": "ecg-13819",
+      "target": "[0, 1, 0, 0, 0]"
+    },
+    "u022": {
+      "meta": {},
+      "source_id": "ecg-14166",
+      "target": "[0, 0, 1, 1, 0]"
+    },
+    "u023": {
+      "meta": {},
+      "source_id": "ecg-14217",
+      "target": "[0, 0, 1, 0, 0]"
+    },
+    "u024": {
+      "meta": {},
+      "source_id": "ecg-14409",
+      "target": "[1, 0, 0, 0, 0]"
+    },
+    "u025": {
+      "meta": {},
+      "source_id": "ecg-14775",
+      "target": "[1, 0, 0, 0, 0]"
+    },
+    "u026": {
+      "meta": {},
+      "source_id": "ecg-15689",
+      "target": "[1, 0, 0, 1, 0]"
+    },
+    "u027": {
+      "meta": {},
+      "source_id": "ecg-16168",
+      "target": "[0, 1, 0, 1, 0]"
+    },
+    "u028": {
+      "meta": {},
+      "source_id": "ecg-16261",
+      "target": "[1, 0, 0, 0, 0]"
+    },
+    "u029": {
+      "meta": {},
+      "source_id": "ecg-17202",
+      "target": "[0, 0, 0, 1, 0]"
+    },
+    "u030": {
+      "meta": {},
+      "source_id": "ecg-17290",
+      "target": "[1, 0, 0, 0, 0]"
+    },
+    "u031": {
+      "meta": {},
+      "source_id": "ecg-17401",
+      "target": "[0, 1, 0, 1, 0]"
+    },
+    "u032": {
+      "meta": {},
+      "source_id": "ecg-17617",
+      "target": "[0, 0, 0, 1, 0]"
+    },
+    "u033": {
+      "meta": {},
+      "source_id": "ecg-17744",
+      "target": "[0, 1, 0, 0, 0]"
+    },
+    "u034": {
+      "meta": {},
+      "source_id": "ecg-18162",
+      "target": "[0, 0, 1, 0, 1]"
+    },
+    "u035": {
+      "meta": {},
+      "source_id": "ecg-18501",
+      "target": "[1, 0, 0, 0, 0]"
+    },
+    "u036": {
+      "meta": {},
+      "source_id": "ecg-19217",
+      "target": "[1, 0, 0, 0, 0]"
+    },
+    "u037": {
+      "meta": {},
+      "source_id": "ecg-19547",
+      "target": "[0, 0, 1, 0, 0]"
+    },
+    "u038": {
+      "meta": {},
+      "source_id": "ecg-19695",
+      "target": "[0, 0, 0, 1, 0]"
+    },
+    "u039": {
+      "meta": {},
+      "source_id": "ecg-19914",
+      "target": "[0, 0, 1, 0, 0]"
+    },
+    "u040": {
+      "meta": {},
+      "source_id": "ecg-20288",
+      "target": "[0, 1, 0, 0, 0]"
+    }
+  },
+  "version": "1"
+}

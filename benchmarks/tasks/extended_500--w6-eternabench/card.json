@@ -1,0 +1,116 @@
+{
+  "bars": {
+    "floor": {
+      "answers": {
+        "column": "floor_profile",
+        "strategy": "column"
+      },
+      "kind": "AU high and GC low sequence-only profile"
+    },
+    "human": null,
+    "specialist": {
+      "locator": "Cloud Lab Round 1 correlation source table, eternafold_B row, mean",
+      "name": "EternaFold B",
+      "predictions_column": "published_predictions",
+      "score": 0.7359480554271001,
+      "snippet": "eternafold_B,0.7359480554271001,0.0017958795015442781",
+      "url": "https://raw.githubusercontent.com/eternagame/EternaBench/master/data/EternaBench_ChemMapping_Example_Correlations_Round1.csv"
+    }
+  },
+  "comparability": "The chemical mapping results lead with the Round 1 pooled Pearson comparison. The fixed mask excludes nonpositive reactivity, values at or above the positive-data 95th percentile and the terminal bases of poly-A runs of six or longer. The key is globally affinely scaled for the probability parser and gives identical Pearson R. The published full-split bootstrap mean and scored full-split predictions agree within 0.0001. Rawbench also scores the downloaded specialist predictions on the 40 sampled constructs. The paper's multi-experiment ranking uses experiment-standardized z-scores. Prompts may be redistributed under the upstream RMDB CC0 terms.",
+  "context": "The RNA is listed from 5′ to 3′ and was studied at 24 °C. Number its first nucleotide 1.",
+  "domain": "Sequences",
+  "id": "w6-eternabench",
+  "metric": {
+    "best": 1.0,
+    "direction": "higher",
+    "id": "native",
+    "missing": 0.0,
+    "name": "Pooled nucleotide Pearson correlation",
+    "scorer": {
+      "aggregation": "pooled",
+      "argv": [
+        ".venv/bin/python",
+        "-B",
+        "scorer.py"
+      ],
+      "columns": [
+        "score_mask",
+        "floor_profile"
+      ]
+    }
+  },
+  "observations": [
+    {
+      "column": "sequence",
+      "kind": "text",
+      "name": "RNA sequence"
+    }
+  ],
+  "question": "infer",
+  "question_text": "For each of the first 79 nucleotides, what is the probability that it is unpaired?",
+  "record_type": "rna",
+  "source": {
+    "access": "public",
+    "data_url": "https://raw.githubusercontent.com/eternagame/EternaBench/master/data/EternaBench_ChemMapping_Example_PunpVectors_Round1.json.zip",
+    "files": [
+      {
+        "path": "source/round1-pred.json.zip",
+        "sha256": "e2a3e3741c5e1dc4dbec527c82ddfca6bfd16a852730a2f64dbd26075c7c9feb"
+      },
+      {
+        "path": "source/round1-scores.csv",
+        "sha256": "4e770cfd70651554d4a87d88563985b0ee0f577feea5b3f33d1e0715bc407cce"
+      },
+      {
+        "path": "source/stats.py",
+        "sha256": "55350816f5dd0168095ea92098e06f067c8c6f5747c9ed5db728f6cd31fd7095"
+      },
+      {
+        "path": "source/ScoreChemMapping.py",
+        "sha256": "ab67e40ee205cc9fa866a192e60dc460420bc318499e18b6672bff123b8b1ded"
+      },
+      {
+        "path": "source/chemmapping_utils.py",
+        "sha256": "739c05a5b90cd4a686e3a18501eced2d9f2ed93c01b3d408f25691be3e6ec932"
+      },
+      {
+        "path": "source/figure-analysis.ipynb",
+        "sha256": "b4874a3713eb97f069578bd47a4c65831f4d442042bc60fd5fc00ac0534368d3"
+      },
+      {
+        "path": "source/paper-main.html",
+        "sha256": "d501678160bb71c5db468634737db53ab7c1a77815f7b0c1acdfb4fcd9f1d743"
+      },
+      {
+        "path": "source/rmdb.html",
+        "sha256": "c1c0cf246f0164d3939266d938774a2d6c486ac9a016da757ca1c4485958a3d8"
+      },
+      {
+        "path": "source/LICENSE",
+        "sha256": "f0f2bbbf042e4d8e65d4cfe7a1969b64875d95303aa145c5ac4579999c7de504"
+      }
+    ],
+    "licence": "RMDB: “Database content licensed CC0”. EternaBench repository source code is MIT.",
+    "name": "EternaBench Cloud Lab chemical mapping Round 1",
+    "retrieved": "2026-11-25",
+    "url": "https://www.nature.com/articles/s41592-022-01605-0"
+  },
+  "split": {
+    "description": "Author Cloud Lab Round 1 chemical mapping holdout.",
+    "kind": "official",
+    "sample": 40,
+    "seed": 20261123,
+    "test_units_total": 1088
+  },
+  "target": {
+    "column": "reactivity_key",
+    "format": "json",
+    "instructions": "Return a JSON array of exactly 79 probabilities in 5′ to 3′ order. Each probability must be between 0 and 1. Give your best estimate even when you are uncertain.",
+    "type": "structured"
+  },
+  "title": "RNA chemical mapping from sequence",
+  "track": "direct",
+  "unit": "One 107-nucleotide RNA construct",
+  "version": "1"
+}

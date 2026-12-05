@@ -1,0 +1,105 @@
+{
+  "bars": {
+    "floor": {
+      "answers": {
+        "strategy": "constant",
+        "value": -5.085018600000001
+      },
+      "kind": "Median target of the 728 official training and validation rows"
+    },
+    "human": null,
+    "specialist": {
+      "locator": "TDC Caco2_Wang leaderboard rank 1 MAE column",
+      "name": "CaliciBoost",
+      "score": 0.256,
+      "snippet": "CaliciBoost 0.256 ± 0.006",
+      "url": "https://tdcommons.ai/benchmark/admet_group/01caco2/#leaderboard"
+    }
+  },
+  "comparability": "Caco2_Wang is the first endpoint in the ADMET leaderboard. The canonical downloadable split holds 182 test rows and 728 training and validation rows across 906 unique structures. Source rows and log10 target values are retained unchanged. TDC's standard MAE requires complete predictions on the 40 selected rows for every scored arm. CaliciBoost reports its mean over five training seeds on the full test split. Its release contains code and an aggregate score, with no saved per-compound predictions located. SMILES prompts may be redistributed under the Dataverse archive's CC0 terms. Credit Wang et al. and TDC.",
+  "context": "Caco-2 apparent permeability Papp is measured in cm/s. Report the base-10 logarithm of its value in those units.",
+  "domain": "Molecules and materials",
+  "id": "w6-tdc-caco2",
+  "metric": {
+    "best": 0.0,
+    "direction": "lower",
+    "id": "native",
+    "missing": 0.0,
+    "name": "Caco-2 mean absolute error",
+    "scorer": {
+      "aggregation": "pooled",
+      "argv": [
+        ".venv/bin/python",
+        "-B",
+        "scorer.py"
+      ]
+    }
+  },
+  "observations": [
+    {
+      "column": "smiles",
+      "kind": "text",
+      "name": "Compound SMILES"
+    }
+  ],
+  "question": "infer",
+  "question_text": "What log10 Caco-2 apparent permeability do you predict for this compound?",
+  "record_type": "small_molecule",
+  "source": {
+    "access": "public",
+    "data_url": "https://dataverse.harvard.edu/api/access/datafile/4426004",
+    "files": [
+      {
+        "path": "source/admet_group.zip",
+        "sha256": "bd0005246cb6f1672333c28ad202112a8bf071ab65d847848715030308faf1f1"
+      },
+      {
+        "path": "source/dataverse-dataset.json",
+        "sha256": "a32cabefb85f655b3d49c70ea1eab997e4e6c579653bec3bac6198fccdb342c9"
+      },
+      {
+        "path": "source/data-page.html",
+        "sha256": "c47f082e01633b970be181140c27c48893f2aea8d83660db7bb23de91be79903"
+      },
+      {
+        "path": "source/leaderboard.html",
+        "sha256": "60ab03951ae8c67ea6404fcfc57cca5ab6fbbab7ab5fc7ea4bac84942defc02e"
+      },
+      {
+        "path": "source/tdc-evaluator.py",
+        "sha256": "608dee44a48bf6882db1da1ff816356b299d820ce72accdc02b36dc8eb5199a6"
+      },
+      {
+        "path": "source/tdc-metadata.py",
+        "sha256": "f169cd7464eb5e8ba4339015c65aaf614d52356c5ff42872b89821c278cc692c"
+      },
+      {
+        "path": "source/tdc-LICENSE",
+        "sha256": "72e5316186039779896dc7a9f19170478847195e97b9c5300aa25297c67a0773"
+      },
+      {
+        "path": "source/caliciboost-submission.ipynb",
+        "sha256": "c6f3c213dfaa809dbc915a54d74e6140762b15a88118c4c71cf6bd2b88fd8214"
+      }
+    ],
+    "licence": "Official benchmark archive “CC0 1.0” in Harvard Dataverse. TDC’s source task page states “Not Specified. CC BY 4.0.” PyTDC code is MIT.",
+    "name": "TDC ADMET Caco2_Wang",
+    "retrieved": "2026-11-25",
+    "url": "https://tdcommons.ai/benchmark/admet_group/01caco2/"
+  },
+  "split": {
+    "description": "Caco2_Wang official ADMET group scaffold-held-out test file with 182 source rows.",
+    "kind": "official",
+    "sample": 40,
+    "seed": 20261123,
+    "test_units_total": 182
+  },
+  "target": {
+    "column": "log_papp",
+    "type": "number"
+  },
+  "title": "Caco-2 apparent permeability",
+  "track": "direct",
+  "unit": "One compound with an experimental Caco-2 permeability measurement",
+  "version": "1"
+}

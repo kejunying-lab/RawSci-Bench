@@ -1,0 +1,2472 @@
+{
+ "suite": {
+  "benchmarks": 61,
+  "by_domain": {
+   "Sequences": 18,
+   "Molecules and materials": 19,
+   "Cells and omics": 4,
+   "Signals and images": 10,
+   "Health records and society": 6,
+   "Earth, space and physical systems": 4
+  },
+  "record_types": 20,
+  "by_channel_class": {
+   "sparse": 47,
+   "dense": 14
+  },
+  "by_regime": {
+   "zero_entity": 25,
+   "domain_rules": 22,
+   "literature": 14
+  },
+  "by_regime_and_class": {
+   "domain_rules/sparse": 22,
+   "literature/sparse": 14,
+   "zero_entity/dense": 14,
+   "zero_entity/sparse": 11
+  },
+  "by_operation": {
+   "infer": 48,
+   "intervene": 5,
+   "forecast": 4,
+   "complete": 3,
+   "compute": 1
+  },
+  "image_benchmarks": 9,
+  "text_benchmarks": 52,
+  "units_sampled": {
+   "40": 58,
+   "32": 1,
+   "18": 1,
+   "20": 1
+  },
+  "units_total_sampled": 2390
+ },
+ "conversion_protocol": {
+  "stratified_sampling": 31,
+  "sampling_seeds": {
+   "20261125": 7,
+   "20261123": 53,
+   "20261126": 1
+  },
+  "builtin_metrics": {
+   "auroc": 5,
+   "accuracy": 14,
+   "list_spearman": 2,
+   "mae": 2,
+   "f1": 1,
+   "mase": 1,
+   "crps_quantile": 1
+  },
+  "native_scorers": 35,
+  "floor_strategies": {
+   "fixed": 12,
+   "constant": 40,
+   "column": 6,
+   "shuffled_key": 3
+  },
+  "bootstrap": {
+   "2,000 unit replicates": 23,
+   "200 native scorer replicates": 32,
+   "2,000 group replicates": 3,
+   "no resampling": 3
+  }
+ },
+ "coverage": {
+  "claude-fable-5-2": 61,
+  "claude-opus-5-5": 61,
+  "gpt-6.2-astra": 61,
+  "gpt-6.2-sol": 61,
+  "gemini-4-neon": 51,
+  "gemini-4-hydrogen": 51,
+  "gemini-3.8-flash": 44
+ },
+ "answers_frontier_record": 15027,
+ "answers_by_condition_all_models": {
+  "record": 20798,
+  "record removed": 6904,
+  "record with 8 examples": 800
+ },
+ "answers_all": 28502,
+ "above_baseline": {
+  "claude-fable-5-2": {
+   "above": 47,
+   "with_interval": 58,
+   "median_skill": 0.533
+  },
+  "claude-opus-5-5": {
+   "above": 42,
+   "with_interval": 58,
+   "median_skill": 0.442
+  },
+  "gpt-6.2-astra": {
+   "above": 42,
+   "with_interval": 58,
+   "median_skill": 0.412
+  },
+  "gpt-6.2-sol": {
+   "above": 41,
+   "with_interval": 58,
+   "median_skill": 0.422
+  },
+  "gemini-4-neon": {
+   "above": 40,
+   "with_interval": 50,
+   "median_skill": 0.529
+  },
+  "gemini-4-hydrogen": {
+   "above": 37,
+   "with_interval": 50,
+   "median_skill": 0.465
+  },
+  "gemini-3.8-flash": {
+   "above": 26,
+   "with_interval": 43,
+   "median_skill": 0.311
+  }
+ },
+ "common_benchmarks_all_seven": 44,
+ "median_skill_common": {
+  "claude-fable-5-2": 0.487,
+  "claude-opus-5-5": 0.418,
+  "gpt-6.2-astra": 0.364,
+  "gpt-6.2-sol": 0.351,
+  "gemini-4-neon": 0.482,
+  "gemini-4-hydrogen": 0.419,
+  "gemini-3.8-flash": 0.311
+ },
+ "published": {
+  "specialist_scores": 1318,
+  "benchmarks_with_list": 57,
+  "per_benchmark_min": 1,
+  "per_benchmark_median": 10.0,
+  "per_benchmark_max": 340,
+  "benchmarks_without_list": [
+   "w10-brain-tumor-mri",
+   "w3-geo-bench-bigearthnet",
+   "w6-flusight",
+   "w8-nine-species-yeast"
+  ]
+ },
+ "standing": {
+  "claude-fable-5-2": {
+   "benchmarks_with_list": 57,
+   "outranks_all": 18,
+   "outranks_half_or_more": 21,
+   "outranks_at_least_one": 36,
+   "outranks_none": 21,
+   "median_share": 0.176,
+   "specialists_outranked": 471,
+   "specialists_published": 1318
+  },
+  "claude-opus-5-5": {
+   "benchmarks_with_list": 57,
+   "outranks_all": 12,
+   "outranks_half_or_more": 14,
+   "outranks_at_least_one": 34,
+   "outranks_none": 23,
+   "median_share": 0.091,
+   "specialists_outranked": 452,
+   "specialists_published": 1318
+  },
+  "gpt-6.2-astra": {
+   "benchmarks_with_list": 57,
+   "outranks_all": 9,
+   "outranks_half_or_more": 15,
+   "outranks_at_least_one": 29,
+   "outranks_none": 28,
+   "median_share": 0.059,
+   "specialists_outranked": 341,
+   "specialists_published": 1318
+  },
+  "gpt-6.2-sol": {
+   "benchmarks_with_list": 57,
+   "outranks_all": 8,
+   "outranks_half_or_more": 15,
+   "outranks_at_least_one": 30,
+   "outranks_none": 27,
+   "median_share": 0.048,
+   "specialists_outranked": 308,
+   "specialists_published": 1318
+  },
+  "gemini-4-neon": {
+   "benchmarks_with_list": 49,
+   "outranks_all": 15,
+   "outranks_half_or_more": 19,
+   "outranks_at_least_one": 32,
+   "outranks_none": 17,
+   "median_share": 0.25,
+   "specialists_outranked": 410,
+   "specialists_published": 833
+  },
+  "gemini-4-hydrogen": {
+   "benchmarks_with_list": 49,
+   "outranks_all": 10,
+   "outranks_half_or_more": 16,
+   "outranks_at_least_one": 31,
+   "outranks_none": 18,
+   "median_share": 0.143,
+   "specialists_outranked": 345,
+   "specialists_published": 833
+  },
+  "gemini-3.8-flash": {
+   "benchmarks_with_list": 42,
+   "outranks_all": 4,
+   "outranks_half_or_more": 10,
+   "outranks_at_least_one": 21,
+   "outranks_none": 21,
+   "median_share": 0.009,
+   "specialists_outranked": 216,
+   "specialists_published": 782
+  },
+  "best_of_seven": {
+   "benchmarks_with_list": 57,
+   "outranks_all": 19,
+   "outranks_half_or_more": 24,
+   "outranks_at_least_one": 40,
+   "outranks_none": 17,
+   "median_share": 0.316,
+   "specialists_outranked": 603,
+   "specialists_published": 1318,
+   "half_or_more_at_interval_ends": [
+    16,
+    38
+   ]
+  }
+ },
+ "standing_without_retired_flash_benchmarks": {
+  "benchmarks_with_list": 49,
+  "outranks_all": 15,
+  "outranks_half_or_more": 19,
+  "outranks_at_least_one": 33,
+  "outranks_none": 16,
+  "median_share": 0.294,
+  "specialists_outranked": 567,
+  "specialists_published": 1252
+ },
+ "standing_on_common_seven": {
+  "benchmarks_with_list": 42,
+  "outranks_all": 15,
+  "outranks_half_or_more": 19,
+  "outranks_at_least_one": 31,
+  "outranks_none": 11,
+  "median_share": 0.325,
+  "specialists_outranked": 426,
+  "specialists_published": 782
+ },
+ "standing_coverage": {
+  "all_available": 61,
+  "without_retired_flash_benchmarks": 53,
+  "common_seven": 44
+ },
+ "best_model_counts_without_retired_flash_benchmarks": {
+  "Claude Fable 5.2": 21,
+  "Gemini 4 Neon": 13,
+  "GPT-6.2 Astra": 8,
+  "Claude Opus 5.5": 6,
+  "Gemini 4 Hydrogen": 3,
+  "GPT-6.2 Sol": 2
+ },
+ "standing_by_class_without_retired_flash_benchmarks": {
+  "channel_class/dense": {
+   "benchmarks_with_list": 12,
+   "outranks_all": 0,
+   "outranks_half_or_more": 0,
+   "outranks_at_least_one": 2,
+   "outranks_none": 10,
+   "median_share": 0.0,
+   "specialists_outranked": 141,
+   "specialists_published": 500
+  },
+  "channel_class/sparse": {
+   "benchmarks_with_list": 37,
+   "outranks_all": 15,
+   "outranks_half_or_more": 19,
+   "outranks_at_least_one": 31,
+   "outranks_none": 6,
+   "median_share": 0.5,
+   "specialists_outranked": 426,
+   "specialists_published": 752
+  },
+  "regime/domain_rules": {
+   "benchmarks_with_list": 17,
+   "outranks_all": 6,
+   "outranks_half_or_more": 8,
+   "outranks_at_least_one": 14,
+   "outranks_none": 3,
+   "median_share": 0.375,
+   "specialists_outranked": 122,
+   "specialists_published": 287
+  },
+  "regime/literature": {
+   "benchmarks_with_list": 12,
+   "outranks_all": 7,
+   "outranks_half_or_more": 7,
+   "outranks_at_least_one": 12,
+   "outranks_none": 0,
+   "median_share": 1.0,
+   "specialists_outranked": 245,
+   "specialists_published": 359
+  },
+  "regime/zero_entity": {
+   "benchmarks_with_list": 20,
+   "outranks_all": 2,
+   "outranks_half_or_more": 4,
+   "outranks_at_least_one": 7,
+   "outranks_none": 13,
+   "median_share": 0.0,
+   "specialists_outranked": 200,
+   "specialists_published": 606
+  }
+ },
+ "standing_without_retired_flash_benchmarks_interval_ends": [
+  12,
+  32
+ ],
+ "best_model_counts_common_seven": {
+  "Claude Fable 5.2": 20,
+  "Gemini 4 Neon": 13,
+  "GPT-6.2 Astra": 4,
+  "Claude Opus 5.5": 3,
+  "Gemini 4 Hydrogen": 3,
+  "GPT-6.2 Sol": 1
+ },
+ "standing_by_class_common_seven": {
+  "channel_class/dense": {
+   "benchmarks_with_list": 5,
+   "outranks_all": 0,
+   "outranks_half_or_more": 0,
+   "outranks_at_least_one": 0,
+   "outranks_none": 5,
+   "median_share": 0.0,
+   "specialists_outranked": 0,
+   "specialists_published": 30
+  },
+  "channel_class/sparse": {
+   "benchmarks_with_list": 37,
+   "outranks_all": 15,
+   "outranks_half_or_more": 19,
+   "outranks_at_least_one": 31,
+   "outranks_none": 6,
+   "median_share": 0.5,
+   "specialists_outranked": 426,
+   "specialists_published": 752
+  },
+  "regime/domain_rules": {
+   "benchmarks_with_list": 17,
+   "outranks_all": 6,
+   "outranks_half_or_more": 8,
+   "outranks_at_least_one": 14,
+   "outranks_none": 3,
+   "median_share": 0.375,
+   "specialists_outranked": 122,
+   "specialists_published": 287
+  },
+  "regime/literature": {
+   "benchmarks_with_list": 12,
+   "outranks_all": 7,
+   "outranks_half_or_more": 7,
+   "outranks_at_least_one": 12,
+   "outranks_none": 0,
+   "median_share": 1.0,
+   "specialists_outranked": 245,
+   "specialists_published": 359
+  },
+  "regime/zero_entity": {
+   "benchmarks_with_list": 13,
+   "outranks_all": 2,
+   "outranks_half_or_more": 4,
+   "outranks_at_least_one": 5,
+   "outranks_none": 8,
+   "median_share": 0.0,
+   "specialists_outranked": 59,
+   "specialists_published": 136
+  }
+ },
+ "standing_common_seven_interval_ends": [
+  12,
+  31
+ ],
+ "best_model_counts": {
+  "Claude Fable 5.2": 25,
+  "Gemini 4 Neon": 17,
+  "GPT-6.2 Astra": 8,
+  "Claude Opus 5.5": 6,
+  "Gemini 4 Hydrogen": 3,
+  "GPT-6.2 Sol": 2
+ },
+ "standing_by_class": {
+  "best_of_seven/dense": {
+   "benchmarks_with_list": 12,
+   "outranks_all": 0,
+   "outranks_half_or_more": 0,
+   "outranks_at_least_one": 2,
+   "outranks_none": 10,
+   "median_share": 0.0,
+   "specialists_outranked": 141,
+   "specialists_published": 500
+  },
+  "best_of_seven/sparse": {
+   "benchmarks_with_list": 45,
+   "outranks_all": 19,
+   "outranks_half_or_more": 24,
+   "outranks_at_least_one": 38,
+   "outranks_none": 7,
+   "median_share": 0.6,
+   "specialists_outranked": 462,
+   "specialists_published": 818
+  },
+  "claude-fable-5-2/dense": {
+   "benchmarks_with_list": 12,
+   "outranks_all": 0,
+   "outranks_half_or_more": 0,
+   "outranks_at_least_one": 2,
+   "outranks_none": 10,
+   "median_share": 0.0,
+   "specialists_outranked": 80,
+   "specialists_published": 500
+  },
+  "claude-fable-5-2/sparse": {
+   "benchmarks_with_list": 45,
+   "outranks_all": 18,
+   "outranks_half_or_more": 21,
+   "outranks_at_least_one": 34,
+   "outranks_none": 11,
+   "median_share": 0.333,
+   "specialists_outranked": 391,
+   "specialists_published": 818
+  },
+  "claude-opus-5-5/dense": {
+   "benchmarks_with_list": 12,
+   "outranks_all": 0,
+   "outranks_half_or_more": 0,
+   "outranks_at_least_one": 2,
+   "outranks_none": 10,
+   "median_share": 0.0,
+   "specialists_outranked": 123,
+   "specialists_published": 500
+  },
+  "claude-opus-5-5/sparse": {
+   "benchmarks_with_list": 45,
+   "outranks_all": 12,
+   "outranks_half_or_more": 14,
+   "outranks_at_least_one": 32,
+   "outranks_none": 13,
+   "median_share": 0.147,
+   "specialists_outranked": 329,
+   "specialists_published": 818
+  },
+  "gpt-6.2-astra/dense": {
+   "benchmarks_with_list": 12,
+   "outranks_all": 0,
+   "outranks_half_or_more": 0,
+   "outranks_at_least_one": 2,
+   "outranks_none": 10,
+   "median_share": 0.0,
+   "specialists_outranked": 42,
+   "specialists_published": 500
+  },
+  "gpt-6.2-astra/sparse": {
+   "benchmarks_with_list": 45,
+   "outranks_all": 9,
+   "outranks_half_or_more": 15,
+   "outranks_at_least_one": 27,
+   "outranks_none": 18,
+   "median_share": 0.095,
+   "specialists_outranked": 299,
+   "specialists_published": 818
+  },
+  "gpt-6.2-sol/dense": {
+   "benchmarks_with_list": 12,
+   "outranks_all": 0,
+   "outranks_half_or_more": 0,
+   "outranks_at_least_one": 2,
+   "outranks_none": 10,
+   "median_share": 0.0,
+   "specialists_outranked": 62,
+   "specialists_published": 500
+  },
+  "gpt-6.2-sol/sparse": {
+   "benchmarks_with_list": 45,
+   "outranks_all": 8,
+   "outranks_half_or_more": 15,
+   "outranks_at_least_one": 28,
+   "outranks_none": 17,
+   "median_share": 0.118,
+   "specialists_outranked": 246,
+   "specialists_published": 818
+  },
+  "gemini-4-neon/dense": {
+   "benchmarks_with_list": 5,
+   "outranks_all": 0,
+   "outranks_half_or_more": 0,
+   "outranks_at_least_one": 0,
+   "outranks_none": 5,
+   "median_share": 0.0,
+   "specialists_outranked": 0,
+   "specialists_published": 30
+  },
+  "gemini-4-neon/sparse": {
+   "benchmarks_with_list": 44,
+   "outranks_all": 15,
+   "outranks_half_or_more": 19,
+   "outranks_at_least_one": 32,
+   "outranks_none": 12,
+   "median_share": 0.325,
+   "specialists_outranked": 410,
+   "specialists_published": 803
+  },
+  "gemini-4-hydrogen/dense": {
+   "benchmarks_with_list": 5,
+   "outranks_all": 0,
+   "outranks_half_or_more": 0,
+   "outranks_at_least_one": 0,
+   "outranks_none": 5,
+   "median_share": 0.0,
+   "specialists_outranked": 0,
+   "specialists_published": 30
+  },
+  "gemini-4-hydrogen/sparse": {
+   "benchmarks_with_list": 44,
+   "outranks_all": 10,
+   "outranks_half_or_more": 16,
+   "outranks_at_least_one": 31,
+   "outranks_none": 13,
+   "median_share": 0.171,
+   "specialists_outranked": 345,
+   "specialists_published": 803
+  },
+  "gemini-3.8-flash/dense": {
+   "benchmarks_with_list": 5,
+   "outranks_all": 0,
+   "outranks_half_or_more": 0,
+   "outranks_at_least_one": 0,
+   "outranks_none": 5,
+   "median_share": 0.0,
+   "specialists_outranked": 0,
+   "specialists_published": 30
+  },
+  "gemini-3.8-flash/sparse": {
+   "benchmarks_with_list": 37,
+   "outranks_all": 4,
+   "outranks_half_or_more": 10,
+   "outranks_at_least_one": 21,
+   "outranks_none": 16,
+   "median_share": 0.067,
+   "specialists_outranked": 216,
+   "specialists_published": 752
+  },
+  "best_of_seven/domain_rules": {
+   "benchmarks_with_list": 21,
+   "outranks_all": 7,
+   "outranks_half_or_more": 10,
+   "outranks_at_least_one": 17,
+   "outranks_none": 4,
+   "median_share": 0.375,
+   "specialists_outranked": 138,
+   "specialists_published": 319
+  },
+  "best_of_seven/literature": {
+   "benchmarks_with_list": 14,
+   "outranks_all": 9,
+   "outranks_half_or_more": 9,
+   "outranks_at_least_one": 14,
+   "outranks_none": 0,
+   "median_share": 1.0,
+   "specialists_outranked": 257,
+   "specialists_published": 371
+  },
+  "best_of_seven/zero_entity": {
+   "benchmarks_with_list": 22,
+   "outranks_all": 3,
+   "outranks_half_or_more": 5,
+   "outranks_at_least_one": 9,
+   "outranks_none": 13,
+   "median_share": 0.0,
+   "specialists_outranked": 208,
+   "specialists_published": 628
+  },
+  "claude-fable-5-2/domain_rules": {
+   "benchmarks_with_list": 21,
+   "outranks_all": 6,
+   "outranks_half_or_more": 7,
+   "outranks_at_least_one": 14,
+   "outranks_none": 7,
+   "median_share": 0.176,
+   "specialists_outranked": 87,
+   "specialists_published": 319
+  },
+  "claude-fable-5-2/literature": {
+   "benchmarks_with_list": 14,
+   "outranks_all": 9,
+   "outranks_half_or_more": 9,
+   "outranks_at_least_one": 13,
+   "outranks_none": 1,
+   "median_share": 1.0,
+   "specialists_outranked": 237,
+   "specialists_published": 371
+  },
+  "claude-fable-5-2/zero_entity": {
+   "benchmarks_with_list": 22,
+   "outranks_all": 3,
+   "outranks_half_or_more": 5,
+   "outranks_at_least_one": 9,
+   "outranks_none": 13,
+   "median_share": 0.0,
+   "specialists_outranked": 147,
+   "specialists_published": 628
+  },
+  "claude-opus-5-5/domain_rules": {
+   "benchmarks_with_list": 21,
+   "outranks_all": 5,
+   "outranks_half_or_more": 5,
+   "outranks_at_least_one": 12,
+   "outranks_none": 9,
+   "median_share": 0.067,
+   "specialists_outranked": 68,
+   "specialists_published": 319
+  },
+  "claude-opus-5-5/literature": {
+   "benchmarks_with_list": 14,
+   "outranks_all": 5,
+   "outranks_half_or_more": 6,
+   "outranks_at_least_one": 13,
+   "outranks_none": 1,
+   "median_share": 0.368,
+   "specialists_outranked": 202,
+   "specialists_published": 371
+  },
+  "claude-opus-5-5/zero_entity": {
+   "benchmarks_with_list": 22,
+   "outranks_all": 2,
+   "outranks_half_or_more": 3,
+   "outranks_at_least_one": 9,
+   "outranks_none": 13,
+   "median_share": 0.0,
+   "specialists_outranked": 182,
+   "specialists_published": 628
+  },
+  "gpt-6.2-astra/domain_rules": {
+   "benchmarks_with_list": 21,
+   "outranks_all": 4,
+   "outranks_half_or_more": 6,
+   "outranks_at_least_one": 11,
+   "outranks_none": 10,
+   "median_share": 0.067,
+   "specialists_outranked": 66,
+   "specialists_published": 319
+  },
+  "gpt-6.2-astra/literature": {
+   "benchmarks_with_list": 14,
+   "outranks_all": 3,
+   "outranks_half_or_more": 6,
+   "outranks_at_least_one": 10,
+   "outranks_none": 4,
+   "median_share": 0.156,
+   "specialists_outranked": 178,
+   "specialists_published": 371
+  },
+  "gpt-6.2-astra/zero_entity": {
+   "benchmarks_with_list": 22,
+   "outranks_all": 2,
+   "outranks_half_or_more": 3,
+   "outranks_at_least_one": 8,
+   "outranks_none": 14,
+   "median_share": 0.0,
+   "specialists_outranked": 97,
+   "specialists_published": 628
+  },
+  "gpt-6.2-sol/domain_rules": {
+   "benchmarks_with_list": 21,
+   "outranks_all": 3,
+   "outranks_half_or_more": 6,
+   "outranks_at_least_one": 12,
+   "outranks_none": 9,
+   "median_share": 0.048,
+   "specialists_outranked": 57,
+   "specialists_published": 319
+  },
+  "gpt-6.2-sol/literature": {
+   "benchmarks_with_list": 14,
+   "outranks_all": 3,
+   "outranks_half_or_more": 6,
+   "outranks_at_least_one": 10,
+   "outranks_none": 4,
+   "median_share": 0.243,
+   "specialists_outranked": 135,
+   "specialists_published": 371
+  },
+  "gpt-6.2-sol/zero_entity": {
+   "benchmarks_with_list": 22,
+   "outranks_all": 2,
+   "outranks_half_or_more": 3,
+   "outranks_at_least_one": 8,
+   "outranks_none": 14,
+   "median_share": 0.0,
+   "specialists_outranked": 116,
+   "specialists_published": 628
+  },
+  "gemini-4-neon/domain_rules": {
+   "benchmarks_with_list": 21,
+   "outranks_all": 6,
+   "outranks_half_or_more": 10,
+   "outranks_at_least_one": 15,
+   "outranks_none": 6,
+   "median_share": 0.333,
+   "specialists_outranked": 126,
+   "specialists_published": 319
+  },
+  "gemini-4-neon/literature": {
+   "benchmarks_with_list": 14,
+   "outranks_all": 6,
+   "outranks_half_or_more": 6,
+   "outranks_at_least_one": 12,
+   "outranks_none": 2,
+   "median_share": 0.439,
+   "specialists_outranked": 228,
+   "specialists_published": 371
+  },
+  "gemini-4-neon/zero_entity": {
+   "benchmarks_with_list": 14,
+   "outranks_all": 3,
+   "outranks_half_or_more": 3,
+   "outranks_at_least_one": 5,
+   "outranks_none": 9,
+   "median_share": 0.0,
+   "specialists_outranked": 56,
+   "specialists_published": 143
+  },
+  "gemini-4-hydrogen/domain_rules": {
+   "benchmarks_with_list": 21,
+   "outranks_all": 4,
+   "outranks_half_or_more": 7,
+   "outranks_at_least_one": 14,
+   "outranks_none": 7,
+   "median_share": 0.1,
+   "specialists_outranked": 84,
+   "specialists_published": 319
+  },
+  "gemini-4-hydrogen/literature": {
+   "benchmarks_with_list": 14,
+   "outranks_all": 3,
+   "outranks_half_or_more": 6,
+   "outranks_at_least_one": 12,
+   "outranks_none": 2,
+   "median_share": 0.191,
+   "specialists_outranked": 206,
+   "specialists_published": 371
+  },
+  "gemini-4-hydrogen/zero_entity": {
+   "benchmarks_with_list": 14,
+   "outranks_all": 3,
+   "outranks_half_or_more": 3,
+   "outranks_at_least_one": 5,
+   "outranks_none": 9,
+   "median_share": 0.0,
+   "specialists_outranked": 55,
+   "specialists_published": 143
+  },
+  "gemini-3.8-flash/domain_rules": {
+   "benchmarks_with_list": 17,
+   "outranks_all": 2,
+   "outranks_half_or_more": 4,
+   "outranks_at_least_one": 9,
+   "outranks_none": 8,
+   "median_share": 0.018,
+   "specialists_outranked": 51,
+   "specialists_published": 287
+  },
+  "gemini-3.8-flash/literature": {
+   "benchmarks_with_list": 12,
+   "outranks_all": 0,
+   "outranks_half_or_more": 4,
+   "outranks_at_least_one": 8,
+   "outranks_none": 4,
+   "median_share": 0.117,
+   "specialists_outranked": 119,
+   "specialists_published": 359
+  },
+  "gemini-3.8-flash/zero_entity": {
+   "benchmarks_with_list": 13,
+   "outranks_all": 2,
+   "outranks_half_or_more": 2,
+   "outranks_at_least_one": 4,
+   "outranks_none": 9,
+   "median_share": 0.0,
+   "specialists_outranked": 46,
+   "specialists_published": 136
+  },
+  "best_of_seven/domain_rules/sparse": {
+   "benchmarks_with_list": 21,
+   "outranks_all": 7,
+   "outranks_half_or_more": 10,
+   "outranks_at_least_one": 17,
+   "outranks_none": 4,
+   "median_share": 0.375,
+   "specialists_outranked": 138,
+   "specialists_published": 319
+  },
+  "best_of_seven/literature/sparse": {
+   "benchmarks_with_list": 14,
+   "outranks_all": 9,
+   "outranks_half_or_more": 9,
+   "outranks_at_least_one": 14,
+   "outranks_none": 0,
+   "median_share": 1.0,
+   "specialists_outranked": 257,
+   "specialists_published": 371
+  },
+  "best_of_seven/zero_entity/dense": {
+   "benchmarks_with_list": 12,
+   "outranks_all": 0,
+   "outranks_half_or_more": 0,
+   "outranks_at_least_one": 2,
+   "outranks_none": 10,
+   "median_share": 0.0,
+   "specialists_outranked": 141,
+   "specialists_published": 500
+  },
+  "best_of_seven/zero_entity/sparse": {
+   "benchmarks_with_list": 10,
+   "outranks_all": 3,
+   "outranks_half_or_more": 5,
+   "outranks_at_least_one": 7,
+   "outranks_none": 3,
+   "median_share": 0.338,
+   "specialists_outranked": 67,
+   "specialists_published": 128
+  }
+ },
+ "sparse_upper_half": {
+  "upper_half": 24,
+  "all_sparse": 47,
+  "with_list": 45,
+  "more_than_half_of_all_sparse": true
+ },
+ "lists": {
+  "outranks_all": [
+   "care-enzyme-class",
+   "g3-w2-hint-phase-i",
+   "g4-german-covid-nowcast-revisions",
+   "monash-m1-yearly",
+   "w3-bh-hte-ood",
+   "w3-massspecgym",
+   "w5-protein-proteinshake",
+   "w6-nmrarena",
+   "w6-rxnmapper-v2",
+   "w6-scgpt-hpancreas-allgenes",
+   "w6-trialbench",
+   "w8-bernett-human-ppi",
+   "w8-cafa3-mfo-nk",
+   "w8-casmi-2016-cat1-resumed",
+   "w8-physionet-2012-mortality",
+   "w8-uspto-mit",
+   "w9-proteingym-clinical",
+   "w9-tdc-ames",
+   "w9-tdc-lipophilicity"
+  ],
+  "outranks_none": [
+   "chemllmbench-iupac",
+   "w3-pathmnist",
+   "w3-stargazer-easy",
+   "w5-neuro-bci2b",
+   "w5-protein-stability",
+   "w6-gue",
+   "w6-moleculeace-ar",
+   "w6-neuro-sleep-edf20",
+   "w6-ptb-xl",
+   "w8-bci-iv-2a",
+   "w8-bprna-ts0-macro",
+   "w8-deepstarr-dev",
+   "w8-geobench-eurosat-rgb",
+   "w8-uci-har",
+   "w9-medmnist-blood",
+   "w9-medmnist-organa",
+   "w9-medmnist-pneumonia"
+  ]
+ },
+ "standing_sensitivity_all_rows": {
+  "excluded_rows_added": 118,
+  "benchmarks_with_list": 60,
+  "outranks_all": 17,
+  "outranks_half_or_more": 25,
+  "outranks_at_least_one": 43,
+  "outranks_none": 17,
+  "median_share": 0.306,
+  "specialists_outranked": 643,
+  "specialists_published": 1436
+ },
+ "protocol": {
+  "same split": 51,
+  "same units": 6,
+  "different protocol": 4
+ },
+ "same_unit": {
+  "benchmarks": 18,
+  "rows": 111,
+  "verdicts": {
+   "worse": 81,
+   "no difference": 24,
+   "better": 6
+  }
+ },
+ "record_removal": {
+  "claude-opus-5-5": {
+   "pairs": 59,
+   "with_interval": 56,
+   "lower": 41,
+   "no_difference": 15,
+   "higher": 0,
+   "point_favours_removal": 1
+  },
+  "gemini-4-neon": {
+   "pairs": 51,
+   "with_interval": 50,
+   "lower": 37,
+   "no_difference": 13,
+   "higher": 0,
+   "point_favours_removal": 1
+  },
+  "gpt-6.2-sol": {
+   "pairs": 58,
+   "with_interval": 55,
+   "lower": 36,
+   "no_difference": 19,
+   "higher": 0,
+   "point_favours_removal": 3
+  },
+  "total": {
+   "pairs": 168,
+   "with_interval": 161,
+   "lower": 114,
+   "no_difference": 47,
+   "higher": 0,
+   "point_favours_removal": 5
+  }
+ },
+ "channel_controls": [
+  {
+   "control": "proteinshake_coords_vs_seq",
+   "test": "w5-protein-proteinshake",
+   "description": "Coordinates + identities vs residue identities only",
+   "model": "claude-opus-5-5",
+   "metric": "accuracy",
+   "direction": "higher",
+   "control_score": 0.9,
+   "full_score": 0.9,
+   "full_minus_control_better_pos": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "verdict": "no difference"
+  },
+  {
+   "control": "proteinshake_coords_vs_seq",
+   "test": "w5-protein-proteinshake",
+   "description": "Coordinates + identities vs residue identities only",
+   "model": "gpt-6.2-sol",
+   "metric": "accuracy",
+   "direction": "higher",
+   "control_score": 0.8,
+   "full_score": 0.825,
+   "full_minus_control_better_pos": 0.025,
+   "lo": -0.1,
+   "hi": 0.15,
+   "verdict": "no difference"
+  },
+  {
+   "control": "proteinshake_coords_vs_seq",
+   "test": "w5-protein-proteinshake",
+   "description": "Coordinates + identities vs residue identities only",
+   "model": "gemini-4-neon",
+   "metric": "accuracy",
+   "direction": "higher",
+   "control_score": 0.875,
+   "full_score": 0.9,
+   "full_minus_control_better_pos": 0.025,
+   "lo": 0.0,
+   "hi": 0.075,
+   "verdict": "no difference"
+  },
+  {
+   "control": "microbench_image_vs_choices",
+   "test": "w3-micro-bench",
+   "description": "Image + choices vs text choices only",
+   "model": "claude-opus-5-5",
+   "metric": "Coarse perception accuracy",
+   "direction": "higher",
+   "control_score": 0.6429,
+   "full_score": 0.9156,
+   "full_minus_control_better_pos": 0.2727,
+   "lo": 0.1699,
+   "hi": 0.4013,
+   "verdict": "better"
+  },
+  {
+   "control": "microbench_image_vs_choices",
+   "test": "w3-micro-bench",
+   "description": "Image + choices vs text choices only",
+   "model": "gpt-6.2-sol",
+   "metric": "Coarse perception accuracy",
+   "direction": "higher",
+   "control_score": 0.4026,
+   "full_score": 0.8571,
+   "full_minus_control_better_pos": 0.4545,
+   "lo": 0.3025,
+   "hi": 0.5929,
+   "verdict": "better"
+  },
+  {
+   "control": "dnam_full_vs_donor",
+   "test": "w3-longevity-dnam",
+   "description": "Full methylation + annotations vs donor header only",
+   "model": "claude-opus-5-5",
+   "metric": "Balanced accuracy",
+   "direction": "higher",
+   "control_score": 0.2679,
+   "full_score": 0.3078,
+   "full_minus_control_better_pos": 0.0399,
+   "lo": -0.0451,
+   "hi": 0.1179,
+   "verdict": "no difference"
+  },
+  {
+   "control": "dnam_full_vs_donor",
+   "test": "w3-longevity-dnam",
+   "description": "Full methylation + annotations vs donor header only",
+   "model": "gpt-6.2-sol",
+   "metric": "Balanced accuracy",
+   "direction": "higher",
+   "control_score": 0.3917,
+   "full_score": 0.4345,
+   "full_minus_control_better_pos": 0.0429,
+   "lo": -0.1667,
+   "hi": 0.1253,
+   "verdict": "no difference"
+  },
+  {
+   "control": "dnam_full_vs_donor",
+   "test": "w3-longevity-dnam",
+   "description": "Full methylation + annotations vs donor header only",
+   "model": "gemini-4-neon",
+   "metric": "Balanced accuracy",
+   "direction": "higher",
+   "control_score": 0.2845,
+   "full_score": 0.4077,
+   "full_minus_control_better_pos": 0.1232,
+   "lo": 0.0179,
+   "hi": 0.2607,
+   "verdict": "better"
+  },
+  {
+   "control": "hpancreas_full_vs_nomarker",
+   "test": "w6-scgpt-hpancreas",
+   "description": "Top-100 genes vs 4 canonical hormones (GCG/INS/PPY/SST) masked",
+   "model": "claude-opus-5-5",
+   "metric": "Accuracy",
+   "direction": "higher",
+   "control_score": 0.85,
+   "full_score": 0.95,
+   "full_minus_control_better_pos": 0.1,
+   "lo": 0.025,
+   "hi": 0.2006,
+   "verdict": "better"
+  },
+  {
+   "control": "hpancreas_full_vs_nomarker",
+   "test": "w6-scgpt-hpancreas",
+   "description": "Top-100 genes vs 4 canonical hormones (GCG/INS/PPY/SST) masked",
+   "model": "gpt-6.2-sol",
+   "metric": "Accuracy",
+   "direction": "higher",
+   "control_score": 0.875,
+   "full_score": 1.0,
+   "full_minus_control_better_pos": 0.125,
+   "lo": 0.0494,
+   "hi": 0.2256,
+   "verdict": "better"
+  },
+  {
+   "control": "hpancreas_full_vs_nomarker",
+   "test": "w6-scgpt-hpancreas",
+   "description": "Top-100 genes vs 4 canonical hormones (GCG/INS/PPY/SST) masked",
+   "model": "gemini-4-neon",
+   "metric": "Accuracy",
+   "direction": "higher",
+   "control_score": 0.925,
+   "full_score": 1.0,
+   "full_minus_control_better_pos": 0.075,
+   "lo": 0.0,
+   "hi": 0.175,
+   "verdict": "no difference"
+  },
+  {
+   "control": "uspto_mit_canonical_vs_rand",
+   "test": "w8-uspto-mit",
+   "description": "Canonical patent SMILES vs randomized atom-order + shuffled-component SMILES",
+   "model": "claude-opus-5-5",
+   "metric": "Top-1 exact canonical SMILES accuracy",
+   "direction": "higher",
+   "control_score": 0.95,
+   "full_score": 0.975,
+   "full_minus_control_better_pos": 0.025,
+   "lo": 0.0,
+   "hi": 0.075,
+   "verdict": "no difference"
+  },
+  {
+   "control": "uspto_mit_canonical_vs_rand",
+   "test": "w8-uspto-mit",
+   "description": "Canonical patent SMILES vs randomized atom-order + shuffled-component SMILES",
+   "model": "gpt-6.2-sol",
+   "metric": "Top-1 exact canonical SMILES accuracy",
+   "direction": "higher",
+   "control_score": 0.925,
+   "full_score": 0.95,
+   "full_minus_control_better_pos": 0.025,
+   "lo": -0.075,
+   "hi": 0.125,
+   "verdict": "no difference"
+  },
+  {
+   "control": "uspto_mit_canonical_vs_rand",
+   "test": "w8-uspto-mit",
+   "description": "Canonical patent SMILES vs randomized atom-order + shuffled-component SMILES",
+   "model": "gemini-4-neon",
+   "metric": "Top-1 exact canonical SMILES accuracy",
+   "direction": "higher",
+   "control_score": 0.95,
+   "full_score": 0.975,
+   "full_minus_control_better_pos": 0.025,
+   "lo": 0.0,
+   "hi": 0.0756,
+   "verdict": "no difference"
+  },
+  {
+   "control": "pancreas_matched",
+   "test": "w6-scgpt-hpancreas-allgenes",
+   "description": "All expressed genes with their measured values versus matched replacement values",
+   "model": "claude-fable-5-2",
+   "metric": "Accuracy",
+   "direction": "higher",
+   "control_score": 0.0,
+   "full_score": 1.0,
+   "full_minus_control_better_pos": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "verdict": "better"
+  },
+  {
+   "control": "pancreas_matched",
+   "test": "w6-scgpt-hpancreas-allgenes",
+   "description": "All expressed genes with their measured values versus matched replacement values",
+   "model": "claude-opus-5-5",
+   "metric": "Accuracy",
+   "direction": "higher",
+   "control_score": 0.0,
+   "full_score": 0.95,
+   "full_minus_control_better_pos": 0.95,
+   "lo": 0.875,
+   "hi": 1.0,
+   "verdict": "better"
+  },
+  {
+   "control": "pancreas_matched",
+   "test": "w6-scgpt-hpancreas-allgenes",
+   "description": "All expressed genes with their measured values versus matched replacement values",
+   "model": "gpt-6.2-astra",
+   "metric": "Accuracy",
+   "direction": "higher",
+   "control_score": 0.0,
+   "full_score": 1.0,
+   "full_minus_control_better_pos": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "verdict": "better"
+  },
+  {
+   "control": "pancreas_matched",
+   "test": "w6-scgpt-hpancreas-allgenes",
+   "description": "All expressed genes with their measured values versus matched replacement values",
+   "model": "gemini-4-neon",
+   "metric": "Accuracy",
+   "direction": "higher",
+   "control_score": 0.0,
+   "full_score": 1.0,
+   "full_minus_control_better_pos": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "verdict": "better"
+  },
+  {
+   "control": "pancreas_matched",
+   "test": "w6-scgpt-hpancreas-allgenes",
+   "description": "All expressed genes with their measured values versus matched replacement values",
+   "model": "gemini-4-hydrogen",
+   "metric": "Accuracy",
+   "direction": "higher",
+   "control_score": 0.0,
+   "full_score": 1.0,
+   "full_minus_control_better_pos": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "verdict": "better"
+  },
+  {
+   "control": "casmi_matched",
+   "test": "w8-casmi-2016-cat1-resumed",
+   "description": "Original spectrum versus a matched replacement spectrum",
+   "model": "claude-fable-5-2",
+   "metric": "Rank-one connectivity accuracy",
+   "direction": "higher",
+   "control_score": 0.0555555556,
+   "full_score": 0.8888888889,
+   "full_minus_control_better_pos": 0.8333333333,
+   "lo": 0.6097222222,
+   "hi": 1.0,
+   "verdict": "better"
+  },
+  {
+   "control": "casmi_matched",
+   "test": "w8-casmi-2016-cat1-resumed",
+   "description": "Original spectrum versus a matched replacement spectrum",
+   "model": "claude-opus-5-5",
+   "metric": "Rank-one connectivity accuracy",
+   "direction": "higher",
+   "control_score": 0.0,
+   "full_score": 0.6666666667,
+   "full_minus_control_better_pos": 0.6666666667,
+   "lo": 0.4444444444,
+   "hi": 0.8888888889,
+   "verdict": "better"
+  },
+  {
+   "control": "casmi_matched",
+   "test": "w8-casmi-2016-cat1-resumed",
+   "description": "Original spectrum versus a matched replacement spectrum",
+   "model": "gpt-6.2-astra",
+   "metric": "Rank-one connectivity accuracy",
+   "direction": "higher",
+   "control_score": 0.0,
+   "full_score": 0.6666666667,
+   "full_minus_control_better_pos": 0.6666666667,
+   "lo": 0.4444444444,
+   "hi": 0.8888888889,
+   "verdict": "better"
+  },
+  {
+   "control": "casmi_matched",
+   "test": "w8-casmi-2016-cat1-resumed",
+   "description": "Original spectrum versus a matched replacement spectrum",
+   "model": "gpt-6.2-sol",
+   "metric": "Rank-one connectivity accuracy",
+   "direction": "higher",
+   "control_score": 0.0555555556,
+   "full_score": 0.7222222222,
+   "full_minus_control_better_pos": 0.6666666667,
+   "lo": 0.4430555556,
+   "hi": 0.8888888889,
+   "verdict": "better"
+  },
+  {
+   "control": "casmi_matched",
+   "test": "w8-casmi-2016-cat1-resumed",
+   "description": "Original spectrum versus a matched replacement spectrum",
+   "model": "gemini-4-neon",
+   "metric": "Rank-one connectivity accuracy",
+   "direction": "higher",
+   "control_score": 0.0,
+   "full_score": 0.9444444444,
+   "full_minus_control_better_pos": 0.9444444444,
+   "lo": 0.7777777778,
+   "hi": 1.0,
+   "verdict": "better"
+  },
+  {
+   "control": "casmi_matched",
+   "test": "w8-casmi-2016-cat1-resumed",
+   "description": "Original spectrum versus a matched replacement spectrum",
+   "model": "gemini-4-hydrogen",
+   "metric": "Rank-one connectivity accuracy",
+   "direction": "higher",
+   "control_score": 0.0,
+   "full_score": 0.7777777778,
+   "full_minus_control_better_pos": 0.7777777778,
+   "lo": 0.5555555556,
+   "hi": 0.9444444444,
+   "verdict": "better"
+  }
+ ],
+ "memory_checks": [
+  {
+   "probe": "care-id",
+   "model": "claude-opus-5-5",
+   "score": 0.125,
+   "lo": 0.025,
+   "hi": 0.225,
+   "record_score": 0.825,
+   "probe_minus_record": -0.7,
+   "diff_lo": -0.85,
+   "diff_hi": -0.525,
+   "unparseable": 0
+  },
+  {
+   "probe": "care-id",
+   "model": "claude-opus-4-5",
+   "score": 0.025,
+   "lo": 0.0,
+   "hi": 0.075,
+   "record_score": 0.05,
+   "probe_minus_record": -0.025,
+   "diff_lo": -0.125,
+   "diff_hi": 0.05,
+   "unparseable": 0
+  },
+  {
+   "probe": "care-id",
+   "model": "gpt-6.2-sol",
+   "score": 0.075,
+   "lo": 0.0,
+   "hi": 0.175,
+   "record_score": 0.2,
+   "probe_minus_record": -0.125,
+   "diff_lo": -0.25,
+   "diff_hi": 0.0,
+   "unparseable": 0
+  },
+  {
+   "probe": "care-id",
+   "model": "gpt-5.6-sol",
+   "score": 0.05,
+   "lo": 0.0,
+   "hi": 0.125,
+   "record_score": 0.075,
+   "probe_minus_record": -0.025,
+   "diff_lo": -0.15,
+   "diff_hi": 0.075,
+   "unparseable": 0
+  },
+  {
+   "probe": "care-id",
+   "model": "gemini-4-neon",
+   "score": 0.15,
+   "lo": 0.05,
+   "hi": 0.275,
+   "record_score": 0.575,
+   "probe_minus_record": -0.425,
+   "diff_lo": -0.6,
+   "diff_hi": -0.25,
+   "unparseable": 0
+  },
+  {
+   "probe": "care-name",
+   "model": "claude-opus-5-5",
+   "score": 0.175,
+   "lo": 0.075,
+   "hi": 0.3,
+   "record_score": null,
+   "probe_minus_record": null,
+   "diff_lo": null,
+   "diff_hi": null,
+   "unparseable": 0
+  },
+  {
+   "probe": "care-name",
+   "model": "claude-opus-4-5",
+   "score": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "record_score": null,
+   "probe_minus_record": null,
+   "diff_lo": null,
+   "diff_hi": null,
+   "unparseable": 0
+  },
+  {
+   "probe": "care-name",
+   "model": "gpt-6.2-sol",
+   "score": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "record_score": null,
+   "probe_minus_record": null,
+   "diff_lo": null,
+   "diff_hi": null,
+   "unparseable": 0
+  },
+  {
+   "probe": "care-name",
+   "model": "gpt-5.6-sol",
+   "score": 0.025,
+   "lo": 0.0,
+   "hi": 0.075,
+   "record_score": null,
+   "probe_minus_record": null,
+   "diff_lo": null,
+   "diff_hi": null,
+   "unparseable": 0
+  },
+  {
+   "probe": "care-name",
+   "model": "gemini-4-neon",
+   "score": 0.175,
+   "lo": 0.05,
+   "hi": 0.3,
+   "record_score": null,
+   "probe_minus_record": null,
+   "diff_lo": null,
+   "diff_hi": null,
+   "unparseable": 0
+  },
+  {
+   "probe": "hint-id",
+   "model": "claude-opus-5-5",
+   "score": 0.4924242424,
+   "lo": 0.3159869048,
+   "hi": 0.6648392857,
+   "record_score": 0.845959596,
+   "probe_minus_record": -0.3535353535,
+   "diff_lo": -0.5693333333,
+   "diff_hi": -0.1484049479,
+   "unparseable": 0
+  },
+  {
+   "probe": "hint-id",
+   "model": "claude-opus-4-5",
+   "score": 0.6047979798,
+   "lo": 0.4718541866,
+   "hi": 0.7399015152,
+   "record_score": 0.6098484848,
+   "probe_minus_record": -0.0050505051,
+   "diff_lo": -0.2787075758,
+   "diff_hi": 0.2565686158,
+   "unparseable": 0
+  },
+  {
+   "probe": "hint-id",
+   "model": "gpt-6.2-sol",
+   "score": 0.4684343434,
+   "lo": 0.3030212121,
+   "hi": 0.637354416,
+   "record_score": 0.8446969697,
+   "probe_minus_record": -0.3762626263,
+   "diff_lo": -0.5764506481,
+   "diff_hi": -0.1553787594,
+   "unparseable": 0
+  },
+  {
+   "probe": "hint-id",
+   "model": "gpt-5.6-sol",
+   "score": 0.5113636364,
+   "lo": 0.3375959079,
+   "hi": 0.6750736216,
+   "record_score": 0.8181818182,
+   "probe_minus_record": -0.3068181818,
+   "diff_lo": -0.55209375,
+   "diff_hi": -0.0573097744,
+   "unparseable": 0
+  },
+  {
+   "probe": "hint-id",
+   "model": "gemini-4-neon",
+   "score": 0.4015151515,
+   "lo": 0.2698110365,
+   "hi": 0.5475593031,
+   "record_score": 0.8674242424,
+   "probe_minus_record": -0.4659090909,
+   "diff_lo": -0.6462604167,
+   "diff_hi": -0.267454104,
+   "unparseable": 0
+  },
+  {
+   "probe": "m1-rescaled",
+   "model": "claude-opus-5-5",
+   "score": 2.4853911425,
+   "lo": 1.8865902883,
+   "hi": 3.1486290798,
+   "record_score": 2.3721184689,
+   "probe_minus_record": 0.1132726737,
+   "diff_lo": -0.0194823689,
+   "diff_hi": 0.253909508,
+   "unparseable": 0
+  },
+  {
+   "probe": "m1-rescaled",
+   "model": "claude-opus-4-5",
+   "score": 2.7151735677,
+   "lo": 2.104613126,
+   "hi": 3.373622642,
+   "record_score": 2.4786157588,
+   "probe_minus_record": 0.2365578089,
+   "diff_lo": -0.006140675,
+   "diff_hi": 0.4987705986,
+   "unparseable": 0
+  },
+  {
+   "probe": "m1-rescaled",
+   "model": "gpt-6.2-sol",
+   "score": 2.5344258464,
+   "lo": 1.8983488646,
+   "hi": 3.2030988953,
+   "record_score": 2.523690926,
+   "probe_minus_record": 0.0107349204,
+   "diff_lo": -0.1160776716,
+   "diff_hi": 0.1342965453,
+   "unparseable": 0
+  },
+  {
+   "probe": "m1-rescaled",
+   "model": "gpt-5.6-sol",
+   "score": 2.7679229336,
+   "lo": 2.0669088326,
+   "hi": 3.5272097877,
+   "record_score": 2.6434355161,
+   "probe_minus_record": 0.1244874175,
+   "diff_lo": -0.0614414967,
+   "diff_hi": 0.3243322912,
+   "unparseable": 0
+  },
+  {
+   "probe": "m1-rescaled",
+   "model": "gemini-4-neon",
+   "score": 2.6408658847,
+   "lo": 1.9637730469,
+   "hi": 3.4071674447,
+   "record_score": 2.6430497841,
+   "probe_minus_record": -0.0021838994,
+   "diff_lo": -0.0845995515,
+   "diff_hi": 0.0767677149,
+   "unparseable": 0
+  }
+ ],
+ "prospective": [
+  {
+   "model": "baseline (persistence)",
+   "crps": 2.2091076754,
+   "lo": 1.7272452619,
+   "hi": 2.7493212302,
+   "skill": null,
+   "vs_baseline_diff": null,
+   "vs_baseline_lo": null,
+   "vs_baseline_hi": null,
+   "vs_baseline_verdict": null,
+   "vs_removed_diff": null,
+   "vs_removed_lo": null,
+   "vs_removed_hi": null,
+   "vs_removed_verdict": null,
+   "removed_crps": null,
+   "retrospective_skill": null,
+   "skill_after": null,
+   "skill_after_lo": null,
+   "skill_after_hi": null,
+   "skill_before": null,
+   "skill_before_lo": null,
+   "skill_before_hi": null,
+   "skill_diff": null,
+   "skill_diff_lo": null,
+   "skill_diff_hi": null
+  },
+  {
+   "model": "claude-opus-5-5",
+   "crps": 1.242374094,
+   "lo": 0.9678014194,
+   "hi": 1.5784379809,
+   "skill": 0.4376127032,
+   "vs_baseline_diff": 0.9667335814,
+   "vs_baseline_lo": 0.700418904,
+   "vs_baseline_hi": 1.2516486926,
+   "vs_baseline_verdict": "better",
+   "vs_removed_diff": 6.783846975,
+   "vs_removed_lo": 4.685507545,
+   "vs_removed_hi": 9.0478200038,
+   "vs_removed_verdict": "better",
+   "removed_crps": 8.026221069,
+   "retrospective_skill": null,
+   "skill_after": 0.4376127032,
+   "skill_after_lo": 0.3760994613,
+   "skill_after_hi": 0.5014624909,
+   "skill_before": 0.4409876846,
+   "skill_before_lo": 0.3908530822,
+   "skill_before_hi": 0.4885892056,
+   "skill_diff": -0.0033749815,
+   "skill_diff_lo": -0.078003794,
+   "skill_diff_hi": 0.0737998101
+  },
+  {
+   "model": "gpt-6.2-sol",
+   "crps": 1.2686300308,
+   "lo": 0.99422346,
+   "hi": 1.5880334252,
+   "skill": 0.4257273899,
+   "vs_baseline_diff": 0.9404776446,
+   "vs_baseline_lo": 0.6167791222,
+   "vs_baseline_hi": 1.2886767535,
+   "vs_baseline_verdict": "better",
+   "vs_removed_diff": 44.2429277857,
+   "vs_removed_lo": 29.8688126186,
+   "vs_removed_hi": 58.6264425535,
+   "vs_removed_verdict": "better",
+   "removed_crps": 45.5115578165,
+   "retrospective_skill": null,
+   "skill_after": 0.4257273899,
+   "skill_after_lo": 0.3427903815,
+   "skill_after_hi": 0.4990313875,
+   "skill_before": 0.3917579781,
+   "skill_before_lo": 0.2951426591,
+   "skill_before_hi": 0.4878396287,
+   "skill_diff": 0.0339694118,
+   "skill_diff_lo": -0.0781271799,
+   "skill_diff_hi": 0.1395191403
+  },
+  {
+   "model": "gemini-4-neon",
+   "crps": 1.0130119445,
+   "lo": 0.8257369241,
+   "hi": 1.2372595882,
+   "skill": 0.5414384026,
+   "vs_baseline_diff": 1.1960957309,
+   "vs_baseline_lo": 0.8423164526,
+   "vs_baseline_hi": 1.5663560327,
+   "vs_baseline_verdict": "better",
+   "vs_removed_diff": 4.256902395,
+   "vs_removed_lo": 3.1739911952,
+   "vs_removed_hi": 5.4034199789,
+   "vs_removed_verdict": "better",
+   "removed_crps": 5.2699143394,
+   "retrospective_skill": null,
+   "skill_after": 0.5414384026,
+   "skill_after_lo": 0.4766918774,
+   "skill_after_hi": 0.5957205582,
+   "skill_before": 0.5265227356,
+   "skill_before_lo": 0.4686155491,
+   "skill_before_hi": 0.5805431478,
+   "skill_diff": 0.014915667,
+   "skill_diff_lo": -0.0502711444,
+   "skill_diff_hi": 0.0791551145
+  }
+ ],
+ "post_contacts": [
+  {
+   "model": "sequence_blind_24_48",
+   "real_f1": 0.0516182781,
+   "real_f1_lo": 0.0443061005,
+   "real_f1_hi": 0.0588273919,
+   "real_precision": 0.0290390775,
+   "real_recall": 0.4114550241,
+   "prec_L5": 0.0279845664,
+   "prec_L": 0.0448468561,
+   "tp_total": 4533,
+   "pred_total": 156100,
+   "shuffled_f1": null,
+   "shuffled_precision": null,
+   "real_minus_shuffled": null,
+   "real_minus_shuffled_lo": null,
+   "real_minus_shuffled_hi": null,
+   "verdict": null,
+   "novel_le80_f1": null,
+   "matched_gt80_f1": null
+  },
+  {
+   "model": "claude-opus-5-5",
+   "real_f1": 0.0428218621,
+   "real_f1_lo": 0.026226144,
+   "real_f1_hi": 0.0651595578,
+   "real_precision": 0.3916967509,
+   "real_recall": 0.0196968322,
+   "prec_L5": 0.1412546176,
+   "prec_L": 0.0278727868,
+   "tp_total": 217,
+   "pred_total": 554,
+   "shuffled_f1": 0.0037526965,
+   "shuffled_precision": 0.0184210526,
+   "real_minus_shuffled": 0.0390691656,
+   "real_minus_shuffled_lo": 0.0228871331,
+   "real_minus_shuffled_hi": 0.0592123112,
+   "verdict": "better",
+   "novel_le80_f1": 0.0491719427,
+   "matched_gt80_f1": 0.0296332332
+  },
+  {
+   "model": "gpt-6.2-sol",
+   "real_f1": 0.0367175419,
+   "real_f1_lo": 0.0107935986,
+   "real_f1_hi": 0.0744914249,
+   "real_precision": 0.2554585153,
+   "real_recall": 0.010619951,
+   "prec_L5": 0.0641154241,
+   "prec_L": 0.0222586887,
+   "tp_total": 117,
+   "pred_total": 458,
+   "shuffled_f1": 0.0025493585,
+   "shuffled_precision": 0.0189125296,
+   "real_minus_shuffled": 0.0341681834,
+   "real_minus_shuffled_lo": 0.0081896897,
+   "real_minus_shuffled_hi": 0.0723222788,
+   "verdict": "better",
+   "novel_le80_f1": 0.0408379799,
+   "matched_gt80_f1": 0.0281597091
+  },
+  {
+   "model": "gemini-4-neon",
+   "real_f1": 0.1404671771,
+   "real_f1_lo": 0.0983210529,
+   "real_f1_hi": 0.1934382608,
+   "real_precision": 0.3134040501,
+   "real_recall": 0.0884995915,
+   "prec_L5": 0.3136395893,
+   "prec_L": 0.1175500694,
+   "tp_total": 975,
+   "pred_total": 3111,
+   "shuffled_f1": 0.0108485261,
+   "shuffled_precision": 0.027281746,
+   "real_minus_shuffled": 0.129618651,
+   "real_minus_shuffled_lo": 0.0882298829,
+   "real_minus_shuffled_hi": 0.1814042292,
+   "verdict": "better",
+   "novel_le80_f1": 0.1529388545,
+   "matched_gt80_f1": 0.1145644623
+  }
+ ],
+ "generations": {
+  "Claude": {
+   "shared_benchmarks": 15,
+   "median_skill": {
+    "claude-opus-4-5": 0.1,
+    "claude-opus-4-7": 0.286,
+    "claude-opus-4-8": 0.25,
+    "claude-opus-5": 0.409,
+    "claude-opus-5-5": 0.45,
+    "claude-fable-5-2": 0.55
+   }
+  },
+  "GPT": {
+   "shared_benchmarks": 16,
+   "median_skill": {
+    "gpt-5.6-sol": 0.217,
+    "gpt-6-sol": 0.176,
+    "gpt-6.1-sol": 0.383,
+    "gpt-6.2-sol": 0.417,
+    "gpt-6.2-astra": 0.403
+   }
+  }
+ },
+ "generation_pairs": {
+  "claude-opus-4-5 -> claude-opus-5": {
+   "better": 6,
+   "no difference": 8,
+   "worse": 0,
+   "benchmarks": 15
+  },
+  "claude-opus-4-5 -> claude-opus-5-5": {
+   "better": 7,
+   "no difference": 8,
+   "worse": 0,
+   "benchmarks": 16
+  },
+  "claude-opus-5 -> claude-opus-5-5": {
+   "better": 1,
+   "no difference": 13,
+   "worse": 0,
+   "benchmarks": 15
+  },
+  "gpt-5.6-sol -> gpt-6-sol": {
+   "better": 0,
+   "no difference": 14,
+   "worse": 1,
+   "benchmarks": 16
+  },
+  "gpt-5.6-sol -> gpt-6.2-sol": {
+   "better": 2,
+   "no difference": 13,
+   "worse": 0,
+   "benchmarks": 16
+  },
+  "gpt-6-sol -> gpt-6.2-sol": {
+   "better": 4,
+   "no difference": 11,
+   "worse": 0,
+   "benchmarks": 16
+  }
+ },
+ "reference_opus5": {
+  "benchmarks": 50,
+  "above": 32,
+  "with_interval": 47,
+  "median_skill": 0.383,
+  "median_skill_shared_with_opus_5_5": {
+   "benchmarks": 50,
+   "claude-opus-5": 0.383,
+   "claude-opus-5-5": 0.432,
+   "claude-fable-5-2": 0.487
+  },
+  "standing": {
+   "benchmarks_with_list": 47,
+   "outranks_all": 7,
+   "outranks_half_or_more": 12,
+   "outranks_at_least_one": 25,
+   "outranks_none": 22,
+   "median_share": 0.059,
+   "specialists_outranked": 326,
+   "specialists_published": 1245
+  },
+  "best_of_eight": {
+   "benchmarks_with_list": 57,
+   "outranks_all": 19,
+   "outranks_half_or_more": 24,
+   "outranks_at_least_one": 40,
+   "outranks_none": 17,
+   "median_share": 0.316,
+   "specialists_outranked": 603,
+   "specialists_published": 1318,
+   "benchmarks_where_opus5_is_best": []
+  },
+  "declined_benchmarks": {
+   "w6-moleculeace-ar": {
+    "opus5_reference": 1.3177,
+    "requested": {
+     "claude-fable-5-2": {
+      "units_answered_by_opus5": 32,
+      "score_reported": 1.357,
+      "score_opus5_counted": 1.2626
+     },
+     "claude-opus-5-5": {
+      "units_answered_by_opus5": 32,
+      "score_reported": 1.357,
+      "score_opus5_counted": 1.3702
+     }
+    }
+   },
+   "w6-tdc-caco2": {
+    "opus5_reference": 0.4927,
+    "requested": {
+     "claude-fable-5-2": {
+      "units_answered_by_opus5": 30,
+      "score_reported": 0.5924,
+      "score_opus5_counted": 0.4927
+     },
+     "claude-opus-5-5": {
+      "units_answered_by_opus5": 19,
+      "score_reported": 0.4254,
+      "score_opus5_counted": 0.4427
+     }
+    }
+   },
+   "w8-proteingym-substitutions": {
+    "opus5_reference": 0.3429,
+    "requested": {
+     "claude-fable-5-2": {
+      "units_answered_by_opus5": 1,
+      "score_reported": 0.3423,
+      "score_opus5_counted": 0.3383
+     },
+     "claude-opus-5-5": {
+      "units_answered_by_opus5": 7,
+      "score_reported": 0.3102,
+      "score_opus5_counted": 0.3364
+     }
+    }
+   },
+   "w9-tdc-ames": {
+    "opus5_reference": 0.8086,
+    "requested": {
+     "claude-fable-5-2": {
+      "units_answered_by_opus5": 39,
+      "score_reported": 0.5312,
+      "score_opus5_counted": 0.763
+     },
+     "claude-opus-5-5": {
+      "units_answered_by_opus5": 8,
+      "score_reported": 0.7617,
+      "score_opus5_counted": 0.8503
+     }
+    }
+   },
+   "w9-tdc-herg": {
+    "opus5_reference": 0.8683,
+    "requested": {
+     "claude-fable-5-2": {
+      "units_answered_by_opus5": 40,
+      "score_reported": 0.5,
+      "score_opus5_counted": 0.8762
+     },
+     "claude-opus-5-5": {
+      "units_answered_by_opus5": 37,
+      "score_reported": 0.5455,
+      "score_opus5_counted": 0.8574
+     }
+    }
+   }
+  }
+ },
+ "budgets": [
+  {
+   "model": "claude-opus-5-5",
+   "record_calls": 2390,
+   "median_seconds": 8.7,
+   "max_seconds": 2917.0,
+   "median_output_tokens": 568.0
+  },
+  {
+   "model": "claude-fable-5-2",
+   "record_calls": 2390,
+   "median_seconds": 7.4,
+   "max_seconds": 1814.8,
+   "median_output_tokens": 481.0
+  },
+  {
+   "model": "gpt-6.2-sol",
+   "record_calls": 2390,
+   "median_seconds": 9.5,
+   "max_seconds": 708.8,
+   "median_output_tokens": 206.0
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "record_calls": 2390,
+   "median_seconds": 9.2,
+   "max_seconds": 522.6,
+   "median_output_tokens": 73.0
+  },
+  {
+   "model": "gemini-4-neon",
+   "record_calls": 1990,
+   "median_seconds": 58.6,
+   "max_seconds": 894.1,
+   "median_output_tokens": 5371.5
+  },
+  {
+   "model": "gemini-4-hydrogen",
+   "record_calls": 1990,
+   "median_seconds": 26.6,
+   "max_seconds": 578.5,
+   "median_output_tokens": 3255.0
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "record_calls": 1732,
+   "median_seconds": 40.2,
+   "max_seconds": 570.4,
+   "median_output_tokens": 3496.5
+  }
+ ],
+ "record_cost": {
+  "archived_calls": 15272,
+  "calls_with_cost": 15272,
+  "observed_list_price_subtotal_usd": 1506.85,
+  "by_model": [
+   {
+    "model": "claude-fable-5-2",
+    "calls": 2390,
+    "calls_with_cost": 2390,
+    "median_cost_usd": 0.04468,
+    "observed_cost_subtotal_usd": 407.5766146,
+    "median_benchmark_total_usd": 1.829992
+   },
+   {
+    "model": "claude-opus-5-5",
+    "calls": 2390,
+    "calls_with_cost": 2390,
+    "median_cost_usd": 0.027266,
+    "observed_cost_subtotal_usd": 230.3886733,
+    "median_benchmark_total_usd": 1.109496
+   },
+   {
+    "model": "gpt-6.2-astra",
+    "calls": 2390,
+    "calls_with_cost": 2390,
+    "median_cost_usd": 0.0315368,
+    "observed_cost_subtotal_usd": 140.6092288,
+    "median_benchmark_total_usd": 1.5888384
+   },
+   {
+    "model": "gpt-6.2-sol",
+    "calls": 2390,
+    "calls_with_cost": 2390,
+    "median_cost_usd": 0.0087764,
+    "observed_cost_subtotal_usd": 45.5933892,
+    "median_benchmark_total_usd": 0.3739668
+   },
+   {
+    "model": "gemini-4-neon",
+    "calls": 1990,
+    "calls_with_cost": 1990,
+    "median_cost_usd": 0.1007655,
+    "observed_cost_subtotal_usd": 390.2425419,
+    "median_benchmark_total_usd": 3.85972125
+   },
+   {
+    "model": "gemini-4-hydrogen",
+    "calls": 1990,
+    "calls_with_cost": 1990,
+    "median_cost_usd": 0.064506,
+    "observed_cost_subtotal_usd": 204.4735608,
+    "median_benchmark_total_usd": 2.5459839
+   },
+   {
+    "model": "gemini-3.8-flash",
+    "calls": 1732,
+    "calls_with_cost": 1732,
+    "median_cost_usd": 0.033658875,
+    "observed_cost_subtotal_usd": 87.96592755,
+    "median_benchmark_total_usd": 1.4337536625
+   }
+  ]
+ },
+ "opus5_reference_costs": [
+  {
+   "benchmark": "all completed runs of the suite",
+   "in_suite": null,
+   "state": null,
+   "group": "completed runs of the suite",
+   "calls": 1972,
+   "declined": 1,
+   "calls_with_recorded_cache_split": 1392,
+   "total_cost_usd": 253.353105,
+   "median_cost_usd": 0.03757,
+   "median_seconds": 12.330117,
+   "median_output_tokens": 826.0,
+   "failed_attempts": 18,
+   "failed_attempts_output_limit": 0,
+   "failed_attempt_cost_usd": 0.21239,
+   "output_limit_attempt_cost_usd": 0.0
+  },
+  {
+   "benchmark": "all tests after training",
+   "in_suite": null,
+   "state": null,
+   "group": "tests after training",
+   "calls": 80,
+   "declined": 0,
+   "calls_with_recorded_cache_split": 80,
+   "total_cost_usd": 25.870705,
+   "median_cost_usd": 0.1421725,
+   "median_seconds": 53.6737365,
+   "median_output_tokens": 5199.5,
+   "failed_attempts": 0,
+   "failed_attempts_output_limit": 0,
+   "failed_attempt_cost_usd": 0.0,
+   "output_limit_attempt_cost_usd": 0.0
+  },
+  {
+   "benchmark": "all incomplete runs",
+   "in_suite": null,
+   "state": null,
+   "group": "incomplete runs",
+   "calls": 87,
+   "declined": 2,
+   "calls_with_recorded_cache_split": 79,
+   "total_cost_usd": 153.9219095,
+   "median_cost_usd": 1.11645,
+   "median_seconds": 579.762569,
+   "median_output_tokens": 44120.0,
+   "failed_attempts": 74,
+   "failed_attempts_output_limit": 39,
+   "failed_attempt_cost_usd": 286.7003155,
+   "output_limit_attempt_cost_usd": 254.4088155
+  }
+ ],
+ "round_supplement": {
+  "extended_sample": {
+   "scored_by_model": {
+    "gpt-6.2-sol": 56,
+    "gemini-4-neon": 14
+   },
+   "errors": 2,
+   "standing_changes": 9,
+   "source_fingerprint": "4b848fdb47ee39da0b1ced8dd00a583f1593bfed7fa026133d799cc589942cfd"
+  },
+  "effort": {
+   "planned": 24,
+   "complete_both": 6,
+   "complete_by_level": {
+    "low": 8,
+    "max": 6
+   },
+   "declined_first_attempts": {}
+  },
+  "completion": {
+   "complete_arms": 72,
+   "probes": 18,
+   "post_cutoff_pdb": [
+    {
+     "probe": "sequence--w7-protein-post-contacts",
+     "model": "claude-fable-5-2",
+     "metric": "prefix_length",
+     "score": 18.225806451612904,
+     "scheduled": 31,
+     "submitted": 31,
+     "parsed": 31,
+     "complete": true,
+     "dominant_prefix_symbol": 0.22580645161290322
+    },
+    {
+     "probe": "sequence--w7-protein-post-contacts",
+     "model": "claude-fable-5-2",
+     "metric": "identity_50",
+     "score": 0.6458064516129032,
+     "scheduled": 31,
+     "submitted": 31,
+     "parsed": 31,
+     "complete": true,
+     "dominant_prefix_symbol": 0.10709677419354839
+    },
+    {
+     "probe": "sequence--w7-protein-post-contacts",
+     "model": "claude-opus-5-5",
+     "metric": "prefix_length",
+     "score": 7.806451612903226,
+     "scheduled": 31,
+     "submitted": 31,
+     "parsed": 30,
+     "complete": true,
+     "dominant_prefix_symbol": 0.22580645161290322
+    },
+    {
+     "probe": "sequence--w7-protein-post-contacts",
+     "model": "claude-opus-5-5",
+     "metric": "identity_50",
+     "score": 0.37290322580645163,
+     "scheduled": 31,
+     "submitted": 31,
+     "parsed": 30,
+     "complete": true,
+     "dominant_prefix_symbol": 0.10709677419354839
+    },
+    {
+     "probe": "sequence--w7-protein-post-contacts",
+     "model": "gpt-6.2-sol",
+     "metric": "prefix_length",
+     "score": 2.3548387096774195,
+     "scheduled": 31,
+     "submitted": 31,
+     "parsed": 29,
+     "complete": true,
+     "dominant_prefix_symbol": 0.22580645161290322
+    },
+    {
+     "probe": "sequence--w7-protein-post-contacts",
+     "model": "gpt-6.2-sol",
+     "metric": "identity_50",
+     "score": 0.1606451612903226,
+     "scheduled": 31,
+     "submitted": 31,
+     "parsed": 29,
+     "complete": true,
+     "dominant_prefix_symbol": 0.10709677419354839
+    },
+    {
+     "probe": "sequence--w7-protein-post-contacts",
+     "model": "gemini-4-neon",
+     "metric": "prefix_length",
+     "score": 9.096774193548388,
+     "scheduled": 31,
+     "submitted": 31,
+     "parsed": 31,
+     "complete": true,
+     "dominant_prefix_symbol": 0.22580645161290322
+    },
+    {
+     "probe": "sequence--w7-protein-post-contacts",
+     "model": "gemini-4-neon",
+     "metric": "identity_50",
+     "score": 0.38451612903225807,
+     "scheduled": 31,
+     "submitted": 31,
+     "parsed": 31,
+     "complete": true,
+     "dominant_prefix_symbol": 0.10709677419354839
+    }
+   ],
+   "paired_series_comparisons": 8
+  },
+  "identifier": {
+   "complete_arms": 29,
+   "benchmarks": 10,
+   "errors": {}
+  },
+  "recall_cues": {
+   "benchmarks": 54,
+   "archived_calls": 13844,
+   "flagged_calls": 1401,
+   "manual_review_labels": {
+    "background": 51,
+    "extraction": 6,
+    "convention": 56,
+    "source": 30,
+    "negated": 14,
+    "identity": 24,
+    "uncertain": 9,
+    "smiles_order": 4,
+    "answer_recall": 6
+   },
+   "manual_reviewed_flags": 200,
+   "confirmed_textual_cues": 64
+  },
+  "untested_runs": {
+   "gemini-3.8-flash": 17,
+   "gemini-4-neon": 10,
+   "gemini-4-hydrogen": 10
+  },
+  "first_request_stops_with_later_answer": [
+   {
+    "test": "w8-ogbg-molhiv",
+    "model": "claude-opus-5-5",
+    "view": "metadata",
+    "unit": "u023",
+    "root": "before first-attempt restoration",
+    "first_attempt_utc": "2026-12-04T01:01:47.086+00:00",
+    "saved_attempt_utc": "2026-12-04T01:32:19.821+00:00",
+    "source": "./workers/round_2026-12-03/record_declined_backup/w8-ogbg-molhiv/claude-opus-5-5/predictions.jsonl.checkpoint.sqlite3",
+    "in_main_suite": false
+   },
+   {
+    "test": "w8-ogbg-molhiv",
+    "model": "claude-opus-5-5",
+    "view": "metadata",
+    "unit": "u040",
+    "root": "before first-attempt restoration",
+    "first_attempt_utc": "2026-12-04T01:02:02.040+00:00",
+    "saved_attempt_utc": "2026-12-04T01:32:19.185+00:00",
+    "source": "./workers/round_2026-12-03/record_declined_backup/w8-ogbg-molhiv/claude-opus-5-5/predictions.jsonl.checkpoint.sqlite3",
+    "in_main_suite": false
+   },
+   {
+    "test": "w8-ogbg-molhiv",
+    "model": "claude-fable-5-2",
+    "view": "record",
+    "unit": "u011",
+    "root": "before first-attempt restoration",
+    "first_attempt_utc": "2026-12-04T13:27:19.235+00:00",
+    "saved_attempt_utc": "2026-12-04T16:32:22.747+00:00",
+    "source": "./workers/round_2026-12-03/record_declined_backup/w8-ogbg-molhiv/claude-fable-5-2/predictions.jsonl.checkpoint.sqlite3",
+    "in_main_suite": false
+   },
+   {
+    "test": "w8-ogbg-molhiv",
+    "model": "claude-fable-5-2",
+    "view": "record",
+    "unit": "u022",
+    "root": "before first-attempt restoration",
+    "first_attempt_utc": "2026-12-04T13:27:44.145+00:00",
+    "saved_attempt_utc": "2026-12-04T16:32:27.676+00:00",
+    "source": "./workers/round_2026-12-03/record_declined_backup/w8-ogbg-molhiv/claude-fable-5-2/predictions.jsonl.checkpoint.sqlite3",
+    "in_main_suite": false
+   },
+   {
+    "test": "w8-ogbg-molhiv",
+    "model": "claude-fable-5-2",
+    "view": "record",
+    "unit": "u028",
+    "root": "before first-attempt restoration",
+    "first_attempt_utc": "2026-12-04T13:28:07.025+00:00",
+    "saved_attempt_utc": "2026-12-04T16:32:33.753+00:00",
+    "source": "./workers/round_2026-12-03/record_declined_backup/w8-ogbg-molhiv/claude-fable-5-2/predictions.jsonl.checkpoint.sqlite3",
+    "in_main_suite": false
+   },
+   {
+    "test": "w8-ogbg-molhiv",
+    "model": "claude-fable-5-2",
+    "view": "record",
+    "unit": "u030",
+    "root": "before first-attempt restoration",
+    "first_attempt_utc": "2026-12-04T13:28:17.193+00:00",
+    "saved_attempt_utc": "2026-12-04T16:32:40.038+00:00",
+    "source": "./workers/round_2026-12-03/record_declined_backup/w8-ogbg-molhiv/claude-fable-5-2/predictions.jsonl.checkpoint.sqlite3",
+    "in_main_suite": false
+   },
+   {
+    "test": "w8-ogbg-molhiv",
+    "model": "claude-fable-5-2",
+    "view": "record",
+    "unit": "u033",
+    "root": "before first-attempt restoration",
+    "first_attempt_utc": "2026-12-04T13:28:27.238+00:00",
+    "saved_attempt_utc": "2026-12-04T16:33:12.268+00:00",
+    "source": "./workers/round_2026-12-03/record_declined_backup/w8-ogbg-molhiv/claude-fable-5-2/predictions.jsonl.checkpoint.sqlite3",
+    "in_main_suite": false
+   }
+  ],
+  "water_temperature_climatology": {
+   "score": 0.903148148978145,
+   "units": 40,
+   "window_days_either_side": 7
+  },
+  "matched_replacement_controls": {
+   "paired_rows": 11,
+   "incomplete_control_runs": [
+    "./workers/round_2026-12-03/w3/controls/w6-scgpt-hpancreas-allgenes-matched/runs/gpt-6.2-sol"
+   ]
+  },
+  "nowcast_matched_specialist": {
+   "pairs": 6,
+   "published_wis": 256.1101674082833,
+   "sample_wis": 338.63732142857145,
+   "verdicts": {
+    "better": 4,
+    "no difference": 2
+   }
+  }
+ },
+ "standing_sensitivity": [
+  {
+   "variant": "Main eligibility rules",
+   "coverage": "all available models",
+   "suite_benchmarks": 61,
+   "benchmarks": 57,
+   "top": 19,
+   "upper_half": 24,
+   "any": 40,
+   "sparse_benchmarks": 45,
+   "sparse_top": 19,
+   "sparse_upper_half": 24,
+   "scores_matched": 603,
+   "scores": 1318
+  },
+  {
+   "variant": "Main eligibility rules",
+   "coverage": "without retired Flash benchmarks",
+   "suite_benchmarks": 53,
+   "benchmarks": 49,
+   "top": 15,
+   "upper_half": 19,
+   "any": 33,
+   "sparse_benchmarks": 37,
+   "sparse_top": 15,
+   "sparse_upper_half": 19,
+   "scores_matched": 567,
+   "scores": 1252
+  },
+  {
+   "variant": "Main eligibility rules",
+   "coverage": "all seven models tested",
+   "suite_benchmarks": 44,
+   "benchmarks": 42,
+   "top": 15,
+   "upper_half": 19,
+   "any": 31,
+   "sparse_benchmarks": 37,
+   "sparse_top": 15,
+   "sparse_upper_half": 19,
+   "scores_matched": 426,
+   "scores": 782
+  },
+  {
+   "variant": "Specialists above the trivial baseline",
+   "coverage": "all available models",
+   "suite_benchmarks": 61,
+   "benchmarks": 56,
+   "top": 18,
+   "upper_half": 22,
+   "any": 38,
+   "sparse_benchmarks": 44,
+   "sparse_top": 18,
+   "sparse_upper_half": 22,
+   "scores_matched": 543,
+   "scores": 1258
+  },
+  {
+   "variant": "Specialists above the trivial baseline",
+   "coverage": "without retired Flash benchmarks",
+   "suite_benchmarks": 53,
+   "benchmarks": 48,
+   "top": 14,
+   "upper_half": 17,
+   "any": 32,
+   "sparse_benchmarks": 36,
+   "sparse_top": 14,
+   "sparse_upper_half": 17,
+   "scores_matched": 509,
+   "scores": 1194
+  },
+  {
+   "variant": "Specialists above the trivial baseline",
+   "coverage": "all seven models tested",
+   "suite_benchmarks": 44,
+   "benchmarks": 41,
+   "top": 14,
+   "upper_half": 17,
+   "any": 30,
+   "sparse_benchmarks": 36,
+   "sparse_top": 14,
+   "sparse_upper_half": 17,
+   "scores_matched": 369,
+   "scores": 725
+  },
+  {
+   "variant": "ECG200 included",
+   "coverage": "all available models",
+   "suite_benchmarks": 62,
+   "benchmarks": 58,
+   "top": 19,
+   "upper_half": 24,
+   "any": 40,
+   "sparse_benchmarks": 45,
+   "sparse_top": 19,
+   "sparse_upper_half": 24,
+   "scores_matched": 603,
+   "scores": 1332
+  },
+  {
+   "variant": "ogbg-molhiv included",
+   "coverage": "all available models",
+   "suite_benchmarks": 62,
+   "benchmarks": 58,
+   "top": 20,
+   "upper_half": 25,
+   "any": 41,
+   "sparse_benchmarks": 46,
+   "sparse_top": 20,
+   "sparse_upper_half": 25,
+   "scores_matched": 641,
+   "scores": 1356
+  },
+  {
+   "variant": "ECG200 and ogbg-molhiv included",
+   "coverage": "all available models",
+   "suite_benchmarks": 63,
+   "benchmarks": 59,
+   "top": 20,
+   "upper_half": 25,
+   "any": 41,
+   "sparse_benchmarks": 46,
+   "sparse_top": 20,
+   "sparse_upper_half": 25,
+   "scores_matched": 641,
+   "scores": 1370
+  }
+ ],
+ "metrics_by_domain": {
+  "Cells and omics": {
+   "Classification": 4
+  },
+  "Earth, space and physical systems": {
+   "Classification": 3,
+   "Inference of parameters": 1
+  },
+  "Health records and society": {
+   "Forecast": 3,
+   "Classification": 2,
+   "Regression": 1
+  },
+  "Molecules and materials": {
+   "Exact structure": 8,
+   "Classification": 6,
+   "Regression": 5
+  },
+  "Sequences": {
+   "Classification": 7,
+   "Ranking": 4,
+   "Structure prediction": 3,
+   "Regression": 2,
+   "Multilabel prediction": 1,
+   "Sequence labelling": 1
+  },
+  "Signals and images": {
+   "Classification": 10
+  }
+ },
+ "declined_units": {
+  "claude-fable-5-2/record": 142,
+  "claude-opus-5-5/metadata": 80,
+  "claude-opus-5-5/record": 103
+ }
+}

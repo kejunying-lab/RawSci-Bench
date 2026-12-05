@@ -1,0 +1,2507 @@
+{
+  "seed": 20261123,
+  "task_id": "w8-uspto-mit",
+  "units": {
+    "u001": {
+      "meta": {},
+      "source_id": "patent-reaction-01928",
+      "target": "Oc1cc2c3c(sc2c(Cl)c1Cl)CCCC3"
+    },
+    "u002": {
+      "meta": {},
+      "source_id": "patent-reaction-02945",
+      "target": "CC1(C)OCC(CON2C(=O)c3ccccc3C2=O)O1"
+    },
+    "u003": {
+      "meta": {},
+      "source_id": "patent-reaction-03305",
+      "target": "CC(C)(C)NS(=O)(=O)c1ccc(-c2cn(-c3cc(C(F)(F)F)cc(-c4ccc(C(F)(F)F)cc4)n3)cn2)s1"
+    },
+    "u004": {
+      "meta": {},
+      "source_id": "patent-reaction-03480",
+      "target": "COC(=O)C1CCOc2cc(Oc3ccc(C(=O)NCCc4ccc(Cl)cc4)cc3)c(C#N)cc21"
+    },
+    "u005": {
+      "meta": {},
+      "source_id": "patent-reaction-03979",
+      "target": "NC1CC2CC2(c2ccc(Cl)c(Cl)c2)C1"
+    },
+    "u006": {
+      "meta": {},
+      "source_id": "patent-reaction-04840",
+      "target": "CC(CCOS(C)(=O)=O)=C(F)F"
+    },
+    "u007": {
+      "meta": {},
+      "source_id": "patent-reaction-05821",
+      "target": "CC(=O)Nc1nc(CCc2ccc(NC(=S)NC(=O)c3ccccc3)cc2)cs1"
+    },
+    "u008": {
+      "meta": {},
+      "source_id": "patent-reaction-06614",
+      "target": "O=C(NCC12CC3CC(CC(C3)C1)C2)c1cc(NCCNCC(O)c2ccccc2)ccc1Cl"
+    },
+    "u009": {
+      "meta": {},
+      "source_id": "patent-reaction-07258",
+      "target": "OC(CCOCc1ccccc1)COC(c1ccccc1)(c1ccccc1)c1ccccc1"
+    },
+    "u010": {
+      "meta": {},
+      "source_id": "patent-reaction-07476",
+      "target": "N#Cc1cccc(COc2ccc(Cl)c([N+](=O)[O-])c2)c1"
+    },
+    "u011": {
+      "meta": {},
+      "source_id": "patent-reaction-10481",
+      "target": "CCN1C(=O)C(C)(C)c2cc3[nH]c(-c4n[nH]cc4NC(=O)C(C)(C)C)nc3cc21"
+    },
+    "u012": {
+      "meta": {},
+      "source_id": "patent-reaction-11364",
+      "target": "C=CCOc1ccc(Br)cc1[N+](=O)[O-]"
+    },
+    "u013": {
+      "meta": {},
+      "source_id": "patent-reaction-12183",
+      "target": "CC(C)c1ccc(Nc2nc3ccccc3[nH]2)cc1"
+    },
+    "u014": {
+      "meta": {},
+      "source_id": "patent-reaction-12839",
+      "target": "CCOc1ncc(C)c2c1C(c1cccc3c(=O)cc(C)oc13)C(C(=O)O)=C(C)N2"
+    },
+    "u015": {
+      "meta": {},
+      "source_id": "patent-reaction-15419",
+      "target": "CN(C)C1(Cc2ccccc2)CCC(O)(c2cc3ccccc3n2C)CC1"
+    },
+    "u016": {
+      "meta": {},
+      "source_id": "patent-reaction-17804",
+      "target": "COc1cc(N)ccc1C(O)c1cc(C)ccn1"
+    },
+    "u017": {
+      "meta": {},
+      "source_id": "patent-reaction-17837",
+      "target": "FC(F)(F)c1cccc(-n2ccc3ccc(Cl)cc32)c1"
+    },
+    "u018": {
+      "meta": {},
+      "source_id": "patent-reaction-18477",
+      "target": "N#CC1(NC(=O)C2CC(S(=O)(=O)c3ccccc3Cl)CN2Cc2ccncc2)CC1"
+    },
+    "u019": {
+      "meta": {},
+      "source_id": "patent-reaction-21083",
+      "target": "COc1ccc(COc2nccnc2N2CCNCC2)cc1"
+    },
+    "u020": {
+      "meta": {},
+      "source_id": "patent-reaction-21410",
+      "target": "COc1ccc(CN2C(=O)C(CC(=O)OC(C)(C)C)Cc3ccccc32)cc1"
+    },
+    "u021": {
+      "meta": {},
+      "source_id": "patent-reaction-22423",
+      "target": "CCCC1CC(C(=O)OCC)(C(=O)OCC)C1"
+    },
+    "u022": {
+      "meta": {},
+      "source_id": "patent-reaction-24238",
+      "target": "Cc1cc(N2CCN(C(=O)Nc3ccc(F)cc3)CC2)c2ccc(Cl)cc2n1"
+    },
+    "u023": {
+      "meta": {},
+      "source_id": "patent-reaction-24735",
+      "target": "CCCCOCCOc1ccc(-c2ccc3c(c2)C=C(C(=O)Nc2ccc(S(=O)Cc4ccccn4)nc2)CCN3CC(C)C)cc1"
+    },
+    "u024": {
+      "meta": {},
+      "source_id": "patent-reaction-25470",
+      "target": "CCOC(=O)c1cnc(N(Cc2ccc(OC)cc2)c2ccc(N3CCOCC3)nc2)cc1NC(=O)C(F)(F)F"
+    },
+    "u025": {
+      "meta": {},
+      "source_id": "patent-reaction-25786",
+      "target": "O=C(O)Cn1ccc2ccc(N3CCn4c(c(Cl)c5ccccc54)C3=O)cc21"
+    },
+    "u026": {
+      "meta": {},
+      "source_id": "patent-reaction-26502",
+      "target": "CC(C)(C)CCC(C)(C(=O)O)c1ccccc1"
+    },
+    "u027": {
+      "meta": {},
+      "source_id": "patent-reaction-26854",
+      "target": "CC(C)(C)OC(=O)N1CCC(NC(=O)C2CC(O)CN2C(=O)OCc2ccc([N+](=O)[O-])cc2)C1"
+    },
+    "u028": {
+      "meta": {},
+      "source_id": "patent-reaction-27468",
+      "target": "FC(F)(F)c1ccc(C#CCCI)cc1"
+    },
+    "u029": {
+      "meta": {},
+      "source_id": "patent-reaction-27821",
+      "target": "CN1C(c2ccccc2)=CSC1=C(C#N)C(=O)c1c(Cl)nn(C)c1Cl"
+    },
+    "u030": {
+      "meta": {},
+      "source_id": "patent-reaction-30584",
+      "target": "Nc1cc(F)c(C=O)c(F)c1"
+    },
+    "u031": {
+      "meta": {},
+      "source_id": "patent-reaction-30877",
+      "target": "N#Cc1ccc(N(Cc2cc(F)cc(F)c2)c2cncnc2)cc1"
+    },
+    "u032": {
+      "meta": {},
+      "source_id": "patent-reaction-31275",
+      "target": "CCOC(=O)CN1C(=O)C(C)(C)OCC1c1cc(F)cc(F)c1"
+    },
+    "u033": {
+      "meta": {},
+      "source_id": "patent-reaction-32366",
+      "target": "FC(F)(F)Oc1ccc(OC2CCNCC2)cc1"
+    },
+    "u034": {
+      "meta": {},
+      "source_id": "patent-reaction-33989",
+      "target": "CCOC(=O)Nc1ccc2[nH]cc(C3=CCN(CC)CC3)c2n1"
+    },
+    "u035": {
+      "meta": {},
+      "source_id": "patent-reaction-35346",
+      "target": "COc1c(C)c2c(c(OCOC(C)OC)c1CC=C(C)CBr)C(=O)OC2"
+    },
+    "u036": {
+      "meta": {},
+      "source_id": "patent-reaction-36732",
+      "target": "CC(Nc1cc(C2=CCN(S(C)(=O)=O)CC2)cc(Cl)n1)c1ccc(F)cc1"
+    },
+    "u037": {
+      "meta": {},
+      "source_id": "patent-reaction-37045",
+      "target": "COC(=O)c1ccc(OCCCc2ccc(C=CCCCOc3ccccc3)cc2)c(C(=O)NC2CCCC(C(=O)OC)C2)c1"
+    },
+    "u038": {
+      "meta": {},
+      "source_id": "patent-reaction-37731",
+      "target": "Cn1cc(C(=O)O)c(=O)c2cc3cc(F)c(N4CCNC(c5ccccc5)C4)c(F)c3nc21"
+    },
+    "u039": {
+      "meta": {},
+      "source_id": "patent-reaction-38165",
+      "target": "OCc1cncc(-c2ccccc2)c1"
+    },
+    "u040": {
+      "meta": {},
+      "source_id": "patent-reaction-38641",
+      "target": "Cc1cc(Br)cc(-c2ccc3c(c2)C(C)(C)OC(=O)N3)c1"
+    },
+    "u041": {
+      "meta": {},
+      "source_id": "patent-reaction-00121",
+      "target": "COc1cncc(Br)c1"
+    },
+    "u042": {
+      "meta": {},
+      "source_id": "patent-reaction-00229",
+      "target": "O=C(C1CC(c2cccc(C(F)(F)F)c2)=NO1)N1CCC(NC2CCC(O)(c3ccccn3)CC2)C1"
+    },
+    "u043": {
+      "meta": {},
+      "source_id": "patent-reaction-00436",
+      "target": "Nc1nccc(NCCNc2cc(-c3ccccc3)nc(N)n2)n1"
+    },
+    "u044": {
+      "meta": {},
+      "source_id": "patent-reaction-00527",
+      "target": "Nc1ccc(CCNC(=O)c2cc(O)c(O)c(O)c2)cc1"
+    },
+    "u045": {
+      "meta": {},
+      "source_id": "patent-reaction-00715",
+      "target": "CC(Nc1nc(Nc2cc(C3CC3)[nH]n2)c(F)cc1CN1CCOCC1)c1ccc(F)cc1"
+    },
+    "u046": {
+      "meta": {},
+      "source_id": "patent-reaction-00771",
+      "target": "CC(CO)CCCCOCc1ccccc1"
+    },
+    "u047": {
+      "meta": {},
+      "source_id": "patent-reaction-00965",
+      "target": "CC(C)(C)C(NS(=O)(=O)c1ccc(Oc2ccc(Cl)cc2)cc1)C(=O)O"
+    },
+    "u048": {
+      "meta": {},
+      "source_id": "patent-reaction-00981",
+      "target": "COC(=O)CC(c1ccc(Cl)cc1)C1CC1"
+    },
+    "u049": {
+      "meta": {},
+      "source_id": "patent-reaction-01157",
+      "target": "O=S(=O)(c1ccc2ccccc2c1)N1CCN(c2ccc(F)cc2F)CC1"
+    },
+    "u050": {
+      "meta": {},
+      "source_id": "patent-reaction-01264",
+      "target": "O=C1CCCC(CCl)O1"
+    },
+    "u051": {
+      "meta": {},
+      "source_id": "patent-reaction-01379",
+      "target": "O=C(CC(Cc1ccccc1)C(=O)NC(Cc1c[nH]cn1)C(=O)O)c1ccco1"
+    },
+    "u052": {
+      "meta": {},
+      "source_id": "patent-reaction-01434",
+      "target": "CN1CCC(Sc2ccccc2)C(C#N)C1"
+    },
+    "u053": {
+      "meta": {},
+      "source_id": "patent-reaction-01481",
+      "target": "COc1ccc2c(c1)CCN(C(C)C)C2Cc1ccc(OCc2ccccc2)cc1"
+    },
+    "u054": {
+      "meta": {},
+      "source_id": "patent-reaction-01588",
+      "target": "COc1ccccc1-c1cn(S(=O)(=O)c2ccc(C)cc2)c2ncc(-c3cc(F)c(N)c(C(=O)O)c3)cc12"
+    },
+    "u055": {
+      "meta": {},
+      "source_id": "patent-reaction-01651",
+      "target": "O=C(Nc1ccc(Br)cc1F)C1CCCN1C(=O)Cc1ccccc1"
+    },
+    "u056": {
+      "meta": {},
+      "source_id": "patent-reaction-01690",
+      "target": "O=S(=O)(Nc1cc(SC2COC(c3ccccc3)OC2)nc(SCc2cccc(F)c2F)n1)N1CCC1"
+    },
+    "u057": {
+      "meta": {},
+      "source_id": "patent-reaction-01823",
+      "target": "Cc1cc(O)ccc1C(=O)OCc1ccccc1"
+    },
+    "u058": {
+      "meta": {},
+      "source_id": "patent-reaction-01851",
+      "target": "CC(=O)C(=NO)C(C)=O"
+    },
+    "u059": {
+      "meta": {},
+      "source_id": "patent-reaction-01921",
+      "target": "Cc1cc(Cl)n2nc(C)c(-c3c(C)cc(Cl)cc3C)c2n1"
+    },
+    "u060": {
+      "meta": {},
+      "source_id": "patent-reaction-01927",
+      "target": "CCCCCN1C(=O)C2(COc3cc(F)c(Cl)cc32)c2ccccc21"
+    },
+    "u061": {
+      "meta": {},
+      "source_id": "patent-reaction-01929",
+      "target": "NC(=O)CNC(=O)CCCOc1cc(CNc2nc3ccccc3n2C2OC(CO)C(O)C2O)ccc1-c1ccccc1"
+    },
+    "u062": {
+      "meta": {},
+      "source_id": "patent-reaction-01964",
+      "target": "Cc1oc(-c2ccccc2)nc1CCOc1cccc2ccsc12"
+    },
+    "u063": {
+      "meta": {},
+      "source_id": "patent-reaction-02050",
+      "target": "O=C(CBr)c1c(Cl)cc(Cl)cc1Cl"
+    },
+    "u064": {
+      "meta": {},
+      "source_id": "patent-reaction-02152",
+      "target": "CCCOC(=O)C(Cl)P(=O)(OCC)OCC"
+    },
+    "u065": {
+      "meta": {},
+      "source_id": "patent-reaction-02211",
+      "target": "Clc1cnc2n1CCc1ccccc1C2=C1CCNCC1"
+    },
+    "u066": {
+      "meta": {},
+      "source_id": "patent-reaction-02243",
+      "target": "CNCCc1cc(OC)c(OC)c(OC)c1"
+    },
+    "u067": {
+      "meta": {},
+      "source_id": "patent-reaction-02297",
+      "target": "Cc1ccc(S(=O)(=O)N2CCCC2CC(=O)O)cc1"
+    },
+    "u068": {
+      "meta": {},
+      "source_id": "patent-reaction-02325",
+      "target": "CCOC(=O)Cc1cccc(NC(=O)c2ccc(-c3ccccc3)cc2Cl)c1"
+    },
+    "u069": {
+      "meta": {},
+      "source_id": "patent-reaction-02388",
+      "target": "N#CC1(C2CCCCC2)CCCC1"
+    },
+    "u070": {
+      "meta": {},
+      "source_id": "patent-reaction-02565",
+      "target": "CCOc1cc2c(cc1OC)C(c1ccccc1)=NC(Cc1cccc(C(N)=O)c1)C(=O)N2C"
+    },
+    "u071": {
+      "meta": {},
+      "source_id": "patent-reaction-02577",
+      "target": "COc1cc(CC(=O)O)ccc1NC(=O)Nc1ccccc1C"
+    },
+    "u072": {
+      "meta": {},
+      "source_id": "patent-reaction-02865",
+      "target": "Cc1cc(C(=O)c2cc(C(C)(C)C)c(O)c(C(C)(C)C)c2)c(C)n1Cc1ccccc1"
+    },
+    "u073": {
+      "meta": {},
+      "source_id": "patent-reaction-02883",
+      "target": "O=C(Nc1cccc2cnccc12)OCc1ccc(C(F)(F)F)cc1"
+    },
+    "u074": {
+      "meta": {},
+      "source_id": "patent-reaction-02944",
+      "target": "COc1cccc(S(=O)(=O)Nc2ccc(Cc3nc4c([nH]3)c(=O)n(Cc3ccccc3F)c(=O)n4CC3CC3)cc2)c1"
+    },
+    "u075": {
+      "meta": {},
+      "source_id": "patent-reaction-02947",
+      "target": "C=CCc1cc(CCC(=O)OC)cc(CC=C)c1OS(=O)(=O)C(F)(F)F"
+    },
+    "u076": {
+      "meta": {},
+      "source_id": "patent-reaction-02959",
+      "target": "CCCc1nn(C)c2c(=O)[nH]c(Cc3ccc(NC=O)cc3)nc12"
+    },
+    "u077": {
+      "meta": {},
+      "source_id": "patent-reaction-02968",
+      "target": "N#CC(c1ccccc1)(c1ccccc1)c1ccc([N+](=O)[O-])cn1"
+    },
+    "u078": {
+      "meta": {},
+      "source_id": "patent-reaction-02977",
+      "target": "COc1cc([N+](=O)[O-])ccc1OCCN1CCOCC1"
+    },
+    "u079": {
+      "meta": {},
+      "source_id": "patent-reaction-03016",
+      "target": "COC(=O)c1cc(C)cc(-c2ccccc2)c1"
+    },
+    "u080": {
+      "meta": {},
+      "source_id": "patent-reaction-03077",
+      "target": "Clc1nccc2ncccc12"
+    },
+    "u081": {
+      "meta": {},
+      "source_id": "patent-reaction-03092",
+      "target": "CCC1=COCc2c1ccnc2OC"
+    },
+    "u082": {
+      "meta": {},
+      "source_id": "patent-reaction-03115",
+      "target": "CN(C)CC=CC(=O)NCc1cc2ncnc(Nc3ccc(OCc4cccc(F)c4)c(Cl)c3)c2[nH]1"
+    },
+    "u083": {
+      "meta": {},
+      "source_id": "patent-reaction-03308",
+      "target": "CC(C)(CN)Cc1cccc(Br)c1"
+    },
+    "u084": {
+      "meta": {},
+      "source_id": "patent-reaction-03383",
+      "target": "Cc1nc2n(c(=O)c1CCN1CCC(c3noc4cc(F)ccc34)CC1)CC(O)CC2"
+    },
+    "u085": {
+      "meta": {},
+      "source_id": "patent-reaction-03484",
+      "target": "CC(C)CC(C(=O)NN1C(=O)C(=O)N(Cc2ccccc2)C1=O)C(CC=Cc1ccccc1)C(=O)NOCc1ccccc1"
+    },
+    "u086": {
+      "meta": {},
+      "source_id": "patent-reaction-03523",
+      "target": "O=C(CCC#CC1CCCCC(COc2ccc(F)cc2)O1)C1CCCCO1"
+    },
+    "u087": {
+      "meta": {},
+      "source_id": "patent-reaction-03613",
+      "target": "Nc1scc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    "u088": {
+      "meta": {},
+      "source_id": "patent-reaction-03647",
+      "target": "O=C1Cc2cccc(F)c2N1"
+    },
+    "u089": {
+      "meta": {},
+      "source_id": "patent-reaction-03733",
+      "target": "CC(CO)OC(=O)C(Cc1ccc(OCc2ccccc2)c(OCc2ccccc2)c1)NC(=O)OC(C)(C)C"
+    },
+    "u090": {
+      "meta": {},
+      "source_id": "patent-reaction-03738",
+      "target": "CSc1c(OCC(=O)OC(C)(C)C)ccc2c1[nH]c1ccccc12"
+    },
+    "u091": {
+      "meta": {},
+      "source_id": "patent-reaction-03855",
+      "target": "COc1ccc(CC2c3cc(OC)c(OC)cc3CCCN2C(C(=O)NCc2nn(C)c3ccccc23)c2ccccc2)cc1OC"
+    },
+    "u092": {
+      "meta": {},
+      "source_id": "patent-reaction-03947",
+      "target": "Cc1c(Nc2c(C#N)cncc2-c2ccc(OCCN(C)C)cc2)cc(Cl)c2[nH]ccc12"
+    },
+    "u093": {
+      "meta": {},
+      "source_id": "patent-reaction-03984",
+      "target": "COc1cccc(CCNC(C)=O)c1"
+    },
+    "u094": {
+      "meta": {},
+      "source_id": "patent-reaction-04065",
+      "target": "COc1cc(CN(c2ccc(C#N)cc2)n2cnnc2)cc(Cl)c1OS(N)(=O)=O"
+    },
+    "u095": {
+      "meta": {},
+      "source_id": "patent-reaction-04178",
+      "target": "Cn1ncc(C(=O)N2CCC2)c1C(=O)O"
+    },
+    "u096": {
+      "meta": {},
+      "source_id": "patent-reaction-04182",
+      "target": "CC[N+]1([O-])CCC(c2cc(F)c(Nc3ncc(Cl)c(Nc4cc(C)[nH]n4)n3)cc2C)CC1"
+    },
+    "u097": {
+      "meta": {},
+      "source_id": "patent-reaction-04219",
+      "target": "Cc1c(C(=O)CCn2ccnc2)c2ccccc2n1C"
+    },
+    "u098": {
+      "meta": {},
+      "source_id": "patent-reaction-04636",
+      "target": "COC(=O)c1ccc(Br)c(F)c1"
+    },
+    "u099": {
+      "meta": {},
+      "source_id": "patent-reaction-04735",
+      "target": "CC(=O)NC(NO)C(=O)NCc1ccccc1"
+    },
+    "u100": {
+      "meta": {},
+      "source_id": "patent-reaction-04846",
+      "target": "COCOc1cnc(C)cc1OCCO"
+    },
+    "u101": {
+      "meta": {},
+      "source_id": "patent-reaction-04853",
+      "target": "Cc1ccc(S(=O)(=O)OCC2NC(=O)C2N)cc1"
+    },
+    "u102": {
+      "meta": {},
+      "source_id": "patent-reaction-04859",
+      "target": "CC1(C)COCC(CNc2cccc(Br)n2)O1"
+    },
+    "u103": {
+      "meta": {},
+      "source_id": "patent-reaction-05318",
+      "target": "CC(=O)N(C#N)Cc1ccccc1"
+    },
+    "u104": {
+      "meta": {},
+      "source_id": "patent-reaction-05419",
+      "target": "CN(C)CCc1ccc(CO)o1"
+    },
+    "u105": {
+      "meta": {},
+      "source_id": "patent-reaction-05505",
+      "target": "C=CC1CNCCC1CCc1ccnc2ccc(OC)cc12"
+    },
+    "u106": {
+      "meta": {},
+      "source_id": "patent-reaction-05541",
+      "target": "CC1CC(=O)C=C2C=CC3C4CCC(=O)C4(C)CCC3C21C"
+    },
+    "u107": {
+      "meta": {},
+      "source_id": "patent-reaction-05705",
+      "target": "CS(=O)(=O)c1cc(CN)ccn1"
+    },
+    "u108": {
+      "meta": {},
+      "source_id": "patent-reaction-05708",
+      "target": "Cc1cc(S(N)(=O)=O)ccc1N"
+    },
+    "u109": {
+      "meta": {},
+      "source_id": "patent-reaction-05828",
+      "target": "CCCCCN(Cc1ccc(-c2ccccc2S(=O)(=O)NC(C)(C)C)cc1)C(=O)N(Cc1ccccc1)c1ccccc1"
+    },
+    "u110": {
+      "meta": {},
+      "source_id": "patent-reaction-05895",
+      "target": "CC(C)N1CCN(c2ccc3nc(-c4ccccc4)c(-c4ccnnc4)n3n2)CC1"
+    },
+    "u111": {
+      "meta": {},
+      "source_id": "patent-reaction-05989",
+      "target": "CSc1ccc(S(C)(=O)=O)cc1C(=O)O"
+    },
+    "u112": {
+      "meta": {},
+      "source_id": "patent-reaction-06083",
+      "target": "CC(=O)Nc1ccc(OC(C)c2nc3ccccc3s2)cc1"
+    },
+    "u113": {
+      "meta": {},
+      "source_id": "patent-reaction-06103",
+      "target": "CCCS(=O)(=O)Nc1ccc(F)c(C(=O)Nc2cnc3c(c2)cc(C2=CCNCC2)n3S(=O)(=O)c2ccccc2)c1F"
+    },
+    "u114": {
+      "meta": {},
+      "source_id": "patent-reaction-06109",
+      "target": "CC(C)(C)OC(=O)NC(Cc1ccc(O)cc1)C(=O)N1CCN(c2ccccc2)CC1"
+    },
+    "u115": {
+      "meta": {},
+      "source_id": "patent-reaction-06204",
+      "target": "Cn1cc(C(N)=O)c(-c2ccc([N+](=O)[O-])o2)n1"
+    },
+    "u116": {
+      "meta": {},
+      "source_id": "patent-reaction-06273",
+      "target": "CC(C)Nc1ncnc2sc([N+](=O)[O-])cc12"
+    },
+    "u117": {
+      "meta": {},
+      "source_id": "patent-reaction-06292",
+      "target": "Cc1c(Cl)nc(NCCc2cccc(OCC3CCCN3C(=O)OC(C)(C)C)c2)c(=O)n1CC(=O)OCc1ccccc1"
+    },
+    "u118": {
+      "meta": {},
+      "source_id": "patent-reaction-06392",
+      "target": "COC(=O)c1ccc(C(=O)C2CCc3nc4c(nc3C2=O)C(C)(C)CCC4(C)C)cc1"
+    },
+    "u119": {
+      "meta": {},
+      "source_id": "patent-reaction-06395",
+      "target": "C=CCOC(=O)c1ccc(-c2ccc3cc(OCCCCC(=O)OCC)c(C45CC6CC(CC(C6)C4)C5)cc3c2)cc1"
+    },
+    "u120": {
+      "meta": {},
+      "source_id": "patent-reaction-06416",
+      "target": "CN(Cc1c[nH]c2c(F)cccc12)C(=O)C=Cc1ccc(N)nc1"
+    },
+    "u121": {
+      "meta": {},
+      "source_id": "patent-reaction-06507",
+      "target": "CCOC(=O)C(C)(C)Oc1ccc(N(C)Cc2ccc(-c3ccc(C(F)(F)F)cc3)nc2C)c2c1CCCC2"
+    },
+    "u122": {
+      "meta": {},
+      "source_id": "patent-reaction-06622",
+      "target": "[O-][n+]1ccc2cc(F)c(Cl)cc2c1"
+    },
+    "u123": {
+      "meta": {},
+      "source_id": "patent-reaction-06623",
+      "target": "CC(C)(C)Oc1cccc(C(=O)Nc2cccc(Oc3ccc4nc(NC(=O)C5CC5)cn4n3)c2)c1"
+    },
+    "u124": {
+      "meta": {},
+      "source_id": "patent-reaction-06729",
+      "target": "C=CCCOc1ccc(-c2ccc(OCCCCCCCC)c(F)c2F)cc1"
+    },
+    "u125": {
+      "meta": {},
+      "source_id": "patent-reaction-06911",
+      "target": "CCCC(NC(CC)CC)C(=O)Nc1ncc(C(C)CCCC(C)(C)O)s1"
+    },
+    "u126": {
+      "meta": {},
+      "source_id": "patent-reaction-07090",
+      "target": "COc1ccc(C(=O)Oc2ccc(Br)cc2C(C)=O)cc1"
+    },
+    "u127": {
+      "meta": {},
+      "source_id": "patent-reaction-07254",
+      "target": "CONC(=O)C(Cc1ccccc1)NC(=O)OC"
+    },
+    "u128": {
+      "meta": {},
+      "source_id": "patent-reaction-07265",
+      "target": "CCN(c1nc(C)cc(C(=O)c2nccs2)n1)c1ccc(C(C)C)cc1Br"
+    },
+    "u129": {
+      "meta": {},
+      "source_id": "patent-reaction-07267",
+      "target": "CCC1CN(c2ccccc2)C(=N)O1"
+    },
+    "u130": {
+      "meta": {},
+      "source_id": "patent-reaction-07449",
+      "target": "CN1CCc2c(n(C)c3ccc(S(=O)(=O)c4ccccc4)cc23)CC1"
+    },
+    "u131": {
+      "meta": {},
+      "source_id": "patent-reaction-07486",
+      "target": "CC(C)N1CCC(N(CC(=O)N2CCOCC2)S(=O)(=O)CCNC(=O)c2ccc(Cl)s2)CC1"
+    },
+    "u132": {
+      "meta": {},
+      "source_id": "patent-reaction-07777",
+      "target": "CCCCCCCCN1C(=O)NC2(CC(C)(CC)NC(C)(CC)C2C)C1=O"
+    },
+    "u133": {
+      "meta": {},
+      "source_id": "patent-reaction-07797",
+      "target": "NCc1ccc(Oc2cccc(Br)c2)s1"
+    },
+    "u134": {
+      "meta": {},
+      "source_id": "patent-reaction-07820",
+      "target": "CCCC(O)(CCC)c1c2c(nn1C)N(c1c(C)cc(C)cc1Cl)CCC2"
+    },
+    "u135": {
+      "meta": {},
+      "source_id": "patent-reaction-07844",
+      "target": "CCOC(=O)c1cc2c(OC)cccc2cc1Cl"
+    },
+    "u136": {
+      "meta": {},
+      "source_id": "patent-reaction-07959",
+      "target": "O=C(CCCN1CCNCC1)c1c[nH]c2ccc(F)cc12"
+    },
+    "u137": {
+      "meta": {},
+      "source_id": "patent-reaction-08044",
+      "target": "Cc1csc2nc(-c3cccnc3)nc(NCc3ccc(Cl)c(Cl)c3)c12"
+    },
+    "u138": {
+      "meta": {},
+      "source_id": "patent-reaction-08298",
+      "target": "CNCc1cc(-c2ccccc2C(F)(F)F)n(S(=O)(=O)c2cccc(S(C)(=O)=O)c2)c1"
+    },
+    "u139": {
+      "meta": {},
+      "source_id": "patent-reaction-08318",
+      "target": "CC1CC(O)c2ncnc(N3CCN(C(=O)C(CN(C(=O)OC(C)(C)C)C(C)C)c4ccc(Cl)cc4)CC3)c21"
+    },
+    "u140": {
+      "meta": {},
+      "source_id": "patent-reaction-08359",
+      "target": "Clc1cccnc1-n1cnc(Br)c1"
+    },
+    "u141": {
+      "meta": {},
+      "source_id": "patent-reaction-08389",
+      "target": "OCCC1OCCc2cc(N3CCSCC3)ccc21"
+    },
+    "u142": {
+      "meta": {},
+      "source_id": "patent-reaction-08520",
+      "target": "COC(=O)C1CC=CCC1C(C)=O"
+    },
+    "u143": {
+      "meta": {},
+      "source_id": "patent-reaction-08595",
+      "target": "CC1CCCc2ccc(NS(=O)(=O)c3ccccc3NCCC3CCCN3)c(C(=O)O)c21"
+    },
+    "u144": {
+      "meta": {},
+      "source_id": "patent-reaction-08659",
+      "target": "CCS(=O)(=O)NCc1cncc(-c2ccc3oc(=O)n(C)c3c2)c1"
+    },
+    "u145": {
+      "meta": {},
+      "source_id": "patent-reaction-08862",
+      "target": "COc1cc(Nc2ncc3c(C)nc(-c4cccc(C(N)=O)c4)n3n2)cc(OC)c1OC"
+    },
+    "u146": {
+      "meta": {},
+      "source_id": "patent-reaction-08909",
+      "target": "COc1ccc(F)c2sc(C(=O)O)cc12"
+    },
+    "u147": {
+      "meta": {},
+      "source_id": "patent-reaction-09006",
+      "target": "CCCCCCC(C)Oc1ccc(O)cc1"
+    },
+    "u148": {
+      "meta": {},
+      "source_id": "patent-reaction-09108",
+      "target": "O=C1CCC(N2C(=O)c3ccccc3C2=O)CC1"
+    },
+    "u149": {
+      "meta": {},
+      "source_id": "patent-reaction-09159",
+      "target": "CS(=O)(=O)OC1CCCCC1"
+    },
+    "u150": {
+      "meta": {},
+      "source_id": "patent-reaction-09579",
+      "target": "N#CC1(NC(=O)C(CSC(c2ccccc2)(c2ccccc2)c2ccccc2)NC(c2ccc(F)cc2)C(F)(F)F)CC1"
+    },
+    "u151": {
+      "meta": {},
+      "source_id": "patent-reaction-09829",
+      "target": "COc1ccc(S(=O)(=O)NCCC[NH+]2CCCC2)cc1.[Cl-]"
+    },
+    "u152": {
+      "meta": {},
+      "source_id": "patent-reaction-10058",
+      "target": "CCOC(=O)N1CCC(N2CCC3(CC=C(C(=O)N(C)C)c4ccccc43)CC2)CC1"
+    },
+    "u153": {
+      "meta": {},
+      "source_id": "patent-reaction-10170",
+      "target": "Cc1c(C#N)cccc1C(=O)NC1(C(=O)O)Cc2ccccc2C1"
+    },
+    "u154": {
+      "meta": {},
+      "source_id": "patent-reaction-10383",
+      "target": "N=C(NO)c1ccc(CN(C2CCCCNC2=O)S(=O)(=O)c2ccc(Cl)cc2)cc1"
+    },
+    "u155": {
+      "meta": {},
+      "source_id": "patent-reaction-10489",
+      "target": "CCCC(=O)N(C)c1ccc(N)cc1"
+    },
+    "u156": {
+      "meta": {},
+      "source_id": "patent-reaction-10492",
+      "target": "COC(=O)CC(N)c1ccc2c(c1)CCCN2C(=O)OC(C)(C)C"
+    },
+    "u157": {
+      "meta": {},
+      "source_id": "patent-reaction-10514",
+      "target": "COc1cc2c(C(=O)c3cccc(OC(C)C)c3)ncc(C(=O)O)c2cc1OCCN1CCCC1"
+    },
+    "u158": {
+      "meta": {},
+      "source_id": "patent-reaction-10697",
+      "target": "Cc1c(SC2=NCCCN2C)c2ccccc2n1C.I"
+    },
+    "u159": {
+      "meta": {},
+      "source_id": "patent-reaction-10710",
+      "target": "COC(=O)c1cc(Br)cc(C#N)c1"
+    },
+    "u160": {
+      "meta": {},
+      "source_id": "patent-reaction-10826",
+      "target": "CC(C)(C)OC(=O)N1CCC2(CC1)c1ccccc1CS2(=O)=O"
+    },
+    "u161": {
+      "meta": {},
+      "source_id": "patent-reaction-10859",
+      "target": "C#CCON=CC(C)=CC1C(C(=O)O)C1(C)C"
+    },
+    "u162": {
+      "meta": {},
+      "source_id": "patent-reaction-10974",
+      "target": "O=C(c1cccs1)c1cccn1N1C(=O)c2ccccc2C1=O"
+    },
+    "u163": {
+      "meta": {},
+      "source_id": "patent-reaction-11019",
+      "target": "O=C(O)C(CCCCCl)c1ccc(OCC(F)F)cc1"
+    },
+    "u164": {
+      "meta": {},
+      "source_id": "patent-reaction-11073",
+      "target": "CC(C)(C)OC(=O)N1CCC(Oc2ccc(CC(=O)O)c(C(F)(F)F)c2)CC1"
+    },
+    "u165": {
+      "meta": {},
+      "source_id": "patent-reaction-11101",
+      "target": "Clc1nc(NCc2cc3cccc(Cl)c3nc2-c2ccccc2Cl)c2nc[nH]c2n1"
+    },
+    "u166": {
+      "meta": {},
+      "source_id": "patent-reaction-11182",
+      "target": "O=c1c2nc[nH]c2nc(Cl)n1-c1ccc(Cl)nc1"
+    },
+    "u167": {
+      "meta": {},
+      "source_id": "patent-reaction-11257",
+      "target": "C#Cc1ccccc1OC"
+    },
+    "u168": {
+      "meta": {},
+      "source_id": "patent-reaction-11376",
+      "target": "CCn1nc(C(F)(F)F)c(CBr)c1F"
+    },
+    "u169": {
+      "meta": {},
+      "source_id": "patent-reaction-11502",
+      "target": "FC(F)(F)c1cccc(Nc2nc3ccccc3[nH]2)c1"
+    },
+    "u170": {
+      "meta": {},
+      "source_id": "patent-reaction-11759",
+      "target": "C=CCCNC(=O)CC1CCN(C(=O)N2C(c3cnc(C(C)(C)C)cc3OCC)=NC(C)(c3ccc(Cl)cc3)C2(C)c2ccc(Cl)cc2)CC1"
+    },
+    "u171": {
+      "meta": {},
+      "source_id": "patent-reaction-11895",
+      "target": "C=CC(c1ccccc1)C(F)(F)C(=O)CCCCC"
+    },
+    "u172": {
+      "meta": {},
+      "source_id": "patent-reaction-12004",
+      "target": "CC(C)OCCC=CCSCc1ccc(Cl)cc1"
+    },
+    "u173": {
+      "meta": {},
+      "source_id": "patent-reaction-12111",
+      "target": "COC(=O)c1ccc([N+](=O)[O-])c(OCCCN(C)C)c1"
+    },
+    "u174": {
+      "meta": {},
+      "source_id": "patent-reaction-12185",
+      "target": "CC(c1ccc(Br)cc1)N1CCC(CCN2CCCC2)(c2ccc(F)cc2)OC1=O"
+    },
+    "u175": {
+      "meta": {},
+      "source_id": "patent-reaction-12186",
+      "target": "O=c1cc(N2CCN(Cc3cccc([N+](=O)[O-])c3)CC2)nc[nH]1"
+    },
+    "u176": {
+      "meta": {},
+      "source_id": "patent-reaction-12196",
+      "target": "COc1ccc(C(=O)OC(C)(C)C)c2cc(C(C)=O)oc12"
+    },
+    "u177": {
+      "meta": {},
+      "source_id": "patent-reaction-12226",
+      "target": "COC1CN(C)Cc2ccc([N+](=O)[O-])cc21"
+    },
+    "u178": {
+      "meta": {},
+      "source_id": "patent-reaction-12261",
+      "target": "NCCOc1cc(F)cc2c1OCCC2"
+    },
+    "u179": {
+      "meta": {},
+      "source_id": "patent-reaction-12277",
+      "target": "Cc1nn(-c2ccccc2)c(Sc2cc(Cl)cc(Cl)c2)c1Cc1ccccc1"
+    },
+    "u180": {
+      "meta": {},
+      "source_id": "patent-reaction-12328",
+      "target": "COC(=O)COc1ccc(CCNC(=O)c2ccc(C#N)cc2)cc1I"
+    },
+    "u181": {
+      "meta": {},
+      "source_id": "patent-reaction-12424",
+      "target": "CN1C(C)(C)CC(OCCC#N)CC1(C)C"
+    },
+    "u182": {
+      "meta": {},
+      "source_id": "patent-reaction-12474",
+      "target": "CC(C)(C)OC(=O)N1CC(NCc2cccc(-c3ccnc(Cl)n3)c2)C1"
+    },
+    "u183": {
+      "meta": {},
+      "source_id": "patent-reaction-12640",
+      "target": "CCc1cc(CNc2cccc3ccccc23)c(=O)[nH]c1C"
+    },
+    "u184": {
+      "meta": {},
+      "source_id": "patent-reaction-12801",
+      "target": "CC1=C(C=O)COc2cc(O)ccc21"
+    },
+    "u185": {
+      "meta": {},
+      "source_id": "patent-reaction-12853",
+      "target": "CN(C(=O)CN)n1cccc1C(=O)c1ccccc1F"
+    },
+    "u186": {
+      "meta": {},
+      "source_id": "patent-reaction-12990",
+      "target": "O=C(CCl)Nc1ccc2cc(-c3ccccc3)[nH]c(=O)c2c1"
+    },
+    "u187": {
+      "meta": {},
+      "source_id": "patent-reaction-13013",
+      "target": "O=C(NC(Cc1ccc(C(F)(F)F)cc1)C(O)c1ccc(F)cc1)c1cc(C(F)(F)F)cc(C(F)(F)F)c1"
+    },
+    "u188": {
+      "meta": {},
+      "source_id": "patent-reaction-13035",
+      "target": "Cc1c(C(=O)NC(c2cccc(F)c2)C2CCC2)c(C)n(-c2ccccc2)c(=O)c1Cl"
+    },
+    "u189": {
+      "meta": {},
+      "source_id": "patent-reaction-13076",
+      "target": "O=Cc1cc2cnccc2s1"
+    },
+    "u190": {
+      "meta": {},
+      "source_id": "patent-reaction-13214",
+      "target": "COc1ccc(OC)c(CNc2ccc3c(=O)[nH]nc(Cl)c3c2)c1"
+    },
+    "u191": {
+      "meta": {},
+      "source_id": "patent-reaction-13256",
+      "target": "CCOC1CC2(C)C(CCC3C4CCC(CC)C4(C)CC(N(C)C)C32)CC1O"
+    },
+    "u192": {
+      "meta": {},
+      "source_id": "patent-reaction-13349",
+      "target": "CCCOc1cc2c(cc1C(C)=CCO)C(C)(C)CCC2(C)C"
+    },
+    "u193": {
+      "meta": {},
+      "source_id": "patent-reaction-13590",
+      "target": "O=S(=O)(O)c1ccc(NC(=S)NN=Cc2cc(Cl)cc(Cl)c2O)cc1"
+    },
+    "u194": {
+      "meta": {},
+      "source_id": "patent-reaction-13593",
+      "target": "O=C(Nc1cnccn1)N1CCC(c2nc(-c3cccc(F)c3)cs2)CC1"
+    },
+    "u195": {
+      "meta": {},
+      "source_id": "patent-reaction-13771",
+      "target": "CNC(=S)Nc1cc(C(C)(C)C)no1"
+    },
+    "u196": {
+      "meta": {},
+      "source_id": "patent-reaction-13804",
+      "target": "Brc1cccc(CC2CN(Cc3ccccc3)CCO2)c1"
+    },
+    "u197": {
+      "meta": {},
+      "source_id": "patent-reaction-13962",
+      "target": "Nc1cnc2cccnc2c1O"
+    },
+    "u198": {
+      "meta": {},
+      "source_id": "patent-reaction-14017",
+      "target": "CCOC(Cc1ccc(OCCc2ccc(OS(C)(=O)=O)cc2)cc1)C(=O)O"
+    },
+    "u199": {
+      "meta": {},
+      "source_id": "patent-reaction-14075",
+      "target": "NC1c2ccccc2CC1O"
+    },
+    "u200": {
+      "meta": {},
+      "source_id": "patent-reaction-14118",
+      "target": "O=C(O)c1cc[n+]([O-])c(C(=O)O)c1"
+    },
+    "u201": {
+      "meta": {},
+      "source_id": "patent-reaction-14141",
+      "target": "CC1(C)C(=O)Nc2ccccc2N1C(=O)C1CNCCO1"
+    },
+    "u202": {
+      "meta": {},
+      "source_id": "patent-reaction-14496",
+      "target": "COc1ccc(OCCCN2CCOCC2)c(C=NCCc2ccccc2)c1"
+    },
+    "u203": {
+      "meta": {},
+      "source_id": "patent-reaction-14513",
+      "target": "O=c1c2ccccc2[nH]n1C(c1ccccc1)c1ccccc1"
+    },
+    "u204": {
+      "meta": {},
+      "source_id": "patent-reaction-14552",
+      "target": "CC(=O)Oc1c(C(C)C)cc2c(c1C)C(=O)CC1(CCC1)O2"
+    },
+    "u205": {
+      "meta": {},
+      "source_id": "patent-reaction-14567",
+      "target": "NC(=O)c1cccc(NC(=O)c2cc(Cl)nnc2Cl)c1N"
+    },
+    "u206": {
+      "meta": {},
+      "source_id": "patent-reaction-14626",
+      "target": "CS(=O)(=O)OCC(c1c2c(nn1-c1ccc(Cl)cc1)CCC2)C1CCCCC1"
+    },
+    "u207": {
+      "meta": {},
+      "source_id": "patent-reaction-14655",
+      "target": "COc1cc2ncnc(Oc3cccc(NC(=O)Nc4cc(C(C)(C)C)nn4-c4cccnc4C)c3)c2cc1OC"
+    },
+    "u208": {
+      "meta": {},
+      "source_id": "patent-reaction-14716",
+      "target": "COc1ccc2c(O)cc(C(=O)N(C)C)nc2c1Cl"
+    },
+    "u209": {
+      "meta": {},
+      "source_id": "patent-reaction-14925",
+      "target": "Fc1ncccc1C1C=COC1"
+    },
+    "u210": {
+      "meta": {},
+      "source_id": "patent-reaction-15026",
+      "target": "CN(C)c1ccc(C(=O)c2ccccc2C(=O)O)cc1"
+    },
+    "u211": {
+      "meta": {},
+      "source_id": "patent-reaction-15236",
+      "target": "Cc1nnc(C(C)(C2CCC(=O)C2)S(=O)(=O)c2ccccc2)o1"
+    },
+    "u212": {
+      "meta": {},
+      "source_id": "patent-reaction-15296",
+      "target": "CC(C)C1(C(=O)N2CCc3ccc(C(F)(F)F)cc3C2)CCC(NC2CCC(O)(c3nccs3)CC2)C1"
+    },
+    "u213": {
+      "meta": {},
+      "source_id": "patent-reaction-15434",
+      "target": "CCOP(=O)(Cc1ccc(Nc2ncc(C(F)(F)F)c(Nc3ccc(C4CCC(C(=O)O)CC4)c4c3C(=O)N(C)C4)n2)c(OC)c1)OCC"
+    },
+    "u214": {
+      "meta": {},
+      "source_id": "patent-reaction-15485",
+      "target": "O=S(=O)(CC(CCCc1ncccn1)NO)N1CCN(c2ncc(OCC(F)(F)F)cn2)CC1"
+    },
+    "u215": {
+      "meta": {},
+      "source_id": "patent-reaction-15586",
+      "target": "O=C(Nc1ccc2c(c1)C1(OCCCO1)C1=NCCCN12)c1ccccc1"
+    },
+    "u216": {
+      "meta": {},
+      "source_id": "patent-reaction-15598",
+      "target": "CCOC(=O)CC(=O)Cc1cc(Nc2nc(CCc3ccccc3)cs2)ncc1Br"
+    },
+    "u217": {
+      "meta": {},
+      "source_id": "patent-reaction-15611",
+      "target": "CC(C)(C)c1cc2c(c(C(C)(C)C)c1)OP(OC1CC(C)(C)N(O)C(C)(C)C1)Oc1c(cc(C(C)(C)C)cc1C(C)(C)C)C2"
+    },
+    "u218": {
+      "meta": {},
+      "source_id": "patent-reaction-15861",
+      "target": "COC(=O)c1cccnc1S(=O)(=O)N(COCC[Si](C)(C)C)c1ccccc1"
+    },
+    "u219": {
+      "meta": {},
+      "source_id": "patent-reaction-15948",
+      "target": "COc1cc2c(nc1OC)c(-c1cc3c(CNCc4ccc(N5CCN(C)CC5)cc4)ccnc3[nH]1)cn2C"
+    },
+    "u220": {
+      "meta": {},
+      "source_id": "patent-reaction-15961",
+      "target": "N=C(N)Nc1ccc2scnc2c1Br"
+    },
+    "u221": {
+      "meta": {},
+      "source_id": "patent-reaction-16014",
+      "target": "CCOC(=O)c1cc2cc(OCc3ccccc3)ccc2n1C(C)C"
+    },
+    "u222": {
+      "meta": {},
+      "source_id": "patent-reaction-16093",
+      "target": "Cc1ccc([N+](=O)[O-])c(C(N)=O)c1"
+    },
+    "u223": {
+      "meta": {},
+      "source_id": "patent-reaction-16123",
+      "target": "N=C(N)c1ccc(S(=O)(=O)Nc2nccs2)cc1"
+    },
+    "u224": {
+      "meta": {},
+      "source_id": "patent-reaction-16208",
+      "target": "CC(=NNc1nc2ccccc2n1C)c1cc(Cl)ccn1"
+    },
+    "u225": {
+      "meta": {},
+      "source_id": "patent-reaction-16318",
+      "target": "CC(C)(C)OC(=O)C=C1CCn2c1cc1cc(O)ccc12"
+    },
+    "u226": {
+      "meta": {},
+      "source_id": "patent-reaction-16352",
+      "target": "O=C(O)CN1C(=O)CS(=O)CC1c1cc(F)cc(F)c1"
+    },
+    "u227": {
+      "meta": {},
+      "source_id": "patent-reaction-16366",
+      "target": "COc1ccc(-c2cc(OC3SCC(OC(C)=O)C(OC(C)=O)C3OC(C)=O)ccn2)cc1"
+    },
+    "u228": {
+      "meta": {},
+      "source_id": "patent-reaction-16392",
+      "target": "O=[N+]([O-])C=Cc1ccc(COc2ccc(F)cn2)cc1"
+    },
+    "u229": {
+      "meta": {},
+      "source_id": "patent-reaction-16494",
+      "target": "O=C(Nc1nc2ccc(Br)cn2n1)c1ccccc1"
+    },
+    "u230": {
+      "meta": {},
+      "source_id": "patent-reaction-16604",
+      "target": "CC(C)(C)OC(=O)N1CCN(c2ncc(Br)cc2Br)CC1"
+    },
+    "u231": {
+      "meta": {},
+      "source_id": "patent-reaction-16633",
+      "target": "COc1cc(CNCCNc2nc(Cl)nc3c2ncn3C2CCCC2)cc2c1OCO2"
+    },
+    "u232": {
+      "meta": {},
+      "source_id": "patent-reaction-16988",
+      "target": "[N-]=[N+]=NC1C(=O)NC1C=Cc1ccccc1"
+    },
+    "u233": {
+      "meta": {},
+      "source_id": "patent-reaction-17030",
+      "target": "N#[N+]c1cc(F)c(F)c(Cl)c1Cl"
+    },
+    "u234": {
+      "meta": {},
+      "source_id": "patent-reaction-17067",
+      "target": "CC(C)c1noc(CN2CCC(O)C2)n1"
+    },
+    "u235": {
+      "meta": {},
+      "source_id": "patent-reaction-17117",
+      "target": "COc1ccc(-c2ccnc3c(C(=O)C(=O)N4CCN(C(=O)c5ccccc5)CC4)c[nH]c23)cc1"
+    },
+    "u236": {
+      "meta": {},
+      "source_id": "patent-reaction-17282",
+      "target": "O=C(NC12CC3CC(C1)C(O)C(C3)C2)OCc1ccccc1"
+    },
+    "u237": {
+      "meta": {},
+      "source_id": "patent-reaction-17337",
+      "target": "CC(=O)N1CCN(C(=O)c2nc(C(F)(F)F)n3c2CN(C(=O)CC(Cc2cc(F)c(F)cc2F)NC(=O)OC(C)(C)C)CC3)CC1"
+    },
+    "u238": {
+      "meta": {},
+      "source_id": "patent-reaction-17381",
+      "target": "COc1cc(NC(=N)SC)c(F)cc1-n1cnc(C)n1.I"
+    },
+    "u239": {
+      "meta": {},
+      "source_id": "patent-reaction-17573",
+      "target": "CC(C)Cn1cc(-c2nccc3c(=O)c(-c4ccc(C5(NC(=O)OC(C)(C)C)CCC5)cc4)c(-c4ccccc4)oc23)cn1"
+    },
+    "u240": {
+      "meta": {},
+      "source_id": "patent-reaction-17639",
+      "target": "CN(C)CC1CCc2onc(-c3ccccc3)c2C1=O"
+    },
+    "u241": {
+      "meta": {},
+      "source_id": "patent-reaction-17663",
+      "target": "CCOC(=O)c1c(F)c(F)c(COC)c(F)c1F"
+    },
+    "u242": {
+      "meta": {},
+      "source_id": "patent-reaction-17721",
+      "target": "Cc1cccc(N2CCC(c3ccccc3)OC2=O)c1"
+    },
+    "u243": {
+      "meta": {},
+      "source_id": "patent-reaction-17757",
+      "target": "CN1CCN(c2cc(-c3ccc4c(c3)CN(c3ccc(-c5ccc(C#N)cc5)cn3)CC4)nc(N)n2)CC1"
+    },
+    "u244": {
+      "meta": {},
+      "source_id": "patent-reaction-17818",
+      "target": "COc1cc(CCc2cc(NC(=O)c3cnc(N4CC(C)N(CC#N)C(C)C4)cn3)[nH]n2)cc(OC)c1"
+    },
+    "u245": {
+      "meta": {},
+      "source_id": "patent-reaction-17820",
+      "target": "CN(C)C1(c2ccccc2)CCC(NCCc2c[nH]c3ccccc23)CC1"
+    },
+    "u246": {
+      "meta": {},
+      "source_id": "patent-reaction-17854",
+      "target": "CC(N)=C(C#N)C(=O)c1ccc(F)cc1"
+    },
+    "u247": {
+      "meta": {},
+      "source_id": "patent-reaction-18144",
+      "target": "CNC1=C(c2cccc(C(=O)OC)c2)C(=O)C(c2ccccc2)O1"
+    },
+    "u248": {
+      "meta": {},
+      "source_id": "patent-reaction-18232",
+      "target": "O=C(C=CC=C(c1cccc(C(F)(F)F)c1)c1cccc(C(F)(F)F)c1)NCCCCc1cccnc1"
+    },
+    "u249": {
+      "meta": {},
+      "source_id": "patent-reaction-18257",
+      "target": "COc1ccc2ccoc2c1"
+    },
+    "u250": {
+      "meta": {},
+      "source_id": "patent-reaction-18293",
+      "target": "O=C(NC1CC2CCC1C2)n1cc(F)c(=O)[nH]c1=O"
+    },
+    "u251": {
+      "meta": {},
+      "source_id": "patent-reaction-18471",
+      "target": "Cc1c(O)ccc(NC(=O)c2cc(NC3CCCCC3)ncn2)c1C"
+    },
+    "u252": {
+      "meta": {},
+      "source_id": "patent-reaction-18495",
+      "target": "Cc1cc(C(F)(F)F)nn1CC(=O)N1CCN(c2nc(C(=O)OC3CCCCC3)cs2)CC1"
+    },
+    "u253": {
+      "meta": {},
+      "source_id": "patent-reaction-18586",
+      "target": "Cc1cncc(Nc2ccc(C)nc2C(=O)Nc2csc(C)n2)c1"
+    },
+    "u254": {
+      "meta": {},
+      "source_id": "patent-reaction-18621",
+      "target": "Nc1ccccc1NC(=O)c1cc2cccc(OCCN3CCCCC3)c2o1"
+    },
+    "u255": {
+      "meta": {},
+      "source_id": "patent-reaction-18769",
+      "target": "COc1cc2c(cc1Nc1nc3c(ccn3S(=O)(=O)c3ccc(C)cc3)c3nc4cccc(F)c4c(=O)n13)N(C(=O)C1CCCN1C)CC2"
+    },
+    "u256": {
+      "meta": {},
+      "source_id": "patent-reaction-18848",
+      "target": "COc1cccc2c1CCC2=O"
+    },
+    "u257": {
+      "meta": {},
+      "source_id": "patent-reaction-18862",
+      "target": "Cc1nc(C(=O)Nc2cccc(Cl)c2)c(Nc2ccncc2)s1"
+    },
+    "u258": {
+      "meta": {},
+      "source_id": "patent-reaction-18880",
+      "target": "CC(C)CN(Cc1cccc(CN(Cc2ccc(-c3ccc(F)cc3)cc2)S(=O)(=O)c2cc(Cl)cc(Cl)c2O)c1)C(=O)c1ccccc1Oc1ccccc1"
+    },
+    "u259": {
+      "meta": {},
+      "source_id": "patent-reaction-18885",
+      "target": "Cn1ccc(Nc2cnc3nnn(Cc4ccc5ncccc5c4)c3n2)n1"
+    },
+    "u260": {
+      "meta": {},
+      "source_id": "patent-reaction-18963",
+      "target": "CCCCCOc1c(OC)ccc2cc(NC(=O)O)cnc12"
+    },
+    "u261": {
+      "meta": {},
+      "source_id": "patent-reaction-19057",
+      "target": "C=CC(c1cccc(O)c1)C1C(=O)OC(C)(C)OC1=O"
+    },
+    "u262": {
+      "meta": {},
+      "source_id": "patent-reaction-19092",
+      "target": "O=S(Cc1nccc2c(Br)csc12)c1nc2ccccc2[nH]1"
+    },
+    "u263": {
+      "meta": {},
+      "source_id": "patent-reaction-19323",
+      "target": "N#Cc1ccc(N(Cc2ccc(F)c(OC(=O)c3ccccc3)c2)n2cnnc2)cc1"
+    },
+    "u264": {
+      "meta": {},
+      "source_id": "patent-reaction-19445",
+      "target": "COCC1(C(N)=O)CCCN1"
+    },
+    "u265": {
+      "meta": {},
+      "source_id": "patent-reaction-19547",
+      "target": "COC(=O)C(Cc1ccccc1)NC(=O)c1nc(-c2ccccc2)cs1"
+    },
+    "u266": {
+      "meta": {},
+      "source_id": "patent-reaction-19614",
+      "target": "CC(C)(C)OC(=O)CC(C=O)NC(=O)OCC1c2ccccc2-c2ccccc21"
+    },
+    "u267": {
+      "meta": {},
+      "source_id": "patent-reaction-19636",
+      "target": "Cc1c(N(C)C)c(=O)[nH]c2cc(Cl)ccc2c1=O"
+    },
+    "u268": {
+      "meta": {},
+      "source_id": "patent-reaction-19676",
+      "target": "Cc1ccc(Cn2c3c(c4cc(-c5cccc(C)c5)ccc42)C(=O)C(=O)OC3)cc1"
+    },
+    "u269": {
+      "meta": {},
+      "source_id": "patent-reaction-19700",
+      "target": "CCOC(=O)C(C)(C)Sc1ccc(C#N)cc1F"
+    },
+    "u270": {
+      "meta": {},
+      "source_id": "patent-reaction-19775",
+      "target": "CCOC1CCCN1Nc1nc(Cl)nc2c1ncn2C1OC(CCl)C(O)C1O"
+    },
+    "u271": {
+      "meta": {},
+      "source_id": "patent-reaction-19821",
+      "target": "FCOc1ccc(CCl)cc1C(F)(F)F"
+    },
+    "u272": {
+      "meta": {},
+      "source_id": "patent-reaction-19880",
+      "target": "N#Cc1ccc2sccc2c1"
+    },
+    "u273": {
+      "meta": {},
+      "source_id": "patent-reaction-20075",
+      "target": "Cc1cc(Nc2ccc(C(F)(F)F)cc2C(=O)O)n(-c2ccccn2)n1"
+    },
+    "u274": {
+      "meta": {},
+      "source_id": "patent-reaction-20092",
+      "target": "CC1(C)C=C(CO)CCC1OC1CCCCO1"
+    },
+    "u275": {
+      "meta": {},
+      "source_id": "patent-reaction-20152",
+      "target": "COc1ccc2c(c1)S(=O)(=O)c1ccccc1C(=S)N2"
+    },
+    "u276": {
+      "meta": {},
+      "source_id": "patent-reaction-20224",
+      "target": "CCNC1CNCC1SC"
+    },
+    "u277": {
+      "meta": {},
+      "source_id": "patent-reaction-20273",
+      "target": "CN1C(=O)Cc2cc(Nc3nc4c(NCc5cccnc5N(C)S(C)(=O)=O)cccn4n3)ccc21"
+    },
+    "u278": {
+      "meta": {},
+      "source_id": "patent-reaction-20600",
+      "target": "COc1cc2c(=O)n(COC(=O)C(C)(C)C)cnc2cc1OCC1CCN(C(=O)OC(C)(C)C)CC1"
+    },
+    "u279": {
+      "meta": {},
+      "source_id": "patent-reaction-20701",
+      "target": "Cc1nn2c(Cl)ccc2c(=O)n1Cc1ccccc1"
+    },
+    "u280": {
+      "meta": {},
+      "source_id": "patent-reaction-20770",
+      "target": "O=C1CCCC1COCc1ccccc1"
+    },
+    "u281": {
+      "meta": {},
+      "source_id": "patent-reaction-20814",
+      "target": "Cc1ccc(S(=O)(=O)N2CC3CC3(C(=O)O)C2c2ccccc2)cc1"
+    },
+    "u282": {
+      "meta": {},
+      "source_id": "patent-reaction-20840",
+      "target": "COc1cc(C=O)ccc1OCc1nc(-c2cccc([N+](=O)[O-])c2)oc1C"
+    },
+    "u283": {
+      "meta": {},
+      "source_id": "patent-reaction-20868",
+      "target": "COC(=O)C1(C)Cc2ccccc2CN1C(=O)OCc1ccccc1"
+    },
+    "u284": {
+      "meta": {},
+      "source_id": "patent-reaction-20871",
+      "target": "O=c1c(C2=NS(=O)(=O)c3ccccc3N2)c(O)c2sccc2n1N=CC1CC1"
+    },
+    "u285": {
+      "meta": {},
+      "source_id": "patent-reaction-21020",
+      "target": "COC(=O)Cc1ccccc1NS(=O)(=O)c1ccc(Cl)c(Cl)c1"
+    },
+    "u286": {
+      "meta": {},
+      "source_id": "patent-reaction-21102",
+      "target": "OCCc1cccc2sc(-c3ccc(C(F)(F)F)cc3)nc12"
+    },
+    "u287": {
+      "meta": {},
+      "source_id": "patent-reaction-21211",
+      "target": "O=C(CC(=O)C1CC1)c1ncc(Cl)cc1Cl"
+    },
+    "u288": {
+      "meta": {},
+      "source_id": "patent-reaction-21260",
+      "target": "C#Cc1cnc(C(C)(C)O)n1C"
+    },
+    "u289": {
+      "meta": {},
+      "source_id": "patent-reaction-21317",
+      "target": "O=C1N=C(N2CCCC(C(=O)O)C2)SC1=Cc1ccc2c(cnn2Cc2ccc(C(F)(F)F)cc2C(F)(F)F)c1"
+    },
+    "u290": {
+      "meta": {},
+      "source_id": "patent-reaction-21430",
+      "target": "Fc1ccccc1C1SCCCS1"
+    },
+    "u291": {
+      "meta": {},
+      "source_id": "patent-reaction-21463",
+      "target": "O=C(NC(=O)c1c(F)cccc1F)Nc1ccc(-c2ccc(Cl)cc2)cn1"
+    },
+    "u292": {
+      "meta": {},
+      "source_id": "patent-reaction-21610",
+      "target": "CC(C)C(CO)N(CC(F)(F)F)c1ccc([N+](=O)[O-])cc1F"
+    },
+    "u293": {
+      "meta": {},
+      "source_id": "patent-reaction-21648",
+      "target": "CN(C)CCNC(=O)c1ccc(N(C)C(=O)c2cc3c(s2)-c2ccccc2OCC3)c(Cl)c1"
+    },
+    "u294": {
+      "meta": {},
+      "source_id": "patent-reaction-21649",
+      "target": "CCCc1ccc(CNCc2cccc(-c3cnc(N)c(C(=O)NC)n3)c2)cc1"
+    },
+    "u295": {
+      "meta": {},
+      "source_id": "patent-reaction-21676",
+      "target": "COc1ccccc1-c1ccc2cnc(Nc3ccc(N4CCC(N5CCOCC5)CC4)cc3)nn12"
+    },
+    "u296": {
+      "meta": {},
+      "source_id": "patent-reaction-21784",
+      "target": "C=CCc1cccc(CC(NC(=O)OC(C)(C)C)C2CO2)c1"
+    },
+    "u297": {
+      "meta": {},
+      "source_id": "patent-reaction-21793",
+      "target": "CCNC(=O)c1cc2nc(-c3cccc4[nH]ncc34)nc(N3CCOCC3)c2s1"
+    },
+    "u298": {
+      "meta": {},
+      "source_id": "patent-reaction-21866",
+      "target": "CCCc1ncc2cc(Cl)nc(N)n12"
+    },
+    "u299": {
+      "meta": {},
+      "source_id": "patent-reaction-21930",
+      "target": "CCOCCn1c(NC2CCN(CCC3(c4ccccc4)CCN(C(=O)c4cc(S(C)(=O)=O)ccc4OC)C3)CC2)nc2ccccc21"
+    },
+    "u300": {
+      "meta": {},
+      "source_id": "patent-reaction-21937",
+      "target": "CC(C)Cn1ncc2cc(Oc3ccc(F)cc3F)c(O)cc21"
+    },
+    "u301": {
+      "meta": {},
+      "source_id": "patent-reaction-21978",
+      "target": "CC#CCOc1ccc(S(=O)(=O)C2(C(=O)O)CCN(Cc3ccc(C#N)cc3)CC2)cc1"
+    },
+    "u302": {
+      "meta": {},
+      "source_id": "patent-reaction-22007",
+      "target": "CC(C)CCOc1ccc(S(=O)(=O)[O-])cc1"
+    },
+    "u303": {
+      "meta": {},
+      "source_id": "patent-reaction-22069",
+      "target": "O=C(CN1C(=O)C2(CCCC2)NCCC1c1ccccc1)Nc1ccc2c(c1)CC1(C2)C(=O)Nc2ncccc21"
+    },
+    "u304": {
+      "meta": {},
+      "source_id": "patent-reaction-22268",
+      "target": "CC(C)(C)[Si](C)(C)OCCn1ccc(NC(=O)C(Cc2ccccc2)n2ncc(Oc3c(F)cccc3F)cc2=O)n1"
+    },
+    "u305": {
+      "meta": {},
+      "source_id": "patent-reaction-22444",
+      "target": "Cc1noc(C)c1-c1cnc2c(c1)CC1(CN3CCC1CC3)O2"
+    },
+    "u306": {
+      "meta": {},
+      "source_id": "patent-reaction-22695",
+      "target": "COC(=O)c1ccccc1S(=O)(=O)NC(=O)c1nc(OC)cc(OC)n1"
+    },
+    "u307": {
+      "meta": {},
+      "source_id": "patent-reaction-23057",
+      "target": "Cc1cc(C(=O)O)c(OCc2ccccc2)c(=O)n1CC(=O)OC(C)(C)C"
+    },
+    "u308": {
+      "meta": {},
+      "source_id": "patent-reaction-23076",
+      "target": "O=[N+]([O-])c1c(O)cc(F)cc1C(F)(F)F"
+    },
+    "u309": {
+      "meta": {},
+      "source_id": "patent-reaction-23118",
+      "target": "NC(=O)c1noc(C(F)(C2Cc3[nH]c4ccc(Cl)cc4c3C2)S(=O)(=O)c2ccccc2)n1"
+    },
+    "u310": {
+      "meta": {},
+      "source_id": "patent-reaction-23203",
+      "target": "CC(C)c1cccc(C(C)C)c1OC(=O)Cl"
+    },
+    "u311": {
+      "meta": {},
+      "source_id": "patent-reaction-23219",
+      "target": "CS(=O)(=O)Oc1ccc(C(=O)C[N+]23CCC(CC2)C(OC(=O)C(Nc2ccccc2)c2ccccc2)C3)cc1"
+    },
+    "u312": {
+      "meta": {},
+      "source_id": "patent-reaction-23242",
+      "target": "COc1ccccc1S(C)(=O)=O"
+    },
+    "u313": {
+      "meta": {},
+      "source_id": "patent-reaction-23381",
+      "target": "O=C(NC(Cc1ccccc1)C(=O)O)OCc1cc2cc(-c3ccsc3)ccc2o1"
+    },
+    "u314": {
+      "meta": {},
+      "source_id": "patent-reaction-23635",
+      "target": "c1ccc(CNc2ccc3[nH]cnc3c2)cc1"
+    },
+    "u315": {
+      "meta": {},
+      "source_id": "patent-reaction-23674",
+      "target": "CNCc1nn(C)c2ccccc12"
+    },
+    "u316": {
+      "meta": {},
+      "source_id": "patent-reaction-23706",
+      "target": "N#Cc1ccc(Cn2cccc2)cc1"
+    },
+    "u317": {
+      "meta": {},
+      "source_id": "patent-reaction-23759",
+      "target": "O=Cc1ccc(Sc2nc3c(F)c(F)c(F)cc3[nH]2)o1"
+    },
+    "u318": {
+      "meta": {},
+      "source_id": "patent-reaction-23999",
+      "target": "CCON=C(C#N)C(=O)OC"
+    },
+    "u319": {
+      "meta": {},
+      "source_id": "patent-reaction-24110",
+      "target": "CN(C)CC1CCCN(C(=O)C(Cc2ccccc2)N(C)C(=O)OC(C)(C)C)C1"
+    },
+    "u320": {
+      "meta": {},
+      "source_id": "patent-reaction-24119",
+      "target": "CN(C)Cc1ccc(CSCCN=CNC#N)o1"
+    },
+    "u321": {
+      "meta": {},
+      "source_id": "patent-reaction-24207",
+      "target": "CN(C)C(=O)C(Cc1ccc(Oc2ccccc2CCC(=O)O)cc1)NC(=O)OC(C)(C)C"
+    },
+    "u322": {
+      "meta": {},
+      "source_id": "patent-reaction-24226",
+      "target": "CN(C)S(=O)(=O)c1cc(F)ccc1CNC(=O)c1nc(N2CCCCS2(=O)=O)c2cccnc2c1O"
+    },
+    "u323": {
+      "meta": {},
+      "source_id": "patent-reaction-24260",
+      "target": "O=C(C=Cc1ccccc1)Nc1ccccc1F"
+    },
+    "u324": {
+      "meta": {},
+      "source_id": "patent-reaction-24603",
+      "target": "Cn1c(C(=O)NCCN2CCOCC2)cnc1Br"
+    },
+    "u325": {
+      "meta": {},
+      "source_id": "patent-reaction-24635",
+      "target": "COC(=O)C1CC(O)CN1C(=O)OCc1ccccc1"
+    },
+    "u326": {
+      "meta": {},
+      "source_id": "patent-reaction-24687",
+      "target": "CCC1CN(c2cccc(C(C)C)c2)C(=O)C1c1cccc(Cl)c1"
+    },
+    "u327": {
+      "meta": {},
+      "source_id": "patent-reaction-24758",
+      "target": "O=C(O)CC(c1ccccc1)n1cnc2cc(C(=O)O)ccc21"
+    },
+    "u328": {
+      "meta": {},
+      "source_id": "patent-reaction-24788",
+      "target": "CC(C)(C)S(=O)NC(c1cnc(N)s1)c1ccc(F)cc1Cl"
+    },
+    "u329": {
+      "meta": {},
+      "source_id": "patent-reaction-25025",
+      "target": "OCc1cccc(-c2cccc(Br)c2)c1"
+    },
+    "u330": {
+      "meta": {},
+      "source_id": "patent-reaction-25090",
+      "target": "Cc1cc(Cl)ccc1C(=O)O"
+    },
+    "u331": {
+      "meta": {},
+      "source_id": "patent-reaction-25213",
+      "target": "[N-]=[N+]=C1c2ccccc2-c2ccccc21"
+    },
+    "u332": {
+      "meta": {},
+      "source_id": "patent-reaction-25359",
+      "target": "O=C(O)c1cc(OCc2ccccc2)cc(OC2CCCC2)c1"
+    },
+    "u333": {
+      "meta": {},
+      "source_id": "patent-reaction-25381",
+      "target": "CC(C)(C)OC(=O)N1CCN(c2cccc3c2ccn3S(=O)(=O)c2ccccc2)CC1"
+    },
+    "u334": {
+      "meta": {},
+      "source_id": "patent-reaction-25407",
+      "target": "COc1ccccc1C(=O)c1ccc(-c2noc(C(F)(F)F)c2C)s1"
+    },
+    "u335": {
+      "meta": {},
+      "source_id": "patent-reaction-25437",
+      "target": "Cc1cc(C(O)(c2ccccc2)c2ccccc2)on1"
+    },
+    "u336": {
+      "meta": {},
+      "source_id": "patent-reaction-25494",
+      "target": "COC(=O)C(CC1CCCC1)n1ncc(OC)cc1=O"
+    },
+    "u337": {
+      "meta": {},
+      "source_id": "patent-reaction-25515",
+      "target": "CCOC(=O)Cn1ncc2c1CCCC2NS(=O)(=O)c1cccc(NC(=O)c2ccccc2)c1"
+    },
+    "u338": {
+      "meta": {},
+      "source_id": "patent-reaction-25582",
+      "target": "CC(CCc1ccc(-c2ccnc(NC3CC(C)(C)NC(C)(C)C3)n2)cc1)N=[N+]=[N-]"
+    },
+    "u339": {
+      "meta": {},
+      "source_id": "patent-reaction-25584",
+      "target": "Cc1occc1C(=O)O"
+    },
+    "u340": {
+      "meta": {},
+      "source_id": "patent-reaction-25780",
+      "target": "COC(=O)C(C)(C)N(C)C(=O)c1ccc(-c2ccc(N)cc2)cc1"
+    },
+    "u341": {
+      "meta": {},
+      "source_id": "patent-reaction-25795",
+      "target": "CC(C)(C)OC(=O)N(CCN(CCCCCN)CC(C)(C)SC(c1ccccc1)(c1ccccc1)c1ccccc1)CC(C)(C)SC(c1ccccc1)(c1ccccc1)c1ccccc1"
+    },
+    "u342": {
+      "meta": {},
+      "source_id": "patent-reaction-25811",
+      "target": "O=c1ccoc2cc(OCCCCCl)ccc12"
+    },
+    "u343": {
+      "meta": {},
+      "source_id": "patent-reaction-25841",
+      "target": "CC(C)(O)c1cc(F)c(-c2cc(C(N)=O)c(Nc3cccc(Cn4cc(CN)nn4)n3)s2)c(F)c1"
+    },
+    "u344": {
+      "meta": {},
+      "source_id": "patent-reaction-25907",
+      "target": "CN(C)Cc1csc(CO)n1"
+    },
+    "u345": {
+      "meta": {},
+      "source_id": "patent-reaction-25951",
+      "target": "C#CC1CCC(C2CCC(c3ccc(OCC)c(F)c3F)CC2)CO1"
+    },
+    "u346": {
+      "meta": {},
+      "source_id": "patent-reaction-25979",
+      "target": "COC(=O)CCc1ccc(OC2CCCC2)c(Br)c1"
+    },
+    "u347": {
+      "meta": {},
+      "source_id": "patent-reaction-25998",
+      "target": "Cc1ccc(-c2nc3n(c2-c2ccc(C4(NC(=O)OC(C)(C)C)CCC4)cc2)-c2cccnc2Nc2ccccc2-3)cc1N"
+    },
+    "u348": {
+      "meta": {},
+      "source_id": "patent-reaction-26132",
+      "target": "c1ccc2oc(-c3ccc(-n4c5ccccc5c5ccccc54)cc3)nc2c1"
+    },
+    "u349": {
+      "meta": {},
+      "source_id": "patent-reaction-26148",
+      "target": "O=C(Nc1ccc(C2CNCCO2)cc1)c1ccn(-c2ccc(OC(F)F)cc2)n1"
+    },
+    "u350": {
+      "meta": {},
+      "source_id": "patent-reaction-26279",
+      "target": "CCc1c(C(=O)O)cccc1-c1ccccc1"
+    },
+    "u351": {
+      "meta": {},
+      "source_id": "patent-reaction-26384",
+      "target": "CCCCC1CCN(CCCN2C(=O)COc3ccc(F)cc32)CC1"
+    },
+    "u352": {
+      "meta": {},
+      "source_id": "patent-reaction-26406",
+      "target": "O=C(Nc1ccc(F)c(Cl)c1)c1cc(OCCCBr)no1"
+    },
+    "u353": {
+      "meta": {},
+      "source_id": "patent-reaction-26419",
+      "target": "BrCc1csc2ccccc12"
+    },
+    "u354": {
+      "meta": {},
+      "source_id": "patent-reaction-26431",
+      "target": "Cc1cnc(I)nc1Oc1cc(C(F)(F)F)nn1C"
+    },
+    "u355": {
+      "meta": {},
+      "source_id": "patent-reaction-26493",
+      "target": "Cc1c(C)c2c(c(C)c1N)CC(C)(CN1CCC(O)(c3ccc(Cl)cc3)CC1)O2"
+    },
+    "u356": {
+      "meta": {},
+      "source_id": "patent-reaction-26528",
+      "target": "O=C(O)CSc1n[nH]c(=S)[nH]1"
+    },
+    "u357": {
+      "meta": {},
+      "source_id": "patent-reaction-26558",
+      "target": "O=[N+]([O-])c1ccc(Cc2cc3ccccc3o2)cc1"
+    },
+    "u358": {
+      "meta": {},
+      "source_id": "patent-reaction-26653",
+      "target": "COc1ccc(N2CC(CO)CC2=O)cc1F"
+    },
+    "u359": {
+      "meta": {},
+      "source_id": "patent-reaction-26703",
+      "target": "NC1CCCCN(CC(=O)O)C1=O"
+    },
+    "u360": {
+      "meta": {},
+      "source_id": "patent-reaction-26797",
+      "target": "[Cl-]"
+    },
+    "u361": {
+      "meta": {},
+      "source_id": "patent-reaction-26804",
+      "target": "CCOC(=O)C=C(C)c1ccc(C2CCCC2)cc1"
+    },
+    "u362": {
+      "meta": {},
+      "source_id": "patent-reaction-26881",
+      "target": "COc1cccc2c(C(=O)O)cn(CC3CCCCC3)c12"
+    },
+    "u363": {
+      "meta": {},
+      "source_id": "patent-reaction-27118",
+      "target": "Nc1cc(NC(=O)c2ccc(F)cc2)ccc1Sc1ccc(NC(=O)OCC(Cl)(Cl)Cl)cc1"
+    },
+    "u364": {
+      "meta": {},
+      "source_id": "patent-reaction-27173",
+      "target": "CC(C)N(CC1CN(Cc2ccccc2)CC1CN(C(C)C)S(=O)(=O)c1ccccc1[N+](=O)[O-])C(=O)OC(C)(C)C"
+    },
+    "u365": {
+      "meta": {},
+      "source_id": "patent-reaction-27429",
+      "target": "CCOC(=O)CC(=O)Nc1cc(-c2ccc(F)cc2)on1"
+    },
+    "u366": {
+      "meta": {},
+      "source_id": "patent-reaction-27461",
+      "target": "CC(=O)OCc1c(Br)cccc1Br"
+    },
+    "u367": {
+      "meta": {},
+      "source_id": "patent-reaction-27496",
+      "target": "CCCOc1cc(I)ccc1CO"
+    },
+    "u368": {
+      "meta": {},
+      "source_id": "patent-reaction-27520",
+      "target": "Nc1ncccc1C(=O)O"
+    },
+    "u369": {
+      "meta": {},
+      "source_id": "patent-reaction-27546",
+      "target": "O=C(NCc1ccc(F)cc1)Nc1ccc(N2CCN(C(=O)c3ccccc3C(F)(F)F)CC2)nn1"
+    },
+    "u370": {
+      "meta": {},
+      "source_id": "patent-reaction-27649",
+      "target": "COc1ccc2c(c1)C(O)(c1ccccc1)CC2"
+    },
+    "u371": {
+      "meta": {},
+      "source_id": "patent-reaction-27712",
+      "target": "O=C(c1ccncc1)c1cc(Br)ccc1NS(=O)(=O)c1ccc(OC(F)(F)F)cc1"
+    },
+    "u372": {
+      "meta": {},
+      "source_id": "patent-reaction-27850",
+      "target": "COC(=O)c1cncc(OCc2ccccc2)c1"
+    },
+    "u373": {
+      "meta": {},
+      "source_id": "patent-reaction-27933",
+      "target": "O=C1CCCc2cc(F)cc(F)c21"
+    },
+    "u374": {
+      "meta": {},
+      "source_id": "patent-reaction-27943",
+      "target": "CC(C)(C)OC(=O)Nc1cc(Cl)ccc1C=CC(=O)O"
+    },
+    "u375": {
+      "meta": {},
+      "source_id": "patent-reaction-28081",
+      "target": "CCOC(=O)CCNCc1ccco1"
+    },
+    "u376": {
+      "meta": {},
+      "source_id": "patent-reaction-28361",
+      "target": "COc1cc2c(=O)[nH]cnc2cc1OCC1CCN(CCS(C)(=O)=O)CC1"
+    },
+    "u377": {
+      "meta": {},
+      "source_id": "patent-reaction-28380",
+      "target": "COc1cc2occ(C(=O)O)c2cc1Br"
+    },
+    "u378": {
+      "meta": {},
+      "source_id": "patent-reaction-28421",
+      "target": "O=C(c1ccccc1)C(OCc1ccc(Cl)cc1Cl)n1ccnc1"
+    },
+    "u379": {
+      "meta": {},
+      "source_id": "patent-reaction-28489",
+      "target": "Cc1cc2c(cc1C=O)OCCO2"
+    },
+    "u380": {
+      "meta": {},
+      "source_id": "patent-reaction-28581",
+      "target": "Cc1cccnc1CN(Cc1ncccc1C)C1CCN(C(=O)c2cccc3cccnc23)CC1"
+    },
+    "u381": {
+      "meta": {},
+      "source_id": "patent-reaction-28592",
+      "target": "CCOC(=O)C=CN(C)C"
+    },
+    "u382": {
+      "meta": {},
+      "source_id": "patent-reaction-28647",
+      "target": "CCC(N)C(=O)Nc1cc(C(C)(C)C)on1"
+    },
+    "u383": {
+      "meta": {},
+      "source_id": "patent-reaction-28840",
+      "target": "COC=CC(=O)Nc1cn2nc(Oc3ccc(C)c(NC(=O)c4cc(C)nn4C)c3)ccc2n1"
+    },
+    "u384": {
+      "meta": {},
+      "source_id": "patent-reaction-28894",
+      "target": "Nc1ccc2cccc(Oc3cc(-c4ccc(C(F)(F)F)cc4N)ncn3)c2n1"
+    },
+    "u385": {
+      "meta": {},
+      "source_id": "patent-reaction-28967",
+      "target": "Cc1cc(C)cc(Oc2c(C(C)C)c(=O)[nH]c(=O)n2Cc2cccc(Cl)n2)c1"
+    },
+    "u386": {
+      "meta": {},
+      "source_id": "patent-reaction-29097",
+      "target": "COc1cc(OC)c(C(=O)Nc2cccc3c2CCN(C)C3)cc1Br"
+    },
+    "u387": {
+      "meta": {},
+      "source_id": "patent-reaction-29175",
+      "target": "CC(=O)NCC(NC(=O)C1(NC(=O)OC(C)(C)C)CCN(c2ncnc3[nH]ccc23)CC1)c1ccc(Cl)cc1"
+    },
+    "u388": {
+      "meta": {},
+      "source_id": "patent-reaction-29361",
+      "target": "NN1Cc2cccc(F)c2C1"
+    },
+    "u389": {
+      "meta": {},
+      "source_id": "patent-reaction-29368",
+      "target": "COc1cccc2c1Oc1cc(C(=O)O)ccc1N2C1CC2CCC(C1)N2C"
+    },
+    "u390": {
+      "meta": {},
+      "source_id": "patent-reaction-29378",
+      "target": "c1ccc(NC2CCN(Cc3ccc(OCCCN4CCCCC4)cc3)CC2)nc1"
+    },
+    "u391": {
+      "meta": {},
+      "source_id": "patent-reaction-29384",
+      "target": "COC(=O)c1cc(O)cc([N+](=O)[O-])c1"
+    },
+    "u392": {
+      "meta": {},
+      "source_id": "patent-reaction-29444",
+      "target": "CNC(=O)c1ccc(Oc2cc(OC(C)COC)cc(-c3ccc(C4=NCC(C)O4)[nH]3)c2)cn1"
+    },
+    "u393": {
+      "meta": {},
+      "source_id": "patent-reaction-29847",
+      "target": "CC12CC(CCCCCN3CCCC3CS(=O)c3ccc(C(F)(F)F)cc3)C3c4ccc(O)cc4CCC3C1CCC2O"
+    },
+    "u394": {
+      "meta": {},
+      "source_id": "patent-reaction-29941",
+      "target": "Cc1cnc(Cl)nc1Nc1ccc2oc(=O)[nH]c2c1"
+    },
+    "u395": {
+      "meta": {},
+      "source_id": "patent-reaction-30324",
+      "target": "CC(C)(O)C1CN(C(=O)c2cccc3ccccc23)CC1CN1CCC(c2ccc(F)cc2)CC1"
+    },
+    "u396": {
+      "meta": {},
+      "source_id": "patent-reaction-30337",
+      "target": "CCC(=C1c2ccc(F)cc2OCc2ncccc21)c1cccc(NS(C)(=O)=O)c1"
+    },
+    "u397": {
+      "meta": {},
+      "source_id": "patent-reaction-30458",
+      "target": "O=C1OCC(O)C1CCCOCc1ccccc1"
+    },
+    "u398": {
+      "meta": {},
+      "source_id": "patent-reaction-30614",
+      "target": "CCC1(c2cccc(Oc3cc(Cn4c(CCNC(C)=O)cnc4C)ccc3C#N)c2)CCCCN(C)C1=O"
+    },
+    "u399": {
+      "meta": {},
+      "source_id": "patent-reaction-30702",
+      "target": "CC(C)C(=NSN(C)C(=O)Oc1cccc2c1OC(C)(C)C2)Sc1ccccc1"
+    },
+    "u400": {
+      "meta": {},
+      "source_id": "patent-reaction-30705",
+      "target": "Cn1c(=O)oc(=O)c2sccc21"
+    },
+    "u401": {
+      "meta": {},
+      "source_id": "patent-reaction-30716",
+      "target": "O=Cc1c(F)ccc2occc12"
+    },
+    "u402": {
+      "meta": {},
+      "source_id": "patent-reaction-30730",
+      "target": "c1ccc2c(c1)ncn2-c1nc(NCC2CCOCC2)nc2[nH]cnc12"
+    },
+    "u403": {
+      "meta": {},
+      "source_id": "patent-reaction-30897",
+      "target": "Cc1cc(=O)n(-c2ccc(S(=O)(=O)O)cc2)n1C"
+    },
+    "u404": {
+      "meta": {},
+      "source_id": "patent-reaction-30908",
+      "target": "CCOC(=O)c1cnc(Nc2cc3c4c(c2)CCCC4CCC3)nc1"
+    },
+    "u405": {
+      "meta": {},
+      "source_id": "patent-reaction-30969",
+      "target": "CC(C)(CCn1cnc(C(=O)O)c1)NCC(O)c1cccc(NS(=O)(=O)c2ccccc2)c1"
+    },
+    "u406": {
+      "meta": {},
+      "source_id": "patent-reaction-31307",
+      "target": "Cc1nn(C(C)C)cc1-n1c(=O)n(C)c2cnc3ccc(-c4ccc(N(C)C)nc4)cc3c21"
+    },
+    "u407": {
+      "meta": {},
+      "source_id": "patent-reaction-31461",
+      "target": "CCCNn1ccc2ccccc21"
+    },
+    "u408": {
+      "meta": {},
+      "source_id": "patent-reaction-31580",
+      "target": "CCOC(=O)C=Cc1ccc(S(=O)(=O)NC(COc2cccc(C#N)c2)Cc2ccc(OC3CCN(C(=O)OCc4ccccc4)CC3)cc2)cc1"
+    },
+    "u409": {
+      "meta": {},
+      "source_id": "patent-reaction-31896",
+      "target": "CC(C)(C)OC(=O)COc1cccc(CNCc2ccc(-c3ccccn3)cc2)c1"
+    },
+    "u410": {
+      "meta": {},
+      "source_id": "patent-reaction-31916",
+      "target": "COc1cc(N(C)C(=O)CN2CCN(C)CC2)ccc1N"
+    },
+    "u411": {
+      "meta": {},
+      "source_id": "patent-reaction-32081",
+      "target": "C=C(C)c1ccc2c(c1)Cc1ccccc1O2"
+    },
+    "u412": {
+      "meta": {},
+      "source_id": "patent-reaction-32149",
+      "target": "CCCCCOc1ccc(C(=O)N(C)OC)cc1"
+    },
+    "u413": {
+      "meta": {},
+      "source_id": "patent-reaction-32174",
+      "target": "C=CCOC(=O)c1cccc(NC(=O)C2CC(SC(C)=O)CN2C(=O)OCC=C)c1"
+    },
+    "u414": {
+      "meta": {},
+      "source_id": "patent-reaction-32274",
+      "target": "CCCCCC(=O)Nc1ncc(O)cn1"
+    },
+    "u415": {
+      "meta": {},
+      "source_id": "patent-reaction-32305",
+      "target": "CCCCCCCCCOc1ccc(-c2c3ccc(n3)c(-c3ccc(O)cc3)c3ccc([nH]3)c(-c3ccc(O)cc3)c3ccc(n3)c(-c3ccc(O)cc3)c3ccc2[nH]3)cc1"
+    },
+    "u416": {
+      "meta": {},
+      "source_id": "patent-reaction-32375",
+      "target": "O=C(Oc1cc(=O)[nH]cc1Cl)c1ccco1"
+    },
+    "u417": {
+      "meta": {},
+      "source_id": "patent-reaction-32399",
+      "target": "COC(=O)c1cc(C)ccc1O"
+    },
+    "u418": {
+      "meta": {},
+      "source_id": "patent-reaction-32445",
+      "target": "O=C(O)c1cc(C2CCCN2c2ccc(F)cc2)c2oc(N3CCOCC3)cc(=O)c2c1"
+    },
+    "u419": {
+      "meta": {},
+      "source_id": "patent-reaction-32555",
+      "target": "CC(=O)c1cccc(OCCCCCCN2CCC(c3cccc(NC(=O)C4CC4)c3)CC2)c1"
+    },
+    "u420": {
+      "meta": {},
+      "source_id": "patent-reaction-32563",
+      "target": "FC(F)(F)c1onc(-c2ccccc2)c1-c1c[nH]cn1"
+    },
+    "u421": {
+      "meta": {},
+      "source_id": "patent-reaction-32935",
+      "target": "O=C(O)c1cc(F)c(Cl)c([N+](=O)[O-])c1Cl"
+    },
+    "u422": {
+      "meta": {},
+      "source_id": "patent-reaction-33000",
+      "target": "COc1cc2c(Oc3cc4ccccc4nc3C)ccnc2cc1OCCN1CCC(C(N)=O)CC1"
+    },
+    "u423": {
+      "meta": {},
+      "source_id": "patent-reaction-33081",
+      "target": "CCCCCCCCC1C=CC(OCc2ccccc2)=C2N=C3CCCC(C)(C)C3=C21"
+    },
+    "u424": {
+      "meta": {},
+      "source_id": "patent-reaction-33169",
+      "target": "CC1C(c2cc(C(F)(F)F)cc(C(F)(F)F)c2)OC(=O)N1Cc1cc(OC(F)(F)F)ccc1[N+](=O)[O-]"
+    },
+    "u425": {
+      "meta": {},
+      "source_id": "patent-reaction-33247",
+      "target": "O=C1NC(=O)c2ccc(I)cc2C1=CNc1ccc(N2CCNCC2)cc1"
+    },
+    "u426": {
+      "meta": {},
+      "source_id": "patent-reaction-33452",
+      "target": "CCOC(=O)C(NC(=O)OC(C)(C)C)C1C(CNS(=O)(=O)c2ccccc2)C1C(=O)OCC"
+    },
+    "u427": {
+      "meta": {},
+      "source_id": "patent-reaction-33604",
+      "target": "N#Cc1cccc2c1N(Cc1ccc(Cl)s1)C(=O)C21COc2cc3c(cc21)OCO3"
+    },
+    "u428": {
+      "meta": {},
+      "source_id": "patent-reaction-33674",
+      "target": "Cn1cncc1CCOC(c1ccc(C(=O)O)c(-c2ccc(F)cc2)c1)c1nccs1"
+    },
+    "u429": {
+      "meta": {},
+      "source_id": "patent-reaction-33879",
+      "target": "COc1cc(C(F)(F)F)nc2c(N3CCC(=O)CC3)ccc(F)c12"
+    },
+    "u430": {
+      "meta": {},
+      "source_id": "patent-reaction-33910",
+      "target": "Cc1cc(OC(c2ccc(C(=O)NCCC(=O)O)s2)C(C)C)cc(C)c1-c1ccc(OC(F)(F)F)cc1"
+    },
+    "u431": {
+      "meta": {},
+      "source_id": "patent-reaction-33993",
+      "target": "O=Cc1cc([N+](=O)[O-])ccc1Oc1ccccc1"
+    },
+    "u432": {
+      "meta": {},
+      "source_id": "patent-reaction-34017",
+      "target": "CCOC(=O)NC(=S)Nc1nnc(-c2cc(C(C)(C)C)c(O)c(C(C)(C)C)c2)s1"
+    },
+    "u433": {
+      "meta": {},
+      "source_id": "patent-reaction-34023",
+      "target": "CCCCCCCCCCCCCCCCCCOCC(CS(=O)(=O)CCC[N+](C)(C)C)OC.CS(=O)(=O)O"
+    },
+    "u434": {
+      "meta": {},
+      "source_id": "patent-reaction-34110",
+      "target": "COc1cc(N)ccc1OCc1ccccc1"
+    },
+    "u435": {
+      "meta": {},
+      "source_id": "patent-reaction-34430",
+      "target": "COC(=O)CCc1cnoc1-c1ccc(F)cc1F"
+    },
+    "u436": {
+      "meta": {},
+      "source_id": "patent-reaction-34487",
+      "target": "Cc1ccc(S(=O)(=O)OCCc2ccc(Br)cc2)cc1"
+    },
+    "u437": {
+      "meta": {},
+      "source_id": "patent-reaction-34663",
+      "target": "CC#CCOc1cc(OC(C)C(C)(C)Cl)ncn1"
+    },
+    "u438": {
+      "meta": {},
+      "source_id": "patent-reaction-34670",
+      "target": "O=[N+]([O-])c1ccc(Oc2ccnc3cc(-c4ccc(O)cc4)sc23)c(F)c1"
+    },
+    "u439": {
+      "meta": {},
+      "source_id": "patent-reaction-35056",
+      "target": "O=[N+]([O-])c1ccc(-c2nc(Cl)nc(N3C(CO)CCC3CO)n2)cc1"
+    },
+    "u440": {
+      "meta": {},
+      "source_id": "patent-reaction-35074",
+      "target": "COC(=O)c1ccc(C(=O)NCCNc2nsc3ccccc23)nc1"
+    },
+    "u441": {
+      "meta": {},
+      "source_id": "patent-reaction-35254",
+      "target": "CCc1c(CCN2CCC(C(=O)O)CC2)cccc1-c1cnc(-c2ccc(OC(C)C)c(Cl)c2)s1"
+    },
+    "u442": {
+      "meta": {},
+      "source_id": "patent-reaction-35381",
+      "target": "N#Cc1cn(CC(C#N)(C#N)CCC(F)(F)F)c2ccccc12"
+    },
+    "u443": {
+      "meta": {},
+      "source_id": "patent-reaction-35430",
+      "target": "Cc1nnnn1-c1ccc(Oc2ncnc3c2cnn3C2CCN(C(=O)OC(C)(C)C)CC2)cc1"
+    },
+    "u444": {
+      "meta": {},
+      "source_id": "patent-reaction-35579",
+      "target": "CC(C)(C)OC(=O)N1CCC(C(=O)N2CCN(C3CCCC3)CC2)CC1"
+    },
+    "u445": {
+      "meta": {},
+      "source_id": "patent-reaction-35652",
+      "target": "CN(C)CC(N)Cc1ccccc1"
+    },
+    "u446": {
+      "meta": {},
+      "source_id": "patent-reaction-35657",
+      "target": "Cc1ccccc1C(=O)Nc1ccc(C(=O)N2CCCC(NC=O)c3ccccc32)cc1"
+    },
+    "u447": {
+      "meta": {},
+      "source_id": "patent-reaction-35661",
+      "target": "O=C1OCCC1S(=O)(=O)c1ccc(Cl)cc1"
+    },
+    "u448": {
+      "meta": {},
+      "source_id": "patent-reaction-35664",
+      "target": "Cc1c(C2CC2)nc2ccc(NC(=O)c3ccc(-c4ccc(C(F)(F)F)cn4)cc3)cn12"
+    },
+    "u449": {
+      "meta": {},
+      "source_id": "patent-reaction-35686",
+      "target": "CC(C)c1ncsc1C=O"
+    },
+    "u450": {
+      "meta": {},
+      "source_id": "patent-reaction-35760",
+      "target": "COCC#Cc1ccc(C(CC2CCCC2)C(=O)Nc2nccs2)cc1"
+    },
+    "u451": {
+      "meta": {},
+      "source_id": "patent-reaction-35764",
+      "target": "NC(=O)c1ccc2c(c1)CCC=C2n1ccnc1"
+    },
+    "u452": {
+      "meta": {},
+      "source_id": "patent-reaction-35805",
+      "target": "COC(=O)C1CC(OS(C)(=O)=O)CN1C(=O)OC(C)(C)C"
+    },
+    "u453": {
+      "meta": {},
+      "source_id": "patent-reaction-36108",
+      "target": "CCn1cc(-c2cnc3ccc(Sc4nnc5ccc(C)nn45)cc3c2)cn1"
+    },
+    "u454": {
+      "meta": {},
+      "source_id": "patent-reaction-36111",
+      "target": "c1ccc2c(C3CCNCC3)csc2c1"
+    },
+    "u455": {
+      "meta": {},
+      "source_id": "patent-reaction-36268",
+      "target": "COc1cc2c(Oc3ccc(C)cc3C(=O)c3ccccc3)ccnc2cc1OCCN1CCC(N2CCCC2)CC1"
+    },
+    "u456": {
+      "meta": {},
+      "source_id": "patent-reaction-36276",
+      "target": "Nc1ccc(C(=O)O)c(F)c1"
+    },
+    "u457": {
+      "meta": {},
+      "source_id": "patent-reaction-36293",
+      "target": "CC1CN(C(=O)OC(C)(C)C)CC(C)N1C#N"
+    },
+    "u458": {
+      "meta": {},
+      "source_id": "patent-reaction-36428",
+      "target": "CN(CCc1ccc(NC(=N)C(F)(F)F)cc1)Cc1ccccc1"
+    },
+    "u459": {
+      "meta": {},
+      "source_id": "patent-reaction-36690",
+      "target": "COc1ccc(CCNC(=O)Cc2ccc(OC)c(OC)c2)cc1OC"
+    },
+    "u460": {
+      "meta": {},
+      "source_id": "patent-reaction-36701",
+      "target": "COc1cccc(-c2cccn3nc(Nc4ccc5c(c4)CNC5)nc23)c1"
+    },
+    "u461": {
+      "meta": {},
+      "source_id": "patent-reaction-36768",
+      "target": "NNC(=O)c1nc2ccc(CN3CCOCC3)cn2c(=O)c1OCc1ccccc1"
+    },
+    "u462": {
+      "meta": {},
+      "source_id": "patent-reaction-37013",
+      "target": "Cc1cc(C)c(C(=O)c2ccc(-n3ccnc3)c(Cl)c2)c(C)c1"
+    },
+    "u463": {
+      "meta": {},
+      "source_id": "patent-reaction-37056",
+      "target": "OCc1ccc(OCc2cccc(F)c2)cc1"
+    },
+    "u464": {
+      "meta": {},
+      "source_id": "patent-reaction-37082",
+      "target": "CCCCC(=O)CC(C)=O"
+    },
+    "u465": {
+      "meta": {},
+      "source_id": "patent-reaction-37130",
+      "target": "Cc1c(NC(=O)CC(C)(C)C)cc2c(c1C)OC(C)(C)C2(O)c1cccc(C2OCCO2)c1"
+    },
+    "u466": {
+      "meta": {},
+      "source_id": "patent-reaction-37148",
+      "target": "CNC(=O)c1ccc(-c2cc(C)c([N+](=O)[O-])cc2C(C)C)cc1"
+    },
+    "u467": {
+      "meta": {},
+      "source_id": "patent-reaction-37154",
+      "target": "ICCCCCC1CCCCC1"
+    },
+    "u468": {
+      "meta": {},
+      "source_id": "patent-reaction-37311",
+      "target": "CC(=O)NC1CC(=O)N(c2ccc(OCc3cccc(F)c3)cc2)C1"
+    },
+    "u469": {
+      "meta": {},
+      "source_id": "patent-reaction-37431",
+      "target": "Fc1cccc2c1CNC2"
+    },
+    "u470": {
+      "meta": {},
+      "source_id": "patent-reaction-37483",
+      "target": "Nc1c(O)cccc1O"
+    },
+    "u471": {
+      "meta": {},
+      "source_id": "patent-reaction-37497",
+      "target": "C=CCCCNc1ccc(CCC(=O)NC(C(=O)OCC)C(=O)OCC)cc1"
+    },
+    "u472": {
+      "meta": {},
+      "source_id": "patent-reaction-37526",
+      "target": "Cn1nc(-c2ccccc2)cc1C(=O)Nc1ccc(OCC(C)(C)C)c(C#N)c1"
+    },
+    "u473": {
+      "meta": {},
+      "source_id": "patent-reaction-37610",
+      "target": "CC1(C)CCC(C)(C)c2cc(C=O)c(F)cc21"
+    },
+    "u474": {
+      "meta": {},
+      "source_id": "patent-reaction-37613",
+      "target": "Cc1nn(-c2ccccn2)c2[nH]c3cc(F)c(F)cc3c(=O)c12"
+    },
+    "u475": {
+      "meta": {},
+      "source_id": "patent-reaction-37663",
+      "target": "O=C(C=Cc1ccc(C(F)(F)F)cc1-c1cccnc1)Nc1cnc2ccccc2c1"
+    },
+    "u476": {
+      "meta": {},
+      "source_id": "patent-reaction-37769",
+      "target": "O=CN(Cn1cc(Cl)cnc1=O)c1ccccc1"
+    },
+    "u477": {
+      "meta": {},
+      "source_id": "patent-reaction-37805",
+      "target": "N#Cc1c(OCCc2ccccn2)nc(N)nc1-c1ccccn1"
+    },
+    "u478": {
+      "meta": {},
+      "source_id": "patent-reaction-37893",
+      "target": "COc1cc2ncnc(Oc3cccc(NC(=O)Nc4cc(C(C)(F)F)nn4-c4cccnc4)c3)c2cc1OC"
+    },
+    "u479": {
+      "meta": {},
+      "source_id": "patent-reaction-37906",
+      "target": "Cc1noc(-c2ccc(Br)cc2)c1C(=O)CBr"
+    },
+    "u480": {
+      "meta": {},
+      "source_id": "patent-reaction-37922",
+      "target": "O=c1[nH]c2ccccc2n1CC1CCN(CC(O)COc2ccc(Cl)cc2)C1"
+    },
+    "u481": {
+      "meta": {},
+      "source_id": "patent-reaction-38102",
+      "target": "CCCCn1nc(C#N)c(-c2ccccc2N)c1CC(C)(C)O"
+    },
+    "u482": {
+      "meta": {},
+      "source_id": "patent-reaction-38204",
+      "target": "COc1ccc2ccc(=O)n(CCCC3(C(=O)O)CCN(CCOc4ccccc4)CC3)c2c1"
+    },
+    "u483": {
+      "meta": {},
+      "source_id": "patent-reaction-38216",
+      "target": "NNC(=O)C1CCN(c2ccccn2)CC1"
+    },
+    "u484": {
+      "meta": {},
+      "source_id": "patent-reaction-38251",
+      "target": "O=C1CC=C(c2ccccc2)C=CN1"
+    },
+    "u485": {
+      "meta": {},
+      "source_id": "patent-reaction-38346",
+      "target": "COC(=O)CNC(=O)c1noc(C(CCCC2CCCCC2)CC(=O)OC(C)(C)C)n1"
+    },
+    "u486": {
+      "meta": {},
+      "source_id": "patent-reaction-38387",
+      "target": "COc1cc(CNS(C)(=O)=O)c(-c2ccc(C)nc2OCc2ccccc2)cc1C(C)(C)C"
+    },
+    "u487": {
+      "meta": {},
+      "source_id": "patent-reaction-38454",
+      "target": "N#CCNc1ccc(Oc2ccccc2)cc1"
+    },
+    "u488": {
+      "meta": {},
+      "source_id": "patent-reaction-38657",
+      "target": "O=C(CCC(=O)N1CCc2ccccc2C1c1ccccc1)NCc1cccc(C(F)(F)F)c1"
+    },
+    "u489": {
+      "meta": {},
+      "source_id": "patent-reaction-38681",
+      "target": "O=C1NC(=O)C(Cc2ccc(OCc3coc(-c4ccccc4)n3)cc2)S1"
+    },
+    "u490": {
+      "meta": {},
+      "source_id": "patent-reaction-38748",
+      "target": "Oc1cccc(C=C2c3ccccc3CCc3cc(Cl)ccc32)c1"
+    },
+    "u491": {
+      "meta": {},
+      "source_id": "patent-reaction-39053",
+      "target": "CC(C)(N)COP(=O)(OC(C)(C)C)OC(C)(C)C"
+    },
+    "u492": {
+      "meta": {},
+      "source_id": "patent-reaction-39098",
+      "target": "OCc1cnc(Cl)c(Cl)c1"
+    },
+    "u493": {
+      "meta": {},
+      "source_id": "patent-reaction-39150",
+      "target": "Cc1c(CO)cccc1Oc1ccccn1"
+    },
+    "u494": {
+      "meta": {},
+      "source_id": "patent-reaction-39312",
+      "target": "Cn1ncc(C(=O)N2CCOCC2)c1C(=O)Nc1ccn2nc(N3CCCC3=O)nc2c1"
+    },
+    "u495": {
+      "meta": {},
+      "source_id": "patent-reaction-39357",
+      "target": "N#CC(CCN1CCCCC1)(c1ccccc1)c1ccccc1"
+    },
+    "u496": {
+      "meta": {},
+      "source_id": "patent-reaction-39563",
+      "target": "O=CCCOCCOCCc1ccccc1"
+    },
+    "u497": {
+      "meta": {},
+      "source_id": "patent-reaction-39743",
+      "target": "COC(C)Cn1c(C)nc2cnc3ccccc3c21"
+    },
+    "u498": {
+      "meta": {},
+      "source_id": "patent-reaction-39759",
+      "target": "CN(CC(=O)c1ccncc1)Cc1ccccc1"
+    },
+    "u499": {
+      "meta": {},
+      "source_id": "patent-reaction-39878",
+      "target": "COC(=O)c1cc(C#N)ccc1CN(Cc1ncccc1C)Cc1ncccc1Cl"
+    },
+    "u500": {
+      "meta": {},
+      "source_id": "patent-reaction-39881",
+      "target": "C[Si](C)(C)c1c(F)cc(Cl)c(C=O)c1F"
+    }
+  },
+  "version": "1"
+}

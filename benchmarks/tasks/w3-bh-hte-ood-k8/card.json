@@ -1,0 +1,133 @@
+{
+  "id": "w3-bh-hte-ood-k8",
+  "version": "1",
+  "title": "Buchwald–Hartwig reaction success",
+  "domain": "Molecules and materials",
+  "record_type": "reaction",
+  "question": "intervene",
+  "source": {
+    "name": "Buchwald–Hartwig HTE OOD benchmark",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13593570/",
+    "data_url": "https://raw.githubusercontent.com/schwallergroup/bh-hte-ood/main/data/BH_HTE_Curated_Dataset_v20260219.csv",
+    "licence": "Apache-2.0 (repository CSV and code)",
+    "access": "public",
+    "retrieved": "2026-11-23",
+    "files": [
+      {
+        "path": "source/BH_HTE_Curated_Dataset_v20260219.csv",
+        "sha256": "247473787c33fb22ee48a4177593188f2a2c6ef140756566fe4610fee89ba333"
+      },
+      {
+        "path": "source/README.md",
+        "sha256": "686d927b7415fe3c852aaa604e97fcf5772583442bbb11db64e698ebd8efffed"
+      },
+      {
+        "path": "source/LICENSE.txt",
+        "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+      },
+      {
+        "path": "source/performance.py",
+        "sha256": "a2147a2bc54605155002d0562e7c2be6bb95bbee9c4f9660f1bb454a48ac6261"
+      },
+      {
+        "path": "source/data-sources-benchmark.ipynb",
+        "sha256": "d011f8f41069a170efc8724ed54b43481795c2cd6ae98f4413b0fcb5be91ef05"
+      },
+      {
+        "path": "source/Data_Source_DRFP_all.csv",
+        "sha256": "caf820237b314073f74ce5dec42c982b42cfc399e01337e423f556f28007740d"
+      },
+      {
+        "path": "source/paper.xml",
+        "sha256": "d2333c69392965dfc054782b82e5af0c5d7b5f8bb9fbfb09fb58fad0add30ed6"
+      }
+    ]
+  },
+  "unit": "One high-throughput Buchwald–Hartwig reaction",
+  "context": "SMILES describe the tested substrates, catalyst, base and solvent, and the intended product. Success means the measured yield meets the 10% cutoff.",
+  "question_text": "What is the probability that this reaction succeeds?",
+  "observations": [
+    {
+      "name": "Aryl substrate",
+      "kind": "value",
+      "column": "aryl"
+    },
+    {
+      "name": "Amine substrate",
+      "kind": "value",
+      "column": "amine"
+    },
+    {
+      "name": "Catalyst",
+      "kind": "value",
+      "column": "catalyst"
+    },
+    {
+      "name": "Base",
+      "kind": "value",
+      "column": "base"
+    },
+    {
+      "name": "Solvent",
+      "kind": "value",
+      "column": "solvent"
+    },
+    {
+      "name": "Intended product",
+      "kind": "value",
+      "column": "product"
+    }
+  ],
+  "track": "direct",
+  "target": {
+    "column": "success_key",
+    "type": "probability"
+  },
+  "metric": {
+    "id": "native",
+    "name": "ROC AUC",
+    "direction": "higher",
+    "best": 1.0,
+    "missing": 0.0,
+    "scorer": {
+      "argv": [
+        ".venv/bin/python",
+        "-B",
+        "scorer.py"
+      ],
+      "aggregation": "pooled"
+    }
+  },
+  "split": {
+    "kind": "official",
+    "description": "Published DRFP data-source benchmark, Dreher 2014 training source and first released OOD partition (iteration 0). The authors' notebook excludes clusters with more than 30 training rows and substrates present in training.",
+    "test_units_total": 19036,
+    "sample": 40,
+    "seed": 20261123,
+    "strata": "success_key"
+  },
+  "bars": {
+    "specialist": {
+      "name": "Random forest with DRFP",
+      "score": 0.5191221376834587,
+      "locator": "Data_Source_DRFP_all.csv, first data row (rf_model/Dreher 2014), ROC AUC array, index 0",
+      "snippet": "0.5191221376834587",
+      "url": "https://raw.githubusercontent.com/schwallergroup/bh-hte-ood/main/results/Data_Source_DRFP_all.csv"
+    },
+    "floor": {
+      "kind": "Always predict probability 0.5",
+      "answers": {
+        "strategy": "constant",
+        "value": 0.5
+      }
+    },
+    "human": null
+  },
+  "comparability": "Same released OOD partition, sampled. The specialist score is the first individual iteration in the authors' results CSV. Figure 3 averages ten initializations. The scorer calls the identical sklearn functions as the authors' calculate_metrics implementation.",
+  "examples": {
+    "file": "examples.csv",
+    "k": 8,
+    "seed": 20261123,
+    "source": "official training split; see exp1/shots/w3-bh-hte-ood/EXAMPLES.md"
+  }
+}

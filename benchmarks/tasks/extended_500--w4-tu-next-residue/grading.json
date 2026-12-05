@@ -1,0 +1,2007 @@
+{
+  "seed": 20261123,
+  "task_id": "w4-tu-next-residue",
+  "units": {
+    "u001": {
+      "source_id": "A0A069D6R8-178",
+      "target": "I"
+    },
+    "u002": {
+      "source_id": "A0A081BAC4-125",
+      "target": "M"
+    },
+    "u003": {
+      "source_id": "A0A0B4XKK2-459",
+      "target": "V"
+    },
+    "u004": {
+      "source_id": "A0A0D7WBS9-185",
+      "target": "A"
+    },
+    "u005": {
+      "source_id": "A0A0H3J4F4-185",
+      "target": "D"
+    },
+    "u006": {
+      "source_id": "A0A0J7XKL3-157",
+      "target": "P"
+    },
+    "u007": {
+      "source_id": "A0A0K1NJ56-229",
+      "target": "Y"
+    },
+    "u008": {
+      "source_id": "A0A1G5PXF8-096",
+      "target": "K"
+    },
+    "u009": {
+      "source_id": "A0A1H0WRT6-093",
+      "target": "Q"
+    },
+    "u010": {
+      "source_id": "A0A1H8UI47-049",
+      "target": "F"
+    },
+    "u011": {
+      "source_id": "A0A1M7YWK9-256",
+      "target": "I"
+    },
+    "u012": {
+      "source_id": "A0A1S8TSI1-614",
+      "target": "S"
+    },
+    "u013": {
+      "source_id": "A0A1W0B1Q1-041",
+      "target": "G"
+    },
+    "u014": {
+      "source_id": "A0A1W0B1Q1-108",
+      "target": "S"
+    },
+    "u015": {
+      "source_id": "A0A255Z4G2-318",
+      "target": "L"
+    },
+    "u016": {
+      "source_id": "A0A286RKE4-115",
+      "target": "D"
+    },
+    "u017": {
+      "source_id": "A0A2M8RV61-055",
+      "target": "E"
+    },
+    "u018": {
+      "source_id": "A0A2M9R479-213",
+      "target": "P"
+    },
+    "u019": {
+      "source_id": "A0A2S7XTW7-076",
+      "target": "E"
+    },
+    "u020": {
+      "source_id": "A0A345YJ50-266",
+      "target": "H"
+    },
+    "u021": {
+      "source_id": "A0A368LGX1-032",
+      "target": "L"
+    },
+    "u022": {
+      "source_id": "A0A370X8F7-062",
+      "target": "V"
+    },
+    "u023": {
+      "source_id": "A0A399FD46-072",
+      "target": "L"
+    },
+    "u024": {
+      "source_id": "A0A495IV12-067",
+      "target": "K"
+    },
+    "u025": {
+      "source_id": "A0A4R6P1C6-309",
+      "target": "T"
+    },
+    "u026": {
+      "source_id": "A0A4Y9SYL9-223",
+      "target": "E"
+    },
+    "u027": {
+      "source_id": "A0A5S4H833-405",
+      "target": "T"
+    },
+    "u028": {
+      "source_id": "A0A6M7TRN6-389",
+      "target": "R"
+    },
+    "u029": {
+      "source_id": "A0A7W9AGE9-152",
+      "target": "F"
+    },
+    "u030": {
+      "source_id": "A0A839G8G4-193",
+      "target": "L"
+    },
+    "u031": {
+      "source_id": "A0A841ANZ0-077",
+      "target": "G"
+    },
+    "u032": {
+      "source_id": "A0A851HRE9-182",
+      "target": "W"
+    },
+    "u033": {
+      "source_id": "A0AA41WC66-050",
+      "target": "N"
+    },
+    "u034": {
+      "source_id": "A0ABN1N915-031",
+      "target": "N"
+    },
+    "u035": {
+      "source_id": "A0ABU5U469-051",
+      "target": "V"
+    },
+    "u036": {
+      "source_id": "A0ABV3J498-116",
+      "target": "A"
+    },
+    "u037": {
+      "source_id": "A0ABV5WPB7-050",
+      "target": "A"
+    },
+    "u038": {
+      "source_id": "A0ABX6V2J1-085",
+      "target": "A"
+    },
+    "u039": {
+      "source_id": "A0ABX9E086-290",
+      "target": "G"
+    },
+    "u040": {
+      "source_id": "A0ABZ0WPM0-083",
+      "target": "R"
+    },
+    "u041": {
+      "source_id": "A0A017T7D0-231",
+      "target": "I"
+    },
+    "u042": {
+      "source_id": "A0A051U7D3-115",
+      "target": "S"
+    },
+    "u043": {
+      "source_id": "A0A051U7D3-277",
+      "target": "W"
+    },
+    "u044": {
+      "source_id": "A0A062U9J7-087",
+      "target": "L"
+    },
+    "u045": {
+      "source_id": "A0A062XUB5-183",
+      "target": "W"
+    },
+    "u046": {
+      "source_id": "A0A069PGK6-229",
+      "target": "L"
+    },
+    "u047": {
+      "source_id": "A0A073J844-135",
+      "target": "T"
+    },
+    "u048": {
+      "source_id": "A0A078L199-049",
+      "target": "L"
+    },
+    "u049": {
+      "source_id": "A0A078M862-331",
+      "target": "I"
+    },
+    "u050": {
+      "source_id": "A0A081C6N5-264",
+      "target": "R"
+    },
+    "u051": {
+      "source_id": "A0A081C6N5-295",
+      "target": "Y"
+    },
+    "u052": {
+      "source_id": "A0A084IPU3-217",
+      "target": "M"
+    },
+    "u053": {
+      "source_id": "A0A084IPU3-226",
+      "target": "V"
+    },
+    "u054": {
+      "source_id": "A0A085GFL2-088",
+      "target": "R"
+    },
+    "u055": {
+      "source_id": "A0A085VP83-236",
+      "target": "I"
+    },
+    "u056": {
+      "source_id": "A0A086ADU5-093",
+      "target": "I"
+    },
+    "u057": {
+      "source_id": "A0A086ZEA7-289",
+      "target": "L"
+    },
+    "u058": {
+      "source_id": "A0A086ZEA7-339",
+      "target": "S"
+    },
+    "u059": {
+      "source_id": "A0A087EER1-544",
+      "target": "T"
+    },
+    "u060": {
+      "source_id": "A0A087MK43-110",
+      "target": "G"
+    },
+    "u061": {
+      "source_id": "A0A094WS10-061",
+      "target": "I"
+    },
+    "u062": {
+      "source_id": "A0A097QYU4-055",
+      "target": "F"
+    },
+    "u063": {
+      "source_id": "A0A098RZQ2-183",
+      "target": "K"
+    },
+    "u064": {
+      "source_id": "A0A0A7EL86-086",
+      "target": "K"
+    },
+    "u065": {
+      "source_id": "A0A0B2JYG4-226",
+      "target": "D"
+    },
+    "u066": {
+      "source_id": "A0A0B3RLQ6-143",
+      "target": "P"
+    },
+    "u067": {
+      "source_id": "A0A0B4XKK2-423",
+      "target": "L"
+    },
+    "u068": {
+      "source_id": "A0A0B5FR61-337",
+      "target": "D"
+    },
+    "u069": {
+      "source_id": "A0A0B6EQN1-048",
+      "target": "A"
+    },
+    "u070": {
+      "source_id": "A0A0B6EQN1-079",
+      "target": "A"
+    },
+    "u071": {
+      "source_id": "A0A0C1DRU2-086",
+      "target": "V"
+    },
+    "u072": {
+      "source_id": "A0A0C2VVK7-622",
+      "target": "R"
+    },
+    "u073": {
+      "source_id": "A0A0D0YYQ5-093",
+      "target": "N"
+    },
+    "u074": {
+      "source_id": "A0A0D4CBP5-098",
+      "target": "P"
+    },
+    "u075": {
+      "source_id": "A0A0D4CBP5-130",
+      "target": "T"
+    },
+    "u076": {
+      "source_id": "A0A0D5LRK9-094",
+      "target": "T"
+    },
+    "u077": {
+      "source_id": "A0A0D5LRK9-115",
+      "target": "S"
+    },
+    "u078": {
+      "source_id": "A0A0D5YVK5-339",
+      "target": "P"
+    },
+    "u079": {
+      "source_id": "A0A0D5YWW3-326",
+      "target": "L"
+    },
+    "u080": {
+      "source_id": "A0A0E3VAN3-057",
+      "target": "G"
+    },
+    "u081": {
+      "source_id": "A0A0E9N0Q0-315",
+      "target": "A"
+    },
+    "u082": {
+      "source_id": "A0A0F4PXY7-034",
+      "target": "G"
+    },
+    "u083": {
+      "source_id": "A0A0F4PXY7-241",
+      "target": "M"
+    },
+    "u084": {
+      "source_id": "A0A0H3J4F4-224",
+      "target": "T"
+    },
+    "u085": {
+      "source_id": "A0A0H3J7K4-040",
+      "target": "A"
+    },
+    "u086": {
+      "source_id": "A0A0H4W2I4-324",
+      "target": "Y"
+    },
+    "u087": {
+      "source_id": "A0A0J1K0D2-047",
+      "target": "E"
+    },
+    "u088": {
+      "source_id": "A0A0J6S4C5-144",
+      "target": "P"
+    },
+    "u089": {
+      "source_id": "A0A0J7XKL3-133",
+      "target": "G"
+    },
+    "u090": {
+      "source_id": "A0A0K1PGT5-212",
+      "target": "A"
+    },
+    "u091": {
+      "source_id": "A0A0K1PGT5-241",
+      "target": "G"
+    },
+    "u092": {
+      "source_id": "A0A0K8QPJ4-277",
+      "target": "Y"
+    },
+    "u093": {
+      "source_id": "A0A0K8QPJ4-304",
+      "target": "A"
+    },
+    "u094": {
+      "source_id": "A0A0L0GGW1-270",
+      "target": "C"
+    },
+    "u095": {
+      "source_id": "A0A0L0GGW1-313",
+      "target": "A"
+    },
+    "u096": {
+      "source_id": "A0A0M2NIJ4-057",
+      "target": "L"
+    },
+    "u097": {
+      "source_id": "A0A0M5TIX5-191",
+      "target": "K"
+    },
+    "u098": {
+      "source_id": "A0A0N0RQK0-116",
+      "target": "S"
+    },
+    "u099": {
+      "source_id": "A0A0N9HZI3-113",
+      "target": "E"
+    },
+    "u100": {
+      "source_id": "A0A0N9HZI3-123",
+      "target": "Q"
+    },
+    "u101": {
+      "source_id": "A0A0N9HZI3-131",
+      "target": "D"
+    },
+    "u102": {
+      "source_id": "A0A0P1FJ73-256",
+      "target": "A"
+    },
+    "u103": {
+      "source_id": "A0A0P1FJ73-312",
+      "target": "T"
+    },
+    "u104": {
+      "source_id": "A0A0P1MZY1-080",
+      "target": "Y"
+    },
+    "u105": {
+      "source_id": "A0A0P1MZY1-175",
+      "target": "N"
+    },
+    "u106": {
+      "source_id": "A0A0R1X8S0-298",
+      "target": "R"
+    },
+    "u107": {
+      "source_id": "A0A0R1X8S0-309",
+      "target": "I"
+    },
+    "u108": {
+      "source_id": "A0A0R2FLN0-116",
+      "target": "V"
+    },
+    "u109": {
+      "source_id": "A0A0R2KWK0-074",
+      "target": "A"
+    },
+    "u110": {
+      "source_id": "A0A0R3JS76-267",
+      "target": "A"
+    },
+    "u111": {
+      "source_id": "A0A0T9PW05-048",
+      "target": "R"
+    },
+    "u112": {
+      "source_id": "A0A0U3N075-152",
+      "target": "Q"
+    },
+    "u113": {
+      "source_id": "A0A0U4WL67-055",
+      "target": "D"
+    },
+    "u114": {
+      "source_id": "A0A0U4WL67-105",
+      "target": "F"
+    },
+    "u115": {
+      "source_id": "A0A0U5GNE7-102",
+      "target": "R"
+    },
+    "u116": {
+      "source_id": "A0A0U5GNE7-126",
+      "target": "E"
+    },
+    "u117": {
+      "source_id": "A0A0W1SLQ0-321",
+      "target": "F"
+    },
+    "u118": {
+      "source_id": "A0A0X8JRZ4-093",
+      "target": "A"
+    },
+    "u119": {
+      "source_id": "A0A100W6S3-071",
+      "target": "A"
+    },
+    "u120": {
+      "source_id": "A0A100W6S3-081",
+      "target": "Q"
+    },
+    "u121": {
+      "source_id": "A0A100W6S3-109",
+      "target": "N"
+    },
+    "u122": {
+      "source_id": "A0A101UUY7-105",
+      "target": "W"
+    },
+    "u123": {
+      "source_id": "A0A108UCC7-106",
+      "target": "N"
+    },
+    "u124": {
+      "source_id": "A0A143QIL5-068",
+      "target": "W"
+    },
+    "u125": {
+      "source_id": "A0A143QIL5-124",
+      "target": "F"
+    },
+    "u126": {
+      "source_id": "A0A160F6W8-672",
+      "target": "G"
+    },
+    "u127": {
+      "source_id": "A0A160F6W8-680",
+      "target": "T"
+    },
+    "u128": {
+      "source_id": "A0A160T5Q5-092",
+      "target": "I"
+    },
+    "u129": {
+      "source_id": "A0A166UHN7-090",
+      "target": "Q"
+    },
+    "u130": {
+      "source_id": "A0A167IJF1-160",
+      "target": "T"
+    },
+    "u131": {
+      "source_id": "A0A167IJF1-170",
+      "target": "M"
+    },
+    "u132": {
+      "source_id": "A0A172TZL7-067",
+      "target": "A"
+    },
+    "u133": {
+      "source_id": "A0A172TZL7-101",
+      "target": "F"
+    },
+    "u134": {
+      "source_id": "A0A173LQT0-081",
+      "target": "V"
+    },
+    "u135": {
+      "source_id": "A0A173LQT0-101",
+      "target": "V"
+    },
+    "u136": {
+      "source_id": "A0A1A3MRV9-100",
+      "target": "D"
+    },
+    "u137": {
+      "source_id": "A0A1A7R363-246",
+      "target": "S"
+    },
+    "u138": {
+      "source_id": "A0A1A8Z9X9-103",
+      "target": "P"
+    },
+    "u139": {
+      "source_id": "A0A1B3SL57-260",
+      "target": "D"
+    },
+    "u140": {
+      "source_id": "A0A1B3SL57-264",
+      "target": "L"
+    },
+    "u141": {
+      "source_id": "A0A1B3SL57-269",
+      "target": "K"
+    },
+    "u142": {
+      "source_id": "A0A1B3XRS6-137",
+      "target": "M"
+    },
+    "u143": {
+      "source_id": "A0A1B7ZDZ2-241",
+      "target": "G"
+    },
+    "u144": {
+      "source_id": "A0A1C4WMG7-197",
+      "target": "E"
+    },
+    "u145": {
+      "source_id": "A0A1C4WMG7-202",
+      "target": "P"
+    },
+    "u146": {
+      "source_id": "A0A1D9MJJ7-294",
+      "target": "A"
+    },
+    "u147": {
+      "source_id": "A0A1D9MJJ7-445",
+      "target": "V"
+    },
+    "u148": {
+      "source_id": "A0A1E3T0N8-160",
+      "target": "E"
+    },
+    "u149": {
+      "source_id": "A0A1E3VM13-077",
+      "target": "I"
+    },
+    "u150": {
+      "source_id": "A0A1G5QVM7-233",
+      "target": "N"
+    },
+    "u151": {
+      "source_id": "A0A1G5RI32-037",
+      "target": "F"
+    },
+    "u152": {
+      "source_id": "A0A1G5RI32-079",
+      "target": "A"
+    },
+    "u153": {
+      "source_id": "A0A1G7AGJ8-057",
+      "target": "F"
+    },
+    "u154": {
+      "source_id": "A0A1G7AGJ8-079",
+      "target": "R"
+    },
+    "u155": {
+      "source_id": "A0A1G7QGK5-193",
+      "target": "A"
+    },
+    "u156": {
+      "source_id": "A0A1G8WY55-097",
+      "target": "N"
+    },
+    "u157": {
+      "source_id": "A0A1G9R8M8-105",
+      "target": "F"
+    },
+    "u158": {
+      "source_id": "A0A1G9R8M8-111",
+      "target": "T"
+    },
+    "u159": {
+      "source_id": "A0A1H0DG39-187",
+      "target": "I"
+    },
+    "u160": {
+      "source_id": "A0A1H0EVK6-204",
+      "target": "S"
+    },
+    "u161": {
+      "source_id": "A0A1H0P945-076",
+      "target": "L"
+    },
+    "u162": {
+      "source_id": "A0A1H0WRT6-071",
+      "target": "R"
+    },
+    "u163": {
+      "source_id": "A0A1H1A8Q4-258",
+      "target": "V"
+    },
+    "u164": {
+      "source_id": "A0A1H1S166-065",
+      "target": "R"
+    },
+    "u165": {
+      "source_id": "A0A1H1S1M0-119",
+      "target": "S"
+    },
+    "u166": {
+      "source_id": "A0A1H2L9H8-119",
+      "target": "A"
+    },
+    "u167": {
+      "source_id": "A0A1H4CPF3-093",
+      "target": "V"
+    },
+    "u168": {
+      "source_id": "A0A1H4CPF3-124",
+      "target": "M"
+    },
+    "u169": {
+      "source_id": "A0A1H5L4E7-070",
+      "target": "P"
+    },
+    "u170": {
+      "source_id": "A0A1H5L4E7-145",
+      "target": "Q"
+    },
+    "u171": {
+      "source_id": "A0A1H6CZN3-205",
+      "target": "L"
+    },
+    "u172": {
+      "source_id": "A0A1H6KH55-077",
+      "target": "G"
+    },
+    "u173": {
+      "source_id": "A0A1H6MFX7-233",
+      "target": "Q"
+    },
+    "u174": {
+      "source_id": "A0A1H6S271-124",
+      "target": "L"
+    },
+    "u175": {
+      "source_id": "A0A1H7NWJ4-075",
+      "target": "Y"
+    },
+    "u176": {
+      "source_id": "A0A1H7ZQA0-152",
+      "target": "L"
+    },
+    "u177": {
+      "source_id": "A0A1H8Y8G5-208",
+      "target": "K"
+    },
+    "u178": {
+      "source_id": "A0A1H8Y8G5-224",
+      "target": "A"
+    },
+    "u179": {
+      "source_id": "A0A1H8ZNP8-059",
+      "target": "K"
+    },
+    "u180": {
+      "source_id": "A0A1H9GFG8-103",
+      "target": "M"
+    },
+    "u181": {
+      "source_id": "A0A1H9QR95-062",
+      "target": "L"
+    },
+    "u182": {
+      "source_id": "A0A1H9QR95-064",
+      "target": "F"
+    },
+    "u183": {
+      "source_id": "A0A1H9QR95-086",
+      "target": "R"
+    },
+    "u184": {
+      "source_id": "A0A1I0IAS9-091",
+      "target": "T"
+    },
+    "u185": {
+      "source_id": "A0A1I1F104-236",
+      "target": "I"
+    },
+    "u186": {
+      "source_id": "A0A1I1GD82-084",
+      "target": "V"
+    },
+    "u187": {
+      "source_id": "A0A1I1GD82-089",
+      "target": "T"
+    },
+    "u188": {
+      "source_id": "A0A1I1IDY6-226",
+      "target": "R"
+    },
+    "u189": {
+      "source_id": "A0A1I1JX34-050",
+      "target": "S"
+    },
+    "u190": {
+      "source_id": "A0A1I1JX34-082",
+      "target": "M"
+    },
+    "u191": {
+      "source_id": "A0A1I2CDP9-081",
+      "target": "F"
+    },
+    "u192": {
+      "source_id": "A0A1I2GDN1-046",
+      "target": "D"
+    },
+    "u193": {
+      "source_id": "A0A1I2YX60-094",
+      "target": "G"
+    },
+    "u194": {
+      "source_id": "A0A1I3XI74-037",
+      "target": "L"
+    },
+    "u195": {
+      "source_id": "A0A1I3ZQI6-045",
+      "target": "V"
+    },
+    "u196": {
+      "source_id": "A0A1I4TG17-149",
+      "target": "F"
+    },
+    "u197": {
+      "source_id": "A0A1I5C0M7-101",
+      "target": "N"
+    },
+    "u198": {
+      "source_id": "A0A1I5PLK5-100",
+      "target": "S"
+    },
+    "u199": {
+      "source_id": "A0A1I6GJ25-087",
+      "target": "D"
+    },
+    "u200": {
+      "source_id": "A0A1I6IWJ0-080",
+      "target": "G"
+    },
+    "u201": {
+      "source_id": "A0A1K1T3B8-086",
+      "target": "D"
+    },
+    "u202": {
+      "source_id": "A0A1M5E6Y9-300",
+      "target": "A"
+    },
+    "u203": {
+      "source_id": "A0A1M5G6B6-062",
+      "target": "F"
+    },
+    "u204": {
+      "source_id": "A0A1M5HLN4-098",
+      "target": "L"
+    },
+    "u205": {
+      "source_id": "A0A1M5HLN4-137",
+      "target": "T"
+    },
+    "u206": {
+      "source_id": "A0A1M5NJE2-054",
+      "target": "L"
+    },
+    "u207": {
+      "source_id": "A0A1M6IRC3-109",
+      "target": "V"
+    },
+    "u208": {
+      "source_id": "A0A1M6IRC3-160",
+      "target": "K"
+    },
+    "u209": {
+      "source_id": "A0A1M6T1Y4-114",
+      "target": "E"
+    },
+    "u210": {
+      "source_id": "A0A1M7YWK9-181",
+      "target": "K"
+    },
+    "u211": {
+      "source_id": "A0A1N6H2R5-075",
+      "target": "R"
+    },
+    "u212": {
+      "source_id": "A0A1N7CMZ1-384",
+      "target": "G"
+    },
+    "u213": {
+      "source_id": "A0A1N7CMZ1-400",
+      "target": "G"
+    },
+    "u214": {
+      "source_id": "A0A1N7Q8L8-055",
+      "target": "F"
+    },
+    "u215": {
+      "source_id": "A0A1N7Q8L8-115",
+      "target": "A"
+    },
+    "u216": {
+      "source_id": "A0A1Q2CR02-076",
+      "target": "D"
+    },
+    "u217": {
+      "source_id": "A0A1S1Z485-298",
+      "target": "K"
+    },
+    "u218": {
+      "source_id": "A0A1T4SU33-100",
+      "target": "L"
+    },
+    "u219": {
+      "source_id": "A0A1T5JDQ6-098",
+      "target": "G"
+    },
+    "u220": {
+      "source_id": "A0A1T5JDQ6-130",
+      "target": "L"
+    },
+    "u221": {
+      "source_id": "A0A1V0RPF8-121",
+      "target": "D"
+    },
+    "u222": {
+      "source_id": "A0A1W1I335-171",
+      "target": "R"
+    },
+    "u223": {
+      "source_id": "A0A1W1YBP6-126",
+      "target": "T"
+    },
+    "u224": {
+      "source_id": "A0A1W1YBP6-245",
+      "target": "D"
+    },
+    "u225": {
+      "source_id": "A0A1X0DER2-191",
+      "target": "D"
+    },
+    "u226": {
+      "source_id": "A0A1X1V5Y7-267",
+      "target": "P"
+    },
+    "u227": {
+      "source_id": "A0A1X7GQ97-063",
+      "target": "Q"
+    },
+    "u228": {
+      "source_id": "A0A1X7GQ97-086",
+      "target": "S"
+    },
+    "u229": {
+      "source_id": "A0A1X7L1H1-100",
+      "target": "L"
+    },
+    "u230": {
+      "source_id": "A0A1Y0ESB2-239",
+      "target": "P"
+    },
+    "u231": {
+      "source_id": "A0A1Y0ESB2-410",
+      "target": "N"
+    },
+    "u232": {
+      "source_id": "A0A1Y1SZG9-083",
+      "target": "S"
+    },
+    "u233": {
+      "source_id": "A0A1Y5R5Q3-114",
+      "target": "D"
+    },
+    "u234": {
+      "source_id": "A0A1Y5XW37-167",
+      "target": "F"
+    },
+    "u235": {
+      "source_id": "A0A212U2C2-143",
+      "target": "E"
+    },
+    "u236": {
+      "source_id": "A0A238JCB9-091",
+      "target": "K"
+    },
+    "u237": {
+      "source_id": "A0A238JCB9-101",
+      "target": "H"
+    },
+    "u238": {
+      "source_id": "A0A238JRA6-164",
+      "target": "M"
+    },
+    "u239": {
+      "source_id": "A0A249KV23-067",
+      "target": "R"
+    },
+    "u240": {
+      "source_id": "A0A254NE93-058",
+      "target": "L"
+    },
+    "u241": {
+      "source_id": "A0A255GQ04-059",
+      "target": "G"
+    },
+    "u242": {
+      "source_id": "A0A265N7J6-411",
+      "target": "E"
+    },
+    "u243": {
+      "source_id": "A0A285D2J4-048",
+      "target": "T"
+    },
+    "u244": {
+      "source_id": "A0A285D2J4-074",
+      "target": "V"
+    },
+    "u245": {
+      "source_id": "A0A286RKE4-135",
+      "target": "W"
+    },
+    "u246": {
+      "source_id": "A0A291GIU4-309",
+      "target": "P"
+    },
+    "u247": {
+      "source_id": "A0A2G5NV41-201",
+      "target": "I"
+    },
+    "u248": {
+      "source_id": "A0A2K8SEJ5-279",
+      "target": "S"
+    },
+    "u249": {
+      "source_id": "A0A2K9LV91-241",
+      "target": "L"
+    },
+    "u250": {
+      "source_id": "A0A2M8RV61-050",
+      "target": "T"
+    },
+    "u251": {
+      "source_id": "A0A2M8RV61-094",
+      "target": "E"
+    },
+    "u252": {
+      "source_id": "A0A2M9B9I6-393",
+      "target": "A"
+    },
+    "u253": {
+      "source_id": "A0A2P7BR49-081",
+      "target": "H"
+    },
+    "u254": {
+      "source_id": "A0A2P7BR49-087",
+      "target": "L"
+    },
+    "u255": {
+      "source_id": "A0A2P8DX25-063",
+      "target": "L"
+    },
+    "u256": {
+      "source_id": "A0A2P8DX25-108",
+      "target": "E"
+    },
+    "u257": {
+      "source_id": "A0A2S1LA22-596",
+      "target": "T"
+    },
+    "u258": {
+      "source_id": "A0A2S3ZWP4-060",
+      "target": "V"
+    },
+    "u259": {
+      "source_id": "A0A2S3ZWP4-097",
+      "target": "S"
+    },
+    "u260": {
+      "source_id": "A0A2S7U2K4-301",
+      "target": "L"
+    },
+    "u261": {
+      "source_id": "A0A2S7XTW7-133",
+      "target": "Y"
+    },
+    "u262": {
+      "source_id": "A0A2S9WVI0-134",
+      "target": "S"
+    },
+    "u263": {
+      "source_id": "A0A2T3JWS7-167",
+      "target": "S"
+    },
+    "u264": {
+      "source_id": "A0A2V1ILB4-163",
+      "target": "E"
+    },
+    "u265": {
+      "source_id": "A0A2V4MZT8-072",
+      "target": "Q"
+    },
+    "u266": {
+      "source_id": "A0A2W0HNF1-035",
+      "target": "G"
+    },
+    "u267": {
+      "source_id": "A0A2Z4GBU5-227",
+      "target": "R"
+    },
+    "u268": {
+      "source_id": "A0A328AP36-149",
+      "target": "R"
+    },
+    "u269": {
+      "source_id": "A0A345YJ50-256",
+      "target": "Y"
+    },
+    "u270": {
+      "source_id": "A0A345YJ50-282",
+      "target": "K"
+    },
+    "u271": {
+      "source_id": "A0A348G1C5-038",
+      "target": "S"
+    },
+    "u272": {
+      "source_id": "A0A365XWH3-161",
+      "target": "R"
+    },
+    "u273": {
+      "source_id": "A0A365XWH3-164",
+      "target": "H"
+    },
+    "u274": {
+      "source_id": "A0A366M9S4-116",
+      "target": "A"
+    },
+    "u275": {
+      "source_id": "A0A368KT85-727",
+      "target": "L"
+    },
+    "u276": {
+      "source_id": "A0A368LGX1-045",
+      "target": "D"
+    },
+    "u277": {
+      "source_id": "A0A371JZ22-714",
+      "target": "L"
+    },
+    "u278": {
+      "source_id": "A0A371JZ22-715",
+      "target": "V"
+    },
+    "u279": {
+      "source_id": "A0A371JZ22-724",
+      "target": "A"
+    },
+    "u280": {
+      "source_id": "A0A375HQ26-078",
+      "target": "L"
+    },
+    "u281": {
+      "source_id": "A0A383S331-065",
+      "target": "L"
+    },
+    "u282": {
+      "source_id": "A0A383S331-092",
+      "target": "H"
+    },
+    "u283": {
+      "source_id": "A0A383S331-129",
+      "target": "R"
+    },
+    "u284": {
+      "source_id": "A0A3D8M8E2-119",
+      "target": "L"
+    },
+    "u285": {
+      "source_id": "A0A3D8M8E2-127",
+      "target": "S"
+    },
+    "u286": {
+      "source_id": "A0A3D8M8E2-130",
+      "target": "A"
+    },
+    "u287": {
+      "source_id": "A0A3D8M8E2-140",
+      "target": "G"
+    },
+    "u288": {
+      "source_id": "A0A3D8YC22-092",
+      "target": "Y"
+    },
+    "u289": {
+      "source_id": "A0A3D8YC22-147",
+      "target": "A"
+    },
+    "u290": {
+      "source_id": "A0A3D9YUI5-033",
+      "target": "A"
+    },
+    "u291": {
+      "source_id": "A0A3E1YGD5-147",
+      "target": "T"
+    },
+    "u292": {
+      "source_id": "A0A3G2R1M1-118",
+      "target": "A"
+    },
+    "u293": {
+      "source_id": "A0A3G6MKG3-161",
+      "target": "D"
+    },
+    "u294": {
+      "source_id": "A0A3G8JGD8-088",
+      "target": "G"
+    },
+    "u295": {
+      "source_id": "A0A3N1D3V5-077",
+      "target": "P"
+    },
+    "u296": {
+      "source_id": "A0A3N1HF51-222",
+      "target": "A"
+    },
+    "u297": {
+      "source_id": "A0A3N9W749-409",
+      "target": "S"
+    },
+    "u298": {
+      "source_id": "A0A3P1AYF1-138",
+      "target": "I"
+    },
+    "u299": {
+      "source_id": "A0A3P1SBN5-283",
+      "target": "K"
+    },
+    "u300": {
+      "source_id": "A0A3P1SCW7-098",
+      "target": "G"
+    },
+    "u301": {
+      "source_id": "A0A3P1SCW7-112",
+      "target": "V"
+    },
+    "u302": {
+      "source_id": "A0A3P3VNX2-373",
+      "target": "F"
+    },
+    "u303": {
+      "source_id": "A0A3P3VNX2-378",
+      "target": "G"
+    },
+    "u304": {
+      "source_id": "A0A3S1BZE9-368",
+      "target": "A"
+    },
+    "u305": {
+      "source_id": "A0A412WU32-036",
+      "target": "V"
+    },
+    "u306": {
+      "source_id": "A0A418X3F1-054",
+      "target": "A"
+    },
+    "u307": {
+      "source_id": "A0A418X3F1-055",
+      "target": "L"
+    },
+    "u308": {
+      "source_id": "A0A418X3F1-064",
+      "target": "D"
+    },
+    "u309": {
+      "source_id": "A0A432WFB2-055",
+      "target": "V"
+    },
+    "u310": {
+      "source_id": "A0A443IP93-126",
+      "target": "V"
+    },
+    "u311": {
+      "source_id": "A0A495EE07-366",
+      "target": "E"
+    },
+    "u312": {
+      "source_id": "A0A495IV12-074",
+      "target": "I"
+    },
+    "u313": {
+      "source_id": "A0A495X3N7-100",
+      "target": "W"
+    },
+    "u314": {
+      "source_id": "A0A4Q1JJ55-053",
+      "target": "P"
+    },
+    "u315": {
+      "source_id": "A0A4R1ND84-104",
+      "target": "I"
+    },
+    "u316": {
+      "source_id": "A0A4R1ND84-109",
+      "target": "F"
+    },
+    "u317": {
+      "source_id": "A0A4U1CDU6-156",
+      "target": "V"
+    },
+    "u318": {
+      "source_id": "A0A4V3D5J7-606",
+      "target": "K"
+    },
+    "u319": {
+      "source_id": "A0A4V3D5W7-135",
+      "target": "V"
+    },
+    "u320": {
+      "source_id": "A0A4Y3TIS6-132",
+      "target": "H"
+    },
+    "u321": {
+      "source_id": "A0A4Y6UN63-393",
+      "target": "G"
+    },
+    "u322": {
+      "source_id": "A0A502GHK0-097",
+      "target": "T"
+    },
+    "u323": {
+      "source_id": "A0A502GHK0-111",
+      "target": "F"
+    },
+    "u324": {
+      "source_id": "A0A517DUS4-036",
+      "target": "T"
+    },
+    "u325": {
+      "source_id": "A0A517DUS4-037",
+      "target": "S"
+    },
+    "u326": {
+      "source_id": "A0A517U5F4-633",
+      "target": "H"
+    },
+    "u327": {
+      "source_id": "A0A517XTV1-416",
+      "target": "G"
+    },
+    "u328": {
+      "source_id": "A0A518EWG2-147",
+      "target": "G"
+    },
+    "u329": {
+      "source_id": "A0A518K986-090",
+      "target": "F"
+    },
+    "u330": {
+      "source_id": "A0A561V831-110",
+      "target": "L"
+    },
+    "u331": {
+      "source_id": "A0A5B8A009-090",
+      "target": "F"
+    },
+    "u332": {
+      "source_id": "A0A5C5X6J4-148",
+      "target": "A"
+    },
+    "u333": {
+      "source_id": "A0A5C5X6J4-188",
+      "target": "Y"
+    },
+    "u334": {
+      "source_id": "A0A5C6QB77-236",
+      "target": "G"
+    },
+    "u335": {
+      "source_id": "A0A5D4GTJ8-031",
+      "target": "W"
+    },
+    "u336": {
+      "source_id": "A0A5D4GTJ8-038",
+      "target": "E"
+    },
+    "u337": {
+      "source_id": "A0A5J5HNN7-408",
+      "target": "N"
+    },
+    "u338": {
+      "source_id": "A0A5K8ADH2-432",
+      "target": "H"
+    },
+    "u339": {
+      "source_id": "A0A5N0E5E0-198",
+      "target": "N"
+    },
+    "u340": {
+      "source_id": "A0A5N5U7J2-219",
+      "target": "I"
+    },
+    "u341": {
+      "source_id": "A0A5Q4VGW3-057",
+      "target": "S"
+    },
+    "u342": {
+      "source_id": "A0A5R9F8T0-031",
+      "target": "E"
+    },
+    "u343": {
+      "source_id": "A0A5R9F8T0-033",
+      "target": "E"
+    },
+    "u344": {
+      "source_id": "A0A5S4H833-448",
+      "target": "L"
+    },
+    "u345": {
+      "source_id": "A0A5S4H833-462",
+      "target": "C"
+    },
+    "u346": {
+      "source_id": "A0A6A0BFN9-056",
+      "target": "L"
+    },
+    "u347": {
+      "source_id": "A0A6B0SY61-242",
+      "target": "K"
+    },
+    "u348": {
+      "source_id": "A0A6B9ZDV6-052",
+      "target": "G"
+    },
+    "u349": {
+      "source_id": "A0A6C0GUF6-610",
+      "target": "E"
+    },
+    "u350": {
+      "source_id": "A0A6C0GUF6-619",
+      "target": "N"
+    },
+    "u351": {
+      "source_id": "A0A6F8VAJ7-032",
+      "target": "G"
+    },
+    "u352": {
+      "source_id": "A0A6I4TUV5-031",
+      "target": "M"
+    },
+    "u353": {
+      "source_id": "A0A6I4TUV5-078",
+      "target": "Q"
+    },
+    "u354": {
+      "source_id": "A0A6S6YVJ3-062",
+      "target": "I"
+    },
+    "u355": {
+      "source_id": "A0A6S6YVJ3-103",
+      "target": "A"
+    },
+    "u356": {
+      "source_id": "A0A7D4UPL5-510",
+      "target": "Q"
+    },
+    "u357": {
+      "source_id": "A0A7D4UPL5-565",
+      "target": "S"
+    },
+    "u358": {
+      "source_id": "A0A7G5FGY2-097",
+      "target": "N"
+    },
+    "u359": {
+      "source_id": "A0A7G8PZ49-107",
+      "target": "A"
+    },
+    "u360": {
+      "source_id": "A0A7G8PZ49-148",
+      "target": "P"
+    },
+    "u361": {
+      "source_id": "A0A7H0IBQ7-184",
+      "target": "V"
+    },
+    "u362": {
+      "source_id": "A0A7I7L403-042",
+      "target": "I"
+    },
+    "u363": {
+      "source_id": "A0A7I7L403-054",
+      "target": "F"
+    },
+    "u364": {
+      "source_id": "A0A7I7L403-125",
+      "target": "T"
+    },
+    "u365": {
+      "source_id": "A0A7I7PK00-045",
+      "target": "V"
+    },
+    "u366": {
+      "source_id": "A0A7I7PK00-150",
+      "target": "K"
+    },
+    "u367": {
+      "source_id": "A0A7I7PK19-273",
+      "target": "P"
+    },
+    "u368": {
+      "source_id": "A0A7I7PK19-276",
+      "target": "A"
+    },
+    "u369": {
+      "source_id": "A0A7K0CA27-187",
+      "target": "V"
+    },
+    "u370": {
+      "source_id": "A0A7M1QUF8-056",
+      "target": "G"
+    },
+    "u371": {
+      "source_id": "A0A7V8SWA2-061",
+      "target": "E"
+    },
+    "u372": {
+      "source_id": "A0A7V8SWA2-066",
+      "target": "K"
+    },
+    "u373": {
+      "source_id": "A0A7V8V0Z6-186",
+      "target": "Q"
+    },
+    "u374": {
+      "source_id": "A0A7V9A957-247",
+      "target": "Q"
+    },
+    "u375": {
+      "source_id": "A0A7W6D5L8-120",
+      "target": "D"
+    },
+    "u376": {
+      "source_id": "A0A7W6MZ71-109",
+      "target": "L"
+    },
+    "u377": {
+      "source_id": "A0A7W9G0L2-088",
+      "target": "L"
+    },
+    "u378": {
+      "source_id": "A0A7X0FD16-109",
+      "target": "S"
+    },
+    "u379": {
+      "source_id": "A0A7X5U6H5-394",
+      "target": "P"
+    },
+    "u380": {
+      "source_id": "A0A7Y0EZJ3-074",
+      "target": "I"
+    },
+    "u381": {
+      "source_id": "A0A7Y0EZJ3-187",
+      "target": "C"
+    },
+    "u382": {
+      "source_id": "A0A7Y9B0I4-068",
+      "target": "I"
+    },
+    "u383": {
+      "source_id": "A0A7Y9RUT2-294",
+      "target": "C"
+    },
+    "u384": {
+      "source_id": "A0A7Y9RUT2-304",
+      "target": "H"
+    },
+    "u385": {
+      "source_id": "A0A7Y9RUT2-307",
+      "target": "L"
+    },
+    "u386": {
+      "source_id": "A0A840USI6-218",
+      "target": "S"
+    },
+    "u387": {
+      "source_id": "A0A841ANZ0-054",
+      "target": "L"
+    },
+    "u388": {
+      "source_id": "A0A841N6Q8-045",
+      "target": "V"
+    },
+    "u389": {
+      "source_id": "A0A8J3R190-138",
+      "target": "N"
+    },
+    "u390": {
+      "source_id": "A0A8J4DFJ3-382",
+      "target": "G"
+    },
+    "u391": {
+      "source_id": "A0A8J6PY97-509",
+      "target": "P"
+    },
+    "u392": {
+      "source_id": "A0A8J6PY97-535",
+      "target": "D"
+    },
+    "u393": {
+      "source_id": "A0A8J7G199-068",
+      "target": "I"
+    },
+    "u394": {
+      "source_id": "A0A8J7G199-070",
+      "target": "Y"
+    },
+    "u395": {
+      "source_id": "A0A8J7G199-074",
+      "target": "S"
+    },
+    "u396": {
+      "source_id": "A0A8J8PDC0-120",
+      "target": "P"
+    },
+    "u397": {
+      "source_id": "A0A917UNH1-075",
+      "target": "V"
+    },
+    "u398": {
+      "source_id": "A0A918H9L9-340",
+      "target": "Q"
+    },
+    "u399": {
+      "source_id": "A0A918P0R8-300",
+      "target": "A"
+    },
+    "u400": {
+      "source_id": "A0A919MAR2-129",
+      "target": "P"
+    },
+    "u401": {
+      "source_id": "A0A923NBI1-069",
+      "target": "N"
+    },
+    "u402": {
+      "source_id": "A0A926XUI6-108",
+      "target": "L"
+    },
+    "u403": {
+      "source_id": "A0A941EVY0-075",
+      "target": "L"
+    },
+    "u404": {
+      "source_id": "A0A975F206-096",
+      "target": "E"
+    },
+    "u405": {
+      "source_id": "A0A975TE57-040",
+      "target": "G"
+    },
+    "u406": {
+      "source_id": "A0A9C7GAJ8-119",
+      "target": "Y"
+    },
+    "u407": {
+      "source_id": "A0A9E8N950-149",
+      "target": "G"
+    },
+    "u408": {
+      "source_id": "A0A9Q4Q2R9-178",
+      "target": "V"
+    },
+    "u409": {
+      "source_id": "A0A9Q8FRA0-041",
+      "target": "S"
+    },
+    "u410": {
+      "source_id": "A0A9Q8FRA0-224",
+      "target": "A"
+    },
+    "u411": {
+      "source_id": "A0A9W6GYX3-087",
+      "target": "Y"
+    },
+    "u412": {
+      "source_id": "A0A9W6GYX3-099",
+      "target": "P"
+    },
+    "u413": {
+      "source_id": "A0A9X1UNX4-104",
+      "target": "D"
+    },
+    "u414": {
+      "source_id": "A0A9X3MPA0-184",
+      "target": "R"
+    },
+    "u415": {
+      "source_id": "A0A9X4M3X2-046",
+      "target": "T"
+    },
+    "u416": {
+      "source_id": "A0AA37SF73-207",
+      "target": "E"
+    },
+    "u417": {
+      "source_id": "A0AA51RUT9-071",
+      "target": "Q"
+    },
+    "u418": {
+      "source_id": "A0AAD3P0E3-041",
+      "target": "Y"
+    },
+    "u419": {
+      "source_id": "A0AAD3P0E3-044",
+      "target": "D"
+    },
+    "u420": {
+      "source_id": "A0AAE3GQU1-111",
+      "target": "E"
+    },
+    "u421": {
+      "source_id": "A0AAJ5NE02-309",
+      "target": "L"
+    },
+    "u422": {
+      "source_id": "A0AAP9H8D1-098",
+      "target": "V"
+    },
+    "u423": {
+      "source_id": "A0AAU8JPE9-275",
+      "target": "W"
+    },
+    "u424": {
+      "source_id": "A0AAU9CMI7-521",
+      "target": "K"
+    },
+    "u425": {
+      "source_id": "A0ABD5RQN3-161",
+      "target": "N"
+    },
+    "u426": {
+      "source_id": "A0ABD6DMI9-386",
+      "target": "L"
+    },
+    "u427": {
+      "source_id": "A0ABM7REU6-395",
+      "target": "F"
+    },
+    "u428": {
+      "source_id": "A0ABM8G4H0-494",
+      "target": "Y"
+    },
+    "u429": {
+      "source_id": "A0ABM8G4H0-565",
+      "target": "R"
+    },
+    "u430": {
+      "source_id": "A0ABM8NDD1-152",
+      "target": "A"
+    },
+    "u431": {
+      "source_id": "A0ABN1N915-038",
+      "target": "R"
+    },
+    "u432": {
+      "source_id": "A0ABN2RJM2-037",
+      "target": "G"
+    },
+    "u433": {
+      "source_id": "A0ABN2RJM2-039",
+      "target": "I"
+    },
+    "u434": {
+      "source_id": "A0ABN5A5H8-132",
+      "target": "D"
+    },
+    "u435": {
+      "source_id": "A0ABP8MXA4-057",
+      "target": "N"
+    },
+    "u436": {
+      "source_id": "A0ABP9NR07-038",
+      "target": "G"
+    },
+    "u437": {
+      "source_id": "A0ABP9NR07-112",
+      "target": "A"
+    },
+    "u438": {
+      "source_id": "A0ABQ0I4X8-048",
+      "target": "W"
+    },
+    "u439": {
+      "source_id": "A0ABQ0I4X8-095",
+      "target": "G"
+    },
+    "u440": {
+      "source_id": "A0ABQ3YMM3-215",
+      "target": "G"
+    },
+    "u441": {
+      "source_id": "A0ABQ4T753-102",
+      "target": "K"
+    },
+    "u442": {
+      "source_id": "A0ABQ6IZC4-092",
+      "target": "L"
+    },
+    "u443": {
+      "source_id": "A0ABR6CP13-083",
+      "target": "V"
+    },
+    "u444": {
+      "source_id": "A0ABR7HRY6-364",
+      "target": "T"
+    },
+    "u445": {
+      "source_id": "A0ABR9MVG9-183",
+      "target": "P"
+    },
+    "u446": {
+      "source_id": "A0ABS1JAS4-032",
+      "target": "H"
+    },
+    "u447": {
+      "source_id": "A0ABS1JAS4-033",
+      "target": "E"
+    },
+    "u448": {
+      "source_id": "A0ABS2GPU7-108",
+      "target": "V"
+    },
+    "u449": {
+      "source_id": "A0ABS4NEH7-050",
+      "target": "C"
+    },
+    "u450": {
+      "source_id": "A0ABS7UT32-034",
+      "target": "H"
+    },
+    "u451": {
+      "source_id": "A0ABS8Z7C5-250",
+      "target": "R"
+    },
+    "u452": {
+      "source_id": "A0ABT1DU63-082",
+      "target": "V"
+    },
+    "u453": {
+      "source_id": "A0ABT4H291-057",
+      "target": "E"
+    },
+    "u454": {
+      "source_id": "A0ABT4RHF0-166",
+      "target": "G"
+    },
+    "u455": {
+      "source_id": "A0ABU0QHQ1-092",
+      "target": "I"
+    },
+    "u456": {
+      "source_id": "A0ABU3IBU3-061",
+      "target": "R"
+    },
+    "u457": {
+      "source_id": "A0ABU7JNT0-117",
+      "target": "E"
+    },
+    "u458": {
+      "source_id": "A0ABV3J498-130",
+      "target": "P"
+    },
+    "u459": {
+      "source_id": "A0ABV3RCW6-052",
+      "target": "G"
+    },
+    "u460": {
+      "source_id": "A0ABV3RCW6-075",
+      "target": "S"
+    },
+    "u461": {
+      "source_id": "A0ABV9LSW0-074",
+      "target": "K"
+    },
+    "u462": {
+      "source_id": "A0ABW4YB71-053",
+      "target": "I"
+    },
+    "u463": {
+      "source_id": "A0ABW4YB71-095",
+      "target": "E"
+    },
+    "u464": {
+      "source_id": "A0ABW5MTM0-065",
+      "target": "V"
+    },
+    "u465": {
+      "source_id": "A0ABW5MTM0-127",
+      "target": "G"
+    },
+    "u466": {
+      "source_id": "A0ABW8EYE6-055",
+      "target": "M"
+    },
+    "u467": {
+      "source_id": "A0ABX2F111-042",
+      "target": "T"
+    },
+    "u468": {
+      "source_id": "A0ABX2TLX4-110",
+      "target": "L"
+    },
+    "u469": {
+      "source_id": "A0ABX3RWM0-466",
+      "target": "E"
+    },
+    "u470": {
+      "source_id": "A0ABX6V2J1-078",
+      "target": "D"
+    },
+    "u471": {
+      "source_id": "A0ABY0UG42-086",
+      "target": "E"
+    },
+    "u472": {
+      "source_id": "A0ABY7AXR2-093",
+      "target": "L"
+    },
+    "u473": {
+      "source_id": "A0ABY8VHP0-100",
+      "target": "T"
+    },
+    "u474": {
+      "source_id": "A0ACE0BJP3-181",
+      "target": "S"
+    },
+    "u475": {
+      "source_id": "A7ID87-077",
+      "target": "Q"
+    },
+    "u476": {
+      "source_id": "B1ZU58-231",
+      "target": "R"
+    },
+    "u477": {
+      "source_id": "B8FRF8-082",
+      "target": "K"
+    },
+    "u478": {
+      "source_id": "B8FRF8-128",
+      "target": "Q"
+    },
+    "u479": {
+      "source_id": "C0ECC9-048",
+      "target": "T"
+    },
+    "u480": {
+      "source_id": "C0ECC9-051",
+      "target": "D"
+    },
+    "u481": {
+      "source_id": "C0ECC9-057",
+      "target": "I"
+    },
+    "u482": {
+      "source_id": "D6TT35-058",
+      "target": "V"
+    },
+    "u483": {
+      "source_id": "D6TT35-062",
+      "target": "L"
+    },
+    "u484": {
+      "source_id": "E6U3U7-176",
+      "target": "A"
+    },
+    "u485": {
+      "source_id": "F0SSQ8-033",
+      "target": "E"
+    },
+    "u486": {
+      "source_id": "G2P0I5-196",
+      "target": "D"
+    },
+    "u487": {
+      "source_id": "G3ITR7-123",
+      "target": "S"
+    },
+    "u488": {
+      "source_id": "G8RU09-261",
+      "target": "E"
+    },
+    "u489": {
+      "source_id": "J0DEL4-157",
+      "target": "P"
+    },
+    "u490": {
+      "source_id": "M0LQ81-176",
+      "target": "E"
+    },
+    "u491": {
+      "source_id": "M3UKU0-595",
+      "target": "V"
+    },
+    "u492": {
+      "source_id": "Q7NMV1-124",
+      "target": "Q"
+    },
+    "u493": {
+      "source_id": "R4KSL3-089",
+      "target": "I"
+    },
+    "u494": {
+      "source_id": "U1RW06-401",
+      "target": "D"
+    },
+    "u495": {
+      "source_id": "U1RW06-449",
+      "target": "L"
+    },
+    "u496": {
+      "source_id": "W4LSB4-349",
+      "target": "A"
+    },
+    "u497": {
+      "source_id": "W4LSB4-361",
+      "target": "G"
+    },
+    "u498": {
+      "source_id": "W7Z8E7-303",
+      "target": "N"
+    },
+    "u499": {
+      "source_id": "W7Z8E7-335",
+      "target": "N"
+    },
+    "u500": {
+      "source_id": "W9GTL4-067",
+      "target": "Y"
+    }
+  },
+  "version": "1"
+}

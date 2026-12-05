@@ -1,0 +1,115 @@
+{
+  "allow_missing_specialist": false,
+  "card_sha256": "577c9008b8daca8c3c532d2aaf81761c3e49fb041d9c5706da67fd3907eba0d9",
+  "examples_used": {
+    "ids": [
+      "pubchem-cid-16082784",
+      "pubchem-cid-158589226",
+      "pubchem-cid-130586136",
+      "pubchem-cid-75466463",
+      "pubchem-cid-58318910",
+      "pubchem-cid-5825418",
+      "pubchem-cid-55132946",
+      "pubchem-cid-14611710"
+    ],
+    "k": 8
+  },
+  "gates": {
+    "examples": {
+      "status": "pass"
+    },
+    "examples_disjoint": {
+      "status": "pass"
+    },
+    "examples_fit": {
+      "status": "pass"
+    },
+    "floor_declared": {
+      "status": "pass"
+    },
+    "no_identifiers": {
+      "status": "pass"
+    },
+    "no_labelled_target": {
+      "status": "pass"
+    },
+    "observation_roundtrip": {
+      "status": "pass"
+    },
+    "records": {
+      "status": "pass"
+    },
+    "schema": {
+      "status": "pass"
+    },
+    "source_sha256": {
+      "status": "pass"
+    },
+    "specialist_evidence": {
+      "status": "pass"
+    },
+    "target_not_observed": {
+      "status": "pass"
+    },
+    "token_budget": {
+      "status": "pass"
+    }
+  },
+  "grading_sha256": "d017985630b374728f67c44e6e1bd2591394fa460ce9848714febd04498ca3e1",
+  "max_estimated_tokens": 496.857,
+  "prompts_sha256": "c33a673180031e5add90b9a37161b23582e6df2c313668ee63c2b238abffa3f5",
+  "records_sha256": "9e1c46630040d8e83b46043e9c6ef47324be875cb4bc233bbac490f6753254ea",
+  "seed": 20261123,
+  "source_files": [
+    {
+      "path": "llm_test.csv",
+      "sha256": "39efd9d1d70706bb0337303617eee5a37074e1225b389190e9b59901110d30b4"
+    },
+    {
+      "path": "examples.csv",
+      "sha256": "372216ec0f7ee5d8e39b4012f16ff8bb44e3e388b305a6fd9f002454c7b03d58"
+    }
+  ],
+  "units": [
+    "u001",
+    "u002",
+    "u003",
+    "u004",
+    "u005",
+    "u006",
+    "u007",
+    "u008",
+    "u009",
+    "u010",
+    "u011",
+    "u012",
+    "u013",
+    "u014",
+    "u015",
+    "u016",
+    "u017",
+    "u018",
+    "u019",
+    "u020",
+    "u021",
+    "u022",
+    "u023",
+    "u024",
+    "u025",
+    "u026",
+    "u027",
+    "u028",
+    "u029",
+    "u030",
+    "u031",
+    "u032",
+    "u033",
+    "u034",
+    "u035",
+    "u036",
+    "u037",
+    "u038",
+    "u039",
+    "u040"
+  ]
+}

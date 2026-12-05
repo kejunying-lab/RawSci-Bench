@@ -1,0 +1,207 @@
+{
+  "seed": 20261123,
+  "task_id": "matbench-bulk-modulus",
+  "units": {
+    "u001": {
+      "group": "fold_3",
+      "source_id": "mb-log-kvrh-00297",
+      "target": "2.123851640967086"
+    },
+    "u002": {
+      "group": "fold_4",
+      "source_id": "mb-log-kvrh-00465",
+      "target": "2.1702617153949575"
+    },
+    "u003": {
+      "group": "fold_3",
+      "source_id": "mb-log-kvrh-00887",
+      "target": "2.089905111439398"
+    },
+    "u004": {
+      "group": "fold_2",
+      "source_id": "mb-log-kvrh-00984",
+      "target": "2.1931245983544616"
+    },
+    "u005": {
+      "group": "fold_3",
+      "source_id": "mb-log-kvrh-01146",
+      "target": "2.0170333392987803"
+    },
+    "u006": {
+      "group": "fold_2",
+      "source_id": "mb-log-kvrh-01220",
+      "target": "1.9030899869919435"
+    },
+    "u007": {
+      "group": "fold_1",
+      "source_id": "mb-log-kvrh-01231",
+      "target": "1.5797835966168101"
+    },
+    "u008": {
+      "group": "fold_2",
+      "source_id": "mb-log-kvrh-01378",
+      "target": "1.6127838567197355"
+    },
+    "u009": {
+      "group": "fold_3",
+      "source_id": "mb-log-kvrh-02114",
+      "target": "1.8920946026904804"
+    },
+    "u010": {
+      "group": "fold_0",
+      "source_id": "mb-log-kvrh-02197",
+      "target": "2.143014800254095"
+    },
+    "u011": {
+      "group": "fold_0",
+      "source_id": "mb-log-kvrh-02557",
+      "target": "1.8388490907372552"
+    },
+    "u012": {
+      "group": "fold_2",
+      "source_id": "mb-log-kvrh-02632",
+      "target": "2.0863598306747484"
+    },
+    "u013": {
+      "group": "fold_4",
+      "source_id": "mb-log-kvrh-02841",
+      "target": "1.8976270912904414"
+    },
+    "u014": {
+      "group": "fold_3",
+      "source_id": "mb-log-kvrh-03037",
+      "target": "2.2013971243204513"
+    },
+    "u015": {
+      "group": "fold_1",
+      "source_id": "mb-log-kvrh-04442",
+      "target": "2.1271047983648077"
+    },
+    "u016": {
+      "group": "fold_3",
+      "source_id": "mb-log-kvrh-04523",
+      "target": "1.462397997898956"
+    },
+    "u017": {
+      "group": "fold_1",
+      "source_id": "mb-log-kvrh-04543",
+      "target": "1.3617278360175928"
+    },
+    "u018": {
+      "group": "fold_4",
+      "source_id": "mb-log-kvrh-05093",
+      "target": "1.7853298350107671"
+    },
+    "u019": {
+      "group": "fold_0",
+      "source_id": "mb-log-kvrh-05479",
+      "target": "0.8450980400142568"
+    },
+    "u020": {
+      "group": "fold_4",
+      "source_id": "mb-log-kvrh-06266",
+      "target": "1.6532125137753437"
+    },
+    "u021": {
+      "group": "fold_1",
+      "source_id": "mb-log-kvrh-06324",
+      "target": "2.3560258571931225"
+    },
+    "u022": {
+      "group": "fold_2",
+      "source_id": "mb-log-kvrh-06329",
+      "target": "1.9590413923210936"
+    },
+    "u023": {
+      "group": "fold_1",
+      "source_id": "mb-log-kvrh-06521",
+      "target": "1.6232492903979006"
+    },
+    "u024": {
+      "group": "fold_0",
+      "source_id": "mb-log-kvrh-06722",
+      "target": "1.414973347970818"
+    },
+    "u025": {
+      "group": "fold_2",
+      "source_id": "mb-log-kvrh-07269",
+      "target": "1.724275869600789"
+    },
+    "u026": {
+      "group": "fold_3",
+      "source_id": "mb-log-kvrh-07361",
+      "target": "1.6989700043360187"
+    },
+    "u027": {
+      "group": "fold_3",
+      "source_id": "mb-log-kvrh-07364",
+      "target": "1.8260748027008264"
+    },
+    "u028": {
+      "group": "fold_2",
+      "source_id": "mb-log-kvrh-07594",
+      "target": "2.060697840353612"
+    },
+    "u029": {
+      "group": "fold_0",
+      "source_id": "mb-log-kvrh-08154",
+      "target": "1.792391689498254"
+    },
+    "u030": {
+      "group": "fold_1",
+      "source_id": "mb-log-kvrh-08426",
+      "target": "1.9731278535996986"
+    },
+    "u031": {
+      "group": "fold_4",
+      "source_id": "mb-log-kvrh-08487",
+      "target": "1.5440680443502757"
+    },
+    "u032": {
+      "group": "fold_4",
+      "source_id": "mb-log-kvrh-08496",
+      "target": "2.3404441148401185"
+    },
+    "u033": {
+      "group": "fold_4",
+      "source_id": "mb-log-kvrh-09114",
+      "target": "2.220108088040055"
+    },
+    "u034": {
+      "group": "fold_0",
+      "source_id": "mb-log-kvrh-09291",
+      "target": "1.6532125137753437"
+    },
+    "u035": {
+      "group": "fold_1",
+      "source_id": "mb-log-kvrh-09441",
+      "target": "0.3010299956639812"
+    },
+    "u036": {
+      "group": "fold_4",
+      "source_id": "mb-log-kvrh-09498",
+      "target": "1.7160033436347992"
+    },
+    "u037": {
+      "group": "fold_1",
+      "source_id": "mb-log-kvrh-09813",
+      "target": "1.5797835966168101"
+    },
+    "u038": {
+      "group": "fold_0",
+      "source_id": "mb-log-kvrh-09949",
+      "target": "2.385606273598312"
+    },
+    "u039": {
+      "group": "fold_2",
+      "source_id": "mb-log-kvrh-10177",
+      "target": "2.1271047983648077"
+    },
+    "u040": {
+      "group": "fold_0",
+      "source_id": "mb-log-kvrh-10970",
+      "target": "1.863322860120456"
+    }
+  },
+  "version": "2"
+}

@@ -1,0 +1,5317 @@
+{
+ "built": "2026-11-23",
+ "domains": [
+  "Sequences",
+  "Molecules and materials",
+  "Cells and omics",
+  "Signals and images",
+  "Health records and society",
+  "Earth, space and physical systems"
+ ],
+ "tests": [
+  {
+   "id": "r-care-enzyme-class",
+   "title": "CARE enzyme classification",
+   "domain": 0,
+   "reads": "Amino acid sequence",
+   "metric": "Accuracy",
+   "direction": "higher",
+   "n": 40,
+   "origin": "run",
+   "date": "2026-11-23",
+   "source": {
+    "name": "CARE",
+    "url": "https://arxiv.org/html/2406.15669"
+   },
+   "specialist": {
+    "name": "CLEAN",
+    "score": 0.551,
+    "text": "0.551"
+   },
+   "floor": {
+    "kind": "Random prediction",
+    "score": 0.0,
+    "text": "0.000"
+   },
+   "human": null,
+   "best": {
+    "model": "Claude Opus 5.5",
+    "score": 0.775,
+    "text": "0.775",
+    "lo": 0.625,
+    "hi": 0.9,
+    "mode": "zero_shot"
+   },
+   "models": [
+    {
+     "model": "Claude Opus 5.5",
+     "score": 0.775,
+     "text": "0.775",
+     "lo": 0.625,
+     "hi": 0.9,
+     "n": 40,
+     "meta": {
+      "score": 0.025,
+      "text": "0.025"
+     }
+    },
+    {
+     "model": "Claude Sonnet 5.5",
+     "score": 0.7,
+     "text": "0.700",
+     "lo": 0.55,
+     "hi": 0.825,
+     "n": 40,
+     "meta": null
+    },
+    {
+     "model": "Gemini 4 Neon",
+     "score": 0.625,
+     "text": "0.625",
+     "lo": 0.475,
+     "hi": 0.775,
+     "n": 40,
+     "meta": {
+      "score": 0.025,
+      "text": "0.025"
+     }
+    },
+    {
+     "model": "Claude Haiku 5.5",
+     "score": 0.3,
+     "text": "0.300",
+     "lo": 0.175,
+     "hi": 0.45,
+     "n": 40,
+     "meta": null
+    },
+    {
+     "model": "GPT-6.2 Sol",
+     "score": 0.15,
+     "text": "0.150",
+     "lo": 0.05,
+     "hi": 0.275,
+     "n": 40,
+     "meta": {
+      "score": 0.025,
+      "text": "0.025"
+     }
+    },
+    {
+     "model": "GPT-6.1 Terra",
+     "score": 0.125,
+     "text": "0.125",
+     "lo": 0.025,
+     "hi": 0.225,
+     "n": 40,
+     "meta": null
+    }
+   ],
+   "standing": 1.4065
+  },
+  {
+   "id": "r-chemllmbench-iupac",
+   "title": "ChemLLMBench molecular naming",
+   "domain": 1,
+   "reads": "SMILES",
+   "metric": "Accuracy",
+   "direction": "higher",
+   "n": 40,
+   "origin": "run",
+   "date": "2026-11-23",
+   "source": {
+    "name": "ChemLLMBench and NCBI PubChem",
+    "url": "https://arxiv.org/html/2305.18365"
+   },
+   "specialist": {
+    "name": "STOUT",
+    "score": 0.55,
+    "text": "0.550"
+   },
+   "floor": {
+    "kind": "Most frequent answer",
+    "score": 0.0,
+    "text": "0.000"
+   },
+   "human": null,
+   "best": {
+    "model": "Gemini 4 Neon",
+    "score": 0.325,
+    "text": "0.325",
+    "lo": 0.175,
+    "hi": 0.475,
+    "mode": "zero_shot"
+   },
+   "models": [
+    {
+     "model": "Gemini 4 Neon",
+     "score": 0.325,
+     "text": "0.325",
+     "lo": 0.175,
+     "hi": 0.475,
+     "n": 40,
+     "meta": {
+      "score": 0.0,
+      "text": "0.000"
+     }
+    },
+    {
+     "model": "Claude Opus 5.5",
+     "score": 0.175,
+     "text": "0.175",
+     "lo": 0.075,
+     "hi": 0.3,
+     "n": 40,
+     "meta": {
+      "score": 0.0,
+      "text": "0.000"
+     }
+    },
+    {
+     "model": "Claude Sonnet 5.5",
+     "score": 0.175,
+     "text": "0.175",
+     "lo": 0.075,
+     "hi": 0.3,
+     "n": 40,
+     "meta": null
+    },
+    {
+     "model": "Claude Haiku 5.5",
+     "score": 0.15,
+     "text": "0.150",
+     "lo": 0.05,
+     "hi": 0.275,
+     "n": 40,
+     "meta": null
+    },
+    {
+     "model": "GPT-6.2 Sol",
+     "score": 0.1,
+     "text": "0.100",
+     "lo": 0.025,
+     "hi": 0.2,
+     "n": 40,
+     "meta": {
+      "score": 0.0,
+      "text": "0.000"
+     }
+    },
+    {
+     "model": "GPT-6.1 Terra",
+     "score": 0.025,
+     "text": "0.025",
+     "lo": 0.0,
+     "hi": 0.075,
+     "n": 40,
+     "meta": null
+    }
+   ],
+   "standing": 0.5909
+  },
+  {
+   "id": "r-ecg200",
+   "title": "ECG200 heartbeat class",
+   "domain": 3,
+   "reads": "96 amplitude samples",
+   "metric": "Accuracy",
+   "direction": "higher",
+   "n": 40,
+   "origin": "run",
+   "date": "2026-11-23",
+   "source": {
+    "name": "UCR ECG200",
+    "url": "https://www.timeseriesclassification.com/description.php?Dataset=ECG200"
+   },
+   "specialist": {
+    "name": "RPMCNN",
+    "score": 1.0,
+    "text": "1.00"
+   },
+   "floor": {
+    "kind": "Majority class",
+    "score": 0.64,
+    "text": "0.640"
+   },
+   "human": null,
+   "best": {
+    "model": "Claude Opus 5.5",
+    "score": 0.575,
+    "text": "0.575",
+    "lo": 0.425,
+    "hi": 0.725,
+    "mode": "zero_shot"
+   },
+   "models": [
+    {
+     "model": "Claude Opus 5.5",
+     "score": 0.575,
+     "text": "0.575",
+     "lo": 0.425,
+     "hi": 0.725,
+     "n": 40,
+     "meta": {
+      "score": 0.525,
+      "text": "0.525"
+     }
+    },
+    {
+     "model": "Claude Sonnet 5.5",
+     "score": 0.425,
+     "text": "0.425",
+     "lo": 0.275,
+     "hi": 0.575,
+     "n": 40,
+     "meta": null
+    },
+    {
+     "model": "Claude Haiku 5.5",
+     "score": 0.35,
+     "text": "0.350",
+     "lo": 0.2,
+     "hi": 0.5,
+     "n": 40,
+     "meta": null
+    },
+    {
+     "model": "Gemini 4 Neon",
+     "score": 0.35,
+     "text": "0.350",
+     "lo": 0.2,
+     "hi": 0.5,
+     "n": 40,
+     "meta": {
+      "score": 0.65,
+      "text": "0.650"
+     }
+    },
+    {
+     "model": "GPT-6.1 Terra",
+     "score": 0.35,
+     "text": "0.350",
+     "lo": 0.2,
+     "hi": 0.5,
+     "n": 40,
+     "meta": null
+    },
+    {
+     "model": "GPT-6.2 Sol",
+     "score": 0.35,
+     "text": "0.350",
+     "lo": 0.2,
+     "hi": 0.5,
+     "n": 40,
+     "meta": {
+      "score": 0.625,
+      "text": "0.625"
+     }
+    }
+   ],
+   "standing": -0.1806
+  },
+  {
+   "id": "r-g3-w2-hint-phase-i",
+   "title": "HINT phase I trial outcomes",
+   "domain": 4,
+   "reads": "Drug structures in SMILES notation, Disease codes in ICD-10 notation, Eligibility criteria",
+   "metric": "AUROC",
+   "direction": "higher",
+   "n": 40,
+   "origin": "run",
+   "date": "2026-11-23",
+   "source": {
+    "name": "HINT Trial Outcome Prediction",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9024011/"
+   },
+   "specialist": {
+    "name": "HINT",
+    "score": 0.576,
+    "text": "0.576"
+   },
+   "floor": {
+    "kind": "Majority class",
+    "score": 0.5,
+    "text": "0.500"
+   },
+   "human": null,
+   "best": {
+    "model": "Gemini 4 Neon",
+    "score": 0.8686868686868687,
+    "text": "0.869",
+    "lo": 0.7349962121212121,
+    "hi": 0.9718670076726343,
+    "mode": "zero_shot"
+   },
+   "models": [
+    {
+     "model": "Gemini 4 Neon",
+     "score": 0.8686868686868687,
+     "text": "0.869",
+     "lo": 0.7349962121212121,
+     "hi": 0.9718670076726343,
+     "n": 40,
+     "meta": {
+      "score": 0.51010101010101,
+      "text": "0.510"
+     }
+    },
+    {
+     "model": "Claude Opus 5.5",
+     "score": 0.8585858585858586,
+     "text": "0.859",
+     "lo": 0.7280689705031811,
+     "hi": 0.965,
+     "n": 40,
+     "meta": {
+      "score": 0.5037878787878788,
+      "text": "0.504"
+     }
+    },
+    {
+     "model": "Claude Sonnet 5.5",
+     "score": 0.803030303030303,
+     "text": "0.803",
+     "lo": 0.6599529914529915,
+     "hi": 0.9271418604806051,
+     "n": 40,
+     "meta": null
+    },
+    {
+     "model": "GPT-6.2 Sol",
+     "score": 0.8005050505050505,
+     "text": "0.801",
+     "lo": 0.6553571428571429,
+     "hi": 0.9212616792929293,
+     "n": 40,
+     "meta": {
+      "score": 0.5265151515151515,
+      "text": "0.527"
+     }
+    },
+    {
+     "model": "GPT-6.1 Terra",
+     "score": 0.7373737373737373,
+     "text": "0.737",
+     "lo": 0.5894841920417367,
+     "hi": 0.8771964912280702,
+     "n": 40,
+     "meta": null
+    },
+    {
+     "model": "Claude Haiku 5.5",
+     "score": 0.5707070707070707,
+     "text": "0.571",
+     "lo": 0.3939280018227387,
+     "hi": 0.7443852130325814,
+     "n": 40,
+     "meta": null
+    }
+   ],
+   "standing": 4.8511
+  },
+  {
+   "id": "r-g4-german-covid-nowcast",
+   "title": "German COVID-19 hospitalization nowcasting",
+   "domain": 5,
+   "reads": "Report date, Days back for the day of interest, 29 Preliminary seven-day counts by days back samples",
+   "metric": "CRPS",
+   "direction": "lower",
+   "n": 40,
+   "origin": "run",
+   "date": "2026-11-23",
+   "source": {
+    "name": "Wolffram et al. German hospitalization nowcast evaluation",
+    "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1011394"
+   },
+   "specialist": {
+    "name": "ILM",
+    "score": 142.62904907116408,
+    "text": "143"
+   },
+   "floor": {
+    "kind": "Frozen last value",
+    "score": 1572.7172729252886,
+    "text": "1573"
+   },
+   "human": null,
+   "best": {
+    "model": "Claude Opus 5.5",
+    "score": 290.43035714285713,
+    "text": "290",
+    "lo": 197.6398214285714,
+    "hi": 417.7962053571428,
+    "mode": "zero_shot"
+   },
+   "models": [
+    {
+     "model": "Claude Opus 5.5",
+     "score": 290.43035714285713,
+     "text": "290",
+     "lo": 197.6398214285714,
+     "hi": 417.7962053571428,
+     "n": 40,
+     "meta": {
+      "score": 2115.7,
+      "text": "2116"
+     }
+    },
+    {
+     "model": "Gemini 4 Neon",
+     "score": 325.2614285714286,
+     "text": "325",
+     "lo": 263.10739732142855,
+     "hi": 393.19936160714286,
+     "n": 40,
+     "meta": {
+      "score": 1464.7285714285713,
+      "text": "1465"
+     }
+    },
+    {
+     "model": "GPT-6.2 Sol",
+     "score": 432.84375,
+     "text": "433",
+     "lo": 310.853125,
+     "hi": 579.4978169642857,
+     "n": 40,
+     "meta": {
+      "score": 2616.1464285714287,
+      "text": "2616"
+     }
+    },
+    {
+     "model": "GPT-6.1 Terra",
+     "score": 631.3307142857143,
+     "text": "631",
+     "lo": 492.15744196428574,
+     "hi": 801.6069553571427,
+     "n": 40,
+     "meta": null
+    },
+    {
+     "model": "Claude Sonnet 5.5",
+     "score": 751.4616071428571,
+     "text": "751",
+     "lo": 540.3661160714286,
+     "hi": 1037.3328794642857,
+     "n": 40,
+     "meta": null
+    },
+    {
+     "model": "Claude Haiku 5.5",
+     "score": 907.2719642857143,
+     "text": "907",
+     "lo": 700.617375,
+     "hi": 1136.9314375,
+     "n": 40,
+     "meta": null
+    }
+   ],
+   "standing": 0.8966
+  },
+  {
+   "id": "r-genomic-benchmarks-mouse-enhancers",
+   "title": "Genomic Benchmarks mouse enhancer classification",
+   "domain": 0,
+   "reads": "DNA sequence",
+   "metric": "Accuracy",
+   "direction": "higher",
+   "n": 40,
+   "origin": "run",
+   "date": "2026-11-23",
+   "source": {
+    "name": "Genomic Benchmarks",
+    "url": "https://doi.org/10.1186/s12863-023-01123-8"
+   },
+   "specialist": {
+    "name": "PyTorch CNN",
+    "score": 0.69,
+    "text": "0.690"
+   },
+   "floor": {
+    "kind": "Majority class",
+    "score": 0.5,
+    "text": "0.500"
+   },
+   "human": null,
+   "best": {
+    "model": "Gemini 4 Neon",
+    "score": 0.725,
+    "text": "0.725",
+    "lo": 0.575,
+    "hi": 0.85,
+    "mode": "zero_shot"
+   },
+   "models": [
+    {
+     "model": "Gemini 4 Neon",
+     "score": 0.725,
+     "text": "0.725",
+     "lo": 0.575,
+     "hi": 0.85,
+     "n": 40,
+     "meta": {
+      "score": 0.5,
+      "text": "0.500"
+     }
+    },
+    {
+     "model": "Claude Opus 5.5",
+     "score": 0.65,
+     "text": "0.650",
+     "lo": 0.5,
+     "hi": 0.8,
+     "n": 40,
+     "meta": {
+      "score": 0.6,
+      "text": "0.600"
+     }
+    },
+    {
+     "model": "GPT-6.1 Terra",
+     "score": 0.65,
+     "text": "0.650",
+     "lo": 0.5,
+     "hi": 0.8,
+     "n": 40,
+     "meta": null
+    },
+    {
+     "model": "Claude Sonnet 5.5",
+     "score": 0.6,
+     "text": "0.600",
+     "lo": 0.45,
+     "hi": 0.75,
+     "n": 40,
+     "meta": null
+    },
+    {
+     "model": "GPT-6.2 Sol",
+     "score": 0.55,
+     "text": "0.550",
+     "lo": 0.4,
+     "hi": 0.7,
+     "n": 40,
+     "meta": {
+      "score": 0.5,
+      "text": "0.500"
+     }
+    },
+    {
+     "model": "Claude Haiku 5.5",
+     "score": 0.525,
+     "text": "0.525",
+     "lo": 0.375,
+     "hi": 0.675,
+     "n": 40,
+     "meta": null
+    }
+   ],
+   "standing": 1.1842
+  },
+  {
+   "id": "r-llm4mat-mp-fepa",
+   "title": "Materials Project formation energy per atom",
+   "domain": 1,
+   "reads": "Crystal structure description",
+   "metric": "Mean absolute error",
+   "direction": "lower",
+   "n": 40,
+   "origin": "run",
+   "date": "2026-11-23",
+   "source": {
+    "name": "LLM4Mat-Bench",
+    "url": "https://github.com/vertaix/LLM4Mat-Bench"
+   },
+   "specialist": {
+    "name": "LLM-Prop-35M with structure descriptions",
+    "score": 0.063,
+    "text": "0.063"
+   },
+   "floor": {
+    "kind": "Mean predictor",
+    "score": 1.003,
+    "text": "1.00"
+   },
+   "human": null,
+   "best": {
+    "model": "Gemini 4 Neon",
+    "score": 0.25255085179277265,
+    "text": "0.253",
+    "lo": 0.11551470353871517,
+    "hi": 0.4190258254831445,
+    "mode": "zero_shot"
+   },
+   "models": [
+    {
+     "model": "Gemini 4 Neon",
+     "score": 0.25255085179277265,
+     "text": "0.253",
+     "lo": 0.11551470353871517,
+     "hi": 0.4190258254831445,
+     "n": 40,
+     "meta": {
+      "score": 1.1231362683244903,
+      "text": "1.12"
+     }
+    },
+    {
+     "model": "GPT-6.2 Sol",
+     "score": 0.3078122155356232,
+     "text": "0.308",
+     "lo": 0.16238418571663474,
+     "hi": 0.4862121511224196,
+     "n": 40,
+     "meta": {
+      "score": 1.0948862683244904,
+      "text": "1.09"
+     }
+    },
+    {
+     "model": "Claude Opus 5.5",
+     "score": 0.3191579284795826,
+     "text": "0.319",
+     "lo": 0.16245147992894388,
+     "hi": 0.5125527924409298,
+     "n": 40,
+     "meta": {
+      "score": 1.1486362683244904,
+      "text": "1.15"
+     }
+    },
+    {
+     "model": "Claude Sonnet 5.5",
+     "score": 0.36320294648141155,
+     "text": "0.363",
+     "lo": 0.20588240815147013,
+     "hi": 0.5598802162302188,
+     "n": 40,
+     "meta": null
+    },
+    {
+     "model": "GPT-6.1 Terra",
+     "score": 0.3954776435020289,
+     "text": "0.395",
+     "lo": 0.23034234643663742,
+     "hi": 0.6158017709741916,
+     "n": 40,
+     "meta": null
+    },
+    {
+     "model": "Claude Haiku 5.5",
+     "score": 0.5026952913126198,
+     "text": "0.503",
+     "lo": 0.33163879974236804,
+     "hi": 0.711853471069581,
+     "n": 40,
+     "meta": null
+    }
+   ],
+   "standing": 0.7984
+  },
+  {
+   "id": "r-longebench-nhanes-mortality",
+   "title": "Ten-year mortality from clinical measurements",
+   "domain": 4,
+   "reads": "5 measured fields",
+   "metric": "Balanced accuracy",
+   "direction": "higher",
+   "n": 40,
+   "origin": "run",
+   "date": "2026-11-23",
+   "source": {
+    "name": "LongevityBench",
+    "url": "https://doi.org/10.1016/j.cell.2026.08.026"
+   },
+   "specialist": {
+    "name": "L-Qwen3-0.6B",
+    "score": 0.89,
+    "text": "0.890"
+   },
+   "floor": {
+    "kind": "Chance",
+    "score": 0.5,
+    "text": "0.500"
+   },
+   "human": null,
+   "best": {
+    "model": "Gemini 4 Neon",
+    "score": 0.8186274509803921,
+    "text": "0.819",
+    "lo": 0.599935064935065,
+    "hi": 1.0,
+    "mode": "zero_shot"
+   },
+   "models": [
+    {
+     "model": "Gemini 4 Neon",
+     "score": 0.8186274509803921,
+     "text": "0.819",
+     "lo": 0.599935064935065,
+     "hi": 1.0,
+     "n": 40,
+     "meta": {
+      "score": 0.5,
+      "text": "0.500"
+     }
+    },
+    {
+     "model": "Claude Opus 5.5",
+     "score": 0.803921568627451,
+     "text": "0.804",
+     "lo": 0.5833333333333333,
+     "hi": 0.9861204954954954,
+     "n": 40,
+     "meta": {
+      "score": 0.5,
+      "text": "0.500"
+     }
+    },
+    {
+     "model": "GPT-6.1 Terra",
+     "score": 0.803921568627451,
+     "text": "0.804",
+     "lo": 0.5833333333333333,
+     "hi": 0.9861204954954954,
+     "n": 40,
+     "meta": null
+    },
+    {
+     "model": "Claude Haiku 5.5",
+     "score": 0.7892156862745098,
+     "text": "0.789",
+     "lo": 0.5571428571428572,
+     "hi": 0.9736842105263157,
+     "n": 40,
+     "meta": null
+    },
+    {
+     "model": "GPT-6.2 Sol",
+     "score": 0.7892156862745098,
+     "text": "0.789",
+     "lo": 0.5571428571428572,
+     "hi": 0.9722222222222222,
+     "n": 40,
+     "meta": {
+      "score": 0.5,
+      "text": "0.500"
+     }
+    },
+    {
+     "model": "Claude Sonnet 5.5",
+     "score": 0.7745098039215685,
+     "text": "0.775",
+     "lo": 0.5467745535714286,
+     "hi": 0.9605263157894737,
+     "n": 40,
+     "meta": null
+    }
+   ],
+   "standing": 0.817
+  },
+  {
+   "id": "r-matbench-bulk-modulus",
+   "title": "Matbench crystal bulk modulus",
+   "domain": 1,
+   "reads": "Lattice vectors, Atomic sites",
+   "metric": "Mean absolute error, averaged over groups",
+   "direction": "lower",
+   "n": 40,
+   "origin": "run",
+   "date": "2026-11-23",
+   "source": {
+    "name": "Matbench v0.1",
+    "url": "https://doi.org/10.1038/s41524-020-00406-3"
+   },
+   "specialist": {
+    "name": "coNGN",
+    "score": 0.0491,
+    "text": "0.049"
+   },
+   "floor": {
+    "kind": "Mean predictor",
+    "score": 0.2897,
+    "text": "0.290"
+   },
+   "human": null,
+   "best": {
+    "model": "Gemini 4 Neon",
+    "score": 0.07739299838595151,
+    "text": "0.077",
+    "lo": 0.05812484260035431,
+    "hi": 0.09658823855499916,
+    "mode": "zero_shot"
+   },
+   "models": [
+    {
+     "model": "Gemini 4 Neon",
+     "score": 0.07739299838595151,
+     "text": "0.077",
+     "lo": 0.05812484260035431,
+     "hi": 0.09658823855499916,
+     "n": 40,
+     "meta": {
+      "score": 0.28977598362334095,
+      "text": "0.290"
+     }
+    },
+    {
+     "model": "Claude Opus 5.5",
+     "score": 0.08724415937261717,
+     "text": "0.087",
+     "lo": 0.06732482541209532,
+     "hi": 0.11073906746857724,
+     "n": 40,
+     "meta": {
+      "score": 0.2895259836233409,
+      "text": "0.290"
+     }
+    },
+    {
+     "model": "GPT-6.2 Sol",
+     "score": 0.0957288480956936,
+     "text": "0.096",
+     "lo": 0.06372955181376155,
+     "hi": 0.12772814437762564,
+     "n": 40,
+     "meta": {
+      "score": 0.2889650915937588,
+      "text": "0.289"
+     }
+    },
+    {
+     "model": "Claude Sonnet 5.5",
+     "score": 0.11398091345875742,
+     "text": "0.114",
+     "lo": 0.07620312500906276,
+     "hi": 0.15563740332087383,
+     "n": 40,
+     "meta": null
+    },
+    {
+     "model": "GPT-6.1 Terra",
+     "score": 0.14125022970722784,
+     "text": "0.141",
+     "lo": 0.09653869380801865,
+     "hi": 0.18268291137556808,
+     "n": 40,
+     "meta": null
+    },
+    {
+     "model": "Claude Haiku 5.5",
+     "score": 0.14945554939466693,
+     "text": "0.149",
+     "lo": 0.10056564976827453,
+     "hi": 0.2043256963942781,
+     "n": 40,
+     "meta": null
+    }
+   ],
+   "standing": 0.8824
+  },
+  {
+   "id": "r-matbench-discovery-stability",
+   "title": "Matbench Discovery crystal stability",
+   "domain": 1,
+   "reads": "Lattice vectors, Atomic sites",
+   "metric": "F1",
+   "direction": "higher",
+   "n": 40,
+   "origin": "run",
+   "date": "2026-11-23",
+   "source": {
+    "name": "Matbench Discovery v1",
+    "url": "https://doi.org/10.1038/s42256-025-01055-1"
+   },
+   "specialist": {
+    "name": "EquiformerV2 + DeNS",
+    "score": 0.815,
+    "text": "0.815"
+   },
+   "floor": {
+    "kind": "Prevalence-matched guess",
+    "score": 0.185,
+    "text": "0.185"
+   },
+   "human": null,
+   "best": {
+    "model": "Claude Opus 5.5",
+    "score": 0.4444444444444444,
+    "text": "0.444",
+    "lo": 0.0,
+    "hi": 0.8,
+    "mode": "zero_shot"
+   },
+   "models": [
+    {
+     "model": "Claude Opus 5.5",
+     "score": 0.4444444444444444,
+     "text": "0.444",
+     "lo": 0.0,
+     "hi": 0.8,
+     "n": 40,
+     "meta": {
+      "score": 0.0,
+      "text": "0.000"
+     }
+    },
+    {
+     "model": "Claude Haiku 5.5",
+     "score": 0.35294117647058826,
+     "text": "0.353",
+     "lo": 0.0,
+     "hi": 0.6363636363636364,
+     "n": 40,
+     "meta": null
+    },
+    {
+     "model": "GPT-6.2 Sol",
+     "score": 0.3333333333333333,
+     "text": "0.333",
+     "lo": 0.0,
+     "hi": 0.6666666666666666,
+     "n": 40,
+     "meta": {
+      "score": 0.0,
+      "text": "0.000"
+     }
+    },
+    {
+     "model": "Gemini 4 Neon",
+     "score": 0.26666666666666666,
+     "text": "0.267",
+     "lo": 0.0,
+     "hi": 0.5714285714285714,
+     "n": 40,
+     "meta": {
+      "score": 0.0,
+      "text": "0.000"
+     }
+    },
+    {
+     "model": "GPT-6.1 Terra",
+     "score": 0.25,
+     "text": "0.250",
+     "lo": 0.0,
+     "hi": 0.47619047619047616,
+     "n": 40,
+     "meta": null
+    },
+    {
+     "model": "Claude Sonnet 5.5",
+     "score": 0.18181818181818182,
+     "text": "0.182",
+     "lo": 0.0,
+     "hi": 0.5,
+     "n": 40,
+     "meta": null
+    }
+   ],
+   "standing": 0.4118
+  },
+  {
+   "id": "r-monash-m1-yearly",
+   "title": "Six-year forecasts for annual time series",
+   "domain": 4,
+   "reads": "First observation year, Observed annual values",
+   "metric": "MASE",
+   "direction": "lower",
+   "n": 40,
+   "origin": "run",
+   "date": "2026-11-23",
+   "source": {
+    "name": "Monash Time Series Forecasting Archive M1 Yearly",
+    "url": "https://arxiv.org/html/2105.06643"
+   },
+   "specialist": {
+    "name": "ARIMA_PLUS",
+    "score": 3.429,
+    "text": "3.43"
+   },
+   "floor": {
+    "kind": "Mean predictor",
+    "score": 10.007302645880522,
+    "text": "10.0"
+   },
+   "human": null,
+   "best": {
+    "model": "Claude Opus 5.5",
+    "score": 2.4399957803356753,
+    "text": "2.44",
+    "lo": 1.824018929566692,
+    "hi": 3.127564410102518,
+    "mode": "zero_shot"
+   },
+   "models": [
+    {
+     "model": "Claude Opus 5.5",
+     "score": 2.4399957803356753,
+     "text": "2.44",
+     "lo": 1.824018929566692,
+     "hi": 3.127564410102518,
+     "n": 40,
+     "meta": {
+      "score": 260.8157757169807,
+      "text": "261"
+     }
+    },
+    {
+     "model": "GPT-6.1 Terra",
+     "score": 2.4736110483505853,
+     "text": "2.47",
+     "lo": 1.879835272924174,
+     "hi": 3.1325043939594686,
+     "n": 40,
+     "meta": null
+    },
+    {
+     "model": "GPT-6.2 Sol",
+     "score": 2.509937485574444,
+     "text": "2.51",
+     "lo": 1.882178307194504,
+     "hi": 3.1939261418272213,
+     "n": 40,
+     "meta": {
+      "score": 35.85214444162086,
+      "text": "35.9"
+     }
+    },
+    {
+     "model": "Claude Sonnet 5.5",
+     "score": 2.5822342220457184,
+     "text": "2.58",
+     "lo": 1.9753500346597994,
+     "hi": 3.2460648694910277,
+     "n": 40,
+     "meta": null
+    },
+    {
+     "model": "Gemini 4 Neon",
+     "score": 2.656623141086018,
+     "text": "2.66",
+     "lo": 1.9421624020993828,
+     "hi": 3.4577528100315895,
+     "n": 40,
+     "meta": {
+      "score": 2460.9292907334293,
+      "text": "2461"
+     }
+    },
+    {
+     "model": "Claude Haiku 5.5",
+     "score": 2.684742623110669,
+     "text": "2.68",
+     "lo": 2.003867250932912,
+     "hi": 3.4613223162612834,
+     "n": 40,
+     "meta": null
+    }
+   ],
+   "standing": 1.1503
+  },
+  {
+   "id": "p000",
+   "title": "Identify residue at specified ORF position",
+   "domain": 0,
+   "reads": "DNA sequence and answer choices",
+   "metric": "Accuracy",
+   "direction": "higher",
+   "n": "50",
+   "origin": "published",
+   "date": "2024-07",
+   "source": {
+    "name": "LAB-Bench SeqQA ORF subset",
+    "url": "https://arxiv.org/html/2407.10362"
+   },
+   "specialist": null,
+   "floor": {
+    "kind": "one correct option among four substantive choices",
+    "score": 0.25,
+    "text": "0.25"
+   },
+   "human": {
+    "who": "Human evaluators",
+    "score": 0.91,
+    "text": "0.91"
+   },
+   "best": {
+    "model": "Meta-Llama-3-70B-Instruct",
+    "score": 0.19,
+    "text": "0.19",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p001",
+   "title": "Translate the longest open reading frame",
+   "domain": 0,
+   "reads": "DNA sequence and answer choices",
+   "metric": "Accuracy",
+   "direction": "higher",
+   "n": "50",
+   "origin": "published",
+   "date": "2024-07",
+   "source": {
+    "name": "LAB-Bench SeqQA ORF subset",
+    "url": "https://arxiv.org/html/2407.10362"
+   },
+   "specialist": null,
+   "floor": {
+    "kind": "one correct option among four substantive choices",
+    "score": 0.25,
+    "text": "0.25"
+   },
+   "human": {
+    "who": "Human evaluators",
+    "score": 0.88,
+    "text": "0.88"
+   },
+   "best": {
+    "model": "Claude 3.5 Sonnet",
+    "score": 0.87,
+    "text": "0.87",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p002",
+   "title": "Count ORFs above a length threshold",
+   "domain": 0,
+   "reads": "DNA sequence and answer choices",
+   "metric": "Accuracy",
+   "direction": "higher",
+   "n": "50",
+   "origin": "published",
+   "date": "2024-07",
+   "source": {
+    "name": "LAB-Bench SeqQA ORF subset",
+    "url": "https://arxiv.org/html/2407.10362"
+   },
+   "specialist": null,
+   "floor": {
+    "kind": "one correct option among four substantive choices",
+    "score": 0.25,
+    "text": "0.25"
+   },
+   "human": {
+    "who": "Human evaluators",
+    "score": 0.31,
+    "text": "0.31"
+   },
+   "best": {
+    "model": "Claude 3 Haiku",
+    "score": 0.26,
+    "text": "0.26",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p003",
+   "title": "Continue human coding DNA exactly",
+   "domain": 0,
+   "reads": "Human coding DNA prefix",
+   "metric": "Exact 20-nucleotide continuations (count)",
+   "direction": "higher",
+   "n": "500",
+   "origin": "published",
+   "date": "2026-11",
+   "source": {
+    "name": "Tu and Chen DNA continuation probe",
+    "url": "https://github.com/XinmingTu/LLM-bioseq-probe/blob/main/docs/methods.md"
+   },
+   "specialist": null,
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "Claude Opus 5.5",
+    "score": 25.0,
+    "text": "25",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p004",
+   "title": "Answer binary genome inference questions",
+   "domain": 0,
+   "reads": "DNA sequence and binary question",
+   "metric": "Classification accuracy",
+   "direction": "higher",
+   "n": "2600",
+   "origin": "published",
+   "date": "2026-04",
+   "source": {
+    "name": "GenomeQA",
+    "url": "https://arxiv.org/html/2604.05774"
+   },
+   "specialist": null,
+   "floor": {
+    "kind": "random binary choice",
+    "score": 50.0,
+    "text": "50.00%"
+   },
+   "human": null,
+   "best": {
+    "model": "Gemini-3-Pro",
+    "score": 66.27,
+    "text": "66.27%",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p005",
+   "title": "Answer four-choice genome inference questions",
+   "domain": 0,
+   "reads": "DNA sequence and four-choice question",
+   "metric": "Classification accuracy",
+   "direction": "higher",
+   "n": "2600",
+   "origin": "published",
+   "date": "2026-04",
+   "source": {
+    "name": "GenomeQA",
+    "url": "https://arxiv.org/html/2604.05774"
+   },
+   "specialist": null,
+   "floor": {
+    "kind": "random four-way choice",
+    "score": 25.0,
+    "text": "25.00%"
+   },
+   "human": null,
+   "best": {
+    "model": "Gemini-3-Pro",
+    "score": 60.87,
+    "text": "60.87%",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p008",
+   "title": "Predict the next amino acid",
+   "domain": 0,
+   "reads": "Protein sequence prefix",
+   "metric": "First-residue accuracy",
+   "direction": "higher",
+   "n": "3340",
+   "origin": "published",
+   "date": "2026-11",
+   "source": {
+    "name": "Tu and Chen next-residue probe",
+    "url": "https://xinmingtu.cn/blog/2026/claude-opus-5-5-protein-sequences/"
+   },
+   "specialist": {
+    "name": "ProGen3-3B",
+    "score": 43.7,
+    "text": "43.7%"
+   },
+   "floor": {
+    "kind": "shuffled protein sequence",
+    "score": 9.0,
+    "text": "9%"
+   },
+   "human": null,
+   "best": {
+    "model": "Claude Fable 5.2",
+    "score": 54.0,
+    "text": "54%",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": 1.2968
+  },
+  {
+   "id": "p010",
+   "title": "Fold FoldBench-334 protein chains",
+   "domain": 0,
+   "reads": "Protein amino acid sequences",
+   "metric": "Mean TM-score",
+   "direction": "higher",
+   "n": "60",
+   "origin": "published",
+   "date": "2026-11",
+   "source": {
+    "name": "Calpha single-chain folding",
+    "url": "https://arxiv.org/abs/2611.20986"
+   },
+   "specialist": {
+    "name": "ESMFold",
+    "score": 0.841,
+    "text": "0.841"
+   },
+   "floor": {
+    "kind": "random walk",
+    "score": 0.149,
+    "text": "0.149"
+   },
+   "human": null,
+   "best": {
+    "model": "Claude Opus 5.5",
+    "score": 0.213,
+    "text": "0.213",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": 0.0925
+  },
+  {
+   "id": "p011",
+   "title": "Fold CASP16 protein domains",
+   "domain": 0,
+   "reads": "Protein amino acid sequences",
+   "metric": "Mean TM-score",
+   "direction": "higher",
+   "n": "60",
+   "origin": "published",
+   "date": "2026-11",
+   "source": {
+    "name": "Calpha single-chain folding",
+    "url": "https://arxiv.org/abs/2611.20986"
+   },
+   "specialist": {
+    "name": "ESMFold",
+    "score": 0.75,
+    "text": "0.750"
+   },
+   "floor": {
+    "kind": "random walk",
+    "score": 0.141,
+    "text": "0.141"
+   },
+   "human": null,
+   "best": {
+    "model": "GPT-6.1 Sol",
+    "score": 0.224,
+    "text": "0.224",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": 0.1363
+  },
+  {
+   "id": "p012",
+   "title": "Fold CAMEO-2025 protein chains",
+   "domain": 0,
+   "reads": "Protein amino acid sequences",
+   "metric": "Mean TM-score",
+   "direction": "higher",
+   "n": "60",
+   "origin": "published",
+   "date": "2026-11",
+   "source": {
+    "name": "Calpha single-chain folding",
+    "url": "https://arxiv.org/abs/2611.20986"
+   },
+   "specialist": {
+    "name": "Calpha",
+    "score": 0.909,
+    "text": "0.909"
+   },
+   "floor": {
+    "kind": "random walk",
+    "score": 0.138,
+    "text": "0.138"
+   },
+   "human": null,
+   "best": {
+    "model": "GPT-6.1 Sol",
+    "score": 0.198,
+    "text": "0.198",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": 0.0778
+  },
+  {
+   "id": "p014",
+   "title": "Predict protein properties and functions",
+   "domain": 0,
+   "reads": "Protein sequence and structure views",
+   "metric": "Accuracy",
+   "direction": "higher",
+   "n": null,
+   "origin": "published",
+   "date": "2025-12",
+   "source": {
+    "name": "LiveProteinBench raw-data tracks",
+    "url": "https://arxiv.org/html/2512.22257"
+   },
+   "specialist": {
+    "name": "BioMedGPT-R1",
+    "score": 31.83,
+    "text": "31.83%"
+   },
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "GPT-5",
+    "score": 60.65,
+    "text": "60.65%",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p015",
+   "title": "Rank protein variants by assay fitness",
+   "domain": 0,
+   "reads": "Protein sequence and variant lists",
+   "metric": "Nested-macro Spearman ρ",
+   "direction": "higher",
+   "n": "217",
+   "origin": "published",
+   "date": "2026-07",
+   "source": {
+    "name": "PG-LLM",
+    "url": "https://www.proteingymllm.com/"
+   },
+   "specialist": {
+    "name": "VenusREM",
+    "score": 0.523,
+    "text": "0.523"
+   },
+   "floor": {
+    "kind": "zero rank correlation",
+    "score": 0.0,
+    "text": "0"
+   },
+   "human": null,
+   "best": {
+    "model": "Claude Opus 5",
+    "score": 0.406,
+    "text": "0.406",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": 0.7763
+  },
+  {
+   "id": "p018",
+   "title": "Count proton NMR signals from SMILES",
+   "domain": 1,
+   "reads": "Molecular SMILES string",
+   "metric": "Correct answers",
+   "direction": "higher",
+   "n": null,
+   "origin": "published",
+   "date": "2025-05",
+   "source": {
+    "name": "ChemBench deterministic molecular subset",
+    "url": "https://chembench.lamalab.org/"
+   },
+   "specialist": null,
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "o1-preview",
+    "score": 22.0,
+    "text": "22%",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p019",
+   "title": "Solve ChemIQ molecular reasoning tasks",
+   "domain": 1,
+   "reads": "Molecular strings spectra and prompts",
+   "metric": "Accuracy",
+   "direction": "higher",
+   "n": "816",
+   "origin": "published",
+   "date": "2025-07",
+   "source": {
+    "name": "ChemIQ raw molecular tasks",
+    "url": "https://arxiv.org/html/2505.07735"
+   },
+   "specialist": null,
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "OpenAI o3-mini-high",
+    "score": 56.7,
+    "text": "56.7%",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p020",
+   "title": "Predict IUPAC names from SMILES",
+   "domain": 1,
+   "reads": "Molecular SMILES string",
+   "metric": "Accuracy",
+   "direction": "higher",
+   "n": "100",
+   "origin": "published",
+   "date": "2023-12",
+   "source": {
+    "name": "Guo chemistry benchmark raw prediction tracks",
+    "url": "https://arxiv.org/html/2305.18365"
+   },
+   "specialist": {
+    "name": "STOUT",
+    "score": 0.55,
+    "text": "0.55"
+   },
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "GPT-4",
+    "score": 0.0,
+    "text": "0",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p021",
+   "title": "Predict blood-brain barrier penetration",
+   "domain": 1,
+   "reads": "Molecular SMILES string",
+   "metric": "F1 score",
+   "direction": "higher",
+   "n": "100",
+   "origin": "published",
+   "date": "2023-12",
+   "source": {
+    "name": "Guo chemistry benchmark raw prediction tracks",
+    "url": "https://arxiv.org/html/2305.18365"
+   },
+   "specialist": {
+    "name": "XGBoost",
+    "score": 0.897,
+    "text": "0.897"
+   },
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "GPT-4",
+    "score": 0.587,
+    "text": "0.587",
+    "mode": "in_context"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p022",
+   "title": "Classify Buchwald–Hartwig reaction yield",
+   "domain": 1,
+   "reads": "Reaction components and conditions",
+   "metric": "Accuracy",
+   "direction": "higher",
+   "n": "100",
+   "origin": "published",
+   "date": "2023-12",
+   "source": {
+    "name": "Guo chemistry benchmark raw prediction tracks",
+    "url": "https://arxiv.org/html/2305.18365"
+   },
+   "specialist": {
+    "name": "UAGNN",
+    "score": 0.965,
+    "text": "0.965"
+   },
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "GPT-4",
+    "score": 0.8,
+    "text": "0.800",
+    "mode": "in_context"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p024",
+   "title": "Balance chemical equations",
+   "domain": 1,
+   "reads": "Unbalanced chemical equation",
+   "metric": "Accuracy",
+   "direction": "higher",
+   "n": "47",
+   "origin": "published",
+   "date": "2025-05",
+   "source": {
+    "name": "BalanceBench chemical equations",
+    "url": "https://github.com/enbaocao/balancebench"
+   },
+   "specialist": null,
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "Claude 3.7 Sonnet (thinking)",
+    "score": 100.0,
+    "text": "100.00%",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p025",
+   "title": "Choose higher-yield reaction in BH1",
+   "domain": 1,
+   "reads": "Paired reaction conditions",
+   "metric": "LLM Survey Accuracy",
+   "direction": "higher",
+   "n": "7792",
+   "origin": "published",
+   "date": "2025-04",
+   "source": {
+    "name": "LLM-guided reaction optimization",
+    "url": "https://arxiv.org/html/2504.08874"
+   },
+   "specialist": null,
+   "floor": {
+    "kind": "one choice from two alternatives",
+    "score": 50.0,
+    "text": "50%"
+   },
+   "human": null,
+   "best": {
+    "model": "Claude 3.5 Sonnet",
+    "score": 64.0,
+    "text": "64.0%",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p026",
+   "title": "Choose higher-yield reaction in BH2",
+   "domain": 1,
+   "reads": "Paired reaction conditions",
+   "metric": "LLM Survey Accuracy",
+   "direction": "higher",
+   "n": "7842",
+   "origin": "published",
+   "date": "2025-04",
+   "source": {
+    "name": "LLM-guided reaction optimization",
+    "url": "https://arxiv.org/html/2504.08874"
+   },
+   "specialist": null,
+   "floor": {
+    "kind": "one choice from two alternatives",
+    "score": 50.0,
+    "text": "50%"
+   },
+   "human": null,
+   "best": {
+    "model": "Claude 3.5 Sonnet",
+    "score": 73.1,
+    "text": "73.1%",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p027",
+   "title": "Choose higher-yield reaction in BH3",
+   "domain": 1,
+   "reads": "Paired reaction conditions",
+   "metric": "LLM Survey Accuracy",
+   "direction": "higher",
+   "n": "7788",
+   "origin": "published",
+   "date": "2025-04",
+   "source": {
+    "name": "LLM-guided reaction optimization",
+    "url": "https://arxiv.org/html/2504.08874"
+   },
+   "specialist": null,
+   "floor": {
+    "kind": "one choice from two alternatives",
+    "score": 50.0,
+    "text": "50%"
+   },
+   "human": null,
+   "best": {
+    "model": "Claude 3.5 Sonnet",
+    "score": 70.5,
+    "text": "70.5%",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p028",
+   "title": "Elucidate exact molecular structure",
+   "domain": 1,
+   "reads": "Tandem mass spectrum and metadata",
+   "metric": "Top-1 Acc",
+   "direction": "higher",
+   "n": null,
+   "origin": "published",
+   "date": "2026-01",
+   "source": {
+    "name": "Direct MS/MS structure elucidation on MassSpecGym",
+    "url": "https://arxiv.org/html/2601.06289"
+   },
+   "specialist": {
+    "name": "DiffMS",
+    "score": 2.3,
+    "text": "2.30%"
+   },
+   "floor": {
+    "kind": "random structure generation",
+    "score": 0.0,
+    "text": "0.00%"
+   },
+   "human": null,
+   "best": {
+    "model": "Claude 3.5 Sonnet",
+    "score": 0.0,
+    "text": "0.00%",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": 0.0
+  },
+  {
+   "id": "p030",
+   "title": "Elucidate molecules across distribution splits",
+   "domain": 1,
+   "reads": "Tandem mass spectra and formulas",
+   "metric": "Top-1 accuracy",
+   "direction": "higher",
+   "n": "100",
+   "origin": "published",
+   "date": "2026-11",
+   "source": {
+    "name": "MS/MS structural elucidation under distribution shift",
+    "url": "https://arxiv.org/html/2611.03308"
+   },
+   "specialist": {
+    "name": "LSM-Gen",
+    "score": 46.0,
+    "text": "46%"
+   },
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "Claude Opus 5",
+    "score": 27.0,
+    "text": "27%",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p032",
+   "title": "Elucidate molecular structures from NMR",
+   "domain": 1,
+   "reads": "Proton and carbon NMR peaks",
+   "metric": "Top-1",
+   "direction": "higher",
+   "n": "105",
+   "origin": "published",
+   "date": "2026-09",
+   "source": {
+    "name": "NMRArena",
+    "url": "https://github.com/odanchem/NMRArena"
+   },
+   "specialist": {
+    "name": "NMRPeak",
+    "score": 54.3,
+    "text": "54.3%"
+   },
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "Gemini 3.1 Pro",
+    "score": 27.6,
+    "text": "27.6%",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p033",
+   "title": "Infer molecular structure from spectra",
+   "domain": 1,
+   "reads": "Proton carbon NMR and MS",
+   "metric": "Top-1 accuracy",
+   "direction": "higher",
+   "n": null,
+   "origin": "published",
+   "date": "2026-05",
+   "source": {
+    "name": "SpecX",
+    "url": "https://arxiv.org/abs/2605.18791"
+   },
+   "specialist": null,
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "DeepSeek-V3",
+    "score": 1.5,
+    "text": "1.5%",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p034",
+   "title": "Infer functional groups from spectra",
+   "domain": 1,
+   "reads": "NMR infrared and mass spectra",
+   "metric": "Macro-averaged F1 score",
+   "direction": "higher",
+   "n": null,
+   "origin": "published",
+   "date": "2026-05",
+   "source": {
+    "name": "SpecX",
+    "url": "https://arxiv.org/abs/2605.18791"
+   },
+   "specialist": null,
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "GPT-4.1-mini",
+    "score": 0.408,
+    "text": "0.408",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p036",
+   "title": "Repair corrupted crystal files",
+   "domain": 1,
+   "reads": "Corrupted crystallographic information files",
+   "metric": "Success rate",
+   "direction": "higher",
+   "n": "22",
+   "origin": "published",
+   "date": "2026-05",
+   "source": {
+    "name": "AtomWorld crystal manipulation",
+    "url": "https://arxiv.org/html/2510.04704"
+   },
+   "specialist": null,
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "Gemini 2.5 Pro",
+    "score": 100.0,
+    "text": "100%",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p037",
+   "title": "Generate matching crystal files",
+   "domain": 1,
+   "reads": "Textual crystal structure description",
+   "metric": "Success rate",
+   "direction": "higher",
+   "n": "20",
+   "origin": "published",
+   "date": "2026-05",
+   "source": {
+    "name": "AtomWorld crystal manipulation",
+    "url": "https://arxiv.org/html/2510.04704"
+   },
+   "specialist": null,
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "OpenAI o3",
+    "score": 100.0,
+    "text": "100%",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p038",
+   "title": "Modify crystal to change band gap",
+   "domain": 1,
+   "reads": "Crystallographic information file",
+   "metric": "Success rate",
+   "direction": "higher",
+   "n": "10",
+   "origin": "published",
+   "date": "2026-05",
+   "source": {
+    "name": "AtomWorld crystal manipulation",
+    "url": "https://arxiv.org/html/2510.04704"
+   },
+   "specialist": null,
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "Gemini 2.5 Pro",
+    "score": 80.0,
+    "text": "80%",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p039",
+   "title": "Predict Materials Project material properties",
+   "domain": 1,
+   "reads": "Crystallographic information file",
+   "metric": "Wtd. Avg. (MAD:MAE)",
+   "direction": "higher",
+   "n": null,
+   "origin": "published",
+   "date": "2024-11",
+   "source": {
+    "name": "LLM4Mat-Bench",
+    "url": "https://arxiv.org/html/2411.00177"
+   },
+   "specialist": {
+    "name": "LLM-Prop-35M",
+    "score": 8.554,
+    "text": "8.554"
+   },
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "Llama 2-7b-chat:0S",
+    "score": 0.392,
+    "text": "0.392",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p040",
+   "title": "Predict JARVIS-DFT material properties",
+   "domain": 1,
+   "reads": "Crystallographic information file",
+   "metric": "Wtd. Avg. (MAD:MAE)",
+   "direction": "higher",
+   "n": null,
+   "origin": "published",
+   "date": "2024-11",
+   "source": {
+    "name": "LLM4Mat-Bench",
+    "url": "https://arxiv.org/html/2411.00177"
+   },
+   "specialist": {
+    "name": "CGCNN",
+    "score": 7.048,
+    "text": "7.048"
+   },
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "Mistral 7b-Instruct-v0.1:5S",
+    "score": 0.328,
+    "text": "0.328",
+    "mode": "in_context"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p041",
+   "title": "Predict GNoME material properties",
+   "domain": 1,
+   "reads": "Crystallographic information file",
+   "metric": "Wtd. Avg. (MAD:MAE)",
+   "direction": "higher",
+   "n": null,
+   "origin": "published",
+   "date": "2024-11",
+   "source": {
+    "name": "LLM4Mat-Bench",
+    "url": "https://arxiv.org/html/2411.00177"
+   },
+   "specialist": {
+    "name": "CGCNN",
+    "score": 19.478,
+    "text": "19.478"
+   },
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "Llama 2-7b-chat:0S",
+    "score": 6.746,
+    "text": "6.746",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p060",
+   "title": "Identify the older donor",
+   "domain": 2,
+   "reads": "Paired Olink plasma-proteome profiles",
+   "metric": "Concordance",
+   "direction": "higher",
+   "n": "1615",
+   "origin": "published",
+   "date": "2026-09",
+   "source": {
+    "name": "LongevityBench omics tasks",
+    "url": "https://longevitybenchmarks.org/"
+   },
+   "specialist": {
+    "name": "L-Qwen3-0.6B",
+    "score": 0.824,
+    "text": "0.824"
+   },
+   "floor": {
+    "kind": "two-way choice",
+    "score": 0.5,
+    "text": "0.5"
+   },
+   "human": null,
+   "best": {
+    "model": "Gemini-3.1-Pro",
+    "score": 0.703,
+    "text": "0.703",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": 0.6265
+  },
+  {
+   "id": "p062",
+   "title": "Estimate donor chronological age",
+   "domain": 2,
+   "reads": "Olink plasma-proteome profile",
+   "metric": "MAE (years)",
+   "direction": "lower",
+   "n": null,
+   "origin": "published",
+   "date": "2026-09",
+   "source": {
+    "name": "LongevityBench omics tasks",
+    "url": "https://longevitybenchmarks.org/"
+   },
+   "specialist": {
+    "name": "L-Qwen3-0.6B",
+    "score": 5.7,
+    "text": "5.7"
+   },
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "Kimi-K2.5",
+    "score": 10.1,
+    "text": "10.1",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p066",
+   "title": "Rank genes by screen phenotype",
+   "domain": 2,
+   "reads": "CRISPR screen description and endpoint",
+   "metric": "AnDCG@100",
+   "direction": "higher",
+   "n": "334",
+   "origin": "published",
+   "date": "2026-05",
+   "source": {
+    "name": "AssayBench",
+    "url": "https://arxiv.org/html/2605.10876"
+   },
+   "specialist": null,
+   "floor": {
+    "kind": "random ranking is zero on the adjusted scale",
+    "score": 0.0,
+    "text": "0"
+   },
+   "human": null,
+   "best": {
+    "model": "Gemini 3 Pro",
+    "score": 0.157,
+    "text": "0.1570",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p068",
+   "title": "Predict differential expression",
+   "domain": 2,
+   "reads": "Gene-pair descriptions and labeled examples",
+   "metric": "AUROC",
+   "direction": "higher",
+   "n": "23212",
+   "origin": "published",
+   "date": "2025-02",
+   "source": {
+    "name": "PerturbQA",
+    "url": "https://arxiv.org/html/2502.21290"
+   },
+   "specialist": {
+    "name": "Retrieval (No LLM)",
+    "score": 0.58,
+    "text": "0.58"
+   },
+   "floor": {
+    "kind": "AUROC for chance ranking",
+    "score": 0.5,
+    "text": "0.5"
+   },
+   "human": null,
+   "best": {
+    "model": "Llama 3 8B (Summer)",
+    "score": 0.6,
+    "text": "0.60",
+    "mode": "in_context"
+   },
+   "models": [],
+   "standing": 1.25
+  },
+  {
+   "id": "p069",
+   "title": "Predict direction of expression change",
+   "domain": 2,
+   "reads": "Gene-pair descriptions and labeled examples",
+   "metric": "AUROC",
+   "direction": "higher",
+   "n": "3119",
+   "origin": "published",
+   "date": "2025-02",
+   "source": {
+    "name": "PerturbQA",
+    "url": "https://arxiv.org/html/2502.21290"
+   },
+   "specialist": {
+    "name": "Gears",
+    "score": 0.64,
+    "text": "0.64"
+   },
+   "floor": {
+    "kind": "AUROC for chance ranking",
+    "score": 0.5,
+    "text": "0.5"
+   },
+   "human": null,
+   "best": {
+    "model": "Llama 3 8B (Summer)",
+    "score": 0.62,
+    "text": "0.62",
+    "mode": "in_context"
+   },
+   "models": [],
+   "standing": 0.8571
+  },
+  {
+   "id": "p071",
+   "title": "Identify phenotypic perturbation hits",
+   "domain": 2,
+   "reads": "Prior round screen outcomes",
+   "metric": "Mean relative hit-ratio improvement",
+   "direction": "higher",
+   "n": null,
+   "origin": "published",
+   "date": "2025-03",
+   "source": {
+    "name": "BioDiscoveryAgent closed-loop evaluation",
+    "url": "https://arxiv.org/html/2405.17631"
+   },
+   "specialist": null,
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "Claude 3.5 Sonnet (BioDiscoveryAgent)",
+    "score": 21.0,
+    "text": "21%",
+    "mode": "in_context"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p074",
+   "title": "Recognize coarse microscopy attributes",
+   "domain": 2,
+   "reads": "Microscopy images and questions",
+   "metric": "Macro-average accuracy",
+   "direction": "higher",
+   "n": null,
+   "origin": "published",
+   "date": "2024-07",
+   "source": {
+    "name": "Micro-Bench (μ-Bench)",
+    "url": "https://arxiv.org/html/2407.01791"
+   },
+   "specialist": {
+    "name": "BiomedCLIP",
+    "score": 47.57,
+    "text": "47.57%"
+   },
+   "floor": {
+    "kind": "random",
+    "score": 18.34,
+    "text": "18.34%"
+   },
+   "human": null,
+   "best": {
+    "model": "GPT-4o",
+    "score": 62.68,
+    "text": "62.68%",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": 1.5169
+  },
+  {
+   "id": "p075",
+   "title": "Recognize fine microscopy attributes",
+   "domain": 2,
+   "reads": "Microscopy images and questions",
+   "metric": "Macro-average accuracy",
+   "direction": "higher",
+   "n": null,
+   "origin": "published",
+   "date": "2024-07",
+   "source": {
+    "name": "Micro-Bench (μ-Bench)",
+    "url": "https://arxiv.org/html/2407.01791"
+   },
+   "specialist": {
+    "name": "BiomedCLIP",
+    "score": 34.65,
+    "text": "34.65%"
+   },
+   "floor": {
+    "kind": "random",
+    "score": 19.13,
+    "text": "19.13%"
+   },
+   "human": null,
+   "best": {
+    "model": "GPT-4o",
+    "score": 51.73,
+    "text": "51.73%",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": 2.1005
+  },
+  {
+   "id": "p076",
+   "title": "Answer microscopy reasoning questions",
+   "domain": 2,
+   "reads": "Microscopy images and questions",
+   "metric": "Macro-average accuracy",
+   "direction": "higher",
+   "n": "121",
+   "origin": "published",
+   "date": "2024-07",
+   "source": {
+    "name": "Micro-Bench (μ-Bench)",
+    "url": "https://arxiv.org/html/2407.01791"
+   },
+   "specialist": {
+    "name": "M-PLIP",
+    "score": 34.17,
+    "text": "34.17%"
+   },
+   "floor": {
+    "kind": "random",
+    "score": 17.0,
+    "text": "17.00%"
+   },
+   "human": null,
+   "best": {
+    "model": "GPT-4o",
+    "score": 62.0,
+    "text": "62.00%",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": 2.6209
+  },
+  {
+   "id": "p079",
+   "title": "Answer close-ended radiology questions",
+   "domain": 3,
+   "reads": "Image and question",
+   "metric": "Accuracy",
+   "direction": "higher",
+   "n": null,
+   "origin": "published",
+   "date": "2024-01",
+   "source": {
+    "name": "GPT-4V medical imaging evaluation",
+    "url": "https://arxiv.org/html/2310.20381"
+   },
+   "specialist": {
+    "name": "Q2ATransformer",
+    "score": 81.2,
+    "text": "81.2%"
+   },
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "GPT-4V",
+    "score": 61.4,
+    "text": "61.40%",
+    "mode": "in_context"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p080",
+   "title": "Localize described radiographic finding",
+   "domain": 3,
+   "reads": "Radiograph and finding phrase",
+   "metric": "MIoU",
+   "direction": "higher",
+   "n": "1162",
+   "origin": "published",
+   "date": "2024-01",
+   "source": {
+    "name": "GPT-4V medical imaging evaluation",
+    "url": "https://arxiv.org/html/2310.20381"
+   },
+   "specialist": {
+    "name": "MedRPG",
+    "score": 59.37,
+    "text": "59.37%"
+   },
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "GPT-4V",
+    "score": 8.33,
+    "text": "8.33%",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p081",
+   "title": "Classify colorectal tissue subtype",
+   "domain": 3,
+   "reads": "Histopathology image tile",
+   "metric": "Accuracy",
+   "direction": "higher",
+   "n": "120",
+   "origin": "published",
+   "date": "2024-11",
+   "source": {
+    "name": "In-context pathology image classification",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11582649/"
+   },
+   "specialist": {
+    "name": "Tiny ViT / UNI (tie)",
+    "score": 0.967,
+    "text": "0.967"
+   },
+   "floor": {
+    "kind": "1/8 balanced classes",
+    "score": 0.125,
+    "text": "0.125"
+   },
+   "human": null,
+   "best": {
+    "model": "GPT-4V",
+    "score": 0.775,
+    "text": "0.775",
+    "mode": "in_context"
+   },
+   "models": [],
+   "standing": 0.772
+  },
+  {
+   "id": "p082",
+   "title": "Classify colorectal polyp subtype",
+   "domain": 3,
+   "reads": "Histopathology image tile",
+   "metric": "Accuracy",
+   "direction": "higher",
+   "n": "60",
+   "origin": "published",
+   "date": "2024-11",
+   "source": {
+    "name": "In-context pathology image classification",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11582649/"
+   },
+   "specialist": {
+    "name": "Phikon kNN",
+    "score": 0.933,
+    "text": "0.933"
+   },
+   "floor": {
+    "kind": "1/2 balanced classes",
+    "score": 0.5,
+    "text": "0.5"
+   },
+   "human": null,
+   "best": {
+    "model": "GPT-4V",
+    "score": 0.833,
+    "text": "0.833",
+    "mode": "in_context"
+   },
+   "models": [],
+   "standing": 0.7691
+  },
+  {
+   "id": "p083",
+   "title": "Detect breast tumor in lymph node",
+   "domain": 3,
+   "reads": "Histopathology image tile",
+   "metric": "Accuracy",
+   "direction": "higher",
+   "n": "60",
+   "origin": "published",
+   "date": "2024-11",
+   "source": {
+    "name": "In-context pathology image classification",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11582649/"
+   },
+   "specialist": {
+    "name": "Phikon kNN / UNI kNN (tie)",
+    "score": 1.0,
+    "text": "1.000"
+   },
+   "floor": {
+    "kind": "1/2 balanced classes",
+    "score": 0.5,
+    "text": "0.5"
+   },
+   "human": null,
+   "best": {
+    "model": "GPT-4V",
+    "score": 0.883,
+    "text": "0.883",
+    "mode": "in_context"
+   },
+   "models": [],
+   "standing": 0.766
+  },
+  {
+   "id": "p087",
+   "title": "Detect ECG abnormality superclasses",
+   "domain": 3,
+   "reads": "ECG image",
+   "metric": "AUC",
+   "direction": "higher",
+   "n": "2082",
+   "origin": "published",
+   "date": "2024-10",
+   "source": {
+    "name": "ECGBench",
+    "url": "https://aimedlab.github.io/PULSE/"
+   },
+   "specialist": {
+    "name": "PULSE-7B",
+    "score": 82.4,
+    "text": "82.4%"
+   },
+   "floor": {
+    "kind": "random predictions",
+    "score": 50.3,
+    "text": "50.3%"
+   },
+   "human": null,
+   "best": {
+    "model": "GPT-4o",
+    "score": 55.6,
+    "text": "55.6%",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": 0.1651
+  },
+  {
+   "id": "p089",
+   "title": "Answer ECG questions",
+   "domain": 3,
+   "reads": "ECG image and question",
+   "metric": "Accuracy",
+   "direction": "higher",
+   "n": "1317",
+   "origin": "published",
+   "date": "2024-10",
+   "source": {
+    "name": "ECGBench",
+    "url": "https://aimedlab.github.io/PULSE/"
+   },
+   "specialist": {
+    "name": "PULSE-7B",
+    "score": 73.8,
+    "text": "73.8%"
+   },
+   "floor": {
+    "kind": "random predictions",
+    "score": 16.2,
+    "text": "16.2%"
+   },
+   "human": null,
+   "best": {
+    "model": "GPT-4o",
+    "score": 35.2,
+    "text": "35.2%",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": 0.3299
+  },
+  {
+   "id": "p092",
+   "title": "Classify ECG diagnosis in MIMIC-IV",
+   "domain": 3,
+   "reads": "ECG waveform plot",
+   "metric": "Accuracy",
+   "direction": "higher",
+   "n": "800",
+   "origin": "published",
+   "date": "2026-03",
+   "source": {
+    "name": "ECG ReasonEval",
+    "url": "https://arxiv.org/html/2603.00312"
+   },
+   "specialist": {
+    "name": "QoQ-Med",
+    "score": 0.14,
+    "text": "0.14"
+   },
+   "floor": {
+    "kind": "1/8 balanced classes",
+    "score": 0.125,
+    "text": "0.125"
+   },
+   "human": null,
+   "best": {
+    "model": "Gemini 3.1 Pro",
+    "score": 0.33,
+    "text": "0.33",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": 13.6667
+  },
+  {
+   "id": "p093",
+   "title": "Answer diagnostic ECG questions",
+   "domain": 3,
+   "reads": "ECG waveform plot and question",
+   "metric": "Accuracy",
+   "direction": "higher",
+   "n": null,
+   "origin": "published",
+   "date": "2026-03",
+   "source": {
+    "name": "ECG ReasonEval",
+    "url": "https://arxiv.org/html/2603.00312"
+   },
+   "specialist": {
+    "name": "OpenTSLM",
+    "score": 0.1,
+    "text": "0.10"
+   },
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "Gemini 3.1 Pro",
+    "score": 0.28,
+    "text": "0.28",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p094",
+   "title": "Answer ECG rhythm questions",
+   "domain": 3,
+   "reads": "ECG waveform plot and question",
+   "metric": "Accuracy",
+   "direction": "higher",
+   "n": null,
+   "origin": "published",
+   "date": "2026-03",
+   "source": {
+    "name": "ECG ReasonEval",
+    "url": "https://arxiv.org/html/2603.00312"
+   },
+   "specialist": {
+    "name": "OpenTSLM",
+    "score": 0.15,
+    "text": "0.15"
+   },
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "Gemini 3.1 Pro",
+    "score": 0.38,
+    "text": "0.38",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p096",
+   "title": "Answer signal-grounded EEG questions",
+   "domain": 3,
+   "reads": "EEG visualizations and questions",
+   "metric": "Total",
+   "direction": "higher",
+   "n": "620",
+   "origin": "published",
+   "date": "2026-11",
+   "source": {
+    "name": "EEGProbe",
+    "url": "https://arxiv.org/abs/2611.20779"
+   },
+   "specialist": null,
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "GPT-5.6 Sol",
+    "score": 41.63,
+    "text": "41.63%",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p097",
+   "title": "Predict self-reported stress",
+   "domain": 3,
+   "reads": "Wearable readings and self-reports",
+   "metric": "MAE",
+   "direction": "lower",
+   "n": null,
+   "origin": "published",
+   "date": "2024-04",
+   "source": {
+    "name": "Health-LLM",
+    "url": "https://arxiv.org/html/2401.06866"
+   },
+   "specialist": {
+    "name": "HealthAlpaca-13b",
+    "score": 0.21,
+    "text": "0.21"
+   },
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "GPT-4",
+    "score": 0.33,
+    "text": "0.33",
+    "mode": "in_context"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p098",
+   "title": "Predict self-reported readiness",
+   "domain": 3,
+   "reads": "Wearable readings and self-reports",
+   "metric": "MAE",
+   "direction": "lower",
+   "n": null,
+   "origin": "published",
+   "date": "2024-04",
+   "source": {
+    "name": "Health-LLM",
+    "url": "https://arxiv.org/html/2401.06866"
+   },
+   "specialist": {
+    "name": "HealthAlpaca-13b",
+    "score": 1.08,
+    "text": "1.08"
+   },
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "GPT-4",
+    "score": 0.86,
+    "text": "0.86",
+    "mode": "in_context"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p099",
+   "title": "Predict self-reported fatigue",
+   "domain": 3,
+   "reads": "Wearable readings and self-reports",
+   "metric": "Accuracy",
+   "direction": "higher",
+   "n": null,
+   "origin": "published",
+   "date": "2024-04",
+   "source": {
+    "name": "Health-LLM",
+    "url": "https://arxiv.org/html/2401.06866"
+   },
+   "specialist": {
+    "name": "HealthAlpaca-7b",
+    "score": 70.7,
+    "text": "70.7%"
+   },
+   "floor": {
+    "kind": "majority class",
+    "score": 20.0,
+    "text": "20.0%"
+   },
+   "human": null,
+   "best": {
+    "model": "GPT-3.5",
+    "score": 77.0,
+    "text": "77.0%",
+    "mode": "in_context"
+   },
+   "models": [],
+   "standing": 1.1243
+  },
+  {
+   "id": "p101",
+   "title": "Predict hyperglycemia within 30 minutes",
+   "domain": 3,
+   "reads": "CGM descriptors and patient context",
+   "metric": "MCC",
+   "direction": "higher",
+   "n": "3211",
+   "origin": "published",
+   "date": "2026-09",
+   "source": {
+    "name": "OhioT1DM glycemic-event prompting",
+    "url": "https://arxiv.org/abs/2609.08772"
+   },
+   "specialist": {
+    "name": "LogReg",
+    "score": 0.57,
+    "text": "0.570"
+   },
+   "floor": {
+    "kind": "zero association for MCC",
+    "score": 0.0,
+    "text": "0"
+   },
+   "human": null,
+   "best": {
+    "model": "Qwen 2.5",
+    "score": 0.487,
+    "text": "0.487",
+    "mode": "in_context"
+   },
+   "models": [],
+   "standing": 0.8544
+  },
+  {
+   "id": "p102",
+   "title": "Predict hypoglycemia within 30 minutes",
+   "domain": 3,
+   "reads": "CGM descriptors and patient context",
+   "metric": "MCC",
+   "direction": "higher",
+   "n": "5560",
+   "origin": "published",
+   "date": "2026-09",
+   "source": {
+    "name": "OhioT1DM glycemic-event prompting",
+    "url": "https://arxiv.org/abs/2609.08772"
+   },
+   "specialist": {
+    "name": "XGBoost",
+    "score": 0.383,
+    "text": "0.383"
+   },
+   "floor": {
+    "kind": "zero association for MCC",
+    "score": 0.0,
+    "text": "0"
+   },
+   "human": null,
+   "best": {
+    "model": "Qwen 2.5",
+    "score": 0.568,
+    "text": "0.568",
+    "mode": "in_context"
+   },
+   "models": [],
+   "standing": 1.483
+  },
+  {
+   "id": "p110",
+   "title": "Retrieve records by first filter",
+   "domain": 4,
+   "reads": "Structured eICU fields and query",
+   "metric": "Accuracy",
+   "direction": "higher",
+   "n": "100",
+   "origin": "published",
+   "date": "2026-04",
+   "source": {
+    "name": "EHRStruct",
+    "url": "https://arxiv.org/html/2511.08206"
+   },
+   "specialist": {
+    "name": "Apollo",
+    "score": 21.0,
+    "text": "21%"
+   },
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "Gemini 2.5",
+    "score": 95.0,
+    "text": "95%",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p111",
+   "title": "Retrieve records by second filter",
+   "domain": 4,
+   "reads": "Structured eICU fields and query",
+   "metric": "Accuracy",
+   "direction": "higher",
+   "n": "100",
+   "origin": "published",
+   "date": "2026-04",
+   "source": {
+    "name": "EHRStruct",
+    "url": "https://arxiv.org/html/2511.08206"
+   },
+   "specialist": null,
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "Gemini 2.5",
+    "score": 84.0,
+    "text": "84%",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p112",
+   "title": "Count records matching query",
+   "domain": 4,
+   "reads": "Structured eICU fields and query",
+   "metric": "Accuracy",
+   "direction": "higher",
+   "n": "100",
+   "origin": "published",
+   "date": "2026-04",
+   "source": {
+    "name": "EHRStruct",
+    "url": "https://arxiv.org/html/2511.08206"
+   },
+   "specialist": {
+    "name": "Med42-70B",
+    "score": 11.0,
+    "text": "11%"
+   },
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "Gemini 2.5",
+    "score": 95.0,
+    "text": "95%",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p113",
+   "title": "Diagnose acute abdominal conditions",
+   "domain": 4,
+   "reads": "Complete admission records",
+   "metric": "Mean diagnostic accuracy",
+   "direction": "higher",
+   "n": "2400",
+   "origin": "published",
+   "date": "2025-07",
+   "source": {
+    "name": "MIMIC-CDM",
+    "url": "https://github.com/paulhager/MIMIC-Clinical-Decision-Making-Framework"
+   },
+   "specialist": {
+    "name": "MedGemma 27B Text IT",
+    "score": 78.6,
+    "text": "78.6%"
+   },
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "Llama 3.3 70B Instruct 16-bit",
+    "score": 83.85,
+    "text": "83.85%",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p116",
+   "title": "Predict MIMIC-IV in-hospital mortality",
+   "domain": 4,
+   "reads": "Structured longitudinal EHR",
+   "metric": "AUROC",
+   "direction": "higher",
+   "n": null,
+   "origin": "published",
+   "date": "2026-04",
+   "source": {
+    "name": "ClinicRealm",
+    "url": "https://hub.hku.hk/bitstream/10722/381939/1/content.pdf"
+   },
+   "specialist": {
+    "name": "AdaCare",
+    "score": 94.28,
+    "text": "94.28%"
+   },
+   "floor": {
+    "kind": "AUROC under random ranking",
+    "score": 50.0,
+    "text": "50%"
+   },
+   "human": null,
+   "best": {
+    "model": "GPT-4o",
+    "score": 85.99,
+    "text": "85.99%",
+    "mode": "in_context"
+   },
+   "models": [],
+   "standing": 0.8128
+  },
+  {
+   "id": "p118",
+   "title": "Predict TJH in-hospital mortality",
+   "domain": 4,
+   "reads": "Longitudinal labs and vital signs",
+   "metric": "AUROC",
+   "direction": "higher",
+   "n": "217",
+   "origin": "published",
+   "date": "2024-02",
+   "source": {
+    "name": "Zero-shot prompting on longitudinal EHR",
+    "url": "https://arxiv.org/html/2402.01713"
+   },
+   "specialist": {
+    "name": "XGBoost",
+    "score": 85.01,
+    "text": "85.01%"
+   },
+   "floor": {
+    "kind": "AUROC under random ranking",
+    "score": 50.0,
+    "text": "50%"
+   },
+   "human": null,
+   "best": {
+    "model": "GPT-4",
+    "score": 93.55,
+    "text": "93.55%",
+    "mode": "in_context"
+   },
+   "models": [],
+   "standing": 1.2439
+  },
+  {
+   "id": "p119",
+   "title": "Predict MIMIC-IV 30-day readmission",
+   "domain": 4,
+   "reads": "Longitudinal labs and vital signs",
+   "metric": "AUROC",
+   "direction": "higher",
+   "n": "247",
+   "origin": "published",
+   "date": "2024-02",
+   "source": {
+    "name": "Zero-shot prompting on longitudinal EHR",
+    "url": "https://arxiv.org/html/2402.01713"
+   },
+   "specialist": null,
+   "floor": {
+    "kind": "AUROC under random ranking",
+    "score": 50.0,
+    "text": "50%"
+   },
+   "human": null,
+   "best": {
+    "model": "GPT-4",
+    "score": 68.61,
+    "text": "68.61%",
+    "mode": "in_context"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p120",
+   "title": "Predict TJH remaining hospital stay",
+   "domain": 4,
+   "reads": "Longitudinal labs and vital signs",
+   "metric": "MAE (days)",
+   "direction": "lower",
+   "n": "986",
+   "origin": "published",
+   "date": "2024-02",
+   "source": {
+    "name": "Zero-shot prompting on longitudinal EHR",
+    "url": "https://arxiv.org/html/2402.01713"
+   },
+   "specialist": null,
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "GPT-4",
+    "score": 5.53,
+    "text": "5.53",
+    "mode": "in_context"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p121",
+   "title": "Predict time to hospital readmission",
+   "domain": 4,
+   "reads": "Structured patient features",
+   "metric": "Harrell’s C-index",
+   "direction": "higher",
+   "n": "500",
+   "origin": "published",
+   "date": "2026-09",
+   "source": {
+    "name": "Zero-shot survival curves for hospital utilization",
+    "url": "https://proceedings.mlr.press/v340/chen26b.html"
+   },
+   "specialist": {
+    "name": "DeepSurv",
+    "score": 0.745,
+    "text": "0.745"
+   },
+   "floor": {
+    "kind": "concordance under random ranking",
+    "score": 0.5,
+    "text": "0.5"
+   },
+   "human": null,
+   "best": {
+    "model": "Gemini 3.1 Pro",
+    "score": 0.732,
+    "text": "0.732",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": 0.9469
+  },
+  {
+   "id": "p122",
+   "title": "Predict time to emergency department revisit",
+   "domain": 4,
+   "reads": "Structured patient features",
+   "metric": "Harrell’s C-index",
+   "direction": "higher",
+   "n": "500",
+   "origin": "published",
+   "date": "2026-09",
+   "source": {
+    "name": "Zero-shot survival curves for hospital utilization",
+    "url": "https://proceedings.mlr.press/v340/chen26b.html"
+   },
+   "specialist": {
+    "name": "Random Survival Forest",
+    "score": 0.773,
+    "text": "0.773"
+   },
+   "floor": {
+    "kind": "concordance under random ranking",
+    "score": 0.5,
+    "text": "0.5"
+   },
+   "human": null,
+   "best": {
+    "model": "Gemini 3.1 Pro",
+    "score": 0.802,
+    "text": "0.802",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": 1.1062
+  },
+  {
+   "id": "p124",
+   "title": "Predict phenotypes and longitudinal outcomes",
+   "domain": 4,
+   "reads": "Participant-level phenotyping evidence packet",
+   "metric": "Pairwise win rate",
+   "direction": "higher",
+   "n": "11",
+   "origin": "published",
+   "date": "2026-09",
+   "source": {
+    "name": "PhenoBench",
+    "url": "https://arxiv.org/html/2609.06080"
+   },
+   "specialist": null,
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "Gemini 3.7 Flash",
+    "score": 82.5,
+    "text": "82.5%",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p125",
+   "title": "Predict ten-year cardiovascular risk in UK Biobank",
+   "domain": 4,
+   "reads": "Participant cardiovascular risk factors",
+   "metric": "AUROC",
+   "direction": "higher",
+   "n": "47468",
+   "origin": "published",
+   "date": "2024-01",
+   "source": {
+    "name": "GPT-4 cardiovascular risk in UK Biobank and KoGES",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10865411/"
+   },
+   "specialist": {
+    "name": "ACC/AHA risk score",
+    "score": 0.733,
+    "text": "0.733"
+   },
+   "floor": {
+    "kind": "AUROC under random ranking",
+    "score": 0.5,
+    "text": "0.5"
+   },
+   "human": null,
+   "best": {
+    "model": "GPT-4",
+    "score": 0.725,
+    "text": "0.725",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": 0.9657
+  },
+  {
+   "id": "p126",
+   "title": "Predict ten-year cardiovascular risk in KoGES",
+   "domain": 4,
+   "reads": "Participant cardiovascular risk factors",
+   "metric": "AUROC",
+   "direction": "higher",
+   "n": "5718",
+   "origin": "published",
+   "date": "2024-01",
+   "source": {
+    "name": "GPT-4 cardiovascular risk in UK Biobank and KoGES",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10865411/"
+   },
+   "specialist": {
+    "name": "Framingham risk score",
+    "score": 0.675,
+    "text": "0.675"
+   },
+   "floor": {
+    "kind": "AUROC under random ranking",
+    "score": 0.5,
+    "text": "0.5"
+   },
+   "human": null,
+   "best": {
+    "model": "GPT-3.5-turbo",
+    "score": 0.671,
+    "text": "0.671",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": 0.9771
+  },
+  {
+   "id": "p127",
+   "title": "Predict incident disease across UK Biobank endpoints",
+   "domain": 4,
+   "reads": "Serialized longitudinal health profiles",
+   "metric": "Endpoints at 70% accuracy or higher (count)",
+   "direction": "higher",
+   "n": "1162",
+   "origin": "published",
+   "date": "2026-10",
+   "source": {
+    "name": "HealthFound",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.10.03.26364142v1.full"
+   },
+   "specialist": {
+    "name": "HealthFound",
+    "score": 444.0,
+    "text": "444"
+   },
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "Gemini-3-Flash",
+    "score": 47.0,
+    "text": "47",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p128",
+   "title": "Predict ten-year NHANES mortality",
+   "domain": 4,
+   "reads": "Participant demographics and clinical measurements",
+   "metric": "Balanced accuracy",
+   "direction": "higher",
+   "n": "4206",
+   "origin": "published",
+   "date": "2026-09",
+   "source": {
+    "name": "LongevityBench NHANES mortality",
+    "url": "https://longevitybenchmarks.org/"
+   },
+   "specialist": {
+    "name": "L-Qwen3-0.6B",
+    "score": 0.89,
+    "text": "0.890"
+   },
+   "floor": {
+    "kind": "balanced binary accuracy",
+    "score": 0.5,
+    "text": "0.5"
+   },
+   "human": null,
+   "best": {
+    "model": "Gemini 3.1 Pro",
+    "score": 0.883,
+    "text": "0.883",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": 0.9821
+  },
+  {
+   "id": "p130",
+   "title": "Predict survival in MSK-CHORD prostate cancer",
+   "domain": 4,
+   "reads": "Clinical vignettes from structured covariates",
+   "metric": "CMAE (years)",
+   "direction": "lower",
+   "n": "643",
+   "origin": "published",
+   "date": "2026-09",
+   "source": {
+    "name": "Survprompt",
+    "url": "https://arxiv.org/html/2609.38181"
+   },
+   "specialist": {
+    "name": "Random Survival Forest",
+    "score": 6.58,
+    "text": "6.58"
+   },
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "GPT-5.6-Sol",
+    "score": 5.52,
+    "text": "5.52",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p131",
+   "title": "Adjudicate clinical follow-up events",
+   "domain": 4,
+   "reads": "Telephone follow-up transcripts",
+   "metric": "Raw agreement",
+   "direction": "higher",
+   "n": "1046",
+   "origin": "published",
+   "date": "2025-12",
+   "source": {
+    "name": "China CT-FFR follow-up event adjudication",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12779956/"
+   },
+   "specialist": {
+    "name": "Fu-LLM",
+    "score": 93.7,
+    "text": "93.7%"
+   },
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "GPT-4",
+    "score": 87.6,
+    "text": "87.6%",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p132",
+   "title": "Predict whether trial endpoint was met",
+   "domain": 4,
+   "reads": "Trial summary and endpoint question",
+   "metric": "Balanced accuracy",
+   "direction": "higher",
+   "n": "80",
+   "origin": "published",
+   "date": "2026-08",
+   "source": {
+    "name": "CT Open",
+    "url": "https://arxiv.org/html/2604.16742"
+   },
+   "specialist": {
+    "name": "Feed-Forward NN",
+    "score": 72.29,
+    "text": "72.29%"
+   },
+   "floor": {
+    "kind": "balanced binary accuracy",
+    "score": 50.0,
+    "text": "50%"
+   },
+   "human": null,
+   "best": {
+    "model": "Claude Opus 4.5",
+    "score": 80.23,
+    "text": "80.23%",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": 1.3562
+  },
+  {
+   "id": "p133",
+   "title": "Predict trial treatment superiority",
+   "domain": 4,
+   "reads": "Trial summary and superiority question",
+   "metric": "Balanced accuracy",
+   "direction": "higher",
+   "n": "470",
+   "origin": "published",
+   "date": "2026-08",
+   "source": {
+    "name": "CT Open",
+    "url": "https://arxiv.org/html/2604.16742"
+   },
+   "specialist": {
+    "name": "Random Forest",
+    "score": 63.76,
+    "text": "63.76%"
+   },
+   "floor": {
+    "kind": "balanced binary accuracy",
+    "score": 50.0,
+    "text": "50%"
+   },
+   "human": null,
+   "best": {
+    "model": "GPT-5",
+    "score": 71.2,
+    "text": "71.20%",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": 1.5407
+  },
+  {
+   "id": "p134",
+   "title": "Predict relative effects of two interventions",
+   "domain": 4,
+   "reads": "Trial summary and comparative question",
+   "metric": "Balanced accuracy",
+   "direction": "higher",
+   "n": "55",
+   "origin": "published",
+   "date": "2026-08",
+   "source": {
+    "name": "CT Open",
+    "url": "https://arxiv.org/html/2604.16742"
+   },
+   "specialist": {
+    "name": "Random Forest",
+    "score": 79.12,
+    "text": "79.12%"
+   },
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "Qwen2.5-14B",
+    "score": 62.94,
+    "text": "62.94%",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p135",
+   "title": "Impute survey responses under MCAR",
+   "domain": 4,
+   "reads": "Survey demographics and response options",
+   "metric": "Median absolute error",
+   "direction": "lower",
+   "n": null,
+   "origin": "published",
+   "date": "2026-10",
+   "source": {
+    "name": "Imputation of Public Opinion Data with Large Language Models",
+    "url": "https://arxiv.org/html/2606.09351"
+   },
+   "specialist": {
+    "name": "MICE PMM",
+    "score": 0.038,
+    "text": "0.038"
+   },
+   "floor": {
+    "kind": "mode imputation",
+    "score": 0.039,
+    "text": "0.039"
+   },
+   "human": null,
+   "best": {
+    "model": "gpt-oss-120b",
+    "score": 0.035,
+    "text": "0.035",
+    "mode": "in_context"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p136",
+   "title": "Impute survey responses under MAR",
+   "domain": 4,
+   "reads": "Survey demographics and response options",
+   "metric": "Median absolute error",
+   "direction": "lower",
+   "n": null,
+   "origin": "published",
+   "date": "2026-10",
+   "source": {
+    "name": "Imputation of Public Opinion Data with Large Language Models",
+    "url": "https://arxiv.org/html/2606.09351"
+   },
+   "specialist": {
+    "name": "TabPFN (T=1.0)",
+    "score": 0.041,
+    "text": "0.041"
+   },
+   "floor": {
+    "kind": "mode imputation",
+    "score": 0.175,
+    "text": "0.175"
+   },
+   "human": null,
+   "best": {
+    "model": "gpt-oss-120b",
+    "score": 0.044,
+    "text": "0.044",
+    "mode": "in_context"
+   },
+   "models": [],
+   "standing": 0.9776
+  },
+  {
+   "id": "p137",
+   "title": "Impute survey responses under MNAR",
+   "domain": 4,
+   "reads": "Survey demographics and response options",
+   "metric": "Median absolute error",
+   "direction": "lower",
+   "n": null,
+   "origin": "published",
+   "date": "2026-10",
+   "source": {
+    "name": "Imputation of Public Opinion Data with Large Language Models",
+    "url": "https://arxiv.org/html/2606.09351"
+   },
+   "specialist": {
+    "name": "TabPFN (T=1.0)",
+    "score": 0.047,
+    "text": "0.047"
+   },
+   "floor": {
+    "kind": "mode imputation",
+    "score": 0.058,
+    "text": "0.058"
+   },
+   "human": null,
+   "best": {
+    "model": "gpt-oss-120b",
+    "score": 0.048,
+    "text": "0.048",
+    "mode": "in_context"
+   },
+   "models": [],
+   "standing": 0.9091
+  },
+  {
+   "id": "p138",
+   "title": "Predict respondent hourly wage",
+   "domain": 4,
+   "reads": "PSID respondent covariates",
+   "metric": "RMSE",
+   "direction": "lower",
+   "n": null,
+   "origin": "published",
+   "date": "2026-01",
+   "source": {
+    "name": "PSID respondent field prediction",
+    "url": "https://arxiv.org/html/2601.12343"
+   },
+   "specialist": null,
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "ChatGPT-4",
+    "score": 12.5,
+    "text": "12.50",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p139",
+   "title": "Predict respondent home ownership",
+   "domain": 4,
+   "reads": "PSID respondent covariates",
+   "metric": "Misclassification rate",
+   "direction": "lower",
+   "n": null,
+   "origin": "published",
+   "date": "2026-01",
+   "source": {
+    "name": "PSID respondent field prediction",
+    "url": "https://arxiv.org/html/2601.12343"
+   },
+   "specialist": null,
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "ChatGPT-4",
+    "score": 0.24,
+    "text": "0.24",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p140",
+   "title": "Predict respondent drinking behavior",
+   "domain": 4,
+   "reads": "PSID respondent covariates",
+   "metric": "Misclassification rate",
+   "direction": "lower",
+   "n": null,
+   "origin": "published",
+   "date": "2026-01",
+   "source": {
+    "name": "PSID respondent field prediction",
+    "url": "https://arxiv.org/html/2601.12343"
+   },
+   "specialist": null,
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "ChatGPT-4",
+    "score": 0.4,
+    "text": "0.4",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p141",
+   "title": "Predict individual survey responses",
+   "domain": 4,
+   "reads": "Respondent profile and survey question",
+   "metric": "Accuracy",
+   "direction": "higher",
+   "n": null,
+   "origin": "published",
+   "date": "2025-11",
+   "source": {
+    "name": "SocioBench",
+    "url": "https://aclanthology.org/2025.emnlp-main.1335/"
+   },
+   "specialist": null,
+   "floor": {
+    "kind": "random guess",
+    "score": 22.14,
+    "text": "22.14%"
+   },
+   "human": null,
+   "best": {
+    "model": "DeepSeek-R1-Distill-Llama-70B",
+    "score": 38.52,
+    "text": "38.52%",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p142",
+   "title": "Predict child stunting",
+   "domain": 4,
+   "reads": "Child maternal and household variables",
+   "metric": "Balanced accuracy",
+   "direction": "higher",
+   "n": "17106",
+   "origin": "published",
+   "date": "2026-07",
+   "source": {
+    "name": "Zero-shot prediction of child stunting",
+    "url": "https://arxiv.org/html/2607.29082"
+   },
+   "specialist": {
+    "name": "Random Forest",
+    "score": 57.0,
+    "text": "57.0%"
+   },
+   "floor": {
+    "kind": "balanced binary accuracy",
+    "score": 50.0,
+    "text": "50%"
+   },
+   "human": null,
+   "best": {
+    "model": "GPT-4o-mini",
+    "score": 58.0,
+    "text": "58.0%",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": 1.1429
+  },
+  {
+   "id": "p145",
+   "title": "Classify skilled water-reaching success",
+   "domain": 5,
+   "reads": "Mouse trial video clips",
+   "metric": "Accuracy",
+   "direction": "higher",
+   "n": null,
+   "origin": "published",
+   "date": "2026-08",
+   "source": {
+    "name": "Video LLM scoring of skilled mouse reaches",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13435779/?report=classic"
+   },
+   "specialist": null,
+   "floor": {
+    "kind": "Balanced success and failure trials",
+    "score": 0.5,
+    "text": "0.5"
+   },
+   "human": null,
+   "best": {
+    "model": "Qwen3-VL-30B",
+    "score": 0.71,
+    "text": "0.71",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p146",
+   "title": "Identify wildlife species",
+   "domain": 5,
+   "reads": "Camera-trap video clips",
+   "metric": "Accuracy",
+   "direction": "higher",
+   "n": null,
+   "origin": "published",
+   "date": "2026-06",
+   "source": {
+    "name": "Real-Wild-VLM",
+    "url": "https://openaccess.thecvf.com/content/CVPR2026W/DataCV/papers/Deng_Real-Wild-VLM_Prompting_Large_Vision-Language_Models_for_Wildlife_Recognition_in_Camera-Trap_CVPRW_2026_paper.pdf"
+   },
+   "specialist": null,
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "InternVL2.5-78B",
+    "score": 79.15,
+    "text": "79.15%",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p156",
+   "title": "Forecast Darts airline passenger counts",
+   "domain": 5,
+   "reads": "Monthly air passenger time series",
+   "metric": "MAE",
+   "direction": "lower",
+   "n": null,
+   "origin": "published",
+   "date": "2023-12",
+   "source": {
+    "name": "LLMTime",
+    "url": "https://arxiv.org/html/2310.07820"
+   },
+   "specialist": {
+    "name": "ARIMA",
+    "score": 0.05458349589263653,
+    "text": "0.05458"
+   },
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "LLaMA-2 70B",
+    "score": 0.04357534497611396,
+    "text": "0.04358",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p157",
+   "title": "Forecast Monash annual tourism",
+   "domain": 5,
+   "reads": "Yearly tourism time series",
+   "metric": "MAE",
+   "direction": "lower",
+   "n": null,
+   "origin": "published",
+   "date": "2023-12",
+   "source": {
+    "name": "LLMTime",
+    "url": "https://arxiv.org/html/2310.07820"
+   },
+   "specialist": {
+    "name": "WaveNet",
+    "score": 69905.47,
+    "text": "69905.47"
+   },
+   "floor": {
+    "kind": "Last observed value",
+    "score": 99456.0540551959,
+    "text": "9.946e+04"
+   },
+   "human": null,
+   "best": {
+    "model": "LLaMA-2",
+    "score": 98285.7930257561,
+    "text": "9.829e+04",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": 0.0396
+  },
+  {
+   "id": "p158",
+   "title": "Forecast Informer traffic",
+   "domain": 5,
+   "reads": "Multivariate traffic time series",
+   "metric": "MAE",
+   "direction": "lower",
+   "n": null,
+   "origin": "published",
+   "date": "2023-12",
+   "source": {
+    "name": "LLMTime",
+    "url": "https://arxiv.org/html/2310.07820"
+   },
+   "specialist": {
+    "name": "FEDformer",
+    "score": 0.31030380725860596,
+    "text": "0.3103"
+   },
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "LLaMA-2 70B",
+    "score": 0.34332682668768255,
+    "text": "0.3433",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p160",
+   "title": "Forecast context-dependent time series",
+   "domain": 5,
+   "reads": "Numerical history and textual context",
+   "metric": "Average RCRPS",
+   "direction": "lower",
+   "n": "71",
+   "origin": "published",
+   "date": "2025-06",
+   "source": {
+    "name": "Context is Key",
+    "url": "https://arxiv.org/html/2410.18959"
+   },
+   "specialist": {
+    "name": "Chronos-Large",
+    "score": 0.326,
+    "text": "0.326"
+   },
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "Llama-3.1-405B-Inst",
+    "score": 0.159,
+    "text": "0.159",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p161",
+   "title": "Forecast contextual time series",
+   "domain": 5,
+   "reads": "History and structured future effects",
+   "metric": "Aggregate relative MASE",
+   "direction": "lower",
+   "n": "10000",
+   "origin": "published",
+   "date": "2026-10",
+   "source": {
+    "name": "GIFT-Eval-CTX",
+    "url": "https://arxiv.org/html/2610.17794"
+   },
+   "specialist": {
+    "name": "TimesFM-3",
+    "score": 0.78,
+    "text": "0.780"
+   },
+   "floor": {
+    "kind": "Seasonal naive",
+    "score": 1.0,
+    "text": "1.000"
+   },
+   "human": null,
+   "best": {
+    "model": "GPT-5.6 Sol",
+    "score": 0.565,
+    "text": "0.565",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": 1.9773
+  },
+  {
+   "id": "p162",
+   "title": "Solve geospatial analysis challenges",
+   "domain": 5,
+   "reads": "Challenge text and geospatial references",
+   "metric": "Total correct answers",
+   "direction": "higher",
+   "n": "45",
+   "origin": "published",
+   "date": "2025-12",
+   "source": {
+    "name": "Cloud-Based Geospatial Benchmark",
+    "url": "https://proceedings.mlr.press/v292/cardille25a.html"
+   },
+   "specialist": null,
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "o3-2025-04-16",
+    "score": 29.0,
+    "text": "29",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p163",
+   "title": "Generate code for scientific analyses",
+   "domain": 5,
+   "reads": "Task instructions and dataset references",
+   "metric": "SR",
+   "direction": "higher",
+   "n": "102",
+   "origin": "published",
+   "date": "2025-03",
+   "source": {
+    "name": "ScienceAgentBench geospatial tasks",
+    "url": "https://arxiv.org/html/2410.05080"
+   },
+   "specialist": null,
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "OpenAI o1-preview",
+    "score": 34.3,
+    "text": "34.3%",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p167",
+   "title": "Forecast runoff 7 days ahead",
+   "domain": 5,
+   "reads": "Historical daily runoff series",
+   "metric": "Kling–Gupta Efficiency (KGE)",
+   "direction": "higher",
+   "n": "7",
+   "origin": "published",
+   "date": "2025-12",
+   "source": {
+    "name": "From RNNs to Transformers hydrologic benchmark",
+    "url": "https://hess.copernicus.org/articles/29/6811/2025/hess-29-6811-2025.html"
+   },
+   "specialist": {
+    "name": "TimeGPT",
+    "score": 0.68,
+    "text": "0.68"
+   },
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "Meta-Llama-3-70B-Instruct",
+    "score": 0.54,
+    "text": "0.54",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p168",
+   "title": "Forecast runoff 30 days ahead",
+   "domain": 5,
+   "reads": "Historical daily runoff series",
+   "metric": "Kling–Gupta Efficiency (KGE)",
+   "direction": "higher",
+   "n": "7",
+   "origin": "published",
+   "date": "2025-12",
+   "source": {
+    "name": "From RNNs to Transformers hydrologic benchmark",
+    "url": "https://hess.copernicus.org/articles/29/6811/2025/hess-29-6811-2025.html"
+   },
+   "specialist": {
+    "name": "TimeGPT",
+    "score": 0.33,
+    "text": "0.33"
+   },
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "Meta-Llama-3-8B-Instruct",
+    "score": 0.12,
+    "text": "0.12",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p169",
+   "title": "Forecast runoff 60 days ahead",
+   "domain": 5,
+   "reads": "Historical daily runoff series",
+   "metric": "Kling–Gupta Efficiency (KGE)",
+   "direction": "higher",
+   "n": "7",
+   "origin": "published",
+   "date": "2025-12",
+   "source": {
+    "name": "From RNNs to Transformers hydrologic benchmark",
+    "url": "https://hess.copernicus.org/articles/29/6811/2025/hess-29-6811-2025.html"
+   },
+   "specialist": {
+    "name": "TimeGPT",
+    "score": 0.17,
+    "text": "0.17"
+   },
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "gemini-1.0-pro-latest",
+    "score": 0.02,
+    "text": "0.02",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p170",
+   "title": "Distinguish quasars from inactive galaxies",
+   "domain": 5,
+   "reads": "HSC optical RGB images",
+   "metric": "Accuracy",
+   "direction": "higher",
+   "n": "557",
+   "origin": "published",
+   "date": "2026-10",
+   "source": {
+    "name": "AstroVLBench",
+    "url": "https://arxiv.org/html/2604.24589"
+   },
+   "specialist": null,
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "Gemini 3 Pro",
+    "score": 74.5,
+    "text": "74.5%",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p171",
+   "title": "Classify radio galaxy morphology",
+   "domain": 5,
+   "reads": "FIRST radio maps",
+   "metric": "Accuracy",
+   "direction": "higher",
+   "n": "833",
+   "origin": "published",
+   "date": "2026-10",
+   "source": {
+    "name": "AstroVLBench",
+    "url": "https://arxiv.org/html/2604.24589"
+   },
+   "specialist": null,
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "Gemini 3 Pro",
+    "score": 84.6,
+    "text": "84.6%",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p172",
+   "title": "Classify active galactic nucleus subtypes",
+   "domain": 5,
+   "reads": "Tabular multiwavelength photometry",
+   "metric": "Accuracy",
+   "direction": "higher",
+   "n": "168",
+   "origin": "published",
+   "date": "2026-10",
+   "source": {
+    "name": "AstroVLBench",
+    "url": "https://arxiv.org/html/2604.24589"
+   },
+   "specialist": null,
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "GPT-5.2",
+    "score": 57.74,
+    "text": "57.74%",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p182",
+   "title": "Predict labels from tabular features",
+   "domain": 5,
+   "reads": "Labeled and unlabeled table rows",
+   "metric": "Mean normalised accuracy",
+   "direction": "higher",
+   "n": "11",
+   "origin": "published",
+   "date": "2026-08",
+   "source": {
+    "name": "Why Large Language Models Fail at Tabular Prediction",
+    "url": "https://arxiv.org/html/2608.02412"
+   },
+   "specialist": {
+    "name": "Gradient boosting trees (GBT)",
+    "score": 0.897,
+    "text": "0.897"
+   },
+   "floor": {
+    "kind": "Majority class",
+    "score": 0.0,
+    "text": "0"
+   },
+   "human": null,
+   "best": {
+    "model": "Claude Opus 4.6",
+    "score": 0.422,
+    "text": "0.422",
+    "mode": "in_context"
+   },
+   "models": [],
+   "standing": 0.4705
+  },
+  {
+   "id": "p183",
+   "title": "Forecast spring system trajectories",
+   "domain": 5,
+   "reads": "Simulated object trajectories and relations",
+   "metric": "MAE (×10⁻²)",
+   "direction": "lower",
+   "n": null,
+   "origin": "published",
+   "date": "2025-04",
+   "source": {
+    "name": "LLM4DS",
+    "url": "https://aclanthology.org/2025.findings-naacl.50/"
+   },
+   "specialist": {
+    "name": "NRI",
+    "score": 0.89,
+    "text": "0.890"
+   },
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "Llama3-70B",
+    "score": 0.368,
+    "text": "0.368",
+    "mode": "in_context"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p184",
+   "title": "Forecast charged particle trajectories",
+   "domain": 5,
+   "reads": "Simulated object trajectories and relations",
+   "metric": "MAE (×10⁻²)",
+   "direction": "lower",
+   "n": null,
+   "origin": "published",
+   "date": "2025-04",
+   "source": {
+    "name": "LLM4DS",
+    "url": "https://aclanthology.org/2025.findings-naacl.50/"
+   },
+   "specialist": {
+    "name": "GPT-3.5 (SFT)",
+    "score": 3.725,
+    "text": "3.725"
+   },
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "Llama3-70B",
+    "score": 2.973,
+    "text": "2.973",
+    "mode": "in_context"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p186",
+   "title": "Identify the Asia causal network",
+   "domain": 5,
+   "reads": "Observed rows and variable descriptions",
+   "metric": "SHD",
+   "direction": "lower",
+   "n": "1",
+   "origin": "published",
+   "date": "2026-09",
+   "source": {
+    "name": "CausalBN-Bench numerical prompt tracks",
+    "url": "https://arxiv.org/html/2404.06349"
+   },
+   "specialist": {
+    "name": "ENSAOBS",
+    "score": 1.0,
+    "text": "1"
+   },
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "GPT4-Turbo",
+    "score": 8.0,
+    "text": "8.00",
+    "mode": "in_context"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p187",
+   "title": "Identify the Cancer causal network",
+   "domain": 5,
+   "reads": "Observed rows and variable descriptions",
+   "metric": "SHD",
+   "direction": "lower",
+   "n": "1",
+   "origin": "published",
+   "date": "2026-09",
+   "source": {
+    "name": "CausalBN-Bench numerical prompt tracks",
+    "url": "https://arxiv.org/html/2404.06349"
+   },
+   "specialist": {
+    "name": "MMHC (tied with PC and MIGA)",
+    "score": 3.0,
+    "text": "3"
+   },
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "GPT4-Turbo",
+    "score": 4.0,
+    "text": "4.00",
+    "mode": "in_context"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p188",
+   "title": "Identify the Earthquake causal network",
+   "domain": 5,
+   "reads": "Observed rows and variable descriptions",
+   "metric": "SHD",
+   "direction": "lower",
+   "n": "1",
+   "origin": "published",
+   "date": "2026-09",
+   "source": {
+    "name": "CausalBN-Bench numerical prompt tracks",
+    "url": "https://arxiv.org/html/2404.06349"
+   },
+   "specialist": {
+    "name": "ENSAOBS",
+    "score": 1.0,
+    "text": "1"
+   },
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "GPT4-Turbo",
+    "score": 1.0,
+    "text": "1.00",
+    "mode": "in_context"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p199",
+   "title": "Generate designs meeting scientific targets",
+   "domain": 5,
+   "reads": "Target specifications",
+   "metric": "Success rate",
+   "direction": "higher",
+   "n": null,
+   "origin": "published",
+   "date": "2026-03",
+   "source": {
+    "name": "SciDesignBench",
+    "url": "https://arxiv.org/html/2603.12724"
+   },
+   "specialist": null,
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "Claude Sonnet 4.5",
+    "score": 29.0,
+    "text": "29.0%",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  },
+  {
+   "id": "p200",
+   "title": "Optimize existing designs for scientific targets",
+   "domain": 5,
+   "reads": "Seed designs and target specifications",
+   "metric": "Success rate",
+   "direction": "higher",
+   "n": null,
+   "origin": "published",
+   "date": "2026-03",
+   "source": {
+    "name": "SciDesignBench",
+    "url": "https://arxiv.org/html/2603.12724"
+   },
+   "specialist": null,
+   "floor": null,
+   "human": null,
+   "best": {
+    "model": "Claude Opus 4.6",
+    "score": 34.5,
+    "text": "34.5%",
+    "mode": "zero_shot"
+   },
+   "models": [],
+   "standing": null
+  }
+ ],
+ "byDomain": [
+  {
+   "domain": 0,
+   "tests": 14,
+   "placed": 7,
+   "median": 0.776,
+   "atOrAbove": 3,
+   "human": 3,
+   "humanBeaten": 0
+  },
+  {
+   "domain": 1,
+   "tests": 24,
+   "placed": 5,
+   "median": 0.591,
+   "atOrAbove": 0,
+   "human": 0,
+   "humanBeaten": 0
+  },
+  {
+   "domain": 2,
+   "tests": 9,
+   "placed": 6,
+   "median": 1.383,
+   "atOrAbove": 4,
+   "human": 0,
+   "humanBeaten": 0
+  },
+  {
+   "domain": 3,
+   "tests": 17,
+   "placed": 10,
+   "median": 0.771,
+   "atOrAbove": 3,
+   "human": 0,
+   "humanBeaten": 0
+  },
+  {
+   "domain": 4,
+   "tests": 31,
+   "placed": 15,
+   "median": 0.982,
+   "atOrAbove": 7,
+   "human": 0,
+   "humanBeaten": 0
+  },
+  {
+   "domain": 5,
+   "tests": 24,
+   "placed": 4,
+   "median": 0.684,
+   "atOrAbove": 1,
+   "human": 0,
+   "humanBeaten": 0
+  }
+ ],
+ "models": [
+  {
+   "model": "Gemini 4 Neon",
+   "tests": 11,
+   "bestOn": 6,
+   "median": 0.872
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "tests": 11,
+   "bestOn": 5,
+   "median": 0.789
+  },
+  {
+   "model": "GPT-6.2 Sol",
+   "tests": 11,
+   "bestOn": 0,
+   "median": 0.74
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "tests": 11,
+   "bestOn": 0,
+   "median": 0.681
+  },
+  {
+   "model": "GPT-6.1 Terra",
+   "tests": 11,
+   "bestOn": 0,
+   "median": 0.646
+  },
+  {
+   "model": "Claude Haiku 5.5",
+   "tests": 11,
+   "bestOn": 0,
+   "median": 0.532
+  }
+ ],
+ "modelNote": "Every model took the same test units, one unit per context, with tools off.",
+ "counts": {
+  "tests": 119,
+  "run": 11,
+  "published": 108,
+  "placed": 47,
+  "unplaced": 72,
+  "skipped": {
+   "tools_only": 42,
+   "no_score": 26,
+   "text_or_rank_metric": 7,
+   "duplicate": 2,
+   "model_used_as_backbone": 3,
+   "not_reread": 13
+  },
+  "human": 3,
+  "humanBeaten": 0
+ },
+ "example": {
+  "benchmark": "UCR ECG200",
+  "builtFor": "RPMCNN",
+  "units": 100,
+  "specialist": "1.00",
+  "unit": "One heartbeat",
+  "question": "Is this heartbeat normal, or does it show a myocardial infarction?",
+  "metric": "Accuracy",
+  "sample": "40 units, seed 20261123",
+  "prompt": "Unit u001: One heartbeat\nContext: The amplitude samples trace the electrical activity recorded during one heartbeat in time order.\n\namplitude\nsample\tamplitude\n1\t0.65392929\n2\t2.1772899\n3\t3.6447828\n4\t2.2792033\n5\t0.97836744\n6\t-0.38829581\n7\t-0.91191107\n8\t-0.1483295\n9\t0.30543881\n…\n93\t0.40786757\n94\t-0.19491519\n95\t0.17110719\n96\t0.19702731\n\nQuestion: Is this heartbeat normal, or does it show a myocardial infarction?\nAllowed answers (choose one):\n- myocardial infarction\n- normal\nAnswer from the information given. Do not use tools, code or the internet. Give your best estimate even when you are uncertain. Finish with one line: ANSWER: <value>",
+  "answers": [
+   {
+    "model": "Claude Haiku 5.5",
+    "answer": "myocardial infarction",
+    "correct": false
+   },
+   {
+    "model": "Claude Opus 5.5",
+    "answer": "normal",
+    "correct": true
+   },
+   {
+    "model": "Claude Sonnet 5.5",
+    "answer": "myocardial infarction",
+    "correct": false
+   },
+   {
+    "model": "Gemini 4 Neon",
+    "answer": "myocardial infarction",
+    "correct": false
+   },
+   {
+    "model": "GPT-6.1 Terra",
+    "answer": "myocardial infarction",
+    "correct": false
+   },
+   {
+    "model": "GPT-6.2 Sol",
+    "answer": "myocardial infarction",
+    "correct": false
+   }
+  ],
+  "answerNote": "Unit u001. The answer key says normal.",
+  "test": {
+   "id": "r-ecg200",
+   "title": "ECG200 heartbeat class",
+   "domain": 3,
+   "reads": "96 amplitude samples",
+   "metric": "Accuracy",
+   "direction": "higher",
+   "n": 40,
+   "origin": "run",
+   "date": "2026-11-23",
+   "source": {
+    "name": "UCR ECG200",
+    "url": "https://www.timeseriesclassification.com/description.php?Dataset=ECG200"
+   },
+   "specialist": {
+    "name": "RPMCNN",
+    "score": 1.0,
+    "text": "1.00"
+   },
+   "floor": {
+    "kind": "Majority class",
+    "score": 0.64,
+    "text": "0.640"
+   },
+   "human": null,
+   "best": {
+    "model": "Claude Opus 5.5",
+    "score": 0.575,
+    "text": "0.575",
+    "lo": 0.425,
+    "hi": 0.725,
+    "mode": "zero_shot"
+   },
+   "models": [
+    {
+     "model": "Claude Opus 5.5",
+     "score": 0.575,
+     "text": "0.575",
+     "lo": 0.425,
+     "hi": 0.725,
+     "n": 40,
+     "meta": {
+      "score": 0.525,
+      "text": "0.525"
+     }
+    },
+    {
+     "model": "Claude Sonnet 5.5",
+     "score": 0.425,
+     "text": "0.425",
+     "lo": 0.275,
+     "hi": 0.575,
+     "n": 40,
+     "meta": null
+    },
+    {
+     "model": "Claude Haiku 5.5",
+     "score": 0.35,
+     "text": "0.350",
+     "lo": 0.2,
+     "hi": 0.5,
+     "n": 40,
+     "meta": null
+    },
+    {
+     "model": "Gemini 4 Neon",
+     "score": 0.35,
+     "text": "0.350",
+     "lo": 0.2,
+     "hi": 0.5,
+     "n": 40,
+     "meta": {
+      "score": 0.65,
+      "text": "0.650"
+     }
+    },
+    {
+     "model": "GPT-6.1 Terra",
+     "score": 0.35,
+     "text": "0.350",
+     "lo": 0.2,
+     "hi": 0.5,
+     "n": 40,
+     "meta": null
+    },
+    {
+     "model": "GPT-6.2 Sol",
+     "score": 0.35,
+     "text": "0.350",
+     "lo": 0.2,
+     "hi": 0.5,
+     "n": 40,
+     "meta": {
+      "score": 0.625,
+      "text": "0.625"
+     }
+    }
+   ],
+   "standing": -0.1806
+  }
+ },
+ "start": "r-matbench-bulk-modulus",
+ "triage": {
+  "examined": 182,
+  "converted": 10,
+  "reasons": [
+   [
+    "Answer format or metric the converter lacks",
+    47
+   ],
+   [
+    "Record too large to give as text",
+    32
+   ],
+   [
+    "Needs tools or a simulator",
+    27
+   ],
+   [
+    "Test data not retrievable",
+    16
+   ],
+   [
+    "Images or video",
+    16
+   ],
+   [
+    "No fixed test split",
+    12
+   ],
+   [
+    "Credentialed data",
+    10
+   ],
+   [
+    "No published specialist score",
+    9
+   ],
+   [
+    "Human-judged scoring",
+    2
+   ],
+   [
+    "Record holds no measurements",
+    1
+   ]
+  ],
+  "rows": [
+   [
+    "Answer format or metric the converter lacks",
+    47,
+    12,
+    22,
+    3,
+    10
+   ],
+   [
+    "Record too large to give as text",
+    32,
+    2,
+    20,
+    5,
+    5
+   ],
+   [
+    "Needs tools or a simulator",
+    27,
+    0,
+    4,
+    5,
+    18
+   ],
+   [
+    "Images or video",
+    16,
+    5,
+    4,
+    2,
+    5
+   ],
+   [
+    "Test data not retrievable",
+    16,
+    1,
+    1,
+    2,
+    12
+   ],
+   [
+    "No fixed test split",
+    12,
+    3,
+    4,
+    2,
+    3
+   ],
+   [
+    "Credentialed data",
+    10,
+    0,
+    0,
+    0,
+    10
+   ],
+   [
+    "No published specialist score",
+    9,
+    3,
+    0,
+    2,
+    4
+   ],
+   [
+    "Human-judged scoring",
+    2,
+    0,
+    0,
+    0,
+    2
+   ],
+   [
+    "Not examined before",
+    20,
+    9,
+    1,
+    8,
+    2
+   ]
+  ],
+  "direct": 35,
+  "workbench": 56,
+  "unclear": 29,
+  "stopped": 71,
+  "converted_now": 13
+ },
+ "coverage": {
+  "ops": [
+   "compute",
+   "complete",
+   "infer",
+   "forecast",
+   "intervene",
+   "explain",
+   "design"
+  ],
+  "rows": [
+   {
+    "id": "dna",
+    "label": "DNA sequence",
+    "domain": 0,
+    "cells": [
+     "exists",
+     "exists",
+     "run",
+     "",
+     "exists",
+     "exists",
+     "exists"
+    ]
+   },
+   {
+    "id": "rna",
+    "label": "RNA sequence and structure",
+    "domain": 0,
+    "cells": [
+     "exists",
+     "",
+     "conv",
+     "",
+     "exists",
+     "exists",
+     "exists"
+    ]
+   },
+   {
+    "id": "protein_seq",
+    "label": "Protein sequence",
+    "domain": 0,
+    "cells": [
+     "",
+     "pub",
+     "run",
+     "",
+     "pub",
+     "exists",
+     "exists"
+    ]
+   },
+   {
+    "id": "structure",
+    "label": "Macromolecular structure",
+    "domain": 1,
+    "cells": [
+     "",
+     "exists",
+     "can",
+     "exists",
+     "conv",
+     "exists",
+     "can"
+    ]
+   },
+   {
+    "id": "small_molecule",
+    "label": "Small molecules",
+    "domain": 1,
+    "cells": [
+     "exists",
+     "",
+     "run",
+     "",
+     "can",
+     "exists",
+     "exists"
+    ]
+   },
+   {
+    "id": "reaction",
+    "label": "Chemical reactions",
+    "domain": 1,
+    "cells": [
+     "can",
+     "can",
+     "exists",
+     "",
+     "conv",
+     "exists",
+     "exists"
+    ]
+   },
+   {
+    "id": "spectra",
+    "label": "Spectra",
+    "domain": 1,
+    "cells": [
+     "exists",
+     "exists",
+     "pub",
+     "",
+     "",
+     "exists",
+     ""
+    ]
+   },
+   {
+    "id": "materials",
+    "label": "Materials",
+    "domain": 1,
+    "cells": [
+     "exists",
+     "exists",
+     "run",
+     "exists",
+     "exists",
+     "exists",
+     "exists"
+    ]
+   },
+   {
+    "id": "bulk_tx",
+    "label": "Bulk transcriptome",
+    "domain": 2,
+    "cells": [
+     "can",
+     "exists",
+     "conv",
+     "exists",
+     "exists",
+     "can",
+     ""
+    ]
+   },
+   {
+    "id": "sc_omics",
+    "label": "Single-cell omics",
+    "domain": 2,
+    "cells": [
+     "exists",
+     "exists",
+     "can",
+     "exists",
+     "conv",
+     "exists",
+     ""
+    ]
+   },
+   {
+    "id": "epigenome",
+    "label": "Epigenome",
+    "domain": 2,
+    "cells": [
+     "can",
+     "exists",
+     "pub",
+     "exists",
+     "",
+     "exists",
+     ""
+    ]
+   },
+   {
+    "id": "prot_metab",
+    "label": "Proteome and metabolome",
+    "domain": 2,
+    "cells": [
+     "exists",
+     "exists",
+     "exists",
+     "exists",
+     "exists",
+     "exists",
+     ""
+    ]
+   },
+   {
+    "id": "spatial",
+    "label": "Spatial omics",
+    "domain": 2,
+    "cells": [
+     "exists",
+     "can",
+     "exists",
+     "",
+     "exists",
+     "exists",
+     ""
+    ]
+   },
+   {
+    "id": "cytometry",
+    "label": "Cytometry",
+    "domain": 2,
+    "cells": [
+     "exists",
+     "exists",
+     "exists",
+     "exists",
+     "",
+     "exists",
+     ""
+    ]
+   },
+   {
+    "id": "perturbation",
+    "label": "Perturbation screens",
+    "domain": 2,
+    "cells": [
+     "can",
+     "exists",
+     "",
+     "",
+     "pub",
+     "can",
+     "exists"
+    ]
+   },
+   {
+    "id": "cell_image",
+    "label": "Cell imaging",
+    "domain": 2,
+    "cells": [
+     "can",
+     "can",
+     "pub",
+     "exists",
+     "exists",
+     "",
+     ""
+    ]
+   },
+   {
+    "id": "microbiome",
+    "label": "Microbiome",
+    "domain": 2,
+    "cells": [
+     "exists",
+     "exists",
+     "conv",
+     "exists",
+     "exists",
+     "exists",
+     "exists"
+    ]
+   },
+   {
+    "id": "med_image",
+    "label": "Medical images",
+    "domain": 3,
+    "cells": [
+     "",
+     "exists",
+     "pub",
+     "exists",
+     "can",
+     "",
+     ""
+    ]
+   },
+   {
+    "id": "physio_signal",
+    "label": "Physiological signals",
+    "domain": 3,
+    "cells": [
+     "pub",
+     "can",
+     "run",
+     "pub",
+     "",
+     "",
+     "exists"
+    ]
+   },
+   {
+    "id": "neural",
+    "label": "Neural recordings",
+    "domain": 3,
+    "cells": [
+     "",
+     "can",
+     "can",
+     "exists",
+     "",
+     "exists",
+     "exists"
+    ]
+   },
+   {
+    "id": "ehr",
+    "label": "EHR and ICU records",
+    "domain": 4,
+    "cells": [
+     "exists",
+     "exists",
+     "exists",
+     "pub",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "id": "cohort",
+    "label": "Cohorts and biobanks",
+    "domain": 4,
+    "cells": [
+     "exists",
+     "exists",
+     "exists",
+     "run",
+     "exists",
+     "",
+     ""
+    ]
+   },
+   {
+    "id": "genotype_phenotype",
+    "label": "Genotype and phenotype",
+    "domain": 4,
+    "cells": [
+     "",
+     "exists",
+     "exists",
+     "exists",
+     "",
+     "exists",
+     ""
+    ]
+   },
+   {
+    "id": "trial",
+    "label": "Clinical trials",
+    "domain": 4,
+    "cells": [
+     "",
+     "",
+     "exists",
+     "can",
+     "run",
+     "",
+     ""
+    ]
+   },
+   {
+    "id": "social",
+    "label": "Social and life course",
+    "domain": 4,
+    "cells": [
+     "",
+     "pub",
+     "pub",
+     "exists",
+     "",
+     "",
+     "exists"
+    ]
+   },
+   {
+    "id": "organism",
+    "label": "Model organisms",
+    "domain": 5,
+    "cells": [
+     "",
+     "",
+     "exists",
+     "exists",
+     "exists",
+     "",
+     ""
+    ]
+   },
+   {
+    "id": "species",
+    "label": "Species traits",
+    "domain": 5,
+    "cells": [
+     "exists",
+     "exists",
+     "exists",
+     "",
+     "exists",
+     "",
+     ""
+    ]
+   },
+   {
+    "id": "ecology",
+    "label": "Ecology",
+    "domain": 5,
+    "cells": [
+     "exists",
+     "exists",
+     "can",
+     "conv",
+     "",
+     "exists",
+     ""
+    ]
+   },
+   {
+    "id": "epidemiology",
+    "label": "Epidemiology",
+    "domain": 5,
+    "cells": [
+     "",
+     "run",
+     "exists",
+     "can",
+     "exists",
+     "exists",
+     ""
+    ]
+   },
+   {
+    "id": "climate",
+    "label": "Weather and climate",
+    "domain": 5,
+    "cells": [
+     "exists",
+     "run",
+     "exists",
+     "pub",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "id": "geoscience",
+    "label": "Geoscience",
+    "domain": 5,
+    "cells": [
+     "exists",
+     "exists",
+     "conv",
+     "exists",
+     "",
+     "exists",
+     ""
+    ]
+   },
+   {
+    "id": "astronomy",
+    "label": "Astronomy",
+    "domain": 5,
+    "cells": [
+     "exists",
+     "exists",
+     "conv",
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "id": "physics",
+    "label": "Physical experiments",
+    "domain": 5,
+    "cells": [
+     "",
+     "exists",
+     "exists",
+     "",
+     "exists",
+     "can",
+     "exists"
+    ]
+   },
+   {
+    "id": "simulated",
+    "label": "Simulated systems",
+    "domain": 5,
+    "cells": [
+     "exists",
+     "can",
+     "pub",
+     "exists",
+     "can",
+     "can",
+     "can"
+    ]
+   }
+  ],
+  "states": {
+   "run": "a test run here",
+   "pub": "a published result with a position",
+   "conv": "converted, not yet run",
+   "can": "a benchmark that can be converted",
+   "exists": "benchmarks exist, none converts"
+  },
+  "counts": {
+   "types_run": 9,
+   "types_placed": 17,
+   "types_converted": 9,
+   "cells": 238,
+   "cells_run": 9,
+   "cells_placed": 23,
+   "ops_empty": [
+    "explain",
+    "design"
+   ]
+  }
+ },
+ "recall": {
+  "catalogue": 347,
+  "frame": 956,
+  "qualifying": 229,
+  "found": 9
+ }
+}

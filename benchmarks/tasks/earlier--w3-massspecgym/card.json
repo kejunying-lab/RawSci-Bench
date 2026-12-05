@@ -1,0 +1,101 @@
+{
+  "id": "w3-massspecgym",
+  "version": "1",
+  "title": "MassSpecGym structure identification from tandem spectra",
+  "domain": "Molecules and materials",
+  "record_type": "spectra",
+  "question": "infer",
+  "source": {
+    "name": "MassSpecGym",
+    "url": "https://arxiv.org/html/2410.23326v3",
+    "data_url": "https://huggingface.co/datasets/roman-bushuiev/MassSpecGym/resolve/main/data/MassSpecGym.tsv",
+    "licence": "MIT",
+    "access": "public",
+    "retrieved": "2026-11-23",
+    "files": [
+      {
+        "path": "source/MassSpecGym.tsv",
+        "sha256": "0c9cc50450def3f0d4fe2dc09dea1105fc15e635db8c6656bc3e3be37a3bcd95"
+      },
+      {
+        "path": "source/README.md",
+        "sha256": "29a86fa2300e1d6dc1676a02475ff4bb7d20682e0e3a7b0811447b83ea234c1b"
+      },
+      {
+        "path": "source/LICENCE",
+        "sha256": "151fa2fc17a1ebb0231627a438c6f0c615969d5eb16cb4a8d971e76135188c68"
+      },
+      {
+        "path": "source/de_novo_base.py",
+        "sha256": "5d2d61d7ac3c6503b3869d5cec687e7e82d438900df3d01c6f7cf4c340e5a004"
+      },
+      {
+        "path": "source/utils.py",
+        "sha256": "50874e52d36aa8135a66ff812f4bcce7d2ab0642ee823c77b1de0e4c728cb8c9"
+      },
+      {
+        "path": "source/evaluation.ipynb",
+        "sha256": "b295150692532123555c38418a7dbc12df4ea88f7bd1f0ab25f71d2563734a6b"
+      }
+    ]
+  },
+  "unit": "One tandem mass spectrum",
+  "context": "Each peak lists the fragment ion mass-to-charge ratio and its intensity divided by the largest intensity in the spectrum.",
+  "question_text": "Which molecular graph best explains these fragment peaks?",
+  "observations": [
+    {
+      "name": "Fragment peaks",
+      "kind": "text",
+      "column": "peaks"
+    }
+  ],
+  "track": "direct",
+  "target": {
+    "column": "molecule_key",
+    "type": "structured",
+    "format": "json",
+    "instructions": "Return a JSON array of one to ten SMILES strings, with your best candidate first."
+  },
+  "metric": {
+    "id": "native",
+    "name": "Top-1 molecular graph accuracy",
+    "direction": "higher",
+    "best": 1.0,
+    "missing": 0.0,
+    "scorer": {
+      "argv": [
+        ".venv/bin/python",
+        "-B",
+        "scorer.py"
+      ],
+      "aggregation": "mean"
+    }
+  },
+  "split": {
+    "kind": "official",
+    "description": "Original MassSpecGym release rows with fold equal to test.",
+    "test_units_total": 17556,
+    "sample": 40,
+    "seed": 20261123
+  },
+  "bars": {
+    "specialist": {
+      "name": "SMILES Transformer",
+      "score": 0.0,
+      "locator": "Table 3, de novo molecule generation, SMILES Transformer, Top-1 Accuracy",
+      "snippet": "SMILES Transformer 0.00",
+      "url": "https://arxiv.org/html/2410.23326v3#S4.T3"
+    },
+    "floor": {
+      "kind": "Always predict ethanol",
+      "answers": {
+        "strategy": "constant",
+        "value": [
+          "CCO"
+        ]
+      }
+    },
+    "human": null
+  },
+  "comparability": "Same official split, sampled. The scorer executes the upstream top-k exact-match expression and upstream 2D InChIKey helper at k=1. The specialist and floor can coincide, leaving the normalized position undefined."
+}

@@ -1,0 +1,112 @@
+{
+  "bars": {
+    "floor": {
+      "answers": {
+        "strategy": "constant",
+        "value": "CCO"
+      },
+      "kind": "Always predict ethanol"
+    },
+    "human": null,
+    "specialist": {
+      "locator": "Table 5, transfer regime, Reaction top-1",
+      "name": "ConRetroBert Transfer Frozen-TE FT",
+      "score": 0.754,
+      "snippet": "fine tuning from a leakage controlled USPTO-Full checkpoint reaches 75.4% top-1 accuracy",
+      "url": "https://arxiv.org/html/2605.12736v1"
+    }
+  },
+  "comparability": "The benchmark comparator with USPTO-Full pretraining used the standard USPTO-50K split and withheld class labels. The scorer executes the scoring section of Graph2SMILES predict.py and its stereochemistry-aware canonicalizer. The official specialist score uses the full split. The sampled denominator is fixed across views, and empty or invalid answers score zero. Prompts can be redistributed with the MIT attribution and notice.",
+  "context": "The SMILES represents the product of one recorded reaction. The reaction class is withheld.",
+  "domain": "Molecules and materials",
+  "id": "w8-uspto-50k",
+  "metric": {
+    "best": 1,
+    "direction": "higher",
+    "id": "native",
+    "missing": 0,
+    "name": "Top-1 exact canonical SMILES accuracy",
+    "scorer": {
+      "aggregation": "pooled",
+      "argv": [
+        ".venv/bin/python",
+        "-B",
+        "scorer.py"
+      ],
+      "bootstrap": 200
+    }
+  },
+  "observations": [
+    {
+      "column": "molecule_input",
+      "kind": "text",
+      "name": "Product SMILES"
+    }
+  ],
+  "question": "infer",
+  "question_text": "Which reactant molecules formed the product in this single step?",
+  "record_type": "reaction",
+  "source": {
+    "access": "public",
+    "data_url": "https://drive.google.com/uc?id=1l7jSqYfIr0sL5Ad6TUxsythqVFjFudIx",
+    "files": [
+      {
+        "path": "source/g2s-50k-src-test.txt",
+        "sha256": "30698271ff7240e1902a817a84971358ba0e6d428fa7f95a62016fd5f51ca0e3"
+      },
+      {
+        "path": "source/g2s-50k-tgt-test.txt",
+        "sha256": "35504c04b37e82c06ca5db1ab8cdbd1258e0bab4af48c795e6002c5ea79346d0"
+      },
+      {
+        "path": "source/retrosim-processed.csv",
+        "sha256": "7c24efb48d83469fde75ac2495d9d2b3e51017855d88df445bbc23aa135cb845"
+      },
+      {
+        "path": "source/retrosim_get_data.py",
+        "sha256": "cd5dba972dbfb499f685b6674b896c1b83047e5efc8c0dbc5df3a3bbddc5ef63"
+      },
+      {
+        "path": "source/retrosim-LICENSE",
+        "sha256": "df8e2cbb5c5f0b36aa6eabcd32bd80c8dbacb6a00b5d2269675716a8e19138aa"
+      },
+      {
+        "path": "source/g2s-data-utils.py",
+        "sha256": "647418e0d5eda4dad922cc3b4674bb900c4f9110ce308057db55df8590ccff05"
+      },
+      {
+        "path": "source/g2s-predict.py",
+        "sha256": "8224228f5c9dc949b526b9907b04b657004e9cd2087d2a6ad328533229c547db"
+      },
+      {
+        "path": "source/g2s-download-manifest.py",
+        "sha256": "8fca46472b94e431f94ed8e1f26989a7091733b0cd77ead4d1bc9de0b8164d14"
+      },
+      {
+        "path": "source/g2s-LICENSE",
+        "sha256": "908b0b66698be2e563bd25a505b373257ac54bf90d616bc839118ef2b463ffb5"
+      }
+    ],
+    "licence": "MIT. The tagged scorer and source distribution include permission to use, copy and distribute, with the copyright and permission notice.",
+    "name": "USPTO-50K",
+    "retrieved": "2026-11-25",
+    "url": "https://arxiv.org/html/2110.09681"
+  },
+  "split": {
+    "description": "Graph2SMILES released USPTO_50k test source and target files, paired in source order.",
+    "kind": "official",
+    "sample": 40,
+    "seed": 20261123,
+    "test_units_total": 5007
+  },
+  "target": {
+    "column": "molecule_key",
+    "format": "text",
+    "instructions": "Give a single dot-separated SMILES string for the complete reactant set.",
+    "type": "structured"
+  },
+  "title": "Patent reaction precursors",
+  "track": "direct",
+  "unit": "One single-step patent reaction",
+  "version": "1"
+}

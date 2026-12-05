@@ -1,0 +1,167 @@
+{
+  "seed": 20261125,
+  "task_id": "w9-tdc-lipophilicity",
+  "units": {
+    "u001": {
+      "source_id": "lipophilicity_astrazeneca_0009",
+      "target": "0.83"
+    },
+    "u002": {
+      "source_id": "lipophilicity_astrazeneca_0025",
+      "target": "4.26"
+    },
+    "u003": {
+      "source_id": "lipophilicity_astrazeneca_0037",
+      "target": "4.07"
+    },
+    "u004": {
+      "source_id": "lipophilicity_astrazeneca_0044",
+      "target": "2.44"
+    },
+    "u005": {
+      "source_id": "lipophilicity_astrazeneca_0055",
+      "target": "4.1"
+    },
+    "u006": {
+      "source_id": "lipophilicity_astrazeneca_0084",
+      "target": "1.45"
+    },
+    "u007": {
+      "source_id": "lipophilicity_astrazeneca_0126",
+      "target": "2.31"
+    },
+    "u008": {
+      "source_id": "lipophilicity_astrazeneca_0181",
+      "target": "1.5"
+    },
+    "u009": {
+      "source_id": "lipophilicity_astrazeneca_0185",
+      "target": "0.4"
+    },
+    "u010": {
+      "source_id": "lipophilicity_astrazeneca_0247",
+      "target": "3.99"
+    },
+    "u011": {
+      "source_id": "lipophilicity_astrazeneca_0250",
+      "target": "4.17"
+    },
+    "u012": {
+      "source_id": "lipophilicity_astrazeneca_0283",
+      "target": "2.14"
+    },
+    "u013": {
+      "source_id": "lipophilicity_astrazeneca_0291",
+      "target": "3.25"
+    },
+    "u014": {
+      "source_id": "lipophilicity_astrazeneca_0304",
+      "target": "3.1"
+    },
+    "u015": {
+      "source_id": "lipophilicity_astrazeneca_0318",
+      "target": "3.1"
+    },
+    "u016": {
+      "source_id": "lipophilicity_astrazeneca_0322",
+      "target": "2.3"
+    },
+    "u017": {
+      "source_id": "lipophilicity_astrazeneca_0334",
+      "target": "2.51"
+    },
+    "u018": {
+      "source_id": "lipophilicity_astrazeneca_0379",
+      "target": "2.84"
+    },
+    "u019": {
+      "source_id": "lipophilicity_astrazeneca_0406",
+      "target": "2.8"
+    },
+    "u020": {
+      "source_id": "lipophilicity_astrazeneca_0445",
+      "target": "4.3"
+    },
+    "u021": {
+      "source_id": "lipophilicity_astrazeneca_0463",
+      "target": "2.83"
+    },
+    "u022": {
+      "source_id": "lipophilicity_astrazeneca_0491",
+      "target": "3.58"
+    },
+    "u023": {
+      "source_id": "lipophilicity_astrazeneca_0533",
+      "target": "-0.65"
+    },
+    "u024": {
+      "source_id": "lipophilicity_astrazeneca_0574",
+      "target": "2.0"
+    },
+    "u025": {
+      "source_id": "lipophilicity_astrazeneca_0579",
+      "target": "2.0"
+    },
+    "u026": {
+      "source_id": "lipophilicity_astrazeneca_0626",
+      "target": "2.85"
+    },
+    "u027": {
+      "source_id": "lipophilicity_astrazeneca_0632",
+      "target": "3.4"
+    },
+    "u028": {
+      "source_id": "lipophilicity_astrazeneca_0635",
+      "target": "2.85"
+    },
+    "u029": {
+      "source_id": "lipophilicity_astrazeneca_0639",
+      "target": "-0.04"
+    },
+    "u030": {
+      "source_id": "lipophilicity_astrazeneca_0649",
+      "target": "1.46"
+    },
+    "u031": {
+      "source_id": "lipophilicity_astrazeneca_0654",
+      "target": "4.27"
+    },
+    "u032": {
+      "source_id": "lipophilicity_astrazeneca_0671",
+      "target": "2.21"
+    },
+    "u033": {
+      "source_id": "lipophilicity_astrazeneca_0683",
+      "target": "4.2"
+    },
+    "u034": {
+      "source_id": "lipophilicity_astrazeneca_0684",
+      "target": "-0.48"
+    },
+    "u035": {
+      "source_id": "lipophilicity_astrazeneca_0742",
+      "target": "1.82"
+    },
+    "u036": {
+      "source_id": "lipophilicity_astrazeneca_0760",
+      "target": "3.8"
+    },
+    "u037": {
+      "source_id": "lipophilicity_astrazeneca_0769",
+      "target": "0.7"
+    },
+    "u038": {
+      "source_id": "lipophilicity_astrazeneca_0774",
+      "target": "1.25"
+    },
+    "u039": {
+      "source_id": "lipophilicity_astrazeneca_0783",
+      "target": "3.07"
+    },
+    "u040": {
+      "source_id": "lipophilicity_astrazeneca_0798",
+      "target": "3.39"
+    }
+  },
+  "version": "1"
+}

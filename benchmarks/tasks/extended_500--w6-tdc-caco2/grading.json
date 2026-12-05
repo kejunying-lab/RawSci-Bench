@@ -1,0 +1,917 @@
+{
+  "seed": 20261123,
+  "task_id": "w6-tdc-caco2",
+  "units": {
+    "u001": {
+      "meta": {},
+      "source_id": "tdc-source-row-106",
+      "target": "-5.2123351"
+    },
+    "u002": {
+      "meta": {},
+      "source_id": "tdc-source-row-11",
+      "target": "-4.468521099999999"
+    },
+    "u003": {
+      "meta": {},
+      "source_id": "tdc-source-row-110",
+      "target": "-6.820000200000001"
+    },
+    "u004": {
+      "meta": {},
+      "source_id": "tdc-source-row-111",
+      "target": "-4.630000099999998"
+    },
+    "u005": {
+      "meta": {},
+      "source_id": "tdc-source-row-113",
+      "target": "-5.050365900000001"
+    },
+    "u006": {
+      "meta": {},
+      "source_id": "tdc-source-row-116",
+      "target": "-4.9309068"
+    },
+    "u007": {
+      "meta": {},
+      "source_id": "tdc-source-row-12",
+      "target": "-5.7423639"
+    },
+    "u008": {
+      "meta": {},
+      "source_id": "tdc-source-row-122",
+      "target": "-6.604713"
+    },
+    "u009": {
+      "meta": {},
+      "source_id": "tdc-source-row-125",
+      "target": "-5.9354090999999976"
+    },
+    "u010": {
+      "meta": {},
+      "source_id": "tdc-source-row-126",
+      "target": "-4.0500002"
+    },
+    "u011": {
+      "meta": {},
+      "source_id": "tdc-source-row-136",
+      "target": "-5.9000001"
+    },
+    "u012": {
+      "meta": {},
+      "source_id": "tdc-source-row-14",
+      "target": "-5.3005152"
+    },
+    "u013": {
+      "meta": {},
+      "source_id": "tdc-source-row-142",
+      "target": "-6.188375"
+    },
+    "u014": {
+      "meta": {},
+      "source_id": "tdc-source-row-145",
+      "target": "-4.5100002"
+    },
+    "u015": {
+      "meta": {},
+      "source_id": "tdc-source-row-154",
+      "target": "-6.21"
+    },
+    "u016": {
+      "meta": {},
+      "source_id": "tdc-source-row-162",
+      "target": "-4.6900001"
+    },
+    "u017": {
+      "meta": {},
+      "source_id": "tdc-source-row-165",
+      "target": "-4.6001629999999984"
+    },
+    "u018": {
+      "meta": {},
+      "source_id": "tdc-source-row-174",
+      "target": "-5.5500002"
+    },
+    "u019": {
+      "meta": {},
+      "source_id": "tdc-source-row-175",
+      "target": "-4.2600002"
+    },
+    "u020": {
+      "meta": {},
+      "source_id": "tdc-source-row-179",
+      "target": "-4.96"
+    },
+    "u021": {
+      "meta": {},
+      "source_id": "tdc-source-row-2",
+      "target": "-5.6900001"
+    },
+    "u022": {
+      "meta": {},
+      "source_id": "tdc-source-row-21",
+      "target": "-6.0700002"
+    },
+    "u023": {
+      "meta": {},
+      "source_id": "tdc-source-row-24",
+      "target": "-6.1023731"
+    },
+    "u024": {
+      "meta": {},
+      "source_id": "tdc-source-row-25",
+      "target": "-4.6100001"
+    },
+    "u025": {
+      "meta": {},
+      "source_id": "tdc-source-row-28",
+      "target": "-5.3899999"
+    },
+    "u026": {
+      "meta": {},
+      "source_id": "tdc-source-row-29",
+      "target": "-4.920000099999998"
+    },
+    "u027": {
+      "meta": {},
+      "source_id": "tdc-source-row-31",
+      "target": "-7.4981046000000005"
+    },
+    "u028": {
+      "meta": {},
+      "source_id": "tdc-source-row-32",
+      "target": "-7.309999900000001"
+    },
+    "u029": {
+      "meta": {},
+      "source_id": "tdc-source-row-42",
+      "target": "-4.8899999"
+    },
+    "u030": {
+      "meta": {},
+      "source_id": "tdc-source-row-43",
+      "target": "-5.0500002"
+    },
+    "u031": {
+      "meta": {},
+      "source_id": "tdc-source-row-45",
+      "target": "-5.3000002"
+    },
+    "u032": {
+      "meta": {},
+      "source_id": "tdc-source-row-49",
+      "target": "-5.8200002"
+    },
+    "u033": {
+      "meta": {},
+      "source_id": "tdc-source-row-54",
+      "target": "-5.8200002"
+    },
+    "u034": {
+      "meta": {},
+      "source_id": "tdc-source-row-6",
+      "target": "-4.52"
+    },
+    "u035": {
+      "meta": {},
+      "source_id": "tdc-source-row-64",
+      "target": "-5.0"
+    },
+    "u036": {
+      "meta": {},
+      "source_id": "tdc-source-row-65",
+      "target": "-5.8200002"
+    },
+    "u037": {
+      "meta": {},
+      "source_id": "tdc-source-row-68",
+      "target": "-5.8200002"
+    },
+    "u038": {
+      "meta": {},
+      "source_id": "tdc-source-row-84",
+      "target": "-5.8200002"
+    },
+    "u039": {
+      "meta": {},
+      "source_id": "tdc-source-row-86",
+      "target": "-5.3000002"
+    },
+    "u040": {
+      "meta": {},
+      "source_id": "tdc-source-row-98",
+      "target": "-4.6010299"
+    },
+    "u041": {
+      "meta": {},
+      "source_id": "tdc-source-row-10",
+      "target": "-4.7447276"
+    },
+    "u042": {
+      "meta": {},
+      "source_id": "tdc-source-row-100",
+      "target": "-5.0013065"
+    },
+    "u043": {
+      "meta": {},
+      "source_id": "tdc-source-row-101",
+      "target": "-4.9499998"
+    },
+    "u044": {
+      "meta": {},
+      "source_id": "tdc-source-row-102",
+      "target": "-5.1900001"
+    },
+    "u045": {
+      "meta": {},
+      "source_id": "tdc-source-row-103",
+      "target": "-4.6479459"
+    },
+    "u046": {
+      "meta": {},
+      "source_id": "tdc-source-row-104",
+      "target": "-4.6313224"
+    },
+    "u047": {
+      "meta": {},
+      "source_id": "tdc-source-row-105",
+      "target": "-4.5595455000000005"
+    },
+    "u048": {
+      "meta": {},
+      "source_id": "tdc-source-row-107",
+      "target": "-3.9201083"
+    },
+    "u049": {
+      "meta": {},
+      "source_id": "tdc-source-row-108",
+      "target": "-5.0105972"
+    },
+    "u050": {
+      "meta": {},
+      "source_id": "tdc-source-row-109",
+      "target": "-4.5816798"
+    },
+    "u051": {
+      "meta": {},
+      "source_id": "tdc-source-row-112",
+      "target": "-5.6989697999999995"
+    },
+    "u052": {
+      "meta": {},
+      "source_id": "tdc-source-row-114",
+      "target": "-5.0498785999999996"
+    },
+    "u053": {
+      "meta": {},
+      "source_id": "tdc-source-row-115",
+      "target": "-4.059999899999998"
+    },
+    "u054": {
+      "meta": {},
+      "source_id": "tdc-source-row-117",
+      "target": "-4.3899999"
+    },
+    "u055": {
+      "meta": {},
+      "source_id": "tdc-source-row-118",
+      "target": "-5.489058"
+    },
+    "u056": {
+      "meta": {},
+      "source_id": "tdc-source-row-119",
+      "target": "-5.3600001"
+    },
+    "u057": {
+      "meta": {},
+      "source_id": "tdc-source-row-120",
+      "target": "-5.5900002"
+    },
+    "u058": {
+      "meta": {},
+      "source_id": "tdc-source-row-121",
+      "target": "-5.2450004"
+    },
+    "u059": {
+      "meta": {},
+      "source_id": "tdc-source-row-123",
+      "target": "-6.764999900000001"
+    },
+    "u060": {
+      "meta": {},
+      "source_id": "tdc-source-row-124",
+      "target": "-4.630000099999998"
+    },
+    "u061": {
+      "meta": {},
+      "source_id": "tdc-source-row-127",
+      "target": "-5.3099999"
+    },
+    "u062": {
+      "meta": {},
+      "source_id": "tdc-source-row-128",
+      "target": "-7.2277412"
+    },
+    "u063": {
+      "meta": {},
+      "source_id": "tdc-source-row-129",
+      "target": "-4.5086384000000015"
+    },
+    "u064": {
+      "meta": {},
+      "source_id": "tdc-source-row-13",
+      "target": "-5.1500001"
+    },
+    "u065": {
+      "meta": {},
+      "source_id": "tdc-source-row-130",
+      "target": "-4.7423639"
+    },
+    "u066": {
+      "meta": {},
+      "source_id": "tdc-source-row-131",
+      "target": "-4.4579659000000005"
+    },
+    "u067": {
+      "meta": {},
+      "source_id": "tdc-source-row-132",
+      "target": "-4.5418172"
+    },
+    "u068": {
+      "meta": {},
+      "source_id": "tdc-source-row-133",
+      "target": "-5.4000001"
+    },
+    "u069": {
+      "meta": {},
+      "source_id": "tdc-source-row-134",
+      "target": "-5.4200000999999975"
+    },
+    "u070": {
+      "meta": {},
+      "source_id": "tdc-source-row-135",
+      "target": "-6.0"
+    },
+    "u071": {
+      "meta": {},
+      "source_id": "tdc-source-row-137",
+      "target": "-6.0"
+    },
+    "u072": {
+      "meta": {},
+      "source_id": "tdc-source-row-138",
+      "target": "-5.5"
+    },
+    "u073": {
+      "meta": {},
+      "source_id": "tdc-source-row-139",
+      "target": "-5.3000002"
+    },
+    "u074": {
+      "meta": {},
+      "source_id": "tdc-source-row-140",
+      "target": "-5.5"
+    },
+    "u075": {
+      "meta": {},
+      "source_id": "tdc-source-row-141",
+      "target": "-4.98"
+    },
+    "u076": {
+      "meta": {},
+      "source_id": "tdc-source-row-143",
+      "target": "-6.3723636"
+    },
+    "u077": {
+      "meta": {},
+      "source_id": "tdc-source-row-144",
+      "target": "-6.1599998"
+    },
+    "u078": {
+      "meta": {},
+      "source_id": "tdc-source-row-146",
+      "target": "-4.7597255999999994"
+    },
+    "u079": {
+      "meta": {},
+      "source_id": "tdc-source-row-147",
+      "target": "-5.7397189000000015"
+    },
+    "u080": {
+      "meta": {},
+      "source_id": "tdc-source-row-148",
+      "target": "-4.9299622"
+    },
+    "u081": {
+      "meta": {},
+      "source_id": "tdc-source-row-149",
+      "target": "-4.5500002"
+    },
+    "u082": {
+      "meta": {},
+      "source_id": "tdc-source-row-15",
+      "target": "-4.7199998"
+    },
+    "u083": {
+      "meta": {},
+      "source_id": "tdc-source-row-150",
+      "target": "-4.598685700000001"
+    },
+    "u084": {
+      "meta": {},
+      "source_id": "tdc-source-row-151",
+      "target": "-4.6799998"
+    },
+    "u085": {
+      "meta": {},
+      "source_id": "tdc-source-row-152",
+      "target": "-4.879711599999999"
+    },
+    "u086": {
+      "meta": {},
+      "source_id": "tdc-source-row-153",
+      "target": "-5.5799999000000025"
+    },
+    "u087": {
+      "meta": {},
+      "source_id": "tdc-source-row-155",
+      "target": "-4.7399998"
+    },
+    "u088": {
+      "meta": {},
+      "source_id": "tdc-source-row-156",
+      "target": "-4.6550002"
+    },
+    "u089": {
+      "meta": {},
+      "source_id": "tdc-source-row-157",
+      "target": "-5.2800002"
+    },
+    "u090": {
+      "meta": {},
+      "source_id": "tdc-source-row-158",
+      "target": "-4.8000002"
+    },
+    "u091": {
+      "meta": {},
+      "source_id": "tdc-source-row-159",
+      "target": "-5.2800002"
+    },
+    "u092": {
+      "meta": {},
+      "source_id": "tdc-source-row-16",
+      "target": "-4.7784066"
+    },
+    "u093": {
+      "meta": {},
+      "source_id": "tdc-source-row-160",
+      "target": "-6.5093193"
+    },
+    "u094": {
+      "meta": {},
+      "source_id": "tdc-source-row-161",
+      "target": "-4.3783755"
+    },
+    "u095": {
+      "meta": {},
+      "source_id": "tdc-source-row-163",
+      "target": "-4.6799998"
+    },
+    "u096": {
+      "meta": {},
+      "source_id": "tdc-source-row-164",
+      "target": "-4.5100002"
+    },
+    "u097": {
+      "meta": {},
+      "source_id": "tdc-source-row-166",
+      "target": "-4.5717444"
+    },
+    "u098": {
+      "meta": {},
+      "source_id": "tdc-source-row-167",
+      "target": "-4.5086198"
+    },
+    "u099": {
+      "meta": {},
+      "source_id": "tdc-source-row-168",
+      "target": "-4.7786422"
+    },
+    "u100": {
+      "meta": {},
+      "source_id": "tdc-source-row-169",
+      "target": "-6.0999999"
+    },
+    "u101": {
+      "meta": {},
+      "source_id": "tdc-source-row-17",
+      "target": "-4.8899999"
+    },
+    "u102": {
+      "meta": {},
+      "source_id": "tdc-source-row-170",
+      "target": "-4.7199998"
+    },
+    "u103": {
+      "meta": {},
+      "source_id": "tdc-source-row-171",
+      "target": "-5.8699999000000025"
+    },
+    "u104": {
+      "meta": {},
+      "source_id": "tdc-source-row-172",
+      "target": "-5.8400002"
+    },
+    "u105": {
+      "meta": {},
+      "source_id": "tdc-source-row-173",
+      "target": "-5.6399999"
+    },
+    "u106": {
+      "meta": {},
+      "source_id": "tdc-source-row-176",
+      "target": "-3.9006648"
+    },
+    "u107": {
+      "meta": {},
+      "source_id": "tdc-source-row-177",
+      "target": "-5.1500001"
+    },
+    "u108": {
+      "meta": {},
+      "source_id": "tdc-source-row-178",
+      "target": "-5.6316042"
+    },
+    "u109": {
+      "meta": {},
+      "source_id": "tdc-source-row-18",
+      "target": "-5.6290045"
+    },
+    "u110": {
+      "meta": {},
+      "source_id": "tdc-source-row-180",
+      "target": "-4.4000001"
+    },
+    "u111": {
+      "meta": {},
+      "source_id": "tdc-source-row-181",
+      "target": "-6.4000001"
+    },
+    "u112": {
+      "meta": {},
+      "source_id": "tdc-source-row-182",
+      "target": "-6.3989701"
+    },
+    "u113": {
+      "meta": {},
+      "source_id": "tdc-source-row-183",
+      "target": "-5.1500001"
+    },
+    "u114": {
+      "meta": {},
+      "source_id": "tdc-source-row-19",
+      "target": "-6.1524997"
+    },
+    "u115": {
+      "meta": {},
+      "source_id": "tdc-source-row-20",
+      "target": "-5.6999998"
+    },
+    "u116": {
+      "meta": {},
+      "source_id": "tdc-source-row-22",
+      "target": "-6.0250001"
+    },
+    "u117": {
+      "meta": {},
+      "source_id": "tdc-source-row-23",
+      "target": "-5.8697934"
+    },
+    "u118": {
+      "meta": {},
+      "source_id": "tdc-source-row-26",
+      "target": "-4.8600001"
+    },
+    "u119": {
+      "meta": {},
+      "source_id": "tdc-source-row-27",
+      "target": "-5.6828975999999995"
+    },
+    "u120": {
+      "meta": {},
+      "source_id": "tdc-source-row-3",
+      "target": "-4.4099998"
+    },
+    "u121": {
+      "meta": {},
+      "source_id": "tdc-source-row-30",
+      "target": "-5.6199999000000025"
+    },
+    "u122": {
+      "meta": {},
+      "source_id": "tdc-source-row-33",
+      "target": "-7.29"
+    },
+    "u123": {
+      "meta": {},
+      "source_id": "tdc-source-row-34",
+      "target": "-4.9204097"
+    },
+    "u124": {
+      "meta": {},
+      "source_id": "tdc-source-row-35",
+      "target": "-6.27"
+    },
+    "u125": {
+      "meta": {},
+      "source_id": "tdc-source-row-36",
+      "target": "-6.0999999"
+    },
+    "u126": {
+      "meta": {},
+      "source_id": "tdc-source-row-37",
+      "target": "-5.8378239"
+    },
+    "u127": {
+      "meta": {},
+      "source_id": "tdc-source-row-38",
+      "target": "-6.0999999"
+    },
+    "u128": {
+      "meta": {},
+      "source_id": "tdc-source-row-39",
+      "target": "-4.6799998"
+    },
+    "u129": {
+      "meta": {},
+      "source_id": "tdc-source-row-4",
+      "target": "-4.460681"
+    },
+    "u130": {
+      "meta": {},
+      "source_id": "tdc-source-row-40",
+      "target": "-4.8899999"
+    },
+    "u131": {
+      "meta": {},
+      "source_id": "tdc-source-row-41",
+      "target": "-4.6999998"
+    },
+    "u132": {
+      "meta": {},
+      "source_id": "tdc-source-row-44",
+      "target": "-4.4899998"
+    },
+    "u133": {
+      "meta": {},
+      "source_id": "tdc-source-row-46",
+      "target": "-5.8200002"
+    },
+    "u134": {
+      "meta": {},
+      "source_id": "tdc-source-row-47",
+      "target": "-5.8200002"
+    },
+    "u135": {
+      "meta": {},
+      "source_id": "tdc-source-row-48",
+      "target": "-5.8200002"
+    },
+    "u136": {
+      "meta": {},
+      "source_id": "tdc-source-row-5",
+      "target": "-4.52"
+    },
+    "u137": {
+      "meta": {},
+      "source_id": "tdc-source-row-50",
+      "target": "-5.8200002"
+    },
+    "u138": {
+      "meta": {},
+      "source_id": "tdc-source-row-51",
+      "target": "-5.8200002"
+    },
+    "u139": {
+      "meta": {},
+      "source_id": "tdc-source-row-52",
+      "target": "-5.3000002"
+    },
+    "u140": {
+      "meta": {},
+      "source_id": "tdc-source-row-53",
+      "target": "-5.8200002"
+    },
+    "u141": {
+      "meta": {},
+      "source_id": "tdc-source-row-55",
+      "target": "-5.8200002"
+    },
+    "u142": {
+      "meta": {},
+      "source_id": "tdc-source-row-56",
+      "target": "-5.3000002"
+    },
+    "u143": {
+      "meta": {},
+      "source_id": "tdc-source-row-57",
+      "target": "-5.8200002"
+    },
+    "u144": {
+      "meta": {},
+      "source_id": "tdc-source-row-58",
+      "target": "-5.8200002"
+    },
+    "u145": {
+      "meta": {},
+      "source_id": "tdc-source-row-59",
+      "target": "-5.8200002"
+    },
+    "u146": {
+      "meta": {},
+      "source_id": "tdc-source-row-60",
+      "target": "-5.8200002"
+    },
+    "u147": {
+      "meta": {},
+      "source_id": "tdc-source-row-61",
+      "target": "-5.8200002"
+    },
+    "u148": {
+      "meta": {},
+      "source_id": "tdc-source-row-62",
+      "target": "-5.3000002"
+    },
+    "u149": {
+      "meta": {},
+      "source_id": "tdc-source-row-63",
+      "target": "-5.3000002"
+    },
+    "u150": {
+      "meta": {},
+      "source_id": "tdc-source-row-66",
+      "target": "-5.8200002"
+    },
+    "u151": {
+      "meta": {},
+      "source_id": "tdc-source-row-67",
+      "target": "-5.8200002"
+    },
+    "u152": {
+      "meta": {},
+      "source_id": "tdc-source-row-69",
+      "target": "-5.8200002"
+    },
+    "u153": {
+      "meta": {},
+      "source_id": "tdc-source-row-7",
+      "target": "-4.829999900000002"
+    },
+    "u154": {
+      "meta": {},
+      "source_id": "tdc-source-row-70",
+      "target": "-5.8200002"
+    },
+    "u155": {
+      "meta": {},
+      "source_id": "tdc-source-row-71",
+      "target": "-5.2600002"
+    },
+    "u156": {
+      "meta": {},
+      "source_id": "tdc-source-row-72",
+      "target": "-5.8200002"
+    },
+    "u157": {
+      "meta": {},
+      "source_id": "tdc-source-row-73",
+      "target": "-5.3000002"
+    },
+    "u158": {
+      "meta": {},
+      "source_id": "tdc-source-row-74",
+      "target": "-5.3000002"
+    },
+    "u159": {
+      "meta": {},
+      "source_id": "tdc-source-row-75",
+      "target": "-4.6999998"
+    },
+    "u160": {
+      "meta": {},
+      "source_id": "tdc-source-row-76",
+      "target": "-5.3000002"
+    },
+    "u161": {
+      "meta": {},
+      "source_id": "tdc-source-row-77",
+      "target": "-5.0"
+    },
+    "u162": {
+      "meta": {},
+      "source_id": "tdc-source-row-78",
+      "target": "-5.3000002"
+    },
+    "u163": {
+      "meta": {},
+      "source_id": "tdc-source-row-79",
+      "target": "-5.0999999"
+    },
+    "u164": {
+      "meta": {},
+      "source_id": "tdc-source-row-8",
+      "target": "-4.6020598"
+    },
+    "u165": {
+      "meta": {},
+      "source_id": "tdc-source-row-80",
+      "target": "-5.1500001"
+    },
+    "u166": {
+      "meta": {},
+      "source_id": "tdc-source-row-81",
+      "target": "-5.3000002"
+    },
+    "u167": {
+      "meta": {},
+      "source_id": "tdc-source-row-82",
+      "target": "-5.3000002"
+    },
+    "u168": {
+      "meta": {},
+      "source_id": "tdc-source-row-83",
+      "target": "-5.3000002"
+    },
+    "u169": {
+      "meta": {},
+      "source_id": "tdc-source-row-85",
+      "target": "-5.8200002"
+    },
+    "u170": {
+      "meta": {},
+      "source_id": "tdc-source-row-87",
+      "target": "-5.8200002"
+    },
+    "u171": {
+      "meta": {},
+      "source_id": "tdc-source-row-88",
+      "target": "-5.8200002"
+    },
+    "u172": {
+      "meta": {},
+      "source_id": "tdc-source-row-89",
+      "target": "-5.3000002"
+    },
+    "u173": {
+      "meta": {},
+      "source_id": "tdc-source-row-9",
+      "target": "-4.5686364"
+    },
+    "u174": {
+      "meta": {},
+      "source_id": "tdc-source-row-90",
+      "target": "-4.7399998"
+    },
+    "u175": {
+      "meta": {},
+      "source_id": "tdc-source-row-91",
+      "target": "-6.0107207"
+    },
+    "u176": {
+      "meta": {},
+      "source_id": "tdc-source-row-92",
+      "target": "-4.23"
+    },
+    "u177": {
+      "meta": {},
+      "source_id": "tdc-source-row-93",
+      "target": "-5.3483939000000005"
+    },
+    "u178": {
+      "meta": {},
+      "source_id": "tdc-source-row-94",
+      "target": "-6.6999998"
+    },
+    "u179": {
+      "meta": {},
+      "source_id": "tdc-source-row-95",
+      "target": "-6.152451"
+    },
+    "u180": {
+      "meta": {},
+      "source_id": "tdc-source-row-96",
+      "target": "-6.1500001"
+    },
+    "u181": {
+      "meta": {},
+      "source_id": "tdc-source-row-97",
+      "target": "-4.9821801"
+    },
+    "u182": {
+      "meta": {},
+      "source_id": "tdc-source-row-99",
+      "target": "-4.9899998"
+    }
+  },
+  "version": "1"
+}

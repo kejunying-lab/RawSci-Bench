@@ -1,0 +1,132 @@
+{
+  "bars": {
+    "floor": {
+      "answers": {
+        "column": "majority_answer",
+        "strategy": "column"
+      },
+      "kind": "Always predict the training-majority Q3 state"
+    },
+    "human": null,
+    "specialist": {
+      "locator": "Zhang et al. ICLR 2022 Table 1, OntoProtein row, SS-Q3 column",
+      "name": "OntoProtein",
+      "score": 0.82,
+      "snippet": "OntoProtein 0.82 0.68 0.40 0.24 0.66 0.75",
+      "url": "https://openreview.net/pdf/45d0f729743dae28d50e8c7e62050d0d95afbf43.pdf"
+    }
+  },
+  "comparability": "Secondary structure is the paper’s first task. OntoProtein scores the full TAPE CB513 file with the same ss3 labels. Individually published predictions were not verified. Both TAPE implementations score the full released sequences, excluding padding and tokenizer special tokens. Scores on the shorter NetSurfP evaluation mask describe a different residue set. The 40 sampled proteins use the same residue denominator for every view and control, including abstentions, and any future primary comparison requires all 40 units in each view after tool-use checks. A matched replacement permutes each sequence while preserving length and composition. The sequence-only prompts may be redistributed under wwPDB terms. Separate terms for the CB513 grading annotations were not verified.",
+  "context": "The amino acid sequence runs from the amino terminus to the carboxyl terminus. The secondary structure states are helix (H), strand (E), and other (C).",
+  "domain": "Sequences",
+  "id": "w6-tape",
+  "metric": {
+    "best": 1.0,
+    "direction": "higher",
+    "id": "native",
+    "missing": 0.0,
+    "name": "Pooled per-residue Q3 accuracy",
+    "scorer": {
+      "aggregation": "pooled",
+      "argv": [
+        ".venv/bin/python",
+        "-B",
+        "scorer.py"
+      ]
+    }
+  },
+  "observations": [
+    {
+      "column": "sequence",
+      "kind": "text",
+      "name": "Amino acid sequence"
+    }
+  ],
+  "question": "infer",
+  "question_text": "What is the secondary structure state of each residue of this protein?",
+  "record_type": "protein_seq",
+  "source": {
+    "access": "public",
+    "data_url": "https://s3.amazonaws.com/songlabdata/proteindata/data_pytorch/secondary_structure.tar.gz",
+    "files": [
+      {
+        "path": "source/secondary_structure.tar.gz",
+        "sha256": "683b54b2142ef9576e809a8af7d890448b75175ff0c7da672c58d681816aad1e"
+      },
+      {
+        "path": "source/official-metric.py",
+        "sha256": "29bb373620dde3dd804298e54d77cff481d3886011a3ac36dd7dba8a1aaf767f"
+      },
+      {
+        "path": "source/dataset.py",
+        "sha256": "8a9669c36e82ed6453939975cbca47bd0f6deed352ec5e5291753ff83ac1a987"
+      },
+      {
+        "path": "source/download_data.sh",
+        "sha256": "9a17c24ca24afee865c653267827ef60f06e4c680f2319404b3e67fc85e5a328"
+      },
+      {
+        "path": "source/tape-license.txt",
+        "sha256": "b03177f56a7d17c782dfd8400ca4a29c272f46fd2ed48569d9194682f27e7001"
+      },
+      {
+        "path": "source/original-task.py",
+        "sha256": "c2d51ab7a88330d77f7d568f1f4d0cf2c0534ace02c31dfa8d70da46bff24546"
+      },
+      {
+        "path": "source/original-task-base.py",
+        "sha256": "e9efdff1d8aaae2fccb30cf636deffae4ba86958e4dac2785e4f1da5b84bda36"
+      },
+      {
+        "path": "source/original-vocabs.py",
+        "sha256": "f11ef1bd1400d9c2ed6b1deaafb26dc2a0d5f6002ae63bcc083a4c5fb5d8b266"
+      },
+      {
+        "path": "source/tape-paper.html",
+        "sha256": "1aca028ca971e8cf110b884005ee574e3b4df8e6999fe8b53428d6c41190d073"
+      },
+      {
+        "path": "source/ontoprotein.pdf",
+        "sha256": "336c936ae69341d68c3a6961d5531a6000e7cd26d32e0a32f2a03b8bd82b92c6"
+      },
+      {
+        "path": "source/ontoprotein-dataset.py",
+        "sha256": "518430bf7238598c566c3fb9589f29edb407180c5fd2e57907f7984406b6732c"
+      },
+      {
+        "path": "source/ontoprotein-metrics.py",
+        "sha256": "32f72132dd275b94a169ee8deba48254a13b3103bde28cf8a1a21bac2ec9eb01"
+      },
+      {
+        "path": "source/wwpdb-usage.html",
+        "sha256": "3da2e4b0df0c0945cfe2e3e3928b3adac6a1e98b2a732909b6e1159ae694ef72"
+      },
+      {
+        "path": "source/netsurfp-dataset.html",
+        "sha256": "c7d22ca958bdaf57132f3345b2e6560e9cca41b102df1ab9e3a6832e35629eb4"
+      }
+    ],
+    "licence": "TAPE scorer: “BSD 3-Clause License”. wwPDB archive data: “CC0 1.0 Universal (CC0 1.0) Public Domain Dedication”. Separate terms for the derived CB513 annotations were not verified.",
+    "name": "TAPE CB513 secondary structure",
+    "retrieved": "2026-11-25",
+    "url": "https://arxiv.org/html/1906.08230"
+  },
+  "split": {
+    "description": "The released CB513 secondary structure file with all 513 protein sequences. The answer is a sequence of residue labels, so proteins are sampled without scalar target strata.",
+    "kind": "official",
+    "sample": 40,
+    "seed": 20261123,
+    "test_units_total": 513
+  },
+  "target": {
+    "column": "q3",
+    "format": "text",
+    "instructions": "Return a single string of H, E, and C with one character per residue in sequence order. Use uppercase letters with no spaces.",
+    "max_chars": 20000,
+    "type": "structured"
+  },
+  "title": "Protein secondary structure",
+  "track": "direct",
+  "unit": "One protein sequence",
+  "version": "1"
+}

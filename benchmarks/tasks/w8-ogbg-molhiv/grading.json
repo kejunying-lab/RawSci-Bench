@@ -1,0 +1,207 @@
+{
+  "seed": 20261123,
+  "task_id": "w8-ogbg-molhiv",
+  "units": {
+    "u001": {
+      "meta": {},
+      "source_id": "molecule-00441",
+      "target": "0"
+    },
+    "u002": {
+      "meta": {},
+      "source_id": "molecule-00659",
+      "target": "0"
+    },
+    "u003": {
+      "meta": {},
+      "source_id": "molecule-00732",
+      "target": "0"
+    },
+    "u004": {
+      "meta": {},
+      "source_id": "molecule-00772",
+      "target": "0"
+    },
+    "u005": {
+      "meta": {},
+      "source_id": "molecule-00876",
+      "target": "0"
+    },
+    "u006": {
+      "meta": {},
+      "source_id": "molecule-01011",
+      "target": "0"
+    },
+    "u007": {
+      "meta": {},
+      "source_id": "molecule-01224",
+      "target": "0"
+    },
+    "u008": {
+      "meta": {},
+      "source_id": "molecule-01463",
+      "target": "0"
+    },
+    "u009": {
+      "meta": {},
+      "source_id": "molecule-01623",
+      "target": "0"
+    },
+    "u010": {
+      "meta": {},
+      "source_id": "molecule-02151",
+      "target": "0"
+    },
+    "u011": {
+      "meta": {},
+      "source_id": "molecule-02366",
+      "target": "0"
+    },
+    "u012": {
+      "meta": {},
+      "source_id": "molecule-02512",
+      "target": "0"
+    },
+    "u013": {
+      "meta": {},
+      "source_id": "molecule-03457",
+      "target": "0"
+    },
+    "u014": {
+      "meta": {},
+      "source_id": "molecule-03459",
+      "target": "0"
+    },
+    "u015": {
+      "meta": {},
+      "source_id": "molecule-03561",
+      "target": "0"
+    },
+    "u016": {
+      "meta": {},
+      "source_id": "molecule-03894",
+      "target": "1"
+    },
+    "u017": {
+      "meta": {},
+      "source_id": "molecule-03949",
+      "target": "0"
+    },
+    "u018": {
+      "meta": {},
+      "source_id": "molecule-04117",
+      "target": "0"
+    },
+    "u019": {
+      "meta": {},
+      "source_id": "molecule-04453",
+      "target": "0"
+    },
+    "u020": {
+      "meta": {},
+      "source_id": "molecule-04603",
+      "target": "0"
+    },
+    "u021": {
+      "meta": {},
+      "source_id": "molecule-04952",
+      "target": "0"
+    },
+    "u022": {
+      "meta": {},
+      "source_id": "molecule-05353",
+      "target": "0"
+    },
+    "u023": {
+      "meta": {},
+      "source_id": "molecule-05397",
+      "target": "0"
+    },
+    "u024": {
+      "meta": {},
+      "source_id": "molecule-06150",
+      "target": "0"
+    },
+    "u025": {
+      "meta": {},
+      "source_id": "molecule-06436",
+      "target": "0"
+    },
+    "u026": {
+      "meta": {},
+      "source_id": "molecule-06486",
+      "target": "0"
+    },
+    "u027": {
+      "meta": {},
+      "source_id": "molecule-07292",
+      "target": "0"
+    },
+    "u028": {
+      "meta": {},
+      "source_id": "molecule-07303",
+      "target": "0"
+    },
+    "u029": {
+      "meta": {},
+      "source_id": "molecule-07358",
+      "target": "0"
+    },
+    "u030": {
+      "meta": {},
+      "source_id": "molecule-07480",
+      "target": "0"
+    },
+    "u031": {
+      "meta": {},
+      "source_id": "molecule-07947",
+      "target": "0"
+    },
+    "u032": {
+      "meta": {},
+      "source_id": "molecule-08021",
+      "target": "0"
+    },
+    "u033": {
+      "meta": {},
+      "source_id": "molecule-08207",
+      "target": "0"
+    },
+    "u034": {
+      "meta": {},
+      "source_id": "molecule-08222",
+      "target": "0"
+    },
+    "u035": {
+      "meta": {},
+      "source_id": "molecule-08632",
+      "target": "0"
+    },
+    "u036": {
+      "meta": {},
+      "source_id": "molecule-08697",
+      "target": "0"
+    },
+    "u037": {
+      "meta": {},
+      "source_id": "molecule-08765",
+      "target": "0"
+    },
+    "u038": {
+      "meta": {},
+      "source_id": "molecule-09026",
+      "target": "0"
+    },
+    "u039": {
+      "meta": {},
+      "source_id": "molecule-09113",
+      "target": "0"
+    },
+    "u040": {
+      "meta": {},
+      "source_id": "molecule-09927",
+      "target": "0"
+    }
+  },
+  "version": "1"
+}

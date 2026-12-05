@@ -1,0 +1,178 @@
+{
+  "bootstrap": {
+    "level": 0.95,
+    "method": "percentile by unit",
+    "replicates": 200,
+    "seed": 20261123
+  },
+  "metric": {
+    "best": 1.0,
+    "direction": "higher",
+    "id": "native",
+    "missing": 0.0,
+    "name": "ROC AUC",
+    "scorer": {
+      "aggregation": "pooled",
+      "argv": [
+        ".venv/bin/python",
+        "-B",
+        "scorer.py"
+      ]
+    }
+  },
+  "models": {
+    "claude-opus-5-5": {
+      "predictions_sha256": "2326580fddb6f9b9a2933cbbc588f72d77642bf7f1ffb6e3bfea24ad5b158096",
+      "record_minus_metadata": {
+        "bootstrap_defined": 200,
+        "interval": [
+          0.4878300751879699,
+          0.8486460291353384
+        ],
+        "units": 40,
+        "value": 0.6783854166666666
+      },
+      "run_fingerprint": "a832ff2cc4cd578ac9d8abb3b0aa7cb74eed28c74933059c4d3c962ae49322bf",
+      "state": "completed",
+      "tool_flagged": 0,
+      "track": "direct",
+      "views": {
+        "metadata": {
+          "answered": 0,
+          "bootstrap_defined": 200,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "parse_coverage": null,
+          "parsed": 0,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 0,
+          "value": 0.0
+        },
+        "record": {
+          "answered": 40,
+          "bootstrap_defined": 200,
+          "interval": [
+            0.4878300751879699,
+            0.8486460291353384
+          ],
+          "parse_coverage": 1.0,
+          "parsed": 40,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 0,
+          "value": 0.6783854166666666
+        }
+      }
+    },
+    "gemini-4-neon": {
+      "predictions_sha256": "90b7d0e70b309b622bef7ef72d9c5199d17c7a37a8c1c79c7242cd69d1d4548e",
+      "record_minus_metadata": {
+        "bootstrap_defined": 200,
+        "interval": [
+          0.5012310606060606,
+          0.8256045386904762
+        ],
+        "units": 40,
+        "value": 0.6705729166666666
+      },
+      "run_fingerprint": "5685cd0c30b71852b119cc62f65788fab4264154ef3038e7b366665ac3beec50",
+      "state": "completed",
+      "tool_flagged": 0,
+      "track": "direct",
+      "views": {
+        "metadata": {
+          "answered": 0,
+          "bootstrap_defined": 200,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "parse_coverage": null,
+          "parsed": 0,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 0,
+          "value": 0.0
+        },
+        "record": {
+          "answered": 40,
+          "bootstrap_defined": 200,
+          "interval": [
+            0.5012310606060606,
+            0.8256045386904762
+          ],
+          "parse_coverage": 1.0,
+          "parsed": 40,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 0,
+          "value": 0.6705729166666666
+        }
+      }
+    },
+    "gpt-6.2-sol": {
+      "predictions_sha256": "0da32ad31ad232092346113405e23b4c2a66e59137c8aac356c19913d81209b3",
+      "record_minus_metadata": {
+        "bootstrap_defined": 200,
+        "interval": [
+          0.6565361052203157,
+          0.9193620391705069
+        ],
+        "units": 40,
+        "value": 0.7994791666666666
+      },
+      "run_fingerprint": "9b7f41505896be9edb830586b45c147ba9bf3bcd3a683c84624cf13ac52ae4ba",
+      "state": "completed",
+      "tool_flagged": 0,
+      "track": "direct",
+      "views": {
+        "metadata": {
+          "answered": 0,
+          "bootstrap_defined": 200,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "parse_coverage": null,
+          "parsed": 0,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 0,
+          "value": 0.0
+        },
+        "record": {
+          "answered": 40,
+          "bootstrap_defined": 200,
+          "interval": [
+            0.6565361052203157,
+            0.9193620391705069
+          ],
+          "parse_coverage": 1.0,
+          "parsed": 40,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 0,
+          "value": 0.7994791666666666
+        }
+      }
+    }
+  },
+  "task_id": "w3-bh-hte-ood-k8",
+  "track": "direct",
+  "version": "1"
+}

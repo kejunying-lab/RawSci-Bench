@@ -1,0 +1,100 @@
+{
+  "bars": {
+    "floor": {
+      "answers": {
+        "strategy": "constant",
+        "value": "C"
+      },
+      "kind": "Return methane for every spectrum"
+    },
+    "human": null,
+    "specialist": {
+      "locator": "README Results, 105-molecule panel, Top-1 (%)",
+      "name": "NMRPeak",
+      "predictions_column": "nmrpeak",
+      "score": 0.543,
+      "snippet": "NMRPeak | specialized | 54.3%",
+      "url": "https://github.com/odanchem/NMRArena#-results"
+    }
+  },
+  "comparability": "The first released panel contains 105 paired spectra. Both views use the same 40 sampled units. The released NMRPeak top-ranked candidates are scored on both populations. The authors' matcher removes stereochemistry, and unusable or missing candidates score zero. The repository's MIT terms permit prompt redistribution with its notice. Retain attribution to OdanChem and the source spectra where applicable.",
+  "context": "The proton and carbon-13 peak lists give chemical shifts in ppm. Proton peak entries can include multiplicities, coupling constants in Hz, and integrals. The spectra may include acquisition frequency and solvent.",
+  "domain": "Molecules and materials",
+  "id": "w6-nmrarena",
+  "metric": {
+    "best": 1.0,
+    "direction": "higher",
+    "id": "native",
+    "missing": 0.0,
+    "name": "Top-1 molecular structure accuracy",
+    "scorer": {
+      "aggregation": "mean",
+      "argv": [
+        ".venv/bin/python",
+        "-B",
+        "scorer.py"
+      ]
+    }
+  },
+  "observations": [
+    {
+      "column": "proton",
+      "kind": "text",
+      "name": "Proton NMR"
+    },
+    {
+      "column": "carbon",
+      "kind": "text",
+      "name": "Carbon-13 NMR"
+    }
+  ],
+  "question": "infer",
+  "question_text": "What molecular structure produced these spectra? Return your top candidate as a single SMILES string.",
+  "record_type": "spectra",
+  "source": {
+    "access": "public",
+    "data_url": "https://raw.githubusercontent.com/odanchem/NMRArena/a7d0327f3b4e0445cf8d5ec91288a8472b9f7cf3/dataset/dataset_selected_clean_105.json",
+    "files": [
+      {
+        "path": "source/dataset_selected_clean_105.json",
+        "sha256": "6c8aed1adeecfb80278d47b4b524de54246b2739f9c568e3f2f2c7d7f7259108"
+      },
+      {
+        "path": "source/combined_predictions_105_final.json",
+        "sha256": "976066f320ad04661a3ede4175547232948961267d384f2f38b2eb9020234e67"
+      },
+      {
+        "path": "source/data_analysis.ipynb",
+        "sha256": "079d4fb95fdebcca41cf604592e633d4cbaae89b7d318d888adb5e593c534196"
+      },
+      {
+        "path": "source/README.md",
+        "sha256": "80326bf7e3ed38ec2d12e9791d155de9eb9dc8251f0539c996355a1899cea536"
+      },
+      {
+        "path": "source/LICENSE",
+        "sha256": "7546512862305e3dce266818bfaff4a4ecc4ca18469208b9c3c3ae9d4a4c779b"
+      }
+    ],
+    "licence": "“MIT License” and “Copyright (c) 2026 OdanChem” in the dataset repository.",
+    "name": "NMRArena",
+    "retrieved": "2026-11-25",
+    "url": "https://github.com/odanchem/NMRArena"
+  },
+  "split": {
+    "description": "The first and main published 105-molecule panel evaluated across all systems.",
+    "kind": "official",
+    "sample": 40,
+    "seed": 20261123,
+    "test_units_total": 105
+  },
+  "target": {
+    "column": "structure",
+    "normalize": "none",
+    "type": "text_exact"
+  },
+  "title": "Structure elucidation from paired NMR spectra",
+  "track": "direct",
+  "unit": "One molecule with paired experimental NMR peak lists",
+  "version": "1"
+}

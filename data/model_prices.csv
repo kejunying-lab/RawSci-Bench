@@ -1,0 +1,49 @@
+model,service,tier,component,usd_per_unit,unit,source_url,source_quote,accessed,applicable_rule
+claude-fable-5-2,standard,all_context,uncached_input,8,million_tokens,https://platform.claude.com/docs/en/about-claude/pricing#model-pricing,$8 / MTok,2026-11-29,
+claude-fable-5-2,standard,all_context,cache_write,10,million_tokens,https://platform.claude.com/docs/en/about-claude/pricing#model-pricing,$10 / MTok,2026-11-29,Logged 5-minute writes
+claude-fable-5-2,standard,all_context,cache_read,0.20,million_tokens,https://platform.claude.com/docs/en/about-claude/pricing#model-pricing,$0.20 / MTok,2026-11-29,
+claude-fable-5-2,standard,all_context,output,40,million_tokens,https://platform.claude.com/docs/en/about-claude/pricing#model-pricing,$40 / MTok,2026-11-29,
+claude-fable-5-2,standard,all_context,cache_write_1h,16,million_tokens,https://platform.claude.com/docs/en/about-claude/pricing#model-pricing,$16 / MTok,2026-11-29,Logged 1-hour writes
+claude-opus-5-5,standard,all_context,uncached_input,4,million_tokens,https://platform.claude.com/docs/en/about-claude/pricing#model-pricing,$4 / MTok,2026-11-29,
+claude-opus-5-5,standard,all_context,cache_write,5,million_tokens,https://platform.claude.com/docs/en/about-claude/pricing#model-pricing,$5 / MTok,2026-11-29,Logged 5-minute writes
+claude-opus-5-5,standard,all_context,cache_read,0.20,million_tokens,https://platform.claude.com/docs/en/about-claude/pricing#model-pricing,$0.20 / MTok,2026-11-29,
+claude-opus-5-5,standard,all_context,output,20,million_tokens,https://platform.claude.com/docs/en/about-claude/pricing#model-pricing,$20 / MTok,2026-11-29,
+claude-opus-5-5,standard,all_context,cache_write_1h,8,million_tokens,https://platform.claude.com/docs/en/about-claude/pricing#model-pricing,$8 / MTok,2026-11-29,Logged 1-hour writes
+claude-opus-5,standard,all_context,uncached_input,5,million_tokens,https://platform.claude.com/docs/en/about-claude/pricing#model-pricing,$5 / MTok,2026-11-29,Fallback requests and the reference runs
+claude-opus-5,standard,all_context,cache_write,6.25,million_tokens,https://platform.claude.com/docs/en/about-claude/pricing#model-pricing,$6.25 / MTok,2026-11-29,Logged 5-minute writes. Fallback requests and the reference runs
+claude-opus-5,standard,all_context,cache_read,0.50,million_tokens,https://platform.claude.com/docs/en/about-claude/pricing#model-pricing,$0.50 / MTok,2026-11-29,Fallback requests and the reference runs
+claude-opus-5,standard,all_context,output,25,million_tokens,https://platform.claude.com/docs/en/about-claude/pricing#model-pricing,$25 / MTok,2026-11-29,Fallback requests and the reference runs
+claude-opus-5,standard,all_context,cache_write_1h,10,million_tokens,https://platform.claude.com/docs/en/about-claude/pricing#model-pricing,$10 / MTok,2026-11-29,Logged 1-hour writes. Fallback requests and the reference runs
+gpt-6.2-astra,standard,short_context,uncached_input,8.00,million_tokens,https://developers.openai.com/api/docs/pricing.md,$8.00,2026-11-29,"Up to 272,000 total input tokens"
+gpt-6.2-astra,standard,short_context,cache_write,10.00,million_tokens,https://developers.openai.com/api/docs/pricing.md,$10.00,2026-11-29,"Up to 272,000 total input tokens. 30-minute default rate"
+gpt-6.2-astra,standard,short_context,cache_read,0.40,million_tokens,https://developers.openai.com/api/docs/pricing.md,$0.40,2026-11-29,"Up to 272,000 total input tokens"
+gpt-6.2-astra,standard,short_context,output,40.00,million_tokens,https://developers.openai.com/api/docs/pricing.md,$40.00,2026-11-29,"Up to 272,000 total input tokens"
+gpt-6.2-astra,standard,short_context,cache_write_12h,20.00,million_tokens,https://developers.openai.com/api/docs/pricing.md,$20.00,2026-11-29,"Up to 272,000 total input tokens. 12-hour sensitivity bound only"
+gpt-6.2-astra,standard,long_context,uncached_input,16.00,million_tokens,https://developers.openai.com/api/docs/pricing.md,$16.00,2026-11-29,"Over 272,000 total input tokens"
+gpt-6.2-astra,standard,long_context,cache_write,20.00,million_tokens,https://developers.openai.com/api/docs/pricing.md,$20.00,2026-11-29,"Over 272,000 total input tokens. 30-minute default rate"
+gpt-6.2-astra,standard,long_context,cache_read,0.80,million_tokens,https://developers.openai.com/api/docs/pricing.md,$0.80,2026-11-29,"Over 272,000 total input tokens"
+gpt-6.2-astra,standard,long_context,output,60.00,million_tokens,https://developers.openai.com/api/docs/pricing.md,$60.00,2026-11-29,"Over 272,000 total input tokens"
+gpt-6.2-astra,standard,long_context,cache_write_12h,40.00,million_tokens,https://developers.openai.com/api/docs/pricing.md,$40.00,2026-11-29,"Over 272,000 total input tokens. 12-hour sensitivity bound only"
+gpt-6.2-sol,standard,short_context,uncached_input,2.00,million_tokens,https://developers.openai.com/api/docs/pricing.md,$2.00,2026-11-29,"Up to 272,000 total input tokens"
+gpt-6.2-sol,standard,short_context,cache_write,2.50,million_tokens,https://developers.openai.com/api/docs/pricing.md,$2.50,2026-11-29,"Up to 272,000 total input tokens. 30-minute default rate"
+gpt-6.2-sol,standard,short_context,cache_read,0.10,million_tokens,https://developers.openai.com/api/docs/pricing.md,$0.10,2026-11-29,"Up to 272,000 total input tokens"
+gpt-6.2-sol,standard,short_context,output,10.00,million_tokens,https://developers.openai.com/api/docs/pricing.md,$10.00,2026-11-29,"Up to 272,000 total input tokens"
+gpt-6.2-sol,standard,short_context,cache_write_12h,5.00,million_tokens,https://developers.openai.com/api/docs/pricing.md,$5.00,2026-11-29,"Up to 272,000 total input tokens. 12-hour sensitivity bound only"
+gpt-6.2-sol,standard,long_context,uncached_input,4.00,million_tokens,https://developers.openai.com/api/docs/pricing.md,$4.00,2026-11-29,"Over 272,000 total input tokens"
+gpt-6.2-sol,standard,long_context,cache_write,5.00,million_tokens,https://developers.openai.com/api/docs/pricing.md,$5.00,2026-11-29,"Over 272,000 total input tokens. 30-minute default rate"
+gpt-6.2-sol,standard,long_context,cache_read,0.20,million_tokens,https://developers.openai.com/api/docs/pricing.md,$0.20,2026-11-29,"Over 272,000 total input tokens"
+gpt-6.2-sol,standard,long_context,output,15.00,million_tokens,https://developers.openai.com/api/docs/pricing.md,$15.00,2026-11-29,"Over 272,000 total input tokens"
+gpt-6.2-sol,standard,long_context,cache_write_12h,10.00,million_tokens,https://developers.openai.com/api/docs/pricing.md,$10.00,2026-11-29,"Over 272,000 total input tokens. 12-hour sensitivity bound only"
+gemini-4-neon,standard,all_context,uncached_input,3.00,million_tokens,https://aistudio.google.com/docs/pricing#gemini-4-neon,$3.00,2026-11-29,Model rate applies at medium thinking.
+gemini-4-neon,standard,all_context,cache_read,0.15,million_tokens,https://aistudio.google.com/docs/pricing#gemini-4-neon,$0.15,2026-11-29,Model rate applies at medium thinking.
+gemini-4-neon,standard,all_context,output,15.00,million_tokens,https://aistudio.google.com/docs/pricing#gemini-4-neon,$15.00,2026-11-29,Model rate applies at medium thinking.
+gemini-4-neon,standard,all_context,cache_write,,million_tokens,https://aistudio.google.com/docs/pricing#gemini-4-neon,Implicit caching only,2026-11-29,No separate per-write rate for implicit caching.
+gemini-4-hydrogen,standard,all_context,uncached_input,1.50,million_tokens,https://aistudio.google.com/docs/pricing#gemini-4-hydrogen,$1.50,2026-11-29,Model rate applies at medium thinking.
+gemini-4-hydrogen,standard,all_context,cache_read,0.075,million_tokens,https://aistudio.google.com/docs/pricing#gemini-4-hydrogen,$0.075,2026-11-29,Model rate applies at medium thinking.
+gemini-4-hydrogen,standard,all_context,output,7.50,million_tokens,https://aistudio.google.com/docs/pricing#gemini-4-hydrogen,$7.50,2026-11-29,Model rate applies at medium thinking.
+gemini-4-hydrogen,standard,all_context,cache_write,,million_tokens,https://aistudio.google.com/docs/pricing#gemini-4-hydrogen,Implicit caching only,2026-11-29,No separate per-write rate for implicit caching.
+gemini-3.8-flash,standard,all_context,uncached_input,0.75,million_tokens,https://aistudio.google.com/docs/pricing#gemini-3.8-flash,"$0.75 through December 31, 2026.",2026-11-29,Model rate applies at medium thinking.
+gemini-3.8-flash,standard,all_context,cache_read,0.075,million_tokens,https://aistudio.google.com/docs/pricing#gemini-3.8-flash,"$0.075 through December 31, 2026.",2026-11-29,Model rate applies at medium thinking.
+gemini-3.8-flash,standard,all_context,output,3.75,million_tokens,https://aistudio.google.com/docs/pricing#gemini-3.8-flash,"$3.75 through December 31, 2026.",2026-11-29,Model rate applies at medium thinking.
+gemini-3.8-flash,standard,all_context,cache_write,,million_tokens,https://aistudio.google.com/docs/pricing#gemini-3.8-flash,Context caching price,2026-11-29,No separate per-write rate for implicit caching.
+gemini-3.8-flash,standard,all_context,explicit_cache_storage,0.50,million_token_hours,https://aistudio.google.com/docs/pricing#gemini-3.8-flash,"$0.50 / 1,000,000 tokens per hour (storage price)",2026-11-29,"Through December 31, 2026. Time in explicit cache is outside the per-call token ledger."

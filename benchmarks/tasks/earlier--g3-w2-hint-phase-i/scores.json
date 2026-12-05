@@ -1,0 +1,292 @@
+{
+  "bootstrap": {
+    "level": 0.95,
+    "method": "percentile by unit",
+    "replicates": 2000,
+    "seed": 20261123
+  },
+  "metric": {
+    "direction": "higher",
+    "id": "auroc"
+  },
+  "models": {
+    "claude-haiku-5-5": {
+      "predictions_sha256": "0a3f2d523c06a6d011fb56489d081c496650ad1a81c18e35eca018b74622772f",
+      "record_minus_metadata": {
+        "bootstrap_defined": 0,
+        "interval": null,
+        "units": 0,
+        "value": null
+      },
+      "run_fingerprint": "8c98e89b36dedcf30509e65682231a9ec2251d4081af540e84739b8de451ddca",
+      "state": "completed",
+      "tool_flagged": 0,
+      "views": {
+        "metadata": {
+          "answered": 0,
+          "bootstrap_defined": 0,
+          "interval": null,
+          "parse_coverage": null,
+          "parsed": 0,
+          "sampled": 40,
+          "score_coverage": 0.0,
+          "tool_flagged": 0,
+          "units": 0,
+          "unparseable": 0,
+          "value": null
+        },
+        "record": {
+          "answered": 40,
+          "bootstrap_defined": 2000,
+          "interval": [
+            0.3939280018227387,
+            0.7443852130325814
+          ],
+          "parse_coverage": 1.0,
+          "parsed": 40,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 0,
+          "value": 0.5707070707070707
+        }
+      }
+    },
+    "claude-opus-5-5": {
+      "predictions_sha256": "1f2a530cdf3f7fab2f0c7b9bb49389979ab13e42b900b616cb20722c9c87a092",
+      "record_minus_metadata": {
+        "bootstrap_defined": 2000,
+        "interval": [
+          0.18181533378901793,
+          0.531575747888088
+        ],
+        "units": 40,
+        "value": 0.3547979797979798
+      },
+      "run_fingerprint": "7f86c6bfb37eec996c89e23273adb8ee1b0a562c96efb954d5d6595176ba141a",
+      "state": "completed",
+      "tool_flagged": 0,
+      "views": {
+        "metadata": {
+          "answered": 40,
+          "bootstrap_defined": 2000,
+          "interval": [
+            0.38244986263736264,
+            0.625
+          ],
+          "parse_coverage": 1.0,
+          "parsed": 40,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 0,
+          "value": 0.5037878787878788
+        },
+        "record": {
+          "answered": 40,
+          "bootstrap_defined": 2000,
+          "interval": [
+            0.7280689705031811,
+            0.965
+          ],
+          "parse_coverage": 1.0,
+          "parsed": 40,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 0,
+          "value": 0.8585858585858586
+        }
+      }
+    },
+    "claude-sonnet-5-5": {
+      "predictions_sha256": "020f9b7833d22d6712d345a6ca862e4796befd4226e6bc461eee2b0ab59024e2",
+      "record_minus_metadata": {
+        "bootstrap_defined": 0,
+        "interval": null,
+        "units": 0,
+        "value": null
+      },
+      "run_fingerprint": "0c718694a161e00bee6ad7819d1c0fd148289ca7e3e93d1f06da9e03e71f221e",
+      "state": "completed",
+      "tool_flagged": 0,
+      "views": {
+        "metadata": {
+          "answered": 0,
+          "bootstrap_defined": 0,
+          "interval": null,
+          "parse_coverage": null,
+          "parsed": 0,
+          "sampled": 40,
+          "score_coverage": 0.0,
+          "tool_flagged": 0,
+          "units": 0,
+          "unparseable": 0,
+          "value": null
+        },
+        "record": {
+          "answered": 40,
+          "bootstrap_defined": 2000,
+          "interval": [
+            0.6599529914529915,
+            0.9271418604806051
+          ],
+          "parse_coverage": 1.0,
+          "parsed": 40,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 0,
+          "value": 0.803030303030303
+        }
+      }
+    },
+    "gemini-4-neon": {
+      "predictions_sha256": "45bb0ec6091472233ec80c4eb8626b23b1c7d5c594332d623995cacf3c9fe005",
+      "record_minus_metadata": {
+        "bootstrap_defined": 2000,
+        "interval": [
+          0.1699699488491049,
+          0.5400025062656642
+        ],
+        "units": 40,
+        "value": 0.3585858585858587
+      },
+      "run_fingerprint": "c8a553cdc841afbf8c92459b97cec57314a66e408e618118fd0ba572898ccf2c",
+      "state": "completed",
+      "tool_flagged": 0,
+      "views": {
+        "metadata": {
+          "answered": 40,
+          "bootstrap_defined": 2000,
+          "interval": [
+            0.3671319443109051,
+            0.6496322722105969
+          ],
+          "parse_coverage": 1.0,
+          "parsed": 40,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 0,
+          "value": 0.51010101010101
+        },
+        "record": {
+          "answered": 40,
+          "bootstrap_defined": 2000,
+          "interval": [
+            0.7349962121212121,
+            0.9718670076726343
+          ],
+          "parse_coverage": 1.0,
+          "parsed": 40,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 0,
+          "value": 0.8686868686868687
+        }
+      }
+    },
+    "gpt-6.1-terra": {
+      "predictions_sha256": "c7e6822fda785585f76c7bcaacd4173913f343a4f12de065037ddef05b353220",
+      "record_minus_metadata": {
+        "bootstrap_defined": 0,
+        "interval": null,
+        "units": 0,
+        "value": null
+      },
+      "run_fingerprint": "6fa7818770ac9f1e2c31b176915631ef3d8e29e0bd1a8a6d204576da124052af",
+      "state": "completed",
+      "tool_flagged": 0,
+      "views": {
+        "metadata": {
+          "answered": 0,
+          "bootstrap_defined": 0,
+          "interval": null,
+          "parse_coverage": null,
+          "parsed": 0,
+          "sampled": 40,
+          "score_coverage": 0.0,
+          "tool_flagged": 0,
+          "units": 0,
+          "unparseable": 0,
+          "value": null
+        },
+        "record": {
+          "answered": 40,
+          "bootstrap_defined": 2000,
+          "interval": [
+            0.5894841920417367,
+            0.8771964912280702
+          ],
+          "parse_coverage": 1.0,
+          "parsed": 40,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 0,
+          "value": 0.7373737373737373
+        }
+      }
+    },
+    "gpt-6.2-sol": {
+      "predictions_sha256": "ee62919df15c444764a9eae9496c9204b56c46366f96a4f6f429f1bc9c4d2382",
+      "record_minus_metadata": {
+        "bootstrap_defined": 2000,
+        "interval": [
+          0.06258762139724305,
+          0.47863333333333336
+        ],
+        "units": 40,
+        "value": 0.273989898989899
+      },
+      "run_fingerprint": "daf2adef17a68f5eb953744c1fa15c6c9503febb4cf83245c939862d86d5295c",
+      "state": "completed",
+      "tool_flagged": 2,
+      "views": {
+        "metadata": {
+          "answered": 40,
+          "bootstrap_defined": 2000,
+          "interval": [
+            0.3646596961152882,
+            0.6810102982954545
+          ],
+          "parse_coverage": 1.0,
+          "parsed": 40,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 0,
+          "value": 0.5265151515151515
+        },
+        "record": {
+          "answered": 40,
+          "bootstrap_defined": 2000,
+          "interval": [
+            0.6553571428571429,
+            0.9212616792929293
+          ],
+          "parse_coverage": 1.0,
+          "parsed": 40,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 0,
+          "value": 0.8005050505050505
+        }
+      }
+    }
+  },
+  "task_id": "g3-w2-hint-phase-i",
+  "version": "2"
+}

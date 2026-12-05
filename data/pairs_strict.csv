@@ -1,10 +1,12 @@
 comparison,pair,test,diff_better_positive,lo,hi,units,verdict,removed_from
 generation,claude-opus-4-5 -> claude-opus-5,care-enzyme-class,0.6,0.44999999999999996,0.75,40,better,
-generation,claude-opus-4-5 -> claude-opus-5,g4-german-covid-nowcast,-98.48714285714277,-233.30920089285712,39.503419642857196,40,no difference,
+generation,claude-opus-4-5 -> claude-opus-5,chemllmbench-iupac,0.15,0.024999999999999994,0.275,40,better,
+generation,claude-opus-4-5 -> claude-opus-5,g3-w2-hint-phase-i,0.28787878787878785,0.11810825892857134,0.46224273353494627,40,better,
 generation,claude-opus-4-5 -> claude-opus-5,genomic-benchmarks-mouse-enhancers,-0.07500000000000007,-0.275,0.15000000000000002,40,no difference,
 generation,claude-opus-4-5 -> claude-opus-5,matbench-bulk-modulus,0.02001243417025252,0.0012553044093619348,0.04167654034732032,40,better,
 generation,claude-opus-4-5 -> claude-opus-5,matbench-discovery-stability,0.2857142857142857,0.0,0.5882352941176471,40,no difference,
 generation,claude-opus-4-5 -> claude-opus-5,monash-m1-yearly,-0.07285282457960873,-0.29466284425437206,0.15901084827477308,40,no difference,
+generation,claude-opus-4-5 -> claude-opus-5,w3-bh-hte-ood,0.01953125,-0.16309218750000007,0.18691493691493705,40,no difference,
 generation,claude-opus-4-5 -> claude-opus-5,w3-geo-bench-bigearthnet,0.09603184461593628,-0.01601443663239479,0.19768500477075576,40,no difference,
 generation,claude-opus-4-5 -> claude-opus-5,w3-pathmnist,0.15151467689393383,,,40,n/a,
 generation,claude-opus-4-5 -> claude-opus-5,w3-stargazer-easy,-0.05,-0.15,0.0,20,no difference,
@@ -13,11 +15,13 @@ generation,claude-opus-4-5 -> claude-opus-5,w5-neuro-bci2b,0.05555555555555555,-
 generation,claude-opus-4-5 -> claude-opus-5,w5-protein-proteinshake,0.35,0.17500000000000004,0.525,40,better,
 generation,claude-opus-4-5 -> claude-opus-5,w5-protein-stability,0.14566410892399445,0.08182976491687767,0.2110989888934253,40,better,
 generation,claude-opus-4-5 -> claude-opus-5-5,care-enzyme-class,0.7749999999999999,0.6499999999999999,0.8999999999999999,40,better,
-generation,claude-opus-4-5 -> claude-opus-5-5,g4-german-covid-nowcast,406.5875000000001,250.18946428571442,587.0035267857143,40,better,
+generation,claude-opus-4-5 -> claude-opus-5-5,chemllmbench-iupac,0.1,0.0,0.225,40,no difference,
+generation,claude-opus-4-5 -> claude-opus-5-5,g3-w2-hint-phase-i,0.23611111111111105,0.01388627819548867,0.45368646224937315,40,better,
 generation,claude-opus-4-5 -> claude-opus-5-5,genomic-benchmarks-mouse-enhancers,0.07499999999999996,-0.125,0.25,40,no difference,
 generation,claude-opus-4-5 -> claude-opus-5-5,matbench-bulk-modulus,0.031534379053476155,0.014032515415762326,0.04903624269118999,40,better,
 generation,claude-opus-4-5 -> claude-opus-5-5,matbench-discovery-stability,0.36363636363636365,0.0,0.6666666666666666,40,no difference,
 generation,claude-opus-4-5 -> claude-opus-5-5,monash-m1-yearly,0.10649728989807805,-0.0786684924948828,0.27848707856855,40,no difference,
+generation,claude-opus-4-5 -> claude-opus-5-5,w3-bh-hte-ood,0.00390625,-0.1857893264143264,0.21806250000000005,40,no difference,
 generation,claude-opus-4-5 -> claude-opus-5-5,w3-geo-bench-bigearthnet,0.19739419221878052,0.07300783023238183,0.3009661510586739,40,better,
 generation,claude-opus-4-5 -> claude-opus-5-5,w3-massspecgym,0.075,0.0,0.15062500000000012,40,no difference,
 generation,claude-opus-4-5 -> claude-opus-5-5,w3-pathmnist,0.24117473046136628,,,40,n/a,
@@ -27,11 +31,13 @@ generation,claude-opus-4-5 -> claude-opus-5-5,w5-neuro-bci2b,0.16481481481481483
 generation,claude-opus-4-5 -> claude-opus-5-5,w5-protein-proteinshake,0.35,0.17500000000000004,0.525,40,better,
 generation,claude-opus-4-5 -> claude-opus-5-5,w5-protein-stability,0.13521390697303282,0.06583714935220755,0.20495468686021662,40,better,
 generation,claude-opus-5 -> claude-opus-5-5,care-enzyme-class,0.17499999999999993,0.0,0.35,40,no difference,
-generation,claude-opus-5 -> claude-opus-5-5,g4-german-covid-nowcast,505.07464285714286,369.01575892857164,661.1276651785713,40,better,
+generation,claude-opus-5 -> claude-opus-5-5,chemllmbench-iupac,-0.04999999999999999,-0.19999999999999998,0.07500000000000001,40,no difference,
+generation,claude-opus-5 -> claude-opus-5-5,g3-w2-hint-phase-i,-0.051767676767676796,-0.16669823232323228,0.05209374999999998,40,no difference,
 generation,claude-opus-5 -> claude-opus-5-5,genomic-benchmarks-mouse-enhancers,0.15000000000000002,0.0,0.325,40,no difference,
 generation,claude-opus-5 -> claude-opus-5-5,matbench-bulk-modulus,0.01152194488322364,-0.0022112391311957303,0.02679228696674561,40,no difference,
 generation,claude-opus-5 -> claude-opus-5-5,matbench-discovery-stability,0.07792207792207795,-0.3333333333333333,0.4836898395721924,40,no difference,
 generation,claude-opus-5 -> claude-opus-5-5,monash-m1-yearly,0.17935011447768678,-0.008211120783552562,0.3583298163787656,40,no difference,
+generation,claude-opus-5 -> claude-opus-5-5,w3-bh-hte-ood,-0.015625,-0.11825396825396835,0.10809665765977451,40,no difference,
 generation,claude-opus-5 -> claude-opus-5-5,w3-geo-bench-bigearthnet,0.10136234760284424,0.04077523499727249,0.1719958908855915,40,better,
 generation,claude-opus-5 -> claude-opus-5-5,w3-pathmnist,0.08966005356743245,,,40,n/a,
 generation,claude-opus-5 -> claude-opus-5-5,w3-stargazer-easy,0.05,0.0,0.15,20,no difference,
@@ -40,11 +46,13 @@ generation,claude-opus-5 -> claude-opus-5-5,w5-neuro-bci2b,0.10925925925925926,-
 generation,claude-opus-5 -> claude-opus-5-5,w5-protein-proteinshake,0.0,0.0,0.0,40,no difference,
 generation,claude-opus-5 -> claude-opus-5-5,w5-protein-stability,-0.010450201950961635,-0.05091634617859358,0.030612214692659658,40,no difference,
 generation,gpt-5.6-sol -> gpt-6-sol,care-enzyme-class,0.02500000000000001,0.0,0.07500000000000001,40,no difference,
-generation,gpt-5.6-sol -> gpt-6-sol,g4-german-covid-nowcast,322.22607142857146,145.73710267857143,550.6757321428572,40,better,
+generation,gpt-5.6-sol -> gpt-6-sol,chemllmbench-iupac,-0.05,-0.15,0.049999999999999996,40,no difference,
+generation,gpt-5.6-sol -> gpt-6-sol,g3-w2-hint-phase-i,-0.022727272727272818,-0.10256666666666664,0.06625000000000003,40,no difference,
 generation,gpt-5.6-sol -> gpt-6-sol,genomic-benchmarks-mouse-enhancers,0.0,-0.12499999999999994,0.125,40,no difference,
 generation,gpt-5.6-sol -> gpt-6-sol,matbench-bulk-modulus,-0.020396888732517684,-0.032155195183915644,-0.010553766598400521,40,worse,
 generation,gpt-5.6-sol -> gpt-6-sol,matbench-discovery-stability,-0.09250398724082937,-0.320021978021978,0.13157972045271818,40,no difference,
 generation,gpt-5.6-sol -> gpt-6-sol,monash-m1-yearly,-0.008049484986402344,-0.28691295548879087,0.2526376100731374,40,no difference,
+generation,gpt-5.6-sol -> gpt-6-sol,w3-bh-hte-ood,0.01041666666666674,-0.13127976190476198,0.19588671875000027,40,no difference,
 generation,gpt-5.6-sol -> gpt-6-sol,w3-geo-bench-bigearthnet,-0.025006920099258423,-0.08663865625858307,0.0334553137421608,40,no difference,
 generation,gpt-5.6-sol -> gpt-6-sol,w3-massspecgym,0.0,0.0,0.0,40,no difference,
 generation,gpt-5.6-sol -> gpt-6-sol,w3-pathmnist,-0.004704927241047097,,,40,n/a,
@@ -54,11 +62,13 @@ generation,gpt-5.6-sol -> gpt-6-sol,w5-neuro-bci2b,-0.05185185185185185,-0.22222
 generation,gpt-5.6-sol -> gpt-6-sol,w5-protein-proteinshake,0.125,0.0,0.25,40,no difference,
 generation,gpt-5.6-sol -> gpt-6-sol,w5-protein-stability,-0.04073826798549429,-0.11041300419272893,0.03024081606098806,40,no difference,
 generation,gpt-5.6-sol -> gpt-6.2-sol,care-enzyme-class,0.125,0.0,0.25,40,no difference,
-generation,gpt-5.6-sol -> gpt-6.2-sol,g4-german-covid-nowcast,543.2112500000001,385.5514241071431,734.4272008928572,40,better,
+generation,gpt-5.6-sol -> gpt-6.2-sol,chemllmbench-iupac,-0.02500000000000001,-0.125,0.07500000000000001,40,no difference,
+generation,gpt-5.6-sol -> gpt-6.2-sol,g3-w2-hint-phase-i,0.02651515151515149,-0.1048593350383632,0.14802257053291526,40,no difference,
 generation,gpt-5.6-sol -> gpt-6.2-sol,genomic-benchmarks-mouse-enhancers,0.0,-0.125,0.125,40,no difference,
 generation,gpt-5.6-sol -> gpt-6.2-sol,matbench-bulk-modulus,0.012731812348018937,-0.009120574899243903,0.03329630172904676,40,no difference,
 generation,gpt-5.6-sol -> gpt-6.2-sol,matbench-discovery-stability,0.030303030303030276,-0.29411764705882354,0.3571428571428571,40,no difference,
 generation,gpt-5.6-sol -> gpt-6.2-sol,monash-m1-yearly,0.11974459011663496,-0.07454227274369946,0.3562668697793051,40,no difference,
+generation,gpt-5.6-sol -> gpt-6.2-sol,w3-bh-hte-ood,0.09375,-0.02802318295739349,0.2492730957978802,40,no difference,
 generation,gpt-5.6-sol -> gpt-6.2-sol,w3-geo-bench-bigearthnet,0.06183674931526184,-0.026722925901412963,0.14329574778676032,40,no difference,
 generation,gpt-5.6-sol -> gpt-6.2-sol,w3-massspecgym,0.05,0.0,0.15,40,no difference,
 generation,gpt-5.6-sol -> gpt-6.2-sol,w3-pathmnist,0.06898638948948543,,,40,n/a,
@@ -68,11 +78,13 @@ generation,gpt-5.6-sol -> gpt-6.2-sol,w5-neuro-bci2b,0.06666666666666667,-0.1280
 generation,gpt-5.6-sol -> gpt-6.2-sol,w5-protein-proteinshake,0.32499999999999996,0.17500000000000004,0.47500000000000003,40,better,
 generation,gpt-5.6-sol -> gpt-6.2-sol,w5-protein-stability,0.10456882634086162,0.049338328738467156,0.15842100550017185,40,better,
 generation,gpt-6-sol -> gpt-6.2-sol,care-enzyme-class,0.1,0.0,0.225,40,no difference,
-generation,gpt-6-sol -> gpt-6.2-sol,g4-german-covid-nowcast,220.9851785714286,87.34829017857149,355.07890625000005,40,better,
+generation,gpt-6-sol -> gpt-6.2-sol,chemllmbench-iupac,0.024999999999999994,-0.05,0.1,40,no difference,
+generation,gpt-6-sol -> gpt-6.2-sol,g3-w2-hint-phase-i,0.04924242424242431,-0.07000137362637357,0.17809106098579766,40,no difference,
 generation,gpt-6-sol -> gpt-6.2-sol,genomic-benchmarks-mouse-enhancers,0.0,-0.14999999999999997,0.1499999999999999,40,no difference,
 generation,gpt-6-sol -> gpt-6.2-sol,matbench-bulk-modulus,0.03312870108053662,0.020536788627938663,0.04670805544800151,40,better,
 generation,gpt-6-sol -> gpt-6.2-sol,matbench-discovery-stability,0.12280701754385964,0.0,0.3054570707070707,40,no difference,
 generation,gpt-6-sol -> gpt-6.2-sol,monash-m1-yearly,0.1277940751030373,-0.12002407070746421,0.44136966517238296,40,no difference,
+generation,gpt-6-sol -> gpt-6.2-sol,w3-bh-hte-ood,0.08333333333333326,-0.020162878787878803,0.20268241758241745,40,no difference,
 generation,gpt-6-sol -> gpt-6.2-sol,w3-geo-bench-bigearthnet,0.08684366941452026,0.005184754729270937,0.16919085085392002,40,better,
 generation,gpt-6-sol -> gpt-6.2-sol,w3-massspecgym,0.05,0.0,0.15,40,no difference,
 generation,gpt-6-sol -> gpt-6.2-sol,w3-pathmnist,0.07369131673053253,,,40,n/a,
@@ -82,25 +94,35 @@ generation,gpt-6-sol -> gpt-6.2-sol,w5-neuro-bci2b,0.11851851851851852,-0.011111
 generation,gpt-6-sol -> gpt-6.2-sol,w5-protein-proteinshake,0.19999999999999996,0.07499999999999996,0.35,40,better,
 generation,gpt-6-sol -> gpt-6.2-sol,w5-protein-stability,0.1453070943263559,0.08094909791917,0.21175190017021192,40,better,
 examples,claude-opus-5-5,care-enzyme-class,-0.02499999999999991,-0.15000000000000002,0.10000000000000009,40,no difference,
+examples,claude-opus-5-5,chemllmbench-iupac,0.425,0.275,0.575,40,better,
+examples,claude-opus-5-5,g3-w2-hint-phase-i,-0.03409090909090906,-0.1521916203552358,0.0913025095907925,40,no difference,
 examples,claude-opus-5-5,genomic-benchmarks-mouse-enhancers,-0.125,-0.32500000000000007,0.07500000000000007,40,no difference,
 examples,claude-opus-5-5,matbench-discovery-stability,0.08080808080808077,0.0,0.25,40,no difference,
+examples,claude-opus-5-5,w3-bh-hte-ood,-0.02473958333333337,-0.1225146198830408,0.06699017857142855,40,no difference,
 examples,claude-opus-5-5,w3-massspecgym,-0.025,-0.1,0.05,40,no difference,
 examples,gpt-6.2-sol,care-enzyme-class,-0.05000000000000002,-0.175,0.07499999999999998,40,no difference,
+examples,gpt-6.2-sol,chemllmbench-iupac,0.125,0.025,0.22500000000000003,40,better,
+examples,gpt-6.2-sol,g3-w2-hint-phase-i,-0.03535353535353536,-0.15915268941584731,0.08649201127819531,40,no difference,
 examples,gpt-6.2-sol,genomic-benchmarks-mouse-enhancers,0.125,-0.07500000000000007,0.32500000000000007,40,no difference,
 examples,gpt-6.2-sol,matbench-discovery-stability,0.019607843137254943,-0.2091503267973856,0.32348484848484704,40,no difference,
+examples,gpt-6.2-sol,w3-bh-hte-ood,-0.01171875,-0.1147063873626374,0.10268542199488498,40,no difference,
 examples,gpt-6.2-sol,w3-massspecgym,0.075,0.0,0.15,40,no difference,
+examples,gemini-4-neon,chemllmbench-iupac,0.07500000000000001,-0.025000000000000022,0.19999999999999996,40,no difference,
+examples,gemini-4-neon,g3-w2-hint-phase-i,-0.01388888888888895,-0.08647117794486223,0.04671717171717171,40,no difference,
 examples,gemini-4-neon,genomic-benchmarks-mouse-enhancers,0.125,-0.025000000000000022,0.275,40,no difference,
 examples,gemini-4-neon,matbench-discovery-stability,0.016666666666666663,0.0,0.06670454545454528,40,no difference,
+examples,gemini-4-neon,w3-bh-hte-ood,-0.02213541666666674,-0.07815397218670077,0.034062096086681454,40,no difference,
 examples,gemini-4-neon,w3-massspecgym,0.025,0.0,0.075,40,no difference,
 record,claude-opus-5-5,care-enzyme-class,0.7999999999999999,0.6749999999999999,0.9,40,better,exp1
-record,claude-opus-5-5,g4-german-covid-nowcast,2015.9071428571426,1726.1685714285716,2331.135803571429,40,better,exp1
+record,claude-opus-5-5,chemllmbench-iupac,0.2,0.075,0.325,40,better,exp1
+record,claude-opus-5-5,g3-w2-hint-phase-i,0.4608585858585858,0.2588361742424243,0.6466595677172469,40,better,exp1
+record,claude-opus-5-5,g4-german-covid-nowcast-revisions,1838.209642857143,1525.6755357142858,2147.3670312500003,40,better,exp1 with frozen forecast for missing values
 record,claude-opus-5-5,genomic-benchmarks-mouse-enhancers,0.17499999999999993,-0.04999999999999993,0.375,40,no difference,exp1
 record,claude-opus-5-5,matbench-bulk-modulus,0.19442563474148852,0.12769500953971993,0.2904336181623144,40,better,exp1
 record,claude-opus-5-5,matbench-discovery-stability,0.36363636363636365,0.0,0.6666666666666666,40,no difference,exp1
 record,claude-opus-5-5,monash-m1-yearly,237.7366648605998,19.369204330235352,660.3681854081442,36,better,exp1
-record,claude-opus-5-5,w10-abide-fmri-asd,0.06875000000000009,-0.12753125,0.25314826127819534,40,no difference,exp1
-record,claude-opus-5-5,w10-bonn-epilepsy-eeg,0.4,0.2,0.6,40,better,exp1
 record,claude-opus-5-5,w10-brain-tumor-mri,0.47500000000000003,0.25,0.675,40,better,exp1
+record,claude-opus-5-5,w3-bh-hte-ood,0.3229166666666667,0.10576032763532758,0.5530075549450552,40,better,exp1
 record,claude-opus-5-5,w3-geo-bench-bigearthnet,0.21862348914146423,0.09639396890997887,0.3556994661688805,40,better,removed copy
 record,claude-opus-5-5,w3-massspecgym,0.075,0.0,0.15062500000000012,40,no difference,exp1
 record,claude-opus-5-5,w3-pathmnist,0.3115344816892805,,,40,n/a,removed copy
@@ -109,22 +131,27 @@ record,claude-opus-5-5,w4-tu-next-residue,0.15,0.024999999999999994,0.3,40,bette
 record,claude-opus-5-5,w5-neuro-bci2b,0.2111111111111111,0.02222222222222223,0.38333333333333336,40,better,exp1
 record,claude-opus-5-5,w5-protein-proteinshake,0.32500000000000007,0.125,0.5,40,better,exp1
 record,claude-opus-5-5,w5-protein-stability,0.40661676879856556,0.3186565499569592,0.4922382899072846,40,better,exp1
+record,claude-opus-5-5,w6-bend,0.0,0.0,0.0,40,no difference,exp1
+record,claude-opus-5-5,w6-completerxn,0.875,0.75,0.95,40,better,exp1
 record,claude-opus-5-5,w6-eternabench,0.5136703776923447,0.46076153756732563,0.560190320232631,40,better,exp1
 record,claude-opus-5-5,w6-flusight,1.5241772737011532,0.9740847049044842,2.1539963742460118,40,better,exp1
 record,claude-opus-5-5,w6-gue,-0.140028008402801,-0.5706471126161196,0.3963933880790894,40,no difference,exp1
-record,claude-opus-5-5,w6-moleculeace-ar,-0.00388053218633444,-0.34568994516254603,0.3287930478661869,32,no difference,exp1
 record,claude-opus-5-5,w6-neuro-sleep-edf20,0.025,-0.125,0.20062500000000014,40,no difference,exp1
 record,claude-opus-5-5,w6-nmrarena,0.6,0.475,0.75,40,better,exp1
 record,claude-opus-5-5,w6-peer,0.2574450671672821,-0.11461185924708843,0.575770661653951,40,no difference,exp1
-record,claude-opus-5-5,w6-ptb-xl,0.23607893450635375,,,40,n/a,exp1
+record,claude-opus-5-5,w6-ptb-xl,0.24483536982730536,,,40,n/a,exp1
 record,claude-opus-5-5,w6-rxnmapper-v2,0.95,0.875,1.0,40,better,exp1
-record,claude-opus-5-5,w6-scgpt-hpancreas,0.75,0.625,0.875,40,better,exp1
+record,claude-opus-5-5,w6-scgpt-hpancreas-allgenes,0.625,0.474375,0.7506250000000001,40,better,exp1
 record,claude-opus-5-5,w6-tape,0.24198502591668267,0.1403560523909086,0.3539411262185953,40,better,exp1
-record,claude-opus-5-5,w6-tdc-caco2,0.24683499315789464,0.02754004869551301,0.48509582926762834,40,better,exp1
+record,claude-opus-5-5,w6-tdc-caco2,0.4709448533333335,0.26759133566666643,0.6733732923333332,15,better,exp1
+record,claude-opus-5-5,w6-trialbench,0.909845890410959,0.6359267979452056,1.122757705479452,40,better,exp1
 record,claude-opus-5-5,w8-archiveii-full,0.5288308078365637,0.43823697286988184,0.6185695457626612,40,better,exp1
 record,claude-opus-5-5,w8-bci-iv-2a,0.13624338624338625,-0.021164021164021163,0.2777777777777778,40,no difference,exp1
 record,claude-opus-5-5,w8-bernett-human-ppi,0.025000000000000022,-0.22500000000000003,0.27499999999999997,40,no difference,exp1
+record,claude-opus-5-5,w8-bprna-new,0.49891235119696703,0.4127489254818824,0.5900671479153823,40,better,exp1
+record,claude-opus-5-5,w8-bprna-ts0-macro,0.43369329346467306,0.34139759069237036,0.5278785514886007,40,better,exp1
 record,claude-opus-5-5,w8-cafa3-mfo-nk,0.3723454991524362,0.25939524432212213,0.5150139942649822,40,better,exp1
+record,claude-opus-5-5,w8-casmi-2016-cat1-resumed,0.6666666666666666,0.4444444444444444,0.8888888888888888,18,better,exp1
 record,claude-opus-5-5,w8-deepstarr-dev,0.10156773028317982,-0.2542502944768484,0.5756428010342711,40,no difference,exp1
 record,claude-opus-5-5,w8-flip-meltome-mixed,0.29000000000000004,-0.24025000000000002,0.77025,40,no difference,exp1
 record,claude-opus-5-5,w8-galaxy10-decals,0.375,0.225,0.525,40,better,exp1
@@ -133,7 +160,7 @@ record,claude-opus-5-5,w8-isic2018-task3,0.5809523809523809,,,40,n/a,exp1
 record,claude-opus-5-5,w8-jarvis-dft,0.6747319999999999,0.5141811875,0.8792323125,40,better,exp1
 record,claude-opus-5-5,w8-nine-species-yeast,0.3,0.174375,0.45,40,better,exp1
 record,claude-opus-5-5,w8-physionet-2012-mortality,0.5,0.0,0.8333333333333334,40,no difference,exp1
-record,claude-opus-5-5,w8-proteingym-substitutions,0.37300576814269315,0.16927779085040767,0.5843585703261885,39,better,exp1
+record,claude-opus-5-5,w8-proteingym-substitutions,0.42283217233698034,0.19831268120850382,0.6521715831854494,32,better,exp1
 record,claude-opus-5-5,w8-scgpt-ms,0.55,0.4,0.7,40,better,exp1
 record,claude-opus-5-5,w8-scgpt-myeloid,0.325,0.15,0.5,40,better,exp1
 record,claude-opus-5-5,w8-uci-har,0.5249999999999999,0.35,0.7,40,better,exp1
@@ -143,18 +170,18 @@ record,claude-opus-5-5,w9-medmnist-blood,0.25,0.04999999999999999,0.449999999999
 record,claude-opus-5-5,w9-medmnist-organa,0.025000000000000022,-0.07500000000000001,0.12500000000000003,40,no difference,exp1
 record,claude-opus-5-5,w9-medmnist-pneumonia,0.06533333333333335,-0.21095403115203767,0.32003333333333317,40,no difference,exp1
 record,claude-opus-5-5,w9-proteingym-clinical,0.273989898989899,0.07065831202046034,0.47476029829545446,40,better,exp1
-record,claude-opus-5-5,w9-tdc-ames,0.4153645833333333,0.23357954545454543,0.591675,40,better,exp1
-record,claude-opus-5-5,w9-tdc-herg,0.4294670846394984,0.18802759740259742,0.6726369047619046,40,better,exp1
+record,claude-opus-5-5,w9-tdc-ames,0.49007936507936506,0.2659081890331891,0.6921606334841629,32,better,exp1
 record,claude-opus-5-5,w9-tdc-lipophilicity,0.6824999999999999,0.4204999999999999,0.9355375,40,better,exp1
 record,gpt-6.2-sol,care-enzyme-class,0.2,0.09937500000000003,0.325,40,better,exp1
-record,gpt-6.2-sol,g4-german-covid-nowcast,1948.250714285714,1638.5241026785716,2266.811232142857,40,better,exp1
+record,gpt-6.2-sol,chemllmbench-iupac,0.075,0.0,0.15,40,no difference,exp1
+record,gpt-6.2-sol,g3-w2-hint-phase-i,0.23232323232323238,0.035062799043062205,0.4280392641246221,40,better,exp1
+record,gpt-6.2-sol,g4-german-covid-nowcast-revisions,2324.6451785714285,1986.530209821429,2686.6521160714283,40,better,exp1 with frozen forecast for missing values
 record,gpt-6.2-sol,genomic-benchmarks-mouse-enhancers,0.050000000000000044,-0.10000000000000003,0.20000000000000007,40,no difference,exp1
 record,gpt-6.2-sol,matbench-bulk-modulus,0.20976364978962297,0.13948646964790332,0.2915111450648046,40,better,exp1
 record,gpt-6.2-sol,matbench-discovery-stability,0.3333333333333333,0.0,0.6666666666666666,40,no difference,exp1
 record,gpt-6.2-sol,monash-m1-yearly,28.654356217478938,19.577944603545586,41.06748172951223,36,better,exp1
-record,gpt-6.2-sol,w10-abide-fmri-asd,-0.026249999999999996,-0.17672305764411028,0.13250291218637986,40,no difference,exp1
-record,gpt-6.2-sol,w10-bonn-epilepsy-eeg,0.2,-0.025000000000000022,0.42500000000000004,40,no difference,exp1
 record,gpt-6.2-sol,w10-brain-tumor-mri,0.45,0.25,0.6499999999999999,40,better,exp1
+record,gpt-6.2-sol,w3-bh-hte-ood,0.44921874999999994,0.2823983169705469,0.6124661796536798,40,better,exp1
 record,gpt-6.2-sol,w3-geo-bench-bigearthnet,0.4601770043373108,0.38042938634753226,0.5352925226092339,40,better,removed copy
 record,gpt-6.2-sol,w3-massspecgym,0.05,0.0,0.15,40,no difference,exp1
 record,gpt-6.2-sol,w3-pathmnist,0.3001161128895908,,,40,n/a,removed copy
@@ -162,6 +189,8 @@ record,gpt-6.2-sol,w3-stargazer-easy,0.1,0.0,0.25,20,no difference,exp1
 record,gpt-6.2-sol,w4-tu-next-residue,-0.05,-0.15,0.05,40,no difference,exp1
 record,gpt-6.2-sol,w5-neuro-bci2b,0.12777777777777777,-0.08888888888888888,0.35555555555555557,40,no difference,exp1
 record,gpt-6.2-sol,w5-protein-proteinshake,0.2749999999999999,0.125,0.42500000000000004,40,better,exp1
+record,gpt-6.2-sol,w6-bend,0.0,0.0,0.0,40,no difference,exp1
+record,gpt-6.2-sol,w6-completerxn,0.9,0.7993750000000001,0.975,40,better,exp1
 record,gpt-6.2-sol,w6-eternabench,0.6018259110248978,0.503509644731424,0.6962975021442823,40,better,exp1
 record,gpt-6.2-sol,w6-gue,0.05057217374241736,-0.2818113731082485,0.3578819453186416,40,no difference,exp1
 record,gpt-6.2-sol,w6-moleculeace-ar,-0.016318918373175784,-0.20850839997839019,0.18926341441924144,32,no difference,exp1
@@ -170,13 +199,17 @@ record,gpt-6.2-sol,w6-nmrarena,0.425,0.25,0.6,40,better,exp1
 record,gpt-6.2-sol,w6-peer,0.758228987455368,0.366429285868071,1.104435393959284,40,better,exp1
 record,gpt-6.2-sol,w6-ptb-xl,0.33067269468882377,,,40,n/a,exp1
 record,gpt-6.2-sol,w6-rxnmapper-v2,0.975,0.9243750000000001,1.0,40,better,exp1
-record,gpt-6.2-sol,w6-scgpt-hpancreas,0.675,0.525,0.8006250000000001,40,better,exp1
+record,gpt-6.2-sol,w6-scgpt-hpancreas-allgenes,0.725,0.6,0.8506250000000001,40,better,exp1
 record,gpt-6.2-sol,w6-tape,0.281723939335765,0.1684957542411752,0.3884613462204479,40,better,exp1
 record,gpt-6.2-sol,w6-tdc-caco2,0.11786002499999992,-0.13716753712499977,0.40062417862499994,40,no difference,exp1
+record,gpt-6.2-sol,w6-trialbench,0.8709178082191782,0.5199273116438354,1.1930936643835615,40,better,exp1
 record,gpt-6.2-sol,w8-archiveii-full,0.4713749491561078,0.3769536111222424,0.5770939344225821,40,better,exp1
 record,gpt-6.2-sol,w8-bci-iv-2a,-0.019576719576719585,-0.14920634920634923,0.1312433862433861,40,no difference,exp1
 record,gpt-6.2-sol,w8-bernett-human-ppi,0.09999999999999998,-0.025000000000000022,0.22500000000000003,40,no difference,exp1
+record,gpt-6.2-sol,w8-bprna-new,0.4607856290394804,0.35504742213945606,0.5595626661169428,40,better,exp1
+record,gpt-6.2-sol,w8-bprna-ts0-macro,0.34164553374419143,0.2194973187849789,0.4331905901397888,40,better,exp1
 record,gpt-6.2-sol,w8-cafa3-mfo-nk,0.4424550168954639,0.36747727679396824,0.5308630524945702,40,better,exp1
+record,gpt-6.2-sol,w8-casmi-2016-cat1-resumed,0.7222222222222222,0.5,0.8902777777777781,18,better,exp1
 record,gpt-6.2-sol,w8-deepstarr-dev,0.03941960398093117,-0.16149831561059402,0.2421096396832097,40,no difference,exp1
 record,gpt-6.2-sol,w8-flip-meltome-mixed,0.18,-0.14,0.5102500000000001,40,no difference,exp1
 record,gpt-6.2-sol,w8-galaxy10-decals,0.5750000000000001,0.425,0.725,40,better,exp1
@@ -198,19 +231,21 @@ record,gpt-6.2-sol,w9-tdc-ames,0.29817708333333326,0.0899935897435897,0.48491173
 record,gpt-6.2-sol,w9-tdc-herg,0.3495297805642633,0.17331034482758623,0.47180856925940423,40,better,exp1
 record,gpt-6.2-sol,w9-tdc-lipophilicity,0.4882500000000001,0.16572500000000032,0.8002625,40,better,exp1
 record,gemini-4-neon,care-enzyme-class,0.5499999999999999,0.39999999999999997,0.7,40,better,exp1
-record,gemini-4-neon,g4-german-covid-nowcast,1179.0539285714285,1028.19125,1353.772022321429,40,better,exp1
+record,gemini-4-neon,chemllmbench-iupac,0.425,0.275,0.575,40,better,exp1
+record,gemini-4-neon,g3-w2-hint-phase-i,0.3068181818181819,0.11892143542199488,0.4861137218045113,40,better,exp1
+record,gemini-4-neon,g4-german-covid-nowcast-revisions,1103.155,960.2630357142857,1252.5227678571428,40,better,exp1 with frozen forecast for missing values
 record,gemini-4-neon,genomic-benchmarks-mouse-enhancers,0.15000000000000002,-0.050000000000000044,0.35,40,no difference,exp1
 record,gemini-4-neon,matbench-bulk-modulus,0.2196166432010022,0.13932647683270652,0.3189501973949388,40,better,exp1
 record,gemini-4-neon,matbench-discovery-stability,0.25,0.0,0.5333333333333333,40,no difference,exp1
 record,gemini-4-neon,monash-m1-yearly,461.4161255783782,122.41988530400792,941.645986435838,40,better,exp1
-record,gemini-4-neon,w10-abide-fmri-asd,0.17374999999999996,-0.04135498721227621,0.38261136363636344,40,no difference,exp1
-record,gemini-4-neon,w10-bonn-epilepsy-eeg,0.425,0.25,0.6,40,better,exp1
+record,gemini-4-neon,w3-bh-hte-ood,0.12369791666666674,-0.1443587662337662,0.3391063797313798,40,no difference,exp1
 record,gemini-4-neon,w3-massspecgym,0.175,0.05,0.325,40,better,exp1
 record,gemini-4-neon,w3-stargazer-easy,0.2,0.05,0.4,20,better,exp1
 record,gemini-4-neon,w4-tu-next-residue,0.049999999999999996,-0.049999999999999996,0.15,40,no difference,exp1
 record,gemini-4-neon,w5-neuro-bci2b,0.1388888888888889,-0.07222222222222222,0.33888888888888885,40,no difference,exp1
 record,gemini-4-neon,w5-protein-proteinshake,0.35,0.17499999999999993,0.525,40,better,exp1
 record,gemini-4-neon,w5-protein-stability,0.591606409928265,0.5447386865458034,0.6379149676956716,40,better,exp1
+record,gemini-4-neon,w6-completerxn,0.925,0.825,0.9756250000000001,40,better,exp1
 record,gemini-4-neon,w6-eternabench,0.43329161031892793,0.3750412468354325,0.48913258013426203,40,better,exp1
 record,gemini-4-neon,w6-flusight,1.368203049859805,0.844284752784135,1.8756095881642383,40,better,exp1
 record,gemini-4-neon,w6-gue,-0.16012815380508713,-0.44661762647205255,0.14310215793918024,40,no difference,exp1
@@ -220,13 +255,17 @@ record,gemini-4-neon,w6-nmrarena,0.75,0.6,0.85,40,better,exp1
 record,gemini-4-neon,w6-peer,0.6883234158158302,0.31746349669992924,1.0753585211932664,40,better,exp1
 record,gemini-4-neon,w6-ptb-xl,0.3714341805148257,,,40,n/a,exp1
 record,gemini-4-neon,w6-rxnmapper-v2,0.975,0.9243750000000001,1.0,40,better,exp1
-record,gemini-4-neon,w6-scgpt-hpancreas,0.55,0.4,0.7006250000000002,40,better,exp1
+record,gemini-4-neon,w6-scgpt-hpancreas-allgenes,0.525,0.35,0.6756250000000001,40,better,exp1
 record,gemini-4-neon,w6-tape,0.3995968516029948,0.2663801309328969,0.5359775802856273,40,better,exp1
 record,gemini-4-neon,w6-tdc-caco2,0.17763211999999984,-0.005084072875000004,0.3735404709999999,40,no difference,exp1
+record,gemini-4-neon,w6-trialbench,0.9159554794520548,0.6233660102739724,1.1779375856164382,40,better,exp1
 record,gemini-4-neon,w8-archiveii-full,0.6791575622551951,0.6000255330937986,0.7716673737520551,40,better,exp1
 record,gemini-4-neon,w8-bci-iv-2a,0.06216931216931217,-0.11375661375661375,0.25925925925925924,40,no difference,exp1
 record,gemini-4-neon,w8-bernett-human-ppi,0.025000000000000022,0.0,0.07500000000000007,40,no difference,exp1
+record,gemini-4-neon,w8-bprna-new,0.6258542144879342,0.5351529620751494,0.7091356524255257,40,better,exp1
+record,gemini-4-neon,w8-bprna-ts0-macro,0.4786071488947602,0.373889653715036,0.5674625664955125,40,better,exp1
 record,gemini-4-neon,w8-cafa3-mfo-nk,0.6499390604058766,0.580476226159966,0.7085680779769828,40,better,exp1
+record,gemini-4-neon,w8-casmi-2016-cat1-resumed,0.9444444444444444,0.7777777777777778,1.0,18,better,exp1
 record,gemini-4-neon,w8-deepstarr-dev,0.07924210359897815,-0.22166382975938806,0.33671801005277785,40,no difference,exp1
 record,gemini-4-neon,w8-flip-meltome-mixed,0.62,0.19,1.00025,40,better,exp1
 record,gemini-4-neon,w8-jarvis-dft,0.7588250000000001,0.6007586625,0.918987,40,better,exp1

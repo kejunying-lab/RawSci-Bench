@@ -1,0 +1,207 @@
+{
+  "seed": 20261123,
+  "task_id": "w3-bh-hte-ood-k8",
+  "units": {
+    "u001": {
+      "meta": {},
+      "source_id": "bh-record-10461",
+      "target": "1"
+    },
+    "u002": {
+      "meta": {},
+      "source_id": "bh-record-10566",
+      "target": "1"
+    },
+    "u003": {
+      "meta": {},
+      "source_id": "bh-record-11964",
+      "target": "1"
+    },
+    "u004": {
+      "meta": {},
+      "source_id": "bh-record-12187",
+      "target": "0"
+    },
+    "u005": {
+      "meta": {},
+      "source_id": "bh-record-12424",
+      "target": "1"
+    },
+    "u006": {
+      "meta": {},
+      "source_id": "bh-record-12825",
+      "target": "1"
+    },
+    "u007": {
+      "meta": {},
+      "source_id": "bh-record-13060",
+      "target": "0"
+    },
+    "u008": {
+      "meta": {},
+      "source_id": "bh-record-13370",
+      "target": "0"
+    },
+    "u009": {
+      "meta": {},
+      "source_id": "bh-record-13793",
+      "target": "0"
+    },
+    "u010": {
+      "meta": {},
+      "source_id": "bh-record-14189",
+      "target": "0"
+    },
+    "u011": {
+      "meta": {},
+      "source_id": "bh-record-14501",
+      "target": "0"
+    },
+    "u012": {
+      "meta": {},
+      "source_id": "bh-record-14720",
+      "target": "0"
+    },
+    "u013": {
+      "meta": {},
+      "source_id": "bh-record-15869",
+      "target": "0"
+    },
+    "u014": {
+      "meta": {},
+      "source_id": "bh-record-16195",
+      "target": "0"
+    },
+    "u015": {
+      "meta": {},
+      "source_id": "bh-record-16505",
+      "target": "0"
+    },
+    "u016": {
+      "meta": {},
+      "source_id": "bh-record-18465",
+      "target": "0"
+    },
+    "u017": {
+      "meta": {},
+      "source_id": "bh-record-18758",
+      "target": "0"
+    },
+    "u018": {
+      "meta": {},
+      "source_id": "bh-record-19875",
+      "target": "0"
+    },
+    "u019": {
+      "meta": {},
+      "source_id": "bh-record-20173",
+      "target": "1"
+    },
+    "u020": {
+      "meta": {},
+      "source_id": "bh-record-20243",
+      "target": "1"
+    },
+    "u021": {
+      "meta": {},
+      "source_id": "bh-record-20341",
+      "target": "0"
+    },
+    "u022": {
+      "meta": {},
+      "source_id": "bh-record-21169",
+      "target": "0"
+    },
+    "u023": {
+      "meta": {},
+      "source_id": "bh-record-21426",
+      "target": "0"
+    },
+    "u024": {
+      "meta": {},
+      "source_id": "bh-record-22043",
+      "target": "1"
+    },
+    "u025": {
+      "meta": {},
+      "source_id": "bh-record-22270",
+      "target": "0"
+    },
+    "u026": {
+      "meta": {},
+      "source_id": "bh-record-22535",
+      "target": "1"
+    },
+    "u027": {
+      "meta": {},
+      "source_id": "bh-record-2466",
+      "target": "0"
+    },
+    "u028": {
+      "meta": {},
+      "source_id": "bh-record-5309",
+      "target": "0"
+    },
+    "u029": {
+      "meta": {},
+      "source_id": "bh-record-5634",
+      "target": "1"
+    },
+    "u030": {
+      "meta": {},
+      "source_id": "bh-record-5920",
+      "target": "0"
+    },
+    "u031": {
+      "meta": {},
+      "source_id": "bh-record-6222",
+      "target": "1"
+    },
+    "u032": {
+      "meta": {},
+      "source_id": "bh-record-6230",
+      "target": "1"
+    },
+    "u033": {
+      "meta": {},
+      "source_id": "bh-record-7340",
+      "target": "1"
+    },
+    "u034": {
+      "meta": {},
+      "source_id": "bh-record-7539",
+      "target": "1"
+    },
+    "u035": {
+      "meta": {},
+      "source_id": "bh-record-8282",
+      "target": "1"
+    },
+    "u036": {
+      "meta": {},
+      "source_id": "bh-record-8796",
+      "target": "1"
+    },
+    "u037": {
+      "meta": {},
+      "source_id": "bh-record-8961",
+      "target": "0"
+    },
+    "u038": {
+      "meta": {},
+      "source_id": "bh-record-9046",
+      "target": "0"
+    },
+    "u039": {
+      "meta": {},
+      "source_id": "bh-record-9233",
+      "target": "0"
+    },
+    "u040": {
+      "meta": {},
+      "source_id": "bh-record-9476",
+      "target": "0"
+    }
+  },
+  "version": "1"
+}

@@ -1,0 +1,101 @@
+{
+  "bars": {
+    "floor": {
+      "answers": {
+        "strategy": "constant",
+        "value": "0"
+      },
+      "kind": "Majority label from published training partition with ties resolved by lowest code",
+      "score": 0.1
+    },
+    "human": null,
+    "specialist": {
+      "locator": "Table 18(a), DINOv3 Web 7B RGB row, m-eurosat column",
+      "name": "DINOv3 Web 7B with RGB task readout",
+      "score": 0.97,
+      "snippet": "DINOv3 Web | 7B | RGB | m-eurosat 97.0%",
+      "url": "https://arxiv.org/html/2508.10104#S8.T18"
+    }
+  },
+  "comparability": "Same release, held-out partition, RGB bands and top-1 task. The reported specialist accuracy is on all 1000 held-out chips. The 40-unit fixed-seed sample has no corresponding released specialist predictions. The older Zenodo split and full multispectral results are separate protocols. Images with attribution and MIT label notices permit redistribution.",
+  "context": "The red, green and blue bands show a 640-by-640-metre area from directly above at 10 metres per pixel. The same tone mapping is applied to each band and chip.",
+  "domain": "Earth, space and physical systems",
+  "id": "w8-geobench-eurosat-rgb",
+  "metric": {
+    "direction": "higher",
+    "id": "accuracy"
+  },
+  "observations": [
+    {
+      "column": "image",
+      "describe": "The original red, green and blue bands in one 16-bit PNG.",
+      "kind": "image",
+      "name": "Satellite chip"
+    }
+  ],
+  "question": "infer",
+  "question_text": "Which land-use or land-cover class best describes this chip?",
+  "record_type": "geoscience",
+  "source": {
+    "access": "public",
+    "data_url": "https://huggingface.co/datasets/recursix/geo-bench-1.0/resolve/4ca80cf53d04bf36cb7c16fb07e9d8caa1b800d5/classification_v1.0/m-eurosat.zip",
+    "files": [
+      {
+        "path": "source/eurosat-v1.zip",
+        "sha256": "ea1d66258e7a789b24e9f7cfdf7498f3c12129f7725e4710a73547db72329804"
+      },
+      {
+        "path": "source/dinov3.html",
+        "sha256": "45fd9f029cb018c6853c1d52940e483b2074bd7006adb675a0523101e0dd50dd"
+      },
+      {
+        "path": "source/geo-converter.py",
+        "sha256": "06a97a00a40bdffbcc5b3dfe68274da523de548a7ff0056a8db00cfbad965fca"
+      },
+      {
+        "path": "source/torchgeo-eurosat.py",
+        "sha256": "434ba3d18ac98ab7cf3672aacdd77ba14e0b7a8018c9eda3cd2087fa375d1555"
+      },
+      {
+        "path": "source/torchgeo-eurosat-tutorial.html",
+        "sha256": "d31bdb88e3f263197d5e5fd6d7a2c6bc65ce90620c7d3a7dd8ace6e0cdbc4e95"
+      },
+      {
+        "path": "source/dataset-LICENSE",
+        "sha256": "16e69cf93e18163fd7fe2c5fa979cac5d4490f1f6ada81c4130e92a8ce97292c"
+      }
+    ],
+    "licence": "The images in this dataset are licensed under a CC-BY-4.0 license. The labels are licensed under a MIT license.",
+    "name": "GEO-Bench v1.0 m-EuroSAT",
+    "retrieved": "2026-11-25",
+    "url": "https://arxiv.org/html/2306.03831"
+  },
+  "split": {
+    "description": "The published GEO-Bench v1.0 m-EuroSAT default partition.",
+    "kind": "official",
+    "sample": 40,
+    "seed": 20261123,
+    "strata": "label",
+    "test_units_total": 1000
+  },
+  "target": {
+    "column": "label",
+    "labels": {
+      "0": "Annual Crop",
+      "1": "Forest",
+      "2": "Herbaceous Vegetation",
+      "3": "Highway",
+      "4": "Industrial Buildings",
+      "5": "Pasture",
+      "6": "Permanent Crop",
+      "7": "Residential Buildings",
+      "8": "River",
+      "9": "Sea or Lake"
+    },
+    "type": "label"
+  },
+  "title": "Land cover from Sentinel-2 RGB imagery",
+  "track": "direct",
+  "unit": "One 64-by-64-pixel Sentinel-2 chip",
+  "version": "1"
+}

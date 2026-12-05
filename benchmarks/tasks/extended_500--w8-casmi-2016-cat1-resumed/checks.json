@@ -1,0 +1,46 @@
+{
+  "declared_source_units": 18,
+  "floor_on_sample": 0.1111111111111111,
+  "frozen": {
+    "card.json": "9185d693e182b55d891959a979f43a007b4670be8bd230e8ebe9a68f9de3eecb",
+    "checks.json": "8542772dc33fca5968129834c60ef21bba53db79b47162c3e72ecfbd8badc9b7",
+    "grading.json": "0f0c758c0cccbdc3e1ec45c42f8be36158aeba89af82750ed4914b1b85ebff26",
+    "prompts.jsonl": "eeefb809ddf8e645fb88881e1e97b630221e41e822651c11b9a3caf8ee531a15",
+    "records.csv": "c7f62c88fbad60d28fe07086378af082071c605d9183096d88ad1049804ee1b2"
+  },
+  "grading_sha256": "0f0c758c0cccbdc3e1ec45c42f8be36158aeba89af82750ed4914b1b85ebff26",
+  "max_prompt_chars": 7033,
+  "oracle": 1.0,
+  "original": 18,
+  "prompts_sha256": "eeefb809ddf8e645fb88881e1e97b630221e41e822651c11b9a3caf8ee531a15",
+  "quotas": {
+    "all": 18
+  },
+  "recovered": null,
+  "recovered_records_sha256": null,
+  "seed": 20261123,
+  "selected": [
+    "casmi-01",
+    "casmi-02",
+    "casmi-04",
+    "casmi-05",
+    "casmi-06",
+    "casmi-07",
+    "casmi-08",
+    "casmi-09",
+    "casmi-10",
+    "casmi-11",
+    "casmi-12",
+    "casmi-13",
+    "casmi-14",
+    "casmi-15",
+    "casmi-16",
+    "casmi-17",
+    "casmi-18",
+    "casmi-19"
+  ],
+  "source_pool_units": 18,
+  "strata": null,
+  "tool_sha256": "265d01d7a53be48cc2f037c5addfa774c69b9a9cf29822e4084adb4431a68b39",
+  "units": 18
+}

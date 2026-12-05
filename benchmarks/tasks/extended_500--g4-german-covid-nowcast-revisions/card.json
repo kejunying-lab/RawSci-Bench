@@ -1,0 +1,122 @@
+{
+  "bars": {
+    "floor": {
+      "answers": {
+        "column": "frozen_quantiles",
+        "strategy": "column"
+      },
+      "kind": "Published FrozenBaseline national mean WIS"
+    },
+    "human": null,
+    "specialist": {
+      "locator": "Figure 7 top-left panel data, wis_national.csv, ILM row, score column",
+      "name": "ILM",
+      "predictions_column": "ilm_quantiles",
+      "score": 142.62904907116408,
+      "snippet": "ILM,61.07517036437751,65.05993092074556,16.493947786041012,142.62904907116408",
+      "url": "https://github.com/dwolffram/hospitalization-nowcast-hub-evaluation/blob/0081bad6deca43e19570c37dd91cd405138fab41/data/scores/wis_national.csv"
+    }
+  },
+  "comparability": "The card gives Figure 7 national WIS on all 4,591 issue-date and target-date pairs. The updated ILM submission snapshot gives 157.413492236 on all 4,591 and 148.849285714 on the 40 frozen pairs with the conversion scorer and all seven quantiles. The full-split difference is +14.784443165 WIS. The published archive of quantile losses gives 142.629049071 and 134.823750000 on these respective sets. ILM also uses confirmed-case counts and a longer delay history. The record adds the hub's dated national reporting triangle through the issue date. The 84-day window covers the longest delay reported in the experiment. The 40 sampled pairs and frozen 2022-08-08 outcomes are unchanged. The card retains the full-frame FrozenBaseline score (1572.7172729252886) and records its matched score in checks.json.",
+  "context": "The daily counts describe people in Germany whose positive COVID-19 test was registered in the seven days ending on each reference day and who were recorded as hospitalized. Counts can rise as hospitalization reports arrive. The observations give the preliminary counts for the 29 days covered by the nowcast. Day 0 is the report date. The dated revision history covers this date and the previous 84 reference dates. Each line starts with a reference date. The first count was published on that date. Each subsequent count comes from the next calendar day's release, through the report date. The last value on every line comes from the report-date release.",
+  "domain": "Earth, space and physical systems",
+  "id": "g4-german-covid-nowcast-revisions",
+  "metric": {
+    "direction": "lower",
+    "id": "crps_quantile",
+    "quantiles": [
+      0.025,
+      0.1,
+      0.25,
+      0.5,
+      0.75,
+      0.9,
+      0.975
+    ]
+  },
+  "observations": [
+    {
+      "column": "report_date",
+      "kind": "value",
+      "name": "Report date"
+    },
+    {
+      "column": "days_back",
+      "kind": "value",
+      "name": "Days back for the day of interest"
+    },
+    {
+      "columns": {
+        "count": 29,
+        "prefix": "reported_",
+        "start": 0
+      },
+      "kind": "series",
+      "name": "Preliminary seven-day counts by days back"
+    },
+    {
+      "column": "revisions",
+      "kind": "text",
+      "name": "Dated revision history"
+    }
+  ],
+  "question": "complete",
+  "question_text": "What are the requested quantiles for the eventual seven-day hospitalization count for the specified day?",
+  "record_type": "epidemiology",
+  "source": {
+    "access": "public",
+    "data_url": "https://github.com/dwolffram/hospitalization-nowcast-hub-evaluation/tree/0081bad6deca43e19570c37dd91cd405138fab41/data",
+    "files": [
+      {
+        "path": "scores.csv.gz",
+        "sha256": "b4e1e3cda1428751357e9dd27f7ab77845992a1d34f055ce63dc9d903039f1ac"
+      },
+      {
+        "path": "wis_national.csv",
+        "sha256": "78aeb28ad32c120a3f873eb5e47fff092296b98661cdcb6e7d3ba8eed0c52f37"
+      },
+      {
+        "path": "submissions_KIT-frozen_baseline.csv.gz",
+        "sha256": "161a7769bebb97ee5c650d5353650b58f55c8d9f32c8df02369d2cadc642bc73"
+      },
+      {
+        "path": "truth_2022-08-08.csv",
+        "sha256": "8c93cdbbf149c187c33396b9ff0d3c953bcef3c480a731f14930d504cb9dac24"
+      },
+      {
+        "path": "specialist-submissions_updated.csv.gz",
+        "sha256": "12dfa1996dc89555e2931ef888c9388734481a52e0da9da390608874fc711f12"
+      },
+      {
+        "path": "source/national-snapshots.csv",
+        "sha256": "8d789eaef23f12616eb131ce335b30b1de0dc4bd5d0cf0805d2f39b42fc21d93"
+      },
+      {
+        "path": "source/snapshot-origins.json",
+        "sha256": "cc714feb9224572f7b759a2dfb14e27bdea41f63d580420c07c70bb86eea43fa"
+      },
+      {
+        "path": "source/hub-readme.md",
+        "sha256": "29e29e724aed3ab7de9351a14c7b5af0af012f9e92e42ad77047a8fb8db5da54"
+      }
+    ],
+    "licence": "CC BY 4.0 (Robert Koch Institute hospitalization data)",
+    "name": "Wolffram et al. German hospitalization nowcast evaluation",
+    "retrieved": "2026-11-23",
+    "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1011394"
+  },
+  "split": {
+    "description": "The common national and all-age units in Figure 7 from issue dates 2021-11-22 through 2022-04-29 and lags 0 through 28 days. Outcomes use the 2022-08-08 revision. Rawbench draws 40 origin and reference-date pairs without replacement.",
+    "sample": 40,
+    "seed": 20261123,
+    "test_units_total": 4591
+  },
+  "target": {
+    "column": "final_count",
+    "length": 7,
+    "type": "number_list"
+  },
+  "title": "German COVID-19 hospitalization nowcasting",
+  "unit": "One day with a preliminary national hospitalization count",
+  "version": "3"
+}

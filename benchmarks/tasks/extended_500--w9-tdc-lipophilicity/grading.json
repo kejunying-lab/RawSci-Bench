@@ -1,0 +1,2007 @@
+{
+  "seed": 20261125,
+  "task_id": "w9-tdc-lipophilicity",
+  "units": {
+    "u001": {
+      "source_id": "lipophilicity_astrazeneca_0009",
+      "target": "0.83"
+    },
+    "u002": {
+      "source_id": "lipophilicity_astrazeneca_0025",
+      "target": "4.26"
+    },
+    "u003": {
+      "source_id": "lipophilicity_astrazeneca_0037",
+      "target": "4.07"
+    },
+    "u004": {
+      "source_id": "lipophilicity_astrazeneca_0044",
+      "target": "2.44"
+    },
+    "u005": {
+      "source_id": "lipophilicity_astrazeneca_0055",
+      "target": "4.1"
+    },
+    "u006": {
+      "source_id": "lipophilicity_astrazeneca_0084",
+      "target": "1.45"
+    },
+    "u007": {
+      "source_id": "lipophilicity_astrazeneca_0126",
+      "target": "2.31"
+    },
+    "u008": {
+      "source_id": "lipophilicity_astrazeneca_0181",
+      "target": "1.5"
+    },
+    "u009": {
+      "source_id": "lipophilicity_astrazeneca_0185",
+      "target": "0.4"
+    },
+    "u010": {
+      "source_id": "lipophilicity_astrazeneca_0247",
+      "target": "3.99"
+    },
+    "u011": {
+      "source_id": "lipophilicity_astrazeneca_0250",
+      "target": "4.17"
+    },
+    "u012": {
+      "source_id": "lipophilicity_astrazeneca_0283",
+      "target": "2.14"
+    },
+    "u013": {
+      "source_id": "lipophilicity_astrazeneca_0291",
+      "target": "3.25"
+    },
+    "u014": {
+      "source_id": "lipophilicity_astrazeneca_0304",
+      "target": "3.1"
+    },
+    "u015": {
+      "source_id": "lipophilicity_astrazeneca_0318",
+      "target": "3.1"
+    },
+    "u016": {
+      "source_id": "lipophilicity_astrazeneca_0322",
+      "target": "2.3"
+    },
+    "u017": {
+      "source_id": "lipophilicity_astrazeneca_0334",
+      "target": "2.51"
+    },
+    "u018": {
+      "source_id": "lipophilicity_astrazeneca_0379",
+      "target": "2.84"
+    },
+    "u019": {
+      "source_id": "lipophilicity_astrazeneca_0406",
+      "target": "2.8"
+    },
+    "u020": {
+      "source_id": "lipophilicity_astrazeneca_0445",
+      "target": "4.3"
+    },
+    "u021": {
+      "source_id": "lipophilicity_astrazeneca_0463",
+      "target": "2.83"
+    },
+    "u022": {
+      "source_id": "lipophilicity_astrazeneca_0491",
+      "target": "3.58"
+    },
+    "u023": {
+      "source_id": "lipophilicity_astrazeneca_0533",
+      "target": "-0.65"
+    },
+    "u024": {
+      "source_id": "lipophilicity_astrazeneca_0574",
+      "target": "2.0"
+    },
+    "u025": {
+      "source_id": "lipophilicity_astrazeneca_0579",
+      "target": "2.0"
+    },
+    "u026": {
+      "source_id": "lipophilicity_astrazeneca_0626",
+      "target": "2.85"
+    },
+    "u027": {
+      "source_id": "lipophilicity_astrazeneca_0632",
+      "target": "3.4"
+    },
+    "u028": {
+      "source_id": "lipophilicity_astrazeneca_0635",
+      "target": "2.85"
+    },
+    "u029": {
+      "source_id": "lipophilicity_astrazeneca_0639",
+      "target": "-0.04"
+    },
+    "u030": {
+      "source_id": "lipophilicity_astrazeneca_0649",
+      "target": "1.46"
+    },
+    "u031": {
+      "source_id": "lipophilicity_astrazeneca_0654",
+      "target": "4.27"
+    },
+    "u032": {
+      "source_id": "lipophilicity_astrazeneca_0671",
+      "target": "2.21"
+    },
+    "u033": {
+      "source_id": "lipophilicity_astrazeneca_0683",
+      "target": "4.2"
+    },
+    "u034": {
+      "source_id": "lipophilicity_astrazeneca_0684",
+      "target": "-0.48"
+    },
+    "u035": {
+      "source_id": "lipophilicity_astrazeneca_0742",
+      "target": "1.82"
+    },
+    "u036": {
+      "source_id": "lipophilicity_astrazeneca_0760",
+      "target": "3.8"
+    },
+    "u037": {
+      "source_id": "lipophilicity_astrazeneca_0769",
+      "target": "0.7"
+    },
+    "u038": {
+      "source_id": "lipophilicity_astrazeneca_0774",
+      "target": "1.25"
+    },
+    "u039": {
+      "source_id": "lipophilicity_astrazeneca_0783",
+      "target": "3.07"
+    },
+    "u040": {
+      "source_id": "lipophilicity_astrazeneca_0798",
+      "target": "3.39"
+    },
+    "u041": {
+      "source_id": "lipophilicity_astrazeneca_0005",
+      "target": "3.76"
+    },
+    "u042": {
+      "source_id": "lipophilicity_astrazeneca_0006",
+      "target": "2.59"
+    },
+    "u043": {
+      "source_id": "lipophilicity_astrazeneca_0007",
+      "target": "2.23"
+    },
+    "u044": {
+      "source_id": "lipophilicity_astrazeneca_0010",
+      "target": "0.87"
+    },
+    "u045": {
+      "source_id": "lipophilicity_astrazeneca_0011",
+      "target": "2.41"
+    },
+    "u046": {
+      "source_id": "lipophilicity_astrazeneca_0013",
+      "target": "2.13"
+    },
+    "u047": {
+      "source_id": "lipophilicity_astrazeneca_0015",
+      "target": "2.87"
+    },
+    "u048": {
+      "source_id": "lipophilicity_astrazeneca_0017",
+      "target": "1.0"
+    },
+    "u049": {
+      "source_id": "lipophilicity_astrazeneca_0018",
+      "target": "2.48"
+    },
+    "u050": {
+      "source_id": "lipophilicity_astrazeneca_0020",
+      "target": "3.6"
+    },
+    "u051": {
+      "source_id": "lipophilicity_astrazeneca_0022",
+      "target": "2.88"
+    },
+    "u052": {
+      "source_id": "lipophilicity_astrazeneca_0026",
+      "target": "-0.7"
+    },
+    "u053": {
+      "source_id": "lipophilicity_astrazeneca_0027",
+      "target": "-0.2"
+    },
+    "u054": {
+      "source_id": "lipophilicity_astrazeneca_0029",
+      "target": "0.87"
+    },
+    "u055": {
+      "source_id": "lipophilicity_astrazeneca_0031",
+      "target": "2.2"
+    },
+    "u056": {
+      "source_id": "lipophilicity_astrazeneca_0032",
+      "target": "2.0"
+    },
+    "u057": {
+      "source_id": "lipophilicity_astrazeneca_0033",
+      "target": "3.74"
+    },
+    "u058": {
+      "source_id": "lipophilicity_astrazeneca_0034",
+      "target": "3.27"
+    },
+    "u059": {
+      "source_id": "lipophilicity_astrazeneca_0038",
+      "target": "1.74"
+    },
+    "u060": {
+      "source_id": "lipophilicity_astrazeneca_0040",
+      "target": "0.84"
+    },
+    "u061": {
+      "source_id": "lipophilicity_astrazeneca_0041",
+      "target": "2.7"
+    },
+    "u062": {
+      "source_id": "lipophilicity_astrazeneca_0042",
+      "target": "2.3"
+    },
+    "u063": {
+      "source_id": "lipophilicity_astrazeneca_0043",
+      "target": "1.15"
+    },
+    "u064": {
+      "source_id": "lipophilicity_astrazeneca_0048",
+      "target": "2.02"
+    },
+    "u065": {
+      "source_id": "lipophilicity_astrazeneca_0052",
+      "target": "0.7"
+    },
+    "u066": {
+      "source_id": "lipophilicity_astrazeneca_0053",
+      "target": "3.58"
+    },
+    "u067": {
+      "source_id": "lipophilicity_astrazeneca_0054",
+      "target": "3.12"
+    },
+    "u068": {
+      "source_id": "lipophilicity_astrazeneca_0056",
+      "target": "3.68"
+    },
+    "u069": {
+      "source_id": "lipophilicity_astrazeneca_0057",
+      "target": "0.25"
+    },
+    "u070": {
+      "source_id": "lipophilicity_astrazeneca_0060",
+      "target": "2.08"
+    },
+    "u071": {
+      "source_id": "lipophilicity_astrazeneca_0061",
+      "target": "0.92"
+    },
+    "u072": {
+      "source_id": "lipophilicity_astrazeneca_0063",
+      "target": "1.9"
+    },
+    "u073": {
+      "source_id": "lipophilicity_astrazeneca_0064",
+      "target": "2.26"
+    },
+    "u074": {
+      "source_id": "lipophilicity_astrazeneca_0065",
+      "target": "2.58"
+    },
+    "u075": {
+      "source_id": "lipophilicity_astrazeneca_0066",
+      "target": "3.37"
+    },
+    "u076": {
+      "source_id": "lipophilicity_astrazeneca_0068",
+      "target": "3.05"
+    },
+    "u077": {
+      "source_id": "lipophilicity_astrazeneca_0069",
+      "target": "3.27"
+    },
+    "u078": {
+      "source_id": "lipophilicity_astrazeneca_0071",
+      "target": "3.07"
+    },
+    "u079": {
+      "source_id": "lipophilicity_astrazeneca_0072",
+      "target": "3.27"
+    },
+    "u080": {
+      "source_id": "lipophilicity_astrazeneca_0075",
+      "target": "3.3"
+    },
+    "u081": {
+      "source_id": "lipophilicity_astrazeneca_0078",
+      "target": "2.61"
+    },
+    "u082": {
+      "source_id": "lipophilicity_astrazeneca_0079",
+      "target": "3.6"
+    },
+    "u083": {
+      "source_id": "lipophilicity_astrazeneca_0080",
+      "target": "2.41"
+    },
+    "u084": {
+      "source_id": "lipophilicity_astrazeneca_0086",
+      "target": "0.9"
+    },
+    "u085": {
+      "source_id": "lipophilicity_astrazeneca_0087",
+      "target": "3.19"
+    },
+    "u086": {
+      "source_id": "lipophilicity_astrazeneca_0090",
+      "target": "3.6"
+    },
+    "u087": {
+      "source_id": "lipophilicity_astrazeneca_0092",
+      "target": "3.15"
+    },
+    "u088": {
+      "source_id": "lipophilicity_astrazeneca_0093",
+      "target": "4.2"
+    },
+    "u089": {
+      "source_id": "lipophilicity_astrazeneca_0094",
+      "target": "2.11"
+    },
+    "u090": {
+      "source_id": "lipophilicity_astrazeneca_0097",
+      "target": "2.94"
+    },
+    "u091": {
+      "source_id": "lipophilicity_astrazeneca_0098",
+      "target": "0.59"
+    },
+    "u092": {
+      "source_id": "lipophilicity_astrazeneca_0101",
+      "target": "-0.35"
+    },
+    "u093": {
+      "source_id": "lipophilicity_astrazeneca_0102",
+      "target": "-0.45"
+    },
+    "u094": {
+      "source_id": "lipophilicity_astrazeneca_0106",
+      "target": "2.63"
+    },
+    "u095": {
+      "source_id": "lipophilicity_astrazeneca_0109",
+      "target": "2.14"
+    },
+    "u096": {
+      "source_id": "lipophilicity_astrazeneca_0113",
+      "target": "0.93"
+    },
+    "u097": {
+      "source_id": "lipophilicity_astrazeneca_0114",
+      "target": "0.92"
+    },
+    "u098": {
+      "source_id": "lipophilicity_astrazeneca_0116",
+      "target": "0.36"
+    },
+    "u099": {
+      "source_id": "lipophilicity_astrazeneca_0117",
+      "target": "0.97"
+    },
+    "u100": {
+      "source_id": "lipophilicity_astrazeneca_0119",
+      "target": "1.84"
+    },
+    "u101": {
+      "source_id": "lipophilicity_astrazeneca_0123",
+      "target": "2.6"
+    },
+    "u102": {
+      "source_id": "lipophilicity_astrazeneca_0124",
+      "target": "2.07"
+    },
+    "u103": {
+      "source_id": "lipophilicity_astrazeneca_0129",
+      "target": "0.33"
+    },
+    "u104": {
+      "source_id": "lipophilicity_astrazeneca_0130",
+      "target": "1.12"
+    },
+    "u105": {
+      "source_id": "lipophilicity_astrazeneca_0131",
+      "target": "2.4"
+    },
+    "u106": {
+      "source_id": "lipophilicity_astrazeneca_0132",
+      "target": "2.5"
+    },
+    "u107": {
+      "source_id": "lipophilicity_astrazeneca_0133",
+      "target": "2.8"
+    },
+    "u108": {
+      "source_id": "lipophilicity_astrazeneca_0134",
+      "target": "3.3"
+    },
+    "u109": {
+      "source_id": "lipophilicity_astrazeneca_0135",
+      "target": "3.7"
+    },
+    "u110": {
+      "source_id": "lipophilicity_astrazeneca_0137",
+      "target": "3.1"
+    },
+    "u111": {
+      "source_id": "lipophilicity_astrazeneca_0140",
+      "target": "3.54"
+    },
+    "u112": {
+      "source_id": "lipophilicity_astrazeneca_0144",
+      "target": "2.63"
+    },
+    "u113": {
+      "source_id": "lipophilicity_astrazeneca_0145",
+      "target": "2.57"
+    },
+    "u114": {
+      "source_id": "lipophilicity_astrazeneca_0149",
+      "target": "-1.3"
+    },
+    "u115": {
+      "source_id": "lipophilicity_astrazeneca_0150",
+      "target": "4.13"
+    },
+    "u116": {
+      "source_id": "lipophilicity_astrazeneca_0152",
+      "target": "3.05"
+    },
+    "u117": {
+      "source_id": "lipophilicity_astrazeneca_0153",
+      "target": "3.47"
+    },
+    "u118": {
+      "source_id": "lipophilicity_astrazeneca_0159",
+      "target": "1.92"
+    },
+    "u119": {
+      "source_id": "lipophilicity_astrazeneca_0160",
+      "target": "1.96"
+    },
+    "u120": {
+      "source_id": "lipophilicity_astrazeneca_0161",
+      "target": "2.18"
+    },
+    "u121": {
+      "source_id": "lipophilicity_astrazeneca_0163",
+      "target": "3.6"
+    },
+    "u122": {
+      "source_id": "lipophilicity_astrazeneca_0164",
+      "target": "1.5"
+    },
+    "u123": {
+      "source_id": "lipophilicity_astrazeneca_0165",
+      "target": "-0.8"
+    },
+    "u124": {
+      "source_id": "lipophilicity_astrazeneca_0166",
+      "target": "-0.58"
+    },
+    "u125": {
+      "source_id": "lipophilicity_astrazeneca_0167",
+      "target": "1.51"
+    },
+    "u126": {
+      "source_id": "lipophilicity_astrazeneca_0169",
+      "target": "3.21"
+    },
+    "u127": {
+      "source_id": "lipophilicity_astrazeneca_0177",
+      "target": "0.7"
+    },
+    "u128": {
+      "source_id": "lipophilicity_astrazeneca_0179",
+      "target": "1.76"
+    },
+    "u129": {
+      "source_id": "lipophilicity_astrazeneca_0182",
+      "target": "3.19"
+    },
+    "u130": {
+      "source_id": "lipophilicity_astrazeneca_0183",
+      "target": "2.55"
+    },
+    "u131": {
+      "source_id": "lipophilicity_astrazeneca_0184",
+      "target": "3.3"
+    },
+    "u132": {
+      "source_id": "lipophilicity_astrazeneca_0186",
+      "target": "2.02"
+    },
+    "u133": {
+      "source_id": "lipophilicity_astrazeneca_0187",
+      "target": "3.22"
+    },
+    "u134": {
+      "source_id": "lipophilicity_astrazeneca_0189",
+      "target": "2.35"
+    },
+    "u135": {
+      "source_id": "lipophilicity_astrazeneca_0190",
+      "target": "3.24"
+    },
+    "u136": {
+      "source_id": "lipophilicity_astrazeneca_0191",
+      "target": "3.41"
+    },
+    "u137": {
+      "source_id": "lipophilicity_astrazeneca_0193",
+      "target": "1.7"
+    },
+    "u138": {
+      "source_id": "lipophilicity_astrazeneca_0194",
+      "target": "2.85"
+    },
+    "u139": {
+      "source_id": "lipophilicity_astrazeneca_0195",
+      "target": "3.36"
+    },
+    "u140": {
+      "source_id": "lipophilicity_astrazeneca_0196",
+      "target": "3.24"
+    },
+    "u141": {
+      "source_id": "lipophilicity_astrazeneca_0197",
+      "target": "1.82"
+    },
+    "u142": {
+      "source_id": "lipophilicity_astrazeneca_0199",
+      "target": "1.08"
+    },
+    "u143": {
+      "source_id": "lipophilicity_astrazeneca_0201",
+      "target": "3.23"
+    },
+    "u144": {
+      "source_id": "lipophilicity_astrazeneca_0202",
+      "target": "1.49"
+    },
+    "u145": {
+      "source_id": "lipophilicity_astrazeneca_0204",
+      "target": "2.79"
+    },
+    "u146": {
+      "source_id": "lipophilicity_astrazeneca_0205",
+      "target": "3.51"
+    },
+    "u147": {
+      "source_id": "lipophilicity_astrazeneca_0207",
+      "target": "2.1"
+    },
+    "u148": {
+      "source_id": "lipophilicity_astrazeneca_0208",
+      "target": "2.4"
+    },
+    "u149": {
+      "source_id": "lipophilicity_astrazeneca_0210",
+      "target": "0.51"
+    },
+    "u150": {
+      "source_id": "lipophilicity_astrazeneca_0211",
+      "target": "0.8"
+    },
+    "u151": {
+      "source_id": "lipophilicity_astrazeneca_0212",
+      "target": "1.83"
+    },
+    "u152": {
+      "source_id": "lipophilicity_astrazeneca_0213",
+      "target": "4.35"
+    },
+    "u153": {
+      "source_id": "lipophilicity_astrazeneca_0217",
+      "target": "3.11"
+    },
+    "u154": {
+      "source_id": "lipophilicity_astrazeneca_0219",
+      "target": "2.52"
+    },
+    "u155": {
+      "source_id": "lipophilicity_astrazeneca_0220",
+      "target": "2.5"
+    },
+    "u156": {
+      "source_id": "lipophilicity_astrazeneca_0221",
+      "target": "2.5"
+    },
+    "u157": {
+      "source_id": "lipophilicity_astrazeneca_0224",
+      "target": "3.53"
+    },
+    "u158": {
+      "source_id": "lipophilicity_astrazeneca_0228",
+      "target": "3.7"
+    },
+    "u159": {
+      "source_id": "lipophilicity_astrazeneca_0229",
+      "target": "3.9"
+    },
+    "u160": {
+      "source_id": "lipophilicity_astrazeneca_0231",
+      "target": "2.04"
+    },
+    "u161": {
+      "source_id": "lipophilicity_astrazeneca_0234",
+      "target": "2.92"
+    },
+    "u162": {
+      "source_id": "lipophilicity_astrazeneca_0235",
+      "target": "2.68"
+    },
+    "u163": {
+      "source_id": "lipophilicity_astrazeneca_0236",
+      "target": "3.97"
+    },
+    "u164": {
+      "source_id": "lipophilicity_astrazeneca_0238",
+      "target": "4.41"
+    },
+    "u165": {
+      "source_id": "lipophilicity_astrazeneca_0241",
+      "target": "1.69"
+    },
+    "u166": {
+      "source_id": "lipophilicity_astrazeneca_0245",
+      "target": "3.97"
+    },
+    "u167": {
+      "source_id": "lipophilicity_astrazeneca_0249",
+      "target": "4.06"
+    },
+    "u168": {
+      "source_id": "lipophilicity_astrazeneca_0253",
+      "target": "2.6"
+    },
+    "u169": {
+      "source_id": "lipophilicity_astrazeneca_0254",
+      "target": "3.33"
+    },
+    "u170": {
+      "source_id": "lipophilicity_astrazeneca_0255",
+      "target": "2.81"
+    },
+    "u171": {
+      "source_id": "lipophilicity_astrazeneca_0256",
+      "target": "3.8"
+    },
+    "u172": {
+      "source_id": "lipophilicity_astrazeneca_0257",
+      "target": "3.7"
+    },
+    "u173": {
+      "source_id": "lipophilicity_astrazeneca_0258",
+      "target": "3.7"
+    },
+    "u174": {
+      "source_id": "lipophilicity_astrazeneca_0259",
+      "target": "3.8"
+    },
+    "u175": {
+      "source_id": "lipophilicity_astrazeneca_0260",
+      "target": "2.4"
+    },
+    "u176": {
+      "source_id": "lipophilicity_astrazeneca_0261",
+      "target": "3.6"
+    },
+    "u177": {
+      "source_id": "lipophilicity_astrazeneca_0262",
+      "target": "2.3"
+    },
+    "u178": {
+      "source_id": "lipophilicity_astrazeneca_0263",
+      "target": "2.3"
+    },
+    "u179": {
+      "source_id": "lipophilicity_astrazeneca_0264",
+      "target": "3.4"
+    },
+    "u180": {
+      "source_id": "lipophilicity_astrazeneca_0265",
+      "target": "3.0"
+    },
+    "u181": {
+      "source_id": "lipophilicity_astrazeneca_0268",
+      "target": "3.77"
+    },
+    "u182": {
+      "source_id": "lipophilicity_astrazeneca_0269",
+      "target": "1.69"
+    },
+    "u183": {
+      "source_id": "lipophilicity_astrazeneca_0271",
+      "target": "3.4"
+    },
+    "u184": {
+      "source_id": "lipophilicity_astrazeneca_0272",
+      "target": "2.99"
+    },
+    "u185": {
+      "source_id": "lipophilicity_astrazeneca_0273",
+      "target": "2.22"
+    },
+    "u186": {
+      "source_id": "lipophilicity_astrazeneca_0278",
+      "target": "2.74"
+    },
+    "u187": {
+      "source_id": "lipophilicity_astrazeneca_0280",
+      "target": "1.7"
+    },
+    "u188": {
+      "source_id": "lipophilicity_astrazeneca_0281",
+      "target": "2.3"
+    },
+    "u189": {
+      "source_id": "lipophilicity_astrazeneca_0282",
+      "target": "2.5"
+    },
+    "u190": {
+      "source_id": "lipophilicity_astrazeneca_0285",
+      "target": "3.16"
+    },
+    "u191": {
+      "source_id": "lipophilicity_astrazeneca_0286",
+      "target": "1.9"
+    },
+    "u192": {
+      "source_id": "lipophilicity_astrazeneca_0289",
+      "target": "1.6"
+    },
+    "u193": {
+      "source_id": "lipophilicity_astrazeneca_0292",
+      "target": "3.3"
+    },
+    "u194": {
+      "source_id": "lipophilicity_astrazeneca_0293",
+      "target": "3.3"
+    },
+    "u195": {
+      "source_id": "lipophilicity_astrazeneca_0295",
+      "target": "1.0"
+    },
+    "u196": {
+      "source_id": "lipophilicity_astrazeneca_0296",
+      "target": "1.7"
+    },
+    "u197": {
+      "source_id": "lipophilicity_astrazeneca_0305",
+      "target": "3.1"
+    },
+    "u198": {
+      "source_id": "lipophilicity_astrazeneca_0306",
+      "target": "3.1"
+    },
+    "u199": {
+      "source_id": "lipophilicity_astrazeneca_0312",
+      "target": "2.0"
+    },
+    "u200": {
+      "source_id": "lipophilicity_astrazeneca_0314",
+      "target": "1.91"
+    },
+    "u201": {
+      "source_id": "lipophilicity_astrazeneca_0319",
+      "target": "3.43"
+    },
+    "u202": {
+      "source_id": "lipophilicity_astrazeneca_0320",
+      "target": "1.84"
+    },
+    "u203": {
+      "source_id": "lipophilicity_astrazeneca_0325",
+      "target": "3.4"
+    },
+    "u204": {
+      "source_id": "lipophilicity_astrazeneca_0326",
+      "target": "0.88"
+    },
+    "u205": {
+      "source_id": "lipophilicity_astrazeneca_0331",
+      "target": "-0.34"
+    },
+    "u206": {
+      "source_id": "lipophilicity_astrazeneca_0333",
+      "target": "4.3"
+    },
+    "u207": {
+      "source_id": "lipophilicity_astrazeneca_0335",
+      "target": "1.92"
+    },
+    "u208": {
+      "source_id": "lipophilicity_astrazeneca_0336",
+      "target": "2.33"
+    },
+    "u209": {
+      "source_id": "lipophilicity_astrazeneca_0337",
+      "target": "1.21"
+    },
+    "u210": {
+      "source_id": "lipophilicity_astrazeneca_0338",
+      "target": "3.0"
+    },
+    "u211": {
+      "source_id": "lipophilicity_astrazeneca_0339",
+      "target": "2.23"
+    },
+    "u212": {
+      "source_id": "lipophilicity_astrazeneca_0341",
+      "target": "2.25"
+    },
+    "u213": {
+      "source_id": "lipophilicity_astrazeneca_0343",
+      "target": "3.23"
+    },
+    "u214": {
+      "source_id": "lipophilicity_astrazeneca_0344",
+      "target": "2.78"
+    },
+    "u215": {
+      "source_id": "lipophilicity_astrazeneca_0345",
+      "target": "3.44"
+    },
+    "u216": {
+      "source_id": "lipophilicity_astrazeneca_0346",
+      "target": "0.91"
+    },
+    "u217": {
+      "source_id": "lipophilicity_astrazeneca_0347",
+      "target": "1.49"
+    },
+    "u218": {
+      "source_id": "lipophilicity_astrazeneca_0348",
+      "target": "2.23"
+    },
+    "u219": {
+      "source_id": "lipophilicity_astrazeneca_0349",
+      "target": "2.95"
+    },
+    "u220": {
+      "source_id": "lipophilicity_astrazeneca_0351",
+      "target": "2.38"
+    },
+    "u221": {
+      "source_id": "lipophilicity_astrazeneca_0352",
+      "target": "1.69"
+    },
+    "u222": {
+      "source_id": "lipophilicity_astrazeneca_0353",
+      "target": "1.18"
+    },
+    "u223": {
+      "source_id": "lipophilicity_astrazeneca_0354",
+      "target": "1.22"
+    },
+    "u224": {
+      "source_id": "lipophilicity_astrazeneca_0356",
+      "target": "-0.07"
+    },
+    "u225": {
+      "source_id": "lipophilicity_astrazeneca_0357",
+      "target": "0.4"
+    },
+    "u226": {
+      "source_id": "lipophilicity_astrazeneca_0360",
+      "target": "0.44"
+    },
+    "u227": {
+      "source_id": "lipophilicity_astrazeneca_0362",
+      "target": "0.54"
+    },
+    "u228": {
+      "source_id": "lipophilicity_astrazeneca_0364",
+      "target": "0.31"
+    },
+    "u229": {
+      "source_id": "lipophilicity_astrazeneca_0367",
+      "target": "2.13"
+    },
+    "u230": {
+      "source_id": "lipophilicity_astrazeneca_0368",
+      "target": "0.62"
+    },
+    "u231": {
+      "source_id": "lipophilicity_astrazeneca_0370",
+      "target": "3.3"
+    },
+    "u232": {
+      "source_id": "lipophilicity_astrazeneca_0373",
+      "target": "1.85"
+    },
+    "u233": {
+      "source_id": "lipophilicity_astrazeneca_0375",
+      "target": "1.74"
+    },
+    "u234": {
+      "source_id": "lipophilicity_astrazeneca_0378",
+      "target": "3.32"
+    },
+    "u235": {
+      "source_id": "lipophilicity_astrazeneca_0381",
+      "target": "3.85"
+    },
+    "u236": {
+      "source_id": "lipophilicity_astrazeneca_0383",
+      "target": "3.67"
+    },
+    "u237": {
+      "source_id": "lipophilicity_astrazeneca_0384",
+      "target": "3.2"
+    },
+    "u238": {
+      "source_id": "lipophilicity_astrazeneca_0387",
+      "target": "2.41"
+    },
+    "u239": {
+      "source_id": "lipophilicity_astrazeneca_0388",
+      "target": "2.66"
+    },
+    "u240": {
+      "source_id": "lipophilicity_astrazeneca_0391",
+      "target": "0.58"
+    },
+    "u241": {
+      "source_id": "lipophilicity_astrazeneca_0392",
+      "target": "1.99"
+    },
+    "u242": {
+      "source_id": "lipophilicity_astrazeneca_0393",
+      "target": "2.7"
+    },
+    "u243": {
+      "source_id": "lipophilicity_astrazeneca_0394",
+      "target": "3.3"
+    },
+    "u244": {
+      "source_id": "lipophilicity_astrazeneca_0396",
+      "target": "4.07"
+    },
+    "u245": {
+      "source_id": "lipophilicity_astrazeneca_0397",
+      "target": "2.95"
+    },
+    "u246": {
+      "source_id": "lipophilicity_astrazeneca_0398",
+      "target": "3.06"
+    },
+    "u247": {
+      "source_id": "lipophilicity_astrazeneca_0399",
+      "target": "3.05"
+    },
+    "u248": {
+      "source_id": "lipophilicity_astrazeneca_0400",
+      "target": "3.6"
+    },
+    "u249": {
+      "source_id": "lipophilicity_astrazeneca_0401",
+      "target": "3.05"
+    },
+    "u250": {
+      "source_id": "lipophilicity_astrazeneca_0407",
+      "target": "2.46"
+    },
+    "u251": {
+      "source_id": "lipophilicity_astrazeneca_0408",
+      "target": "1.88"
+    },
+    "u252": {
+      "source_id": "lipophilicity_astrazeneca_0409",
+      "target": "2.55"
+    },
+    "u253": {
+      "source_id": "lipophilicity_astrazeneca_0410",
+      "target": "3.97"
+    },
+    "u254": {
+      "source_id": "lipophilicity_astrazeneca_0414",
+      "target": "2.96"
+    },
+    "u255": {
+      "source_id": "lipophilicity_astrazeneca_0415",
+      "target": "2.97"
+    },
+    "u256": {
+      "source_id": "lipophilicity_astrazeneca_0416",
+      "target": "3.04"
+    },
+    "u257": {
+      "source_id": "lipophilicity_astrazeneca_0418",
+      "target": "0.69"
+    },
+    "u258": {
+      "source_id": "lipophilicity_astrazeneca_0420",
+      "target": "2.67"
+    },
+    "u259": {
+      "source_id": "lipophilicity_astrazeneca_0422",
+      "target": "3.1"
+    },
+    "u260": {
+      "source_id": "lipophilicity_astrazeneca_0423",
+      "target": "3.8"
+    },
+    "u261": {
+      "source_id": "lipophilicity_astrazeneca_0424",
+      "target": "4.0"
+    },
+    "u262": {
+      "source_id": "lipophilicity_astrazeneca_0425",
+      "target": "2.9"
+    },
+    "u263": {
+      "source_id": "lipophilicity_astrazeneca_0426",
+      "target": "2.75"
+    },
+    "u264": {
+      "source_id": "lipophilicity_astrazeneca_0427",
+      "target": "1.2"
+    },
+    "u265": {
+      "source_id": "lipophilicity_astrazeneca_0428",
+      "target": "1.75"
+    },
+    "u266": {
+      "source_id": "lipophilicity_astrazeneca_0429",
+      "target": "1.05"
+    },
+    "u267": {
+      "source_id": "lipophilicity_astrazeneca_0431",
+      "target": "4.1"
+    },
+    "u268": {
+      "source_id": "lipophilicity_astrazeneca_0432",
+      "target": "2.7"
+    },
+    "u269": {
+      "source_id": "lipophilicity_astrazeneca_0433",
+      "target": "3.13"
+    },
+    "u270": {
+      "source_id": "lipophilicity_astrazeneca_0436",
+      "target": "2.8"
+    },
+    "u271": {
+      "source_id": "lipophilicity_astrazeneca_0438",
+      "target": "-0.87"
+    },
+    "u272": {
+      "source_id": "lipophilicity_astrazeneca_0439",
+      "target": "1.13"
+    },
+    "u273": {
+      "source_id": "lipophilicity_astrazeneca_0440",
+      "target": "2.68"
+    },
+    "u274": {
+      "source_id": "lipophilicity_astrazeneca_0441",
+      "target": "1.61"
+    },
+    "u275": {
+      "source_id": "lipophilicity_astrazeneca_0443",
+      "target": "3.4"
+    },
+    "u276": {
+      "source_id": "lipophilicity_astrazeneca_0444",
+      "target": "0.91"
+    },
+    "u277": {
+      "source_id": "lipophilicity_astrazeneca_0447",
+      "target": "3.57"
+    },
+    "u278": {
+      "source_id": "lipophilicity_astrazeneca_0448",
+      "target": "2.74"
+    },
+    "u279": {
+      "source_id": "lipophilicity_astrazeneca_0449",
+      "target": "4.06"
+    },
+    "u280": {
+      "source_id": "lipophilicity_astrazeneca_0451",
+      "target": "3.0"
+    },
+    "u281": {
+      "source_id": "lipophilicity_astrazeneca_0453",
+      "target": "0.75"
+    },
+    "u282": {
+      "source_id": "lipophilicity_astrazeneca_0454",
+      "target": "2.9"
+    },
+    "u283": {
+      "source_id": "lipophilicity_astrazeneca_0455",
+      "target": "4.5"
+    },
+    "u284": {
+      "source_id": "lipophilicity_astrazeneca_0456",
+      "target": "1.1"
+    },
+    "u285": {
+      "source_id": "lipophilicity_astrazeneca_0457",
+      "target": "3.07"
+    },
+    "u286": {
+      "source_id": "lipophilicity_astrazeneca_0460",
+      "target": "2.99"
+    },
+    "u287": {
+      "source_id": "lipophilicity_astrazeneca_0462",
+      "target": "2.9"
+    },
+    "u288": {
+      "source_id": "lipophilicity_astrazeneca_0466",
+      "target": "2.43"
+    },
+    "u289": {
+      "source_id": "lipophilicity_astrazeneca_0467",
+      "target": "4.3"
+    },
+    "u290": {
+      "source_id": "lipophilicity_astrazeneca_0468",
+      "target": "2.41"
+    },
+    "u291": {
+      "source_id": "lipophilicity_astrazeneca_0469",
+      "target": "1.95"
+    },
+    "u292": {
+      "source_id": "lipophilicity_astrazeneca_0470",
+      "target": "3.22"
+    },
+    "u293": {
+      "source_id": "lipophilicity_astrazeneca_0471",
+      "target": "3.17"
+    },
+    "u294": {
+      "source_id": "lipophilicity_astrazeneca_0472",
+      "target": "4.36"
+    },
+    "u295": {
+      "source_id": "lipophilicity_astrazeneca_0473",
+      "target": "1.22"
+    },
+    "u296": {
+      "source_id": "lipophilicity_astrazeneca_0474",
+      "target": "2.5"
+    },
+    "u297": {
+      "source_id": "lipophilicity_astrazeneca_0475",
+      "target": "1.5"
+    },
+    "u298": {
+      "source_id": "lipophilicity_astrazeneca_0476",
+      "target": "0.76"
+    },
+    "u299": {
+      "source_id": "lipophilicity_astrazeneca_0482",
+      "target": "0.5"
+    },
+    "u300": {
+      "source_id": "lipophilicity_astrazeneca_0484",
+      "target": "2.9"
+    },
+    "u301": {
+      "source_id": "lipophilicity_astrazeneca_0488",
+      "target": "4.0"
+    },
+    "u302": {
+      "source_id": "lipophilicity_astrazeneca_0493",
+      "target": "3.2"
+    },
+    "u303": {
+      "source_id": "lipophilicity_astrazeneca_0494",
+      "target": "1.14"
+    },
+    "u304": {
+      "source_id": "lipophilicity_astrazeneca_0495",
+      "target": "3.4"
+    },
+    "u305": {
+      "source_id": "lipophilicity_astrazeneca_0499",
+      "target": "1.2"
+    },
+    "u306": {
+      "source_id": "lipophilicity_astrazeneca_0500",
+      "target": "2.7"
+    },
+    "u307": {
+      "source_id": "lipophilicity_astrazeneca_0502",
+      "target": "1.7"
+    },
+    "u308": {
+      "source_id": "lipophilicity_astrazeneca_0506",
+      "target": "1.0"
+    },
+    "u309": {
+      "source_id": "lipophilicity_astrazeneca_0507",
+      "target": "1.53"
+    },
+    "u310": {
+      "source_id": "lipophilicity_astrazeneca_0509",
+      "target": "0.06"
+    },
+    "u311": {
+      "source_id": "lipophilicity_astrazeneca_0510",
+      "target": "-0.98"
+    },
+    "u312": {
+      "source_id": "lipophilicity_astrazeneca_0511",
+      "target": "2.59"
+    },
+    "u313": {
+      "source_id": "lipophilicity_astrazeneca_0513",
+      "target": "4.2"
+    },
+    "u314": {
+      "source_id": "lipophilicity_astrazeneca_0514",
+      "target": "3.0"
+    },
+    "u315": {
+      "source_id": "lipophilicity_astrazeneca_0515",
+      "target": "2.86"
+    },
+    "u316": {
+      "source_id": "lipophilicity_astrazeneca_0518",
+      "target": "4.3"
+    },
+    "u317": {
+      "source_id": "lipophilicity_astrazeneca_0519",
+      "target": "3.53"
+    },
+    "u318": {
+      "source_id": "lipophilicity_astrazeneca_0520",
+      "target": "1.68"
+    },
+    "u319": {
+      "source_id": "lipophilicity_astrazeneca_0522",
+      "target": "2.0"
+    },
+    "u320": {
+      "source_id": "lipophilicity_astrazeneca_0524",
+      "target": "2.31"
+    },
+    "u321": {
+      "source_id": "lipophilicity_astrazeneca_0525",
+      "target": "3.4"
+    },
+    "u322": {
+      "source_id": "lipophilicity_astrazeneca_0526",
+      "target": "1.46"
+    },
+    "u323": {
+      "source_id": "lipophilicity_astrazeneca_0527",
+      "target": "2.9"
+    },
+    "u324": {
+      "source_id": "lipophilicity_astrazeneca_0530",
+      "target": "4.2"
+    },
+    "u325": {
+      "source_id": "lipophilicity_astrazeneca_0536",
+      "target": "3.3"
+    },
+    "u326": {
+      "source_id": "lipophilicity_astrazeneca_0537",
+      "target": "1.1"
+    },
+    "u327": {
+      "source_id": "lipophilicity_astrazeneca_0538",
+      "target": "1.86"
+    },
+    "u328": {
+      "source_id": "lipophilicity_astrazeneca_0540",
+      "target": "2.8"
+    },
+    "u329": {
+      "source_id": "lipophilicity_astrazeneca_0543",
+      "target": "1.47"
+    },
+    "u330": {
+      "source_id": "lipophilicity_astrazeneca_0545",
+      "target": "2.69"
+    },
+    "u331": {
+      "source_id": "lipophilicity_astrazeneca_0546",
+      "target": "3.86"
+    },
+    "u332": {
+      "source_id": "lipophilicity_astrazeneca_0549",
+      "target": "2.11"
+    },
+    "u333": {
+      "source_id": "lipophilicity_astrazeneca_0550",
+      "target": "2.7"
+    },
+    "u334": {
+      "source_id": "lipophilicity_astrazeneca_0551",
+      "target": "-0.98"
+    },
+    "u335": {
+      "source_id": "lipophilicity_astrazeneca_0556",
+      "target": "0.29"
+    },
+    "u336": {
+      "source_id": "lipophilicity_astrazeneca_0557",
+      "target": "2.41"
+    },
+    "u337": {
+      "source_id": "lipophilicity_astrazeneca_0560",
+      "target": "2.08"
+    },
+    "u338": {
+      "source_id": "lipophilicity_astrazeneca_0562",
+      "target": "2.21"
+    },
+    "u339": {
+      "source_id": "lipophilicity_astrazeneca_0564",
+      "target": "1.29"
+    },
+    "u340": {
+      "source_id": "lipophilicity_astrazeneca_0565",
+      "target": "2.58"
+    },
+    "u341": {
+      "source_id": "lipophilicity_astrazeneca_0566",
+      "target": "2.15"
+    },
+    "u342": {
+      "source_id": "lipophilicity_astrazeneca_0567",
+      "target": "4.14"
+    },
+    "u343": {
+      "source_id": "lipophilicity_astrazeneca_0572",
+      "target": "2.32"
+    },
+    "u344": {
+      "source_id": "lipophilicity_astrazeneca_0573",
+      "target": "1.69"
+    },
+    "u345": {
+      "source_id": "lipophilicity_astrazeneca_0575",
+      "target": "1.67"
+    },
+    "u346": {
+      "source_id": "lipophilicity_astrazeneca_0576",
+      "target": "2.3"
+    },
+    "u347": {
+      "source_id": "lipophilicity_astrazeneca_0584",
+      "target": "1.68"
+    },
+    "u348": {
+      "source_id": "lipophilicity_astrazeneca_0585",
+      "target": "3.1"
+    },
+    "u349": {
+      "source_id": "lipophilicity_astrazeneca_0587",
+      "target": "2.21"
+    },
+    "u350": {
+      "source_id": "lipophilicity_astrazeneca_0589",
+      "target": "3.8"
+    },
+    "u351": {
+      "source_id": "lipophilicity_astrazeneca_0590",
+      "target": "0.63"
+    },
+    "u352": {
+      "source_id": "lipophilicity_astrazeneca_0591",
+      "target": "3.65"
+    },
+    "u353": {
+      "source_id": "lipophilicity_astrazeneca_0592",
+      "target": "2.59"
+    },
+    "u354": {
+      "source_id": "lipophilicity_astrazeneca_0596",
+      "target": "1.54"
+    },
+    "u355": {
+      "source_id": "lipophilicity_astrazeneca_0597",
+      "target": "4.13"
+    },
+    "u356": {
+      "source_id": "lipophilicity_astrazeneca_0599",
+      "target": "3.88"
+    },
+    "u357": {
+      "source_id": "lipophilicity_astrazeneca_0602",
+      "target": "3.31"
+    },
+    "u358": {
+      "source_id": "lipophilicity_astrazeneca_0604",
+      "target": "3.18"
+    },
+    "u359": {
+      "source_id": "lipophilicity_astrazeneca_0607",
+      "target": "2.28"
+    },
+    "u360": {
+      "source_id": "lipophilicity_astrazeneca_0608",
+      "target": "0.36"
+    },
+    "u361": {
+      "source_id": "lipophilicity_astrazeneca_0609",
+      "target": "4.24"
+    },
+    "u362": {
+      "source_id": "lipophilicity_astrazeneca_0610",
+      "target": "2.7"
+    },
+    "u363": {
+      "source_id": "lipophilicity_astrazeneca_0611",
+      "target": "4.19"
+    },
+    "u364": {
+      "source_id": "lipophilicity_astrazeneca_0612",
+      "target": "3.1"
+    },
+    "u365": {
+      "source_id": "lipophilicity_astrazeneca_0613",
+      "target": "2.91"
+    },
+    "u366": {
+      "source_id": "lipophilicity_astrazeneca_0614",
+      "target": "3.5"
+    },
+    "u367": {
+      "source_id": "lipophilicity_astrazeneca_0615",
+      "target": "3.41"
+    },
+    "u368": {
+      "source_id": "lipophilicity_astrazeneca_0616",
+      "target": "0.57"
+    },
+    "u369": {
+      "source_id": "lipophilicity_astrazeneca_0617",
+      "target": "3.2"
+    },
+    "u370": {
+      "source_id": "lipophilicity_astrazeneca_0618",
+      "target": "3.85"
+    },
+    "u371": {
+      "source_id": "lipophilicity_astrazeneca_0619",
+      "target": "3.83"
+    },
+    "u372": {
+      "source_id": "lipophilicity_astrazeneca_0620",
+      "target": "-0.2"
+    },
+    "u373": {
+      "source_id": "lipophilicity_astrazeneca_0623",
+      "target": "1.3"
+    },
+    "u374": {
+      "source_id": "lipophilicity_astrazeneca_0624",
+      "target": "0.6"
+    },
+    "u375": {
+      "source_id": "lipophilicity_astrazeneca_0627",
+      "target": "2.61"
+    },
+    "u376": {
+      "source_id": "lipophilicity_astrazeneca_0629",
+      "target": "2.18"
+    },
+    "u377": {
+      "source_id": "lipophilicity_astrazeneca_0630",
+      "target": "3.75"
+    },
+    "u378": {
+      "source_id": "lipophilicity_astrazeneca_0631",
+      "target": "3.8"
+    },
+    "u379": {
+      "source_id": "lipophilicity_astrazeneca_0633",
+      "target": "2.99"
+    },
+    "u380": {
+      "source_id": "lipophilicity_astrazeneca_0636",
+      "target": "2.59"
+    },
+    "u381": {
+      "source_id": "lipophilicity_astrazeneca_0637",
+      "target": "0.2"
+    },
+    "u382": {
+      "source_id": "lipophilicity_astrazeneca_0638",
+      "target": "-0.27"
+    },
+    "u383": {
+      "source_id": "lipophilicity_astrazeneca_0640",
+      "target": "3.1"
+    },
+    "u384": {
+      "source_id": "lipophilicity_astrazeneca_0642",
+      "target": "3.57"
+    },
+    "u385": {
+      "source_id": "lipophilicity_astrazeneca_0643",
+      "target": "2.8"
+    },
+    "u386": {
+      "source_id": "lipophilicity_astrazeneca_0645",
+      "target": "1.58"
+    },
+    "u387": {
+      "source_id": "lipophilicity_astrazeneca_0646",
+      "target": "1.3"
+    },
+    "u388": {
+      "source_id": "lipophilicity_astrazeneca_0647",
+      "target": "1.0"
+    },
+    "u389": {
+      "source_id": "lipophilicity_astrazeneca_0650",
+      "target": "4.23"
+    },
+    "u390": {
+      "source_id": "lipophilicity_astrazeneca_0652",
+      "target": "2.1"
+    },
+    "u391": {
+      "source_id": "lipophilicity_astrazeneca_0653",
+      "target": "1.0"
+    },
+    "u392": {
+      "source_id": "lipophilicity_astrazeneca_0655",
+      "target": "3.0"
+    },
+    "u393": {
+      "source_id": "lipophilicity_astrazeneca_0656",
+      "target": "3.33"
+    },
+    "u394": {
+      "source_id": "lipophilicity_astrazeneca_0657",
+      "target": "3.67"
+    },
+    "u395": {
+      "source_id": "lipophilicity_astrazeneca_0658",
+      "target": "4.13"
+    },
+    "u396": {
+      "source_id": "lipophilicity_astrazeneca_0660",
+      "target": "3.96"
+    },
+    "u397": {
+      "source_id": "lipophilicity_astrazeneca_0661",
+      "target": "4.34"
+    },
+    "u398": {
+      "source_id": "lipophilicity_astrazeneca_0662",
+      "target": "2.71"
+    },
+    "u399": {
+      "source_id": "lipophilicity_astrazeneca_0663",
+      "target": "3.97"
+    },
+    "u400": {
+      "source_id": "lipophilicity_astrazeneca_0664",
+      "target": "2.5"
+    },
+    "u401": {
+      "source_id": "lipophilicity_astrazeneca_0665",
+      "target": "4.12"
+    },
+    "u402": {
+      "source_id": "lipophilicity_astrazeneca_0666",
+      "target": "2.34"
+    },
+    "u403": {
+      "source_id": "lipophilicity_astrazeneca_0667",
+      "target": "2.3"
+    },
+    "u404": {
+      "source_id": "lipophilicity_astrazeneca_0668",
+      "target": "0.84"
+    },
+    "u405": {
+      "source_id": "lipophilicity_astrazeneca_0669",
+      "target": "1.13"
+    },
+    "u406": {
+      "source_id": "lipophilicity_astrazeneca_0670",
+      "target": "3.69"
+    },
+    "u407": {
+      "source_id": "lipophilicity_astrazeneca_0672",
+      "target": "3.02"
+    },
+    "u408": {
+      "source_id": "lipophilicity_astrazeneca_0675",
+      "target": "0.77"
+    },
+    "u409": {
+      "source_id": "lipophilicity_astrazeneca_0676",
+      "target": "0.54"
+    },
+    "u410": {
+      "source_id": "lipophilicity_astrazeneca_0677",
+      "target": "1.78"
+    },
+    "u411": {
+      "source_id": "lipophilicity_astrazeneca_0680",
+      "target": "3.5"
+    },
+    "u412": {
+      "source_id": "lipophilicity_astrazeneca_0681",
+      "target": "0.6"
+    },
+    "u413": {
+      "source_id": "lipophilicity_astrazeneca_0682",
+      "target": "3.2"
+    },
+    "u414": {
+      "source_id": "lipophilicity_astrazeneca_0688",
+      "target": "2.96"
+    },
+    "u415": {
+      "source_id": "lipophilicity_astrazeneca_0689",
+      "target": "3.3"
+    },
+    "u416": {
+      "source_id": "lipophilicity_astrazeneca_0690",
+      "target": "1.5"
+    },
+    "u417": {
+      "source_id": "lipophilicity_astrazeneca_0693",
+      "target": "1.7"
+    },
+    "u418": {
+      "source_id": "lipophilicity_astrazeneca_0694",
+      "target": "1.5"
+    },
+    "u419": {
+      "source_id": "lipophilicity_astrazeneca_0695",
+      "target": "3.03"
+    },
+    "u420": {
+      "source_id": "lipophilicity_astrazeneca_0696",
+      "target": "4.1"
+    },
+    "u421": {
+      "source_id": "lipophilicity_astrazeneca_0701",
+      "target": "3.2"
+    },
+    "u422": {
+      "source_id": "lipophilicity_astrazeneca_0704",
+      "target": "2.66"
+    },
+    "u423": {
+      "source_id": "lipophilicity_astrazeneca_0705",
+      "target": "3.0"
+    },
+    "u424": {
+      "source_id": "lipophilicity_astrazeneca_0707",
+      "target": "3.59"
+    },
+    "u425": {
+      "source_id": "lipophilicity_astrazeneca_0708",
+      "target": "3.37"
+    },
+    "u426": {
+      "source_id": "lipophilicity_astrazeneca_0709",
+      "target": "0.47"
+    },
+    "u427": {
+      "source_id": "lipophilicity_astrazeneca_0711",
+      "target": "3.2"
+    },
+    "u428": {
+      "source_id": "lipophilicity_astrazeneca_0712",
+      "target": "4.1"
+    },
+    "u429": {
+      "source_id": "lipophilicity_astrazeneca_0713",
+      "target": "2.36"
+    },
+    "u430": {
+      "source_id": "lipophilicity_astrazeneca_0715",
+      "target": "1.8"
+    },
+    "u431": {
+      "source_id": "lipophilicity_astrazeneca_0716",
+      "target": "1.8"
+    },
+    "u432": {
+      "source_id": "lipophilicity_astrazeneca_0717",
+      "target": "-0.4"
+    },
+    "u433": {
+      "source_id": "lipophilicity_astrazeneca_0718",
+      "target": "2.86"
+    },
+    "u434": {
+      "source_id": "lipophilicity_astrazeneca_0720",
+      "target": "2.19"
+    },
+    "u435": {
+      "source_id": "lipophilicity_astrazeneca_0722",
+      "target": "3.31"
+    },
+    "u436": {
+      "source_id": "lipophilicity_astrazeneca_0723",
+      "target": "2.52"
+    },
+    "u437": {
+      "source_id": "lipophilicity_astrazeneca_0724",
+      "target": "2.15"
+    },
+    "u438": {
+      "source_id": "lipophilicity_astrazeneca_0726",
+      "target": "1.69"
+    },
+    "u439": {
+      "source_id": "lipophilicity_astrazeneca_0727",
+      "target": "2.57"
+    },
+    "u440": {
+      "source_id": "lipophilicity_astrazeneca_0728",
+      "target": "-0.84"
+    },
+    "u441": {
+      "source_id": "lipophilicity_astrazeneca_0734",
+      "target": "-1.01"
+    },
+    "u442": {
+      "source_id": "lipophilicity_astrazeneca_0739",
+      "target": "1.97"
+    },
+    "u443": {
+      "source_id": "lipophilicity_astrazeneca_0740",
+      "target": "2.01"
+    },
+    "u444": {
+      "source_id": "lipophilicity_astrazeneca_0744",
+      "target": "2.94"
+    },
+    "u445": {
+      "source_id": "lipophilicity_astrazeneca_0746",
+      "target": "3.72"
+    },
+    "u446": {
+      "source_id": "lipophilicity_astrazeneca_0747",
+      "target": "0.92"
+    },
+    "u447": {
+      "source_id": "lipophilicity_astrazeneca_0748",
+      "target": "2.99"
+    },
+    "u448": {
+      "source_id": "lipophilicity_astrazeneca_0749",
+      "target": "3.12"
+    },
+    "u449": {
+      "source_id": "lipophilicity_astrazeneca_0751",
+      "target": "2.87"
+    },
+    "u450": {
+      "source_id": "lipophilicity_astrazeneca_0752",
+      "target": "3.9"
+    },
+    "u451": {
+      "source_id": "lipophilicity_astrazeneca_0753",
+      "target": "3.37"
+    },
+    "u452": {
+      "source_id": "lipophilicity_astrazeneca_0754",
+      "target": "3.12"
+    },
+    "u453": {
+      "source_id": "lipophilicity_astrazeneca_0756",
+      "target": "3.27"
+    },
+    "u454": {
+      "source_id": "lipophilicity_astrazeneca_0757",
+      "target": "2.5"
+    },
+    "u455": {
+      "source_id": "lipophilicity_astrazeneca_0759",
+      "target": "3.29"
+    },
+    "u456": {
+      "source_id": "lipophilicity_astrazeneca_0761",
+      "target": "4.2"
+    },
+    "u457": {
+      "source_id": "lipophilicity_astrazeneca_0762",
+      "target": "4.5"
+    },
+    "u458": {
+      "source_id": "lipophilicity_astrazeneca_0764",
+      "target": "2.94"
+    },
+    "u459": {
+      "source_id": "lipophilicity_astrazeneca_0765",
+      "target": "-1.42"
+    },
+    "u460": {
+      "source_id": "lipophilicity_astrazeneca_0768",
+      "target": "0.59"
+    },
+    "u461": {
+      "source_id": "lipophilicity_astrazeneca_0771",
+      "target": "0.4"
+    },
+    "u462": {
+      "source_id": "lipophilicity_astrazeneca_0772",
+      "target": "3.5"
+    },
+    "u463": {
+      "source_id": "lipophilicity_astrazeneca_0773",
+      "target": "3.54"
+    },
+    "u464": {
+      "source_id": "lipophilicity_astrazeneca_0775",
+      "target": "1.26"
+    },
+    "u465": {
+      "source_id": "lipophilicity_astrazeneca_0776",
+      "target": "2.01"
+    },
+    "u466": {
+      "source_id": "lipophilicity_astrazeneca_0778",
+      "target": "3.7"
+    },
+    "u467": {
+      "source_id": "lipophilicity_astrazeneca_0780",
+      "target": "3.6"
+    },
+    "u468": {
+      "source_id": "lipophilicity_astrazeneca_0784",
+      "target": "0.74"
+    },
+    "u469": {
+      "source_id": "lipophilicity_astrazeneca_0785",
+      "target": "1.6"
+    },
+    "u470": {
+      "source_id": "lipophilicity_astrazeneca_0786",
+      "target": "3.7"
+    },
+    "u471": {
+      "source_id": "lipophilicity_astrazeneca_0788",
+      "target": "0.06"
+    },
+    "u472": {
+      "source_id": "lipophilicity_astrazeneca_0790",
+      "target": "2.22"
+    },
+    "u473": {
+      "source_id": "lipophilicity_astrazeneca_0791",
+      "target": "2.06"
+    },
+    "u474": {
+      "source_id": "lipophilicity_astrazeneca_0792",
+      "target": "2.38"
+    },
+    "u475": {
+      "source_id": "lipophilicity_astrazeneca_0796",
+      "target": "4.09"
+    },
+    "u476": {
+      "source_id": "lipophilicity_astrazeneca_0800",
+      "target": "2.86"
+    },
+    "u477": {
+      "source_id": "lipophilicity_astrazeneca_0801",
+      "target": "3.21"
+    },
+    "u478": {
+      "source_id": "lipophilicity_astrazeneca_0802",
+      "target": "3.12"
+    },
+    "u479": {
+      "source_id": "lipophilicity_astrazeneca_0803",
+      "target": "3.32"
+    },
+    "u480": {
+      "source_id": "lipophilicity_astrazeneca_0804",
+      "target": "3.36"
+    },
+    "u481": {
+      "source_id": "lipophilicity_astrazeneca_0805",
+      "target": "1.52"
+    },
+    "u482": {
+      "source_id": "lipophilicity_astrazeneca_0806",
+      "target": "1.6"
+    },
+    "u483": {
+      "source_id": "lipophilicity_astrazeneca_0807",
+      "target": "4.49"
+    },
+    "u484": {
+      "source_id": "lipophilicity_astrazeneca_0808",
+      "target": "0.89"
+    },
+    "u485": {
+      "source_id": "lipophilicity_astrazeneca_0809",
+      "target": "1.74"
+    },
+    "u486": {
+      "source_id": "lipophilicity_astrazeneca_0811",
+      "target": "2.62"
+    },
+    "u487": {
+      "source_id": "lipophilicity_astrazeneca_0812",
+      "target": "2.2"
+    },
+    "u488": {
+      "source_id": "lipophilicity_astrazeneca_0814",
+      "target": "2.59"
+    },
+    "u489": {
+      "source_id": "lipophilicity_astrazeneca_0820",
+      "target": "1.5"
+    },
+    "u490": {
+      "source_id": "lipophilicity_astrazeneca_0821",
+      "target": "2.0"
+    },
+    "u491": {
+      "source_id": "lipophilicity_astrazeneca_0823",
+      "target": "2.94"
+    },
+    "u492": {
+      "source_id": "lipophilicity_astrazeneca_0825",
+      "target": "0.7"
+    },
+    "u493": {
+      "source_id": "lipophilicity_astrazeneca_0829",
+      "target": "-0.05"
+    },
+    "u494": {
+      "source_id": "lipophilicity_astrazeneca_0831",
+      "target": "3.4"
+    },
+    "u495": {
+      "source_id": "lipophilicity_astrazeneca_0832",
+      "target": "2.03"
+    },
+    "u496": {
+      "source_id": "lipophilicity_astrazeneca_0833",
+      "target": "2.9"
+    },
+    "u497": {
+      "source_id": "lipophilicity_astrazeneca_0834",
+      "target": "3.42"
+    },
+    "u498": {
+      "source_id": "lipophilicity_astrazeneca_0836",
+      "target": "3.37"
+    },
+    "u499": {
+      "source_id": "lipophilicity_astrazeneca_0837",
+      "target": "2.23"
+    },
+    "u500": {
+      "source_id": "lipophilicity_astrazeneca_0838",
+      "target": "3.09"
+    }
+  },
+  "version": "1"
+}

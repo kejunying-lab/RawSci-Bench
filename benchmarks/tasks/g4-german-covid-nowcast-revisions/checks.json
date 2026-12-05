@@ -1,0 +1,131 @@
+{
+  "allow_missing_specialist": false,
+  "card_sha256": "ee09204713ee7eaf0f4bc5fa8b1b8164ac714219abfb98bb15f34b6a5ce0c02d",
+  "floor": {
+    "score": 1800.25
+  },
+  "gates": {
+    "floor": {
+      "status": "pass"
+    },
+    "no_identifiers": {
+      "status": "pass"
+    },
+    "no_labelled_target": {
+      "status": "pass"
+    },
+    "no_scoring_columns": {
+      "status": "pass"
+    },
+    "observation_roundtrip": {
+      "status": "pass"
+    },
+    "records": {
+      "status": "pass"
+    },
+    "schema": {
+      "status": "pass"
+    },
+    "source_sha256": {
+      "status": "pass"
+    },
+    "specialist_evidence": {
+      "status": "pass"
+    },
+    "target_not_observed": {
+      "status": "pass"
+    },
+    "token_budget": {
+      "status": "pass"
+    }
+  },
+  "grading_sha256": "d76264828e98c3c876143dc8c0747cf6db8cb5a71570d8ea662a45db1c7475fc",
+  "max_estimated_tokens": 6178.571,
+  "prompts_sha256": "0b7196091031f4a27d12e983575656187a73310af1cf3c0adde4e27af88c0ad0",
+  "records_sha256": "b4a01e4f04854c8f39842ba983b0e0d070ccf630519b51da84ac7f78b465af6e",
+  "seed": 20261123,
+  "source_files": [
+    {
+      "path": "scores.csv.gz",
+      "sha256": "b4e1e3cda1428751357e9dd27f7ab77845992a1d34f055ce63dc9d903039f1ac"
+    },
+    {
+      "path": "wis_national.csv",
+      "sha256": "78aeb28ad32c120a3f873eb5e47fff092296b98661cdcb6e7d3ba8eed0c52f37"
+    },
+    {
+      "path": "submissions_KIT-frozen_baseline.csv.gz",
+      "sha256": "161a7769bebb97ee5c650d5353650b58f55c8d9f32c8df02369d2cadc642bc73"
+    },
+    {
+      "path": "truth_2022-08-08.csv",
+      "sha256": "8c93cdbbf149c187c33396b9ff0d3c953bcef3c480a731f14930d504cb9dac24"
+    },
+    {
+      "path": "specialist-submissions_updated.csv.gz",
+      "sha256": "12dfa1996dc89555e2931ef888c9388734481a52e0da9da390608874fc711f12"
+    },
+    {
+      "path": "source/national-snapshots.csv",
+      "sha256": "8d789eaef23f12616eb131ce335b30b1de0dc4bd5d0cf0805d2f39b42fc21d93"
+    },
+    {
+      "path": "source/snapshot-origins.json",
+      "sha256": "cc714feb9224572f7b759a2dfb14e27bdea41f63d580420c07c70bb86eea43fa"
+    },
+    {
+      "path": "source/hub-readme.md",
+      "sha256": "29e29e724aed3ab7de9351a14c7b5af0af012f9e92e42ad77047a8fb8db5da54"
+    },
+    {
+      "path": "source/kit-national.csv",
+      "sha256": "e36543433cce681faece401f4c496ca0b0b572cca63a8487b8e75c535426f167"
+    },
+    {
+      "path": "source/kit-summary.json",
+      "sha256": "8d9892e4f047418cd40c0cdf70b7b6c725abdc2d805c3c5100edc568183078fd"
+    }
+  ],
+  "units": [
+    "u001",
+    "u002",
+    "u003",
+    "u004",
+    "u005",
+    "u006",
+    "u007",
+    "u008",
+    "u009",
+    "u010",
+    "u011",
+    "u012",
+    "u013",
+    "u014",
+    "u015",
+    "u016",
+    "u017",
+    "u018",
+    "u019",
+    "u020",
+    "u021",
+    "u022",
+    "u023",
+    "u024",
+    "u025",
+    "u026",
+    "u027",
+    "u028",
+    "u029",
+    "u030",
+    "u031",
+    "u032",
+    "u033",
+    "u034",
+    "u035",
+    "u036",
+    "u037",
+    "u038",
+    "u039",
+    "u040"
+  ]
+}

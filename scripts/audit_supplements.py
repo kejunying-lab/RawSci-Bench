@@ -13,8 +13,8 @@ Calls no model.
 import csv, importlib.util, json, os, statistics
 from pathlib import Path
 
-EXP = Path("/Users/A.Y/Documents/Manual Library/Dendron/.cache/raw-data-bench-2026-11-22/rawbench-work/exp1")
-OUT = Path("/Users/A.Y/Desktop/Projects/Manuscripts/2026_raw_data_bench/data")
+EXP = (Path(os.environ.get("RAWSCI_EXPERIMENT", Path(os.environ.get("RAWSCI_ROOT", Path(__file__).resolve().parents[2])) / "experiment/exp1")))
+OUT = Path(os.environ.get("RAWSCI_ROOT", Path(__file__).resolve().parents[2])) / "data"
 OUT.mkdir(exist_ok=True)
 MANIFEST = json.loads((EXP / "kept_v2_manifest.json").read_text())
 MAIN_36 = MANIFEST.get("main_51") or MANIFEST["main_36"]
@@ -26,12 +26,12 @@ IMAGES = {
 }
 
 os.environ["RAWBENCH_WORK"] = str(EXP.parent)
-spec = importlib.util.spec_from_file_location("rb", EXP / "tool" / "rawbench.py")
+spec = importlib.util.spec_from_file_location("rb", Path(os.environ.get("RAWSCI_TOOL", Path(os.environ.get("RAWSCI_ROOT", Path(__file__).resolve().parents[2])) / "rawbench")) / "rawbench.py")
 rb = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(rb)
 
 import sys
-sys.path.insert(0, str(EXP))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 import compare_pairs as cp  # noqa: E402
 
 
@@ -116,13 +116,12 @@ def client_budgets():
         out_toks, reas_toks, total_in_toks, cached_toks, secs, vis_chars = [], [], [], [], [], []
         n_calls = 0
         for cid in MAIN_36:
+            if cid == "w6-bend" and model.startswith("gemini-"):
+                continue
             pf = EXP / "conversions" / cid / "runs" / model / "predictions.jsonl"
             if not pf.is_file():
                 continue
-            for line in pf.read_text().splitlines():
-                if not line:
-                    continue
-                r = json.loads(line)
+            for r in rb.read_predictions(pf.parent):
                 if r.get("view") != "record":
                     continue
                 n_calls += 1
@@ -207,10 +206,10 @@ def common_summary():
     common33 = {cid: t for cid, t in main_res.items() if cid not in IMAGES}
     domain_only = {cid: t for cid, t in main_res.items() if tests_meta.get(cid, {}).get("comparator_type") == "domain-trained"}
     rows = []
-    rows += summarize("main_36", main_res)
-    rows += summarize("common_33_text", common33)
+    rows += summarize("main_suite", main_res)
+    rows += summarize("text_benchmarks", common33)
     rows += summarize("domain_trained_specialists", domain_only)
-    rows += summarize("pooled_59_all", pooled_res)
+    rows += summarize("all_converted_benchmarks", pooled_res)
     write_csv("common_summary.csv", rows)
     print("\n=== common_summary.csv ===")
     for r in rows:

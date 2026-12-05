@@ -1,0 +1,219 @@
+{
+  "bars": {
+    "floor": {
+      "answers": {
+        "strategy": "constant",
+        "value": "1"
+      },
+      "kind": "Training majority class (left hand)"
+    },
+    "human": null,
+    "specialist": {
+      "locator": "Wang et al. (2026), Table 3, MAcc row, DMB-EDN column. Sections 3.1.2 and 3.2.1 define the crop and split.",
+      "name": "DMB-EDN",
+      "score": 0.9641,
+      "snippet": "DMB-EDN achieved the best performance on BCI IV-2a, with an average accuracy of 96.41%",
+      "url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2026.1918072/full"
+    }
+  },
+  "comparability": "Same official held-out sessions, EEG channels and 1.5–6.0 s trial window as DMB-EDN. The specialist reports participant-mean accuracy on full sessions after participant-specific training and normalization. The direct sample uses 40 trials and no calibration examples. This is the offline four-class decoding task. The original competition scored time-resolved kappa. Per-trial specialist predictions were not located. Keep adapted prompts local under the NoDerivatives terms.",
+  "context": "There are 22 scalp EEG channels at 250 Hz. Each successive count represents 0.048828125 microvolts. The window begins 1.5 seconds after trial onset. The imagery cue occurs 0.5 seconds into this window.",
+  "domain": "Signals and images",
+  "id": "w8-bci-iv-2a",
+  "metric": {
+    "direction": "higher",
+    "group_by": "participant",
+    "id": "accuracy"
+  },
+  "observations": [
+    {
+      "column": "Fz",
+      "kind": "text",
+      "name": "Fz EEG"
+    },
+    {
+      "column": "FC3",
+      "kind": "text",
+      "name": "FC3 EEG"
+    },
+    {
+      "column": "FC1",
+      "kind": "text",
+      "name": "FC1 EEG"
+    },
+    {
+      "column": "FCz",
+      "kind": "text",
+      "name": "FCz EEG"
+    },
+    {
+      "column": "FC2",
+      "kind": "text",
+      "name": "FC2 EEG"
+    },
+    {
+      "column": "FC4",
+      "kind": "text",
+      "name": "FC4 EEG"
+    },
+    {
+      "column": "C5",
+      "kind": "text",
+      "name": "C5 EEG"
+    },
+    {
+      "column": "C3",
+      "kind": "text",
+      "name": "C3 EEG"
+    },
+    {
+      "column": "C1",
+      "kind": "text",
+      "name": "C1 EEG"
+    },
+    {
+      "column": "Cz",
+      "kind": "text",
+      "name": "Cz EEG"
+    },
+    {
+      "column": "C2",
+      "kind": "text",
+      "name": "C2 EEG"
+    },
+    {
+      "column": "C4",
+      "kind": "text",
+      "name": "C4 EEG"
+    },
+    {
+      "column": "C6",
+      "kind": "text",
+      "name": "C6 EEG"
+    },
+    {
+      "column": "CP3",
+      "kind": "text",
+      "name": "CP3 EEG"
+    },
+    {
+      "column": "CP1",
+      "kind": "text",
+      "name": "CP1 EEG"
+    },
+    {
+      "column": "CPz",
+      "kind": "text",
+      "name": "CPz EEG"
+    },
+    {
+      "column": "CP2",
+      "kind": "text",
+      "name": "CP2 EEG"
+    },
+    {
+      "column": "CP4",
+      "kind": "text",
+      "name": "CP4 EEG"
+    },
+    {
+      "column": "P1",
+      "kind": "text",
+      "name": "P1 EEG"
+    },
+    {
+      "column": "Pz",
+      "kind": "text",
+      "name": "Pz EEG"
+    },
+    {
+      "column": "P2",
+      "kind": "text",
+      "name": "P2 EEG"
+    },
+    {
+      "column": "POz",
+      "kind": "text",
+      "name": "POz EEG"
+    }
+  ],
+  "question": "infer",
+  "question_text": "Which movement was the participant cued to imagine?",
+  "record_type": "neural",
+  "source": {
+    "access": "public",
+    "data_url": "https://bnci-horizon-2020.eu/database/data-sets/001-2014/A01E.mat",
+    "files": [
+      {
+        "path": "source/A01E.mat",
+        "sha256": "53d415f39c3d7b0c88b894d7b08d99bcdfe855ede63831d3691af1a45607fb62"
+      },
+      {
+        "path": "source/A02E.mat",
+        "sha256": "d63c454005d3a9b41d8440629482e855afc823339bdd0b5721842a7ee9cc7b12"
+      },
+      {
+        "path": "source/A03E.mat",
+        "sha256": "d4229267ec7624fa8bd3af5cbebac17f415f7c722de6cb676748f8cb3b717d97"
+      },
+      {
+        "path": "source/A04E.mat",
+        "sha256": "81916dff2c12997974ba50ffc311da006ea66e525010d010765f0047e771c86a"
+      },
+      {
+        "path": "source/A05E.mat",
+        "sha256": "8b357470865610c28b2f1d351beac247a56a856f02b2859d650736eb2ef77808"
+      },
+      {
+        "path": "source/A06E.mat",
+        "sha256": "bf67a40621b74b6af7a986c2f6edfff7fc2bbbca237aadd07b575893032998d1"
+      },
+      {
+        "path": "source/A07E.mat",
+        "sha256": "b9aaec73dcee002fab84ee98e938039a67bf6a3cbf4fc86d5d8df198cfe4c323"
+      },
+      {
+        "path": "source/A08E.mat",
+        "sha256": "0eedbd89790c7d621c8eef68065ddecf80d437bbbcf60321d9253e2305f294f7"
+      },
+      {
+        "path": "source/A09E.mat",
+        "sha256": "5d79649a42df9d51215def8ffbdaf1c3f76c54b88b9bbaae721e8c6fd972cc36"
+      },
+      {
+        "path": "source/true_labels.zip",
+        "sha256": "a5e21dbd7e92d2959a3579d18de0defa9ca1a85eec17931118f81dbe141c6302"
+      },
+      {
+        "path": "source/desc_2a.pdf",
+        "sha256": "7914fdf5c8e04468c97d70486372405da4ed66fb1469160bec7cc27bd1676110"
+      }
+    ],
+    "licence": "Creative Commons Attribution No Derivatives license (CC BY-ND 4.0)",
+    "name": "Graz BCI Competition IV Dataset 2a",
+    "retrieved": "2026-11-25",
+    "url": "https://bnci-horizon-2020.eu/database/data-sets"
+  },
+  "split": {
+    "description": "Held-out evaluation session for each of the nine participants. All 288 trials per participant are included.",
+    "kind": "official",
+    "sample": 40,
+    "seed": 20261123,
+    "strata": "class",
+    "test_units_total": 2592
+  },
+  "target": {
+    "column": "class",
+    "labels": {
+      "1": "left hand",
+      "2": "right hand",
+      "3": "feet",
+      "4": "tongue"
+    },
+    "type": "label"
+  },
+  "title": "Four-class motor imagery from scalp EEG",
+  "track": "direct",
+  "unit": "One 4.5-second motor imagery EEG trial",
+  "version": "1"
+}

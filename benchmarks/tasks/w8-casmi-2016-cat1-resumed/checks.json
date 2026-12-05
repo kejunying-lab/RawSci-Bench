@@ -1,0 +1,176 @@
+{
+  "allow_missing_specialist": false,
+  "card_sha256": "9185d693e182b55d891959a979f43a007b4670be8bd230e8ebe9a68f9de3eecb",
+  "floor": {
+    "score": 0.1111111111111111
+  },
+  "gates": {
+    "floor": {
+      "status": "pass"
+    },
+    "no_identifiers": {
+      "status": "pass"
+    },
+    "no_labelled_target": {
+      "status": "pass"
+    },
+    "observation_roundtrip": {
+      "status": "pass"
+    },
+    "oracle": {
+      "status": "pass"
+    },
+    "records": {
+      "status": "pass"
+    },
+    "schema": {
+      "status": "pass"
+    },
+    "source_sha256": {
+      "status": "pass"
+    },
+    "specialist_evidence": {
+      "status": "pass"
+    },
+    "target_not_observed": {
+      "status": "pass"
+    },
+    "token_budget": {
+      "status": "pass"
+    }
+  },
+  "grading_sha256": "0f0c758c0cccbdc3e1ec45c42f8be36158aeba89af82750ed4914b1b85ebff26",
+  "max_estimated_tokens": 2009.429,
+  "oracle": {
+    "score": 1.0
+  },
+  "prompts_sha256": "eeefb809ddf8e645fb88881e1e97b630221e41e822651c11b9a3caf8ee531a15",
+  "records_sha256": "c7f62c88fbad60d28fe07086378af082071c605d9183096d88ad1049804ee1b2",
+  "seed": 20261123,
+  "source_files": [
+    {
+      "path": "source/Challenge-Cat1-1.mgf",
+      "sha256": "45bbb42d85cb47b928627810cc3b7970945761e4ecc04ff210d87404b18d49e4"
+    },
+    {
+      "path": "source/Challenge-Cat1-2.mgf",
+      "sha256": "be5c034cb4b4e68fedd995afbc1daeab736644641e91dda7b4093242fe317fc2"
+    },
+    {
+      "path": "source/Challenge-Cat1-3.mgf",
+      "sha256": "9e28637deb05732cb916531f69b1536917553c1329bfd8ae937ff4a3676d8958"
+    },
+    {
+      "path": "source/Challenge-Cat1-4.mgf",
+      "sha256": "182b00563d2c5ff34e1aa91670ff751185517c86244b994de0c6d139014fdcc3"
+    },
+    {
+      "path": "source/Challenge-Cat1-5.mgf",
+      "sha256": "396779a81364d021e52a3a5f08e04addf0355cf44a927ea3c6773cee0e401c47"
+    },
+    {
+      "path": "source/Challenge-Cat1-6.mgf",
+      "sha256": "318534ee318c911beab6856241d92d76989d7ace88de7ae686052e90d381f958"
+    },
+    {
+      "path": "source/Challenge-Cat1-7.mgf",
+      "sha256": "ed9cfe03154c7b3c7c9d86b001babf4403280e7a7befc52890eb20e22f348009"
+    },
+    {
+      "path": "source/Challenge-Cat1-8.mgf",
+      "sha256": "9e448d134b7c159cf2cfa224eca35a3f8436d593d89afb55a2bf426daf290b42"
+    },
+    {
+      "path": "source/Challenge-Cat1-9.mgf",
+      "sha256": "8ca7e817b3bfd9898b0c878aaa32393d512f3dc203cbb3f5f8d535ee2c08ed40"
+    },
+    {
+      "path": "source/Challenge-Cat1-10.mgf",
+      "sha256": "eb2702c106987dbb7f955434188b38f3dc4c9cd31043c44b2c01261e844d5e20"
+    },
+    {
+      "path": "source/Challenge-Cat1-11.mgf",
+      "sha256": "e92ec387292716c7f3f88e262646f2c387b5868b742c11666063e3e1e60f40a5"
+    },
+    {
+      "path": "source/Challenge-Cat1-12.mgf",
+      "sha256": "9f7d8adbc71a196ec295d6bb7f02cebea45e704b52e2b4af07f82ffd046a53d3"
+    },
+    {
+      "path": "source/Challenge-Cat1-13.mgf",
+      "sha256": "3915b2dc61a50d4c9ae828f9f827b0f0154a7416fc1bcf70f133f282b614830a"
+    },
+    {
+      "path": "source/Challenge-Cat1-14.mgf",
+      "sha256": "9791cd9a5b25453eb6b4f052c410897e4a9b3a8fa1fb4bf8b08895630032661b"
+    },
+    {
+      "path": "source/Challenge-Cat1-15.mgf",
+      "sha256": "053654226d40375caa16da352b6edde71ac4545a6b536e4c7809dc72476f08e6"
+    },
+    {
+      "path": "source/Challenge-Cat1-16.mgf",
+      "sha256": "1c5bab990abc0c6f822ca84ec4a794ee286fdd2bd8e5a30dc9e0443ebd938889"
+    },
+    {
+      "path": "source/Challenge-Cat1-17.mgf",
+      "sha256": "e158b6583ab608362a137c49b769f9c69b65c8e9c53a80dc5becf15db56b43f3"
+    },
+    {
+      "path": "source/Challenge-Cat1-18.mgf",
+      "sha256": "775344077c9aff7d6c6fe572cc4a489f23edd9d73ed82ec6406cc3d8d529595e"
+    },
+    {
+      "path": "source/Challenge-Cat1-19.mgf",
+      "sha256": "30578be6bd01505543116e9a2af057ad405a9844568758433ccd79ba0d63f542"
+    },
+    {
+      "path": "source/massive-files.html",
+      "sha256": "549a758382397115b946f4a95443a7de23dfa49a2cb0d477638424649964f53e"
+    },
+    {
+      "path": "source/solutions_casmi2016_cat1.csv",
+      "sha256": "a216686ebc6c557c736ad07775a9428a8b52a00c27e815d8294a6cb61510e255"
+    },
+    {
+      "path": "source/category1.csv",
+      "sha256": "c157da1e82cf3285268bfc098496573d4599d21bf08c037fa9ad940ae90da97f"
+    },
+    {
+      "path": "source/results-cat1.shtml",
+      "sha256": "a9e079e1fe6e06e364e44454c4f391d3e40b371b425bc520d2244b60adc2edb6"
+    },
+    {
+      "path": "source/rules-categories.shtml",
+      "sha256": "5d47cb0c1a4ca9e7e6cadb6f0fe5f553374036a9765f7737bc462b1a1aaba45e"
+    },
+    {
+      "path": "source/challenge-http.html",
+      "sha256": "e2dbfbaa064c8d2d391d247ec7f3e5b889438c394e383cce15643264419a4180"
+    },
+    {
+      "path": "source/origins.json",
+      "sha256": "e6f47ff48d81a27595bf6ee976f8b135b5cb20b0e4e111fe44bef4b7cf5f35a0"
+    }
+  ],
+  "units": [
+    "u001",
+    "u002",
+    "u003",
+    "u004",
+    "u005",
+    "u006",
+    "u007",
+    "u008",
+    "u009",
+    "u010",
+    "u011",
+    "u012",
+    "u013",
+    "u014",
+    "u015",
+    "u016",
+    "u017",
+    "u018"
+  ]
+}

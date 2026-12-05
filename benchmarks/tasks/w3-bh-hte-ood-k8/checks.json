@@ -1,0 +1,148 @@
+{
+  "allow_missing_specialist": false,
+  "card_sha256": "9d8ba0a6ee5cf39cccfb2bf84bbad665049cdf36cb9698e50e7130de6145dbcd",
+  "examples_used": {
+    "ids": [
+      "bh-record-80",
+      "bh-record-546",
+      "bh-record-136",
+      "bh-record-284",
+      "bh-record-723",
+      "bh-record-464",
+      "bh-record-282",
+      "bh-record-677"
+    ],
+    "k": 8
+  },
+  "floor": {
+    "score": 0.5
+  },
+  "gates": {
+    "examples": {
+      "status": "pass"
+    },
+    "examples_disjoint": {
+      "status": "pass"
+    },
+    "examples_fit": {
+      "status": "pass"
+    },
+    "floor": {
+      "status": "pass"
+    },
+    "no_identifiers": {
+      "status": "pass"
+    },
+    "no_labelled_target": {
+      "status": "pass"
+    },
+    "observation_roundtrip": {
+      "status": "pass"
+    },
+    "oracle": {
+      "status": "pass"
+    },
+    "records": {
+      "status": "pass"
+    },
+    "schema": {
+      "status": "pass"
+    },
+    "source_sha256": {
+      "status": "pass"
+    },
+    "specialist_evidence": {
+      "status": "pass"
+    },
+    "target_not_observed": {
+      "status": "pass"
+    },
+    "token_budget": {
+      "status": "pass"
+    }
+  },
+  "grading_sha256": "e9899b4af25c69c3cda1d270c4b10b5422f0885f11cf9364a9e0b1136a5a3a98",
+  "max_estimated_tokens": 952.857,
+  "oracle": {
+    "score": 1.0
+  },
+  "prompts_sha256": "dfda69998bee8cb4867123d5c79edfb97f9f1ddf39180c1c30e52bcb30705313",
+  "records_sha256": "22a66a3fa109e1bd55c2731b4c5137889fb952a121c0123e12fc7684a5d9fe87",
+  "seed": 20261123,
+  "source_files": [
+    {
+      "path": "source/BH_HTE_Curated_Dataset_v20260219.csv",
+      "sha256": "247473787c33fb22ee48a4177593188f2a2c6ef140756566fe4610fee89ba333"
+    },
+    {
+      "path": "source/README.md",
+      "sha256": "686d927b7415fe3c852aaa604e97fcf5772583442bbb11db64e698ebd8efffed"
+    },
+    {
+      "path": "source/LICENSE.txt",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "source/performance.py",
+      "sha256": "a2147a2bc54605155002d0562e7c2be6bb95bbee9c4f9660f1bb454a48ac6261"
+    },
+    {
+      "path": "source/data-sources-benchmark.ipynb",
+      "sha256": "d011f8f41069a170efc8724ed54b43481795c2cd6ae98f4413b0fcb5be91ef05"
+    },
+    {
+      "path": "source/Data_Source_DRFP_all.csv",
+      "sha256": "caf820237b314073f74ce5dec42c982b42cfc399e01337e423f556f28007740d"
+    },
+    {
+      "path": "source/paper.xml",
+      "sha256": "d2333c69392965dfc054782b82e5af0c5d7b5f8bb9fbfb09fb58fad0add30ed6"
+    },
+    {
+      "path": "examples.csv",
+      "sha256": "36ddf56272a2a992072fe5e2785d4278f6fb99e04720507644c7ed5384ea1ce8"
+    }
+  ],
+  "units": [
+    "u001",
+    "u002",
+    "u003",
+    "u004",
+    "u005",
+    "u006",
+    "u007",
+    "u008",
+    "u009",
+    "u010",
+    "u011",
+    "u012",
+    "u013",
+    "u014",
+    "u015",
+    "u016",
+    "u017",
+    "u018",
+    "u019",
+    "u020",
+    "u021",
+    "u022",
+    "u023",
+    "u024",
+    "u025",
+    "u026",
+    "u027",
+    "u028",
+    "u029",
+    "u030",
+    "u031",
+    "u032",
+    "u033",
+    "u034",
+    "u035",
+    "u036",
+    "u037",
+    "u038",
+    "u039",
+    "u040"
+  ]
+}

@@ -1,0 +1,2507 @@
+{
+  "seed": 20261123,
+  "task_id": "w8-jarvis-dft",
+  "units": {
+    "u001": {
+      "meta": {},
+      "source_id": "JVASP-103135",
+      "target": "-3.01514"
+    },
+    "u002": {
+      "meta": {},
+      "source_id": "JVASP-105443",
+      "target": "-0.50414"
+    },
+    "u003": {
+      "meta": {},
+      "source_id": "JVASP-106244",
+      "target": "-0.00361"
+    },
+    "u004": {
+      "meta": {},
+      "source_id": "JVASP-10648",
+      "target": "-1.69076"
+    },
+    "u005": {
+      "meta": {},
+      "source_id": "JVASP-107264",
+      "target": "-1.17866"
+    },
+    "u006": {
+      "meta": {},
+      "source_id": "JVASP-108706",
+      "target": "-0.18232"
+    },
+    "u007": {
+      "meta": {},
+      "source_id": "JVASP-110264",
+      "target": "-0.17344"
+    },
+    "u008": {
+      "meta": {},
+      "source_id": "JVASP-111627",
+      "target": "-2.09186"
+    },
+    "u009": {
+      "meta": {},
+      "source_id": "JVASP-112878",
+      "target": "-0.9923"
+    },
+    "u010": {
+      "meta": {},
+      "source_id": "JVASP-113129",
+      "target": "-1.90207"
+    },
+    "u011": {
+      "meta": {},
+      "source_id": "JVASP-118920",
+      "target": "-0.0927"
+    },
+    "u012": {
+      "meta": {},
+      "source_id": "JVASP-120863",
+      "target": "0.34796"
+    },
+    "u013": {
+      "meta": {},
+      "source_id": "JVASP-123661",
+      "target": "-0.54192"
+    },
+    "u014": {
+      "meta": {},
+      "source_id": "JVASP-1363",
+      "target": "-2.04937"
+    },
+    "u015": {
+      "meta": {},
+      "source_id": "JVASP-18303",
+      "target": "-0.09088"
+    },
+    "u016": {
+      "meta": {},
+      "source_id": "JVASP-23545",
+      "target": "-0.91224"
+    },
+    "u017": {
+      "meta": {},
+      "source_id": "JVASP-23695",
+      "target": "-0.96876"
+    },
+    "u018": {
+      "meta": {},
+      "source_id": "JVASP-25788",
+      "target": "-1.43666"
+    },
+    "u019": {
+      "meta": {},
+      "source_id": "JVASP-35211",
+      "target": "-0.02048"
+    },
+    "u020": {
+      "meta": {},
+      "source_id": "JVASP-35901",
+      "target": "-1.62889"
+    },
+    "u021": {
+      "meta": {},
+      "source_id": "JVASP-37340",
+      "target": "0.01245"
+    },
+    "u022": {
+      "meta": {},
+      "source_id": "JVASP-41297",
+      "target": "-1.55148"
+    },
+    "u023": {
+      "meta": {},
+      "source_id": "JVASP-42536",
+      "target": "-2.6341"
+    },
+    "u024": {
+      "meta": {},
+      "source_id": "JVASP-46862",
+      "target": "-2.47957"
+    },
+    "u025": {
+      "meta": {},
+      "source_id": "JVASP-50206",
+      "target": "-2.67904"
+    },
+    "u026": {
+      "meta": {},
+      "source_id": "JVASP-58354",
+      "target": "-2.84975"
+    },
+    "u027": {
+      "meta": {},
+      "source_id": "JVASP-59516",
+      "target": "-0.53738"
+    },
+    "u028": {
+      "meta": {},
+      "source_id": "JVASP-62175",
+      "target": "-0.00768"
+    },
+    "u029": {
+      "meta": {},
+      "source_id": "JVASP-65305",
+      "target": "-0.12282"
+    },
+    "u030": {
+      "meta": {},
+      "source_id": "JVASP-71431",
+      "target": "0.15989"
+    },
+    "u031": {
+      "meta": {},
+      "source_id": "JVASP-7676",
+      "target": "-0.251"
+    },
+    "u032": {
+      "meta": {},
+      "source_id": "JVASP-78411",
+      "target": "1.16792"
+    },
+    "u033": {
+      "meta": {},
+      "source_id": "JVASP-79511",
+      "target": "-0.26866"
+    },
+    "u034": {
+      "meta": {},
+      "source_id": "JVASP-8323",
+      "target": "-0.83877"
+    },
+    "u035": {
+      "meta": {},
+      "source_id": "JVASP-9284",
+      "target": "-1.19627"
+    },
+    "u036": {
+      "meta": {},
+      "source_id": "JVASP-94912",
+      "target": "-0.40426"
+    },
+    "u037": {
+      "meta": {},
+      "source_id": "JVASP-95144",
+      "target": "-0.76757"
+    },
+    "u038": {
+      "meta": {},
+      "source_id": "JVASP-9520",
+      "target": "-2.06704"
+    },
+    "u039": {
+      "meta": {},
+      "source_id": "JVASP-96923",
+      "target": "-1.89553"
+    },
+    "u040": {
+      "meta": {},
+      "source_id": "JVASP-99410",
+      "target": "-2.15518"
+    },
+    "u041": {
+      "meta": {},
+      "source_id": "JVASP-100266",
+      "target": "-0.09095"
+    },
+    "u042": {
+      "meta": {},
+      "source_id": "JVASP-100393",
+      "target": "0.00559"
+    },
+    "u043": {
+      "meta": {},
+      "source_id": "JVASP-100695",
+      "target": "-2.21699"
+    },
+    "u044": {
+      "meta": {},
+      "source_id": "JVASP-101571",
+      "target": "0.08902"
+    },
+    "u045": {
+      "meta": {},
+      "source_id": "JVASP-101613",
+      "target": "-0.27078"
+    },
+    "u046": {
+      "meta": {},
+      "source_id": "JVASP-101749",
+      "target": "0.02341"
+    },
+    "u047": {
+      "meta": {},
+      "source_id": "JVASP-101890",
+      "target": "-0.561"
+    },
+    "u048": {
+      "meta": {},
+      "source_id": "JVASP-102124",
+      "target": "0.07179"
+    },
+    "u049": {
+      "meta": {},
+      "source_id": "JVASP-102296",
+      "target": "-0.97294"
+    },
+    "u050": {
+      "meta": {},
+      "source_id": "JVASP-102419",
+      "target": "-1.88741"
+    },
+    "u051": {
+      "meta": {},
+      "source_id": "JVASP-102606",
+      "target": "-0.74698"
+    },
+    "u052": {
+      "meta": {},
+      "source_id": "JVASP-102686",
+      "target": "-1.19832"
+    },
+    "u053": {
+      "meta": {},
+      "source_id": "JVASP-102922",
+      "target": "0.12264"
+    },
+    "u054": {
+      "meta": {},
+      "source_id": "JVASP-102971",
+      "target": "-0.05418"
+    },
+    "u055": {
+      "meta": {},
+      "source_id": "JVASP-103159",
+      "target": "-2.05335"
+    },
+    "u056": {
+      "meta": {},
+      "source_id": "JVASP-103283",
+      "target": "0.00706"
+    },
+    "u057": {
+      "meta": {},
+      "source_id": "JVASP-103554",
+      "target": "-2.82324"
+    },
+    "u058": {
+      "meta": {},
+      "source_id": "JVASP-103652",
+      "target": "-0.7103"
+    },
+    "u059": {
+      "meta": {},
+      "source_id": "JVASP-103899",
+      "target": "-0.49259"
+    },
+    "u060": {
+      "meta": {},
+      "source_id": "JVASP-103933",
+      "target": "-0.36723"
+    },
+    "u061": {
+      "meta": {},
+      "source_id": "JVASP-104017",
+      "target": "-0.44938"
+    },
+    "u062": {
+      "meta": {},
+      "source_id": "JVASP-104620",
+      "target": "-0.40006"
+    },
+    "u063": {
+      "meta": {},
+      "source_id": "JVASP-104894",
+      "target": "-0.26452"
+    },
+    "u064": {
+      "meta": {},
+      "source_id": "JVASP-104911",
+      "target": "-0.04296"
+    },
+    "u065": {
+      "meta": {},
+      "source_id": "JVASP-105335",
+      "target": "-0.47924"
+    },
+    "u066": {
+      "meta": {},
+      "source_id": "JVASP-105373",
+      "target": "-0.22478"
+    },
+    "u067": {
+      "meta": {},
+      "source_id": "JVASP-10545",
+      "target": "-0.91145"
+    },
+    "u068": {
+      "meta": {},
+      "source_id": "JVASP-105502",
+      "target": "-0.45615"
+    },
+    "u069": {
+      "meta": {},
+      "source_id": "JVASP-105517",
+      "target": "-2.13712"
+    },
+    "u070": {
+      "meta": {},
+      "source_id": "JVASP-105552",
+      "target": "-3.46737"
+    },
+    "u071": {
+      "meta": {},
+      "source_id": "JVASP-105579",
+      "target": "-1.1453"
+    },
+    "u072": {
+      "meta": {},
+      "source_id": "JVASP-105701",
+      "target": "-1.78736"
+    },
+    "u073": {
+      "meta": {},
+      "source_id": "JVASP-10583",
+      "target": "-1.40235"
+    },
+    "u074": {
+      "meta": {},
+      "source_id": "JVASP-105853",
+      "target": "0.04241"
+    },
+    "u075": {
+      "meta": {},
+      "source_id": "JVASP-105865",
+      "target": "-0.49995"
+    },
+    "u076": {
+      "meta": {},
+      "source_id": "JVASP-106262",
+      "target": "-0.30293"
+    },
+    "u077": {
+      "meta": {},
+      "source_id": "JVASP-106305",
+      "target": "-0.56063"
+    },
+    "u078": {
+      "meta": {},
+      "source_id": "JVASP-106514",
+      "target": "0.27107"
+    },
+    "u079": {
+      "meta": {},
+      "source_id": "JVASP-106536",
+      "target": "-2.17363"
+    },
+    "u080": {
+      "meta": {},
+      "source_id": "JVASP-106650",
+      "target": "-3.14929"
+    },
+    "u081": {
+      "meta": {},
+      "source_id": "JVASP-106681",
+      "target": "-0.84442"
+    },
+    "u082": {
+      "meta": {},
+      "source_id": "JVASP-106867",
+      "target": "-0.82961"
+    },
+    "u083": {
+      "meta": {},
+      "source_id": "JVASP-107089",
+      "target": "-2.84302"
+    },
+    "u084": {
+      "meta": {},
+      "source_id": "JVASP-107237",
+      "target": "0.20725"
+    },
+    "u085": {
+      "meta": {},
+      "source_id": "JVASP-10731",
+      "target": "-1.14912"
+    },
+    "u086": {
+      "meta": {},
+      "source_id": "JVASP-107399",
+      "target": "-2.18217"
+    },
+    "u087": {
+      "meta": {},
+      "source_id": "JVASP-107479",
+      "target": "0.00909"
+    },
+    "u088": {
+      "meta": {},
+      "source_id": "JVASP-107485",
+      "target": "-0.86223"
+    },
+    "u089": {
+      "meta": {},
+      "source_id": "JVASP-107510",
+      "target": "-0.57197"
+    },
+    "u090": {
+      "meta": {},
+      "source_id": "JVASP-108139",
+      "target": "-0.2152"
+    },
+    "u091": {
+      "meta": {},
+      "source_id": "JVASP-108749",
+      "target": "-0.04967"
+    },
+    "u092": {
+      "meta": {},
+      "source_id": "JVASP-108758",
+      "target": "-2.86847"
+    },
+    "u093": {
+      "meta": {},
+      "source_id": "JVASP-109419",
+      "target": "-1.01547"
+    },
+    "u094": {
+      "meta": {},
+      "source_id": "JVASP-109640",
+      "target": "-1.86664"
+    },
+    "u095": {
+      "meta": {},
+      "source_id": "JVASP-109797",
+      "target": "-0.59142"
+    },
+    "u096": {
+      "meta": {},
+      "source_id": "JVASP-109853",
+      "target": "-0.65134"
+    },
+    "u097": {
+      "meta": {},
+      "source_id": "JVASP-110161",
+      "target": "-0.31133"
+    },
+    "u098": {
+      "meta": {},
+      "source_id": "JVASP-11035",
+      "target": "-1.75095"
+    },
+    "u099": {
+      "meta": {},
+      "source_id": "JVASP-110477",
+      "target": "-0.36294"
+    },
+    "u100": {
+      "meta": {},
+      "source_id": "JVASP-110602",
+      "target": "-0.52731"
+    },
+    "u101": {
+      "meta": {},
+      "source_id": "JVASP-110766",
+      "target": "-0.20833"
+    },
+    "u102": {
+      "meta": {},
+      "source_id": "JVASP-110801",
+      "target": "0.09243"
+    },
+    "u103": {
+      "meta": {},
+      "source_id": "JVASP-110808",
+      "target": "-0.52276"
+    },
+    "u104": {
+      "meta": {},
+      "source_id": "JVASP-111011",
+      "target": "-0.023"
+    },
+    "u105": {
+      "meta": {},
+      "source_id": "JVASP-111105",
+      "target": "-1.58865"
+    },
+    "u106": {
+      "meta": {},
+      "source_id": "JVASP-111113",
+      "target": "0.16557"
+    },
+    "u107": {
+      "meta": {},
+      "source_id": "JVASP-111308",
+      "target": "-0.68369"
+    },
+    "u108": {
+      "meta": {},
+      "source_id": "JVASP-111325",
+      "target": "-0.64961"
+    },
+    "u109": {
+      "meta": {},
+      "source_id": "JVASP-11146",
+      "target": "-1.7945"
+    },
+    "u110": {
+      "meta": {},
+      "source_id": "JVASP-1118",
+      "target": "-0.73481"
+    },
+    "u111": {
+      "meta": {},
+      "source_id": "JVASP-111960",
+      "target": "-2.17904"
+    },
+    "u112": {
+      "meta": {},
+      "source_id": "JVASP-112225",
+      "target": "-0.33549"
+    },
+    "u113": {
+      "meta": {},
+      "source_id": "JVASP-112617",
+      "target": "-1.95635"
+    },
+    "u114": {
+      "meta": {},
+      "source_id": "JVASP-112920",
+      "target": "-2.04477"
+    },
+    "u115": {
+      "meta": {},
+      "source_id": "JVASP-112926",
+      "target": "-1.36853"
+    },
+    "u116": {
+      "meta": {},
+      "source_id": "JVASP-112932",
+      "target": "-1.12177"
+    },
+    "u117": {
+      "meta": {},
+      "source_id": "JVASP-11321",
+      "target": "-2.36978"
+    },
+    "u118": {
+      "meta": {},
+      "source_id": "JVASP-113447",
+      "target": "-0.16086"
+    },
+    "u119": {
+      "meta": {},
+      "source_id": "JVASP-114023",
+      "target": "-0.35439"
+    },
+    "u120": {
+      "meta": {},
+      "source_id": "JVASP-114082",
+      "target": "-2.29236"
+    },
+    "u121": {
+      "meta": {},
+      "source_id": "JVASP-114123",
+      "target": "-0.28525"
+    },
+    "u122": {
+      "meta": {},
+      "source_id": "JVASP-114174",
+      "target": "-1.46536"
+    },
+    "u123": {
+      "meta": {},
+      "source_id": "JVASP-114371",
+      "target": "-0.38183"
+    },
+    "u124": {
+      "meta": {},
+      "source_id": "JVASP-114552",
+      "target": "-1.65554"
+    },
+    "u125": {
+      "meta": {},
+      "source_id": "JVASP-115049",
+      "target": "-0.25858"
+    },
+    "u126": {
+      "meta": {},
+      "source_id": "JVASP-115064",
+      "target": "-1.15275"
+    },
+    "u127": {
+      "meta": {},
+      "source_id": "JVASP-115110",
+      "target": "0.43861"
+    },
+    "u128": {
+      "meta": {},
+      "source_id": "JVASP-115151",
+      "target": "0.18703"
+    },
+    "u129": {
+      "meta": {},
+      "source_id": "JVASP-115418",
+      "target": "-0.34589"
+    },
+    "u130": {
+      "meta": {},
+      "source_id": "JVASP-115518",
+      "target": "-1.15752"
+    },
+    "u131": {
+      "meta": {},
+      "source_id": "JVASP-115630",
+      "target": "0.85485"
+    },
+    "u132": {
+      "meta": {},
+      "source_id": "JVASP-11606",
+      "target": "-2.52267"
+    },
+    "u133": {
+      "meta": {},
+      "source_id": "JVASP-116271",
+      "target": "-0.53177"
+    },
+    "u134": {
+      "meta": {},
+      "source_id": "JVASP-116418",
+      "target": "-1.7967"
+    },
+    "u135": {
+      "meta": {},
+      "source_id": "JVASP-116465",
+      "target": "-1.19522"
+    },
+    "u136": {
+      "meta": {},
+      "source_id": "JVASP-117184",
+      "target": "-2.65013"
+    },
+    "u137": {
+      "meta": {},
+      "source_id": "JVASP-11758",
+      "target": "-3.58754"
+    },
+    "u138": {
+      "meta": {},
+      "source_id": "JVASP-11800",
+      "target": "-2.08861"
+    },
+    "u139": {
+      "meta": {},
+      "source_id": "JVASP-118494",
+      "target": "-0.75346"
+    },
+    "u140": {
+      "meta": {},
+      "source_id": "JVASP-118884",
+      "target": "0.54779"
+    },
+    "u141": {
+      "meta": {},
+      "source_id": "JVASP-119043",
+      "target": "-0.69029"
+    },
+    "u142": {
+      "meta": {},
+      "source_id": "JVASP-119045",
+      "target": "-1.77643"
+    },
+    "u143": {
+      "meta": {},
+      "source_id": "JVASP-119135",
+      "target": "-0.83029"
+    },
+    "u144": {
+      "meta": {},
+      "source_id": "JVASP-119492",
+      "target": "-0.14738"
+    },
+    "u145": {
+      "meta": {},
+      "source_id": "JVASP-119542",
+      "target": "-2.27675"
+    },
+    "u146": {
+      "meta": {},
+      "source_id": "JVASP-119739",
+      "target": "-1.57375"
+    },
+    "u147": {
+      "meta": {},
+      "source_id": "JVASP-119908",
+      "target": "0.1832"
+    },
+    "u148": {
+      "meta": {},
+      "source_id": "JVASP-120119",
+      "target": "-1.52667"
+    },
+    "u149": {
+      "meta": {},
+      "source_id": "JVASP-120200",
+      "target": "-0.12369"
+    },
+    "u150": {
+      "meta": {},
+      "source_id": "JVASP-120284",
+      "target": "-3.19048"
+    },
+    "u151": {
+      "meta": {},
+      "source_id": "JVASP-12033",
+      "target": "-1.47294"
+    },
+    "u152": {
+      "meta": {},
+      "source_id": "JVASP-120551",
+      "target": "-1.69285"
+    },
+    "u153": {
+      "meta": {},
+      "source_id": "JVASP-120751",
+      "target": "-2.14273"
+    },
+    "u154": {
+      "meta": {},
+      "source_id": "JVASP-120995",
+      "target": "-1.90173"
+    },
+    "u155": {
+      "meta": {},
+      "source_id": "JVASP-121242",
+      "target": "-0.25401"
+    },
+    "u156": {
+      "meta": {},
+      "source_id": "JVASP-122479",
+      "target": "-1.27948"
+    },
+    "u157": {
+      "meta": {},
+      "source_id": "JVASP-122948",
+      "target": "0.05522"
+    },
+    "u158": {
+      "meta": {},
+      "source_id": "JVASP-123372",
+      "target": "-1.02376"
+    },
+    "u159": {
+      "meta": {},
+      "source_id": "JVASP-123694",
+      "target": "-1.39256"
+    },
+    "u160": {
+      "meta": {},
+      "source_id": "JVASP-12391",
+      "target": "-0.48797"
+    },
+    "u161": {
+      "meta": {},
+      "source_id": "JVASP-123912",
+      "target": "-0.02753"
+    },
+    "u162": {
+      "meta": {},
+      "source_id": "JVASP-12395",
+      "target": "-2.11911"
+    },
+    "u163": {
+      "meta": {},
+      "source_id": "JVASP-12489",
+      "target": "-2.23418"
+    },
+    "u164": {
+      "meta": {},
+      "source_id": "JVASP-12522",
+      "target": "-0.37071"
+    },
+    "u165": {
+      "meta": {},
+      "source_id": "JVASP-12580",
+      "target": "-0.74721"
+    },
+    "u166": {
+      "meta": {},
+      "source_id": "JVASP-12822",
+      "target": "-1.17931"
+    },
+    "u167": {
+      "meta": {},
+      "source_id": "JVASP-12882",
+      "target": "-1.19589"
+    },
+    "u168": {
+      "meta": {},
+      "source_id": "JVASP-13113",
+      "target": "-0.6462"
+    },
+    "u169": {
+      "meta": {},
+      "source_id": "JVASP-13867",
+      "target": "-2.7671"
+    },
+    "u170": {
+      "meta": {},
+      "source_id": "JVASP-14095",
+      "target": "-0.88463"
+    },
+    "u171": {
+      "meta": {},
+      "source_id": "JVASP-1441",
+      "target": "-0.92287"
+    },
+    "u172": {
+      "meta": {},
+      "source_id": "JVASP-14508",
+      "target": "-0.25826"
+    },
+    "u173": {
+      "meta": {},
+      "source_id": "JVASP-14575",
+      "target": "-1.66792"
+    },
+    "u174": {
+      "meta": {},
+      "source_id": "JVASP-14787",
+      "target": "-0.05693"
+    },
+    "u175": {
+      "meta": {},
+      "source_id": "JVASP-14889",
+      "target": "-1.71168"
+    },
+    "u176": {
+      "meta": {},
+      "source_id": "JVASP-15015",
+      "target": "-0.65699"
+    },
+    "u177": {
+      "meta": {},
+      "source_id": "JVASP-15444",
+      "target": "-0.31158"
+    },
+    "u178": {
+      "meta": {},
+      "source_id": "JVASP-15718",
+      "target": "-0.29828"
+    },
+    "u179": {
+      "meta": {},
+      "source_id": "JVASP-15774",
+      "target": "-0.83315"
+    },
+    "u180": {
+      "meta": {},
+      "source_id": "JVASP-15997",
+      "target": "-0.17569"
+    },
+    "u181": {
+      "meta": {},
+      "source_id": "JVASP-16144",
+      "target": "-0.57697"
+    },
+    "u182": {
+      "meta": {},
+      "source_id": "JVASP-16227",
+      "target": "-0.85139"
+    },
+    "u183": {
+      "meta": {},
+      "source_id": "JVASP-16269",
+      "target": "-0.72206"
+    },
+    "u184": {
+      "meta": {},
+      "source_id": "JVASP-16724",
+      "target": "-0.37472"
+    },
+    "u185": {
+      "meta": {},
+      "source_id": "JVASP-16735",
+      "target": "-0.66215"
+    },
+    "u186": {
+      "meta": {},
+      "source_id": "JVASP-16812",
+      "target": "0.35322"
+    },
+    "u187": {
+      "meta": {},
+      "source_id": "JVASP-16820",
+      "target": "-0.63189"
+    },
+    "u188": {
+      "meta": {},
+      "source_id": "JVASP-16914",
+      "target": "-0.35069"
+    },
+    "u189": {
+      "meta": {},
+      "source_id": "JVASP-170",
+      "target": "-1.98098"
+    },
+    "u190": {
+      "meta": {},
+      "source_id": "JVASP-17274",
+      "target": "-0.34836"
+    },
+    "u191": {
+      "meta": {},
+      "source_id": "JVASP-17589",
+      "target": "-0.70042"
+    },
+    "u192": {
+      "meta": {},
+      "source_id": "JVASP-17730",
+      "target": "0.17664"
+    },
+    "u193": {
+      "meta": {},
+      "source_id": "JVASP-18186",
+      "target": "-0.555"
+    },
+    "u194": {
+      "meta": {},
+      "source_id": "JVASP-18255",
+      "target": "-0.18653"
+    },
+    "u195": {
+      "meta": {},
+      "source_id": "JVASP-18491",
+      "target": "-2.14748"
+    },
+    "u196": {
+      "meta": {},
+      "source_id": "JVASP-18552",
+      "target": "-0.29929"
+    },
+    "u197": {
+      "meta": {},
+      "source_id": "JVASP-18624",
+      "target": "-0.27252"
+    },
+    "u198": {
+      "meta": {},
+      "source_id": "JVASP-18629",
+      "target": "-0.42898"
+    },
+    "u199": {
+      "meta": {},
+      "source_id": "JVASP-18639",
+      "target": "-0.56687"
+    },
+    "u200": {
+      "meta": {},
+      "source_id": "JVASP-19093",
+      "target": "-3.67893"
+    },
+    "u201": {
+      "meta": {},
+      "source_id": "JVASP-19620",
+      "target": "-0.12787"
+    },
+    "u202": {
+      "meta": {},
+      "source_id": "JVASP-19647",
+      "target": "-0.3521"
+    },
+    "u203": {
+      "meta": {},
+      "source_id": "JVASP-19770",
+      "target": "-1.23226"
+    },
+    "u204": {
+      "meta": {},
+      "source_id": "JVASP-19869",
+      "target": "-0.06171"
+    },
+    "u205": {
+      "meta": {},
+      "source_id": "JVASP-19939",
+      "target": "-0.42763"
+    },
+    "u206": {
+      "meta": {},
+      "source_id": "JVASP-20277",
+      "target": "-0.27915"
+    },
+    "u207": {
+      "meta": {},
+      "source_id": "JVASP-20322",
+      "target": "-0.63003"
+    },
+    "u208": {
+      "meta": {},
+      "source_id": "JVASP-20326",
+      "target": "-2.91601"
+    },
+    "u209": {
+      "meta": {},
+      "source_id": "JVASP-20628",
+      "target": "-0.05368"
+    },
+    "u210": {
+      "meta": {},
+      "source_id": "JVASP-20880",
+      "target": "-3.33069"
+    },
+    "u211": {
+      "meta": {},
+      "source_id": "JVASP-20936",
+      "target": "-0.50371"
+    },
+    "u212": {
+      "meta": {},
+      "source_id": "JVASP-21796",
+      "target": "-0.78706"
+    },
+    "u213": {
+      "meta": {},
+      "source_id": "JVASP-21893",
+      "target": "-0.5147"
+    },
+    "u214": {
+      "meta": {},
+      "source_id": "JVASP-21916",
+      "target": "-1.13914"
+    },
+    "u215": {
+      "meta": {},
+      "source_id": "JVASP-2220",
+      "target": "-3.29523"
+    },
+    "u216": {
+      "meta": {},
+      "source_id": "JVASP-22672",
+      "target": "-0.5317"
+    },
+    "u217": {
+      "meta": {},
+      "source_id": "JVASP-22718",
+      "target": "-2.89767"
+    },
+    "u218": {
+      "meta": {},
+      "source_id": "JVASP-22748",
+      "target": "-3.79592"
+    },
+    "u219": {
+      "meta": {},
+      "source_id": "JVASP-2331",
+      "target": "-0.4929"
+    },
+    "u220": {
+      "meta": {},
+      "source_id": "JVASP-23429",
+      "target": "-0.5356"
+    },
+    "u221": {
+      "meta": {},
+      "source_id": "JVASP-23737",
+      "target": "-0.90304"
+    },
+    "u222": {
+      "meta": {},
+      "source_id": "JVASP-23757",
+      "target": "-0.63742"
+    },
+    "u223": {
+      "meta": {},
+      "source_id": "JVASP-23832",
+      "target": "-1.00404"
+    },
+    "u224": {
+      "meta": {},
+      "source_id": "JVASP-23900",
+      "target": "-1.47025"
+    },
+    "u225": {
+      "meta": {},
+      "source_id": "JVASP-25313",
+      "target": "0.4247"
+    },
+    "u226": {
+      "meta": {},
+      "source_id": "JVASP-25587",
+      "target": "-2.34"
+    },
+    "u227": {
+      "meta": {},
+      "source_id": "JVASP-25632",
+      "target": "-0.58547"
+    },
+    "u228": {
+      "meta": {},
+      "source_id": "JVASP-26354",
+      "target": "-1.97062"
+    },
+    "u229": {
+      "meta": {},
+      "source_id": "JVASP-26394",
+      "target": "-2.32824"
+    },
+    "u230": {
+      "meta": {},
+      "source_id": "JVASP-26527",
+      "target": "-3.20575"
+    },
+    "u231": {
+      "meta": {},
+      "source_id": "JVASP-26694",
+      "target": "-1.58829"
+    },
+    "u232": {
+      "meta": {},
+      "source_id": "JVASP-27504",
+      "target": "-1.76718"
+    },
+    "u233": {
+      "meta": {},
+      "source_id": "JVASP-28433",
+      "target": "-0.56369"
+    },
+    "u234": {
+      "meta": {},
+      "source_id": "JVASP-28453",
+      "target": "-0.51795"
+    },
+    "u235": {
+      "meta": {},
+      "source_id": "JVASP-28506",
+      "target": "-0.47542"
+    },
+    "u236": {
+      "meta": {},
+      "source_id": "JVASP-28513",
+      "target": "-0.58665"
+    },
+    "u237": {
+      "meta": {},
+      "source_id": "JVASP-28607",
+      "target": "-0.45441"
+    },
+    "u238": {
+      "meta": {},
+      "source_id": "JVASP-28758",
+      "target": "-0.81086"
+    },
+    "u239": {
+      "meta": {},
+      "source_id": "JVASP-28810",
+      "target": "-0.48812"
+    },
+    "u240": {
+      "meta": {},
+      "source_id": "JVASP-29362",
+      "target": "-2.10171"
+    },
+    "u241": {
+      "meta": {},
+      "source_id": "JVASP-29550",
+      "target": "0.33889"
+    },
+    "u242": {
+      "meta": {},
+      "source_id": "JVASP-29680",
+      "target": "-0.58101"
+    },
+    "u243": {
+      "meta": {},
+      "source_id": "JVASP-29780",
+      "target": "-0.39712"
+    },
+    "u244": {
+      "meta": {},
+      "source_id": "JVASP-29798",
+      "target": "-2.45103"
+    },
+    "u245": {
+      "meta": {},
+      "source_id": "JVASP-29835",
+      "target": "-1.8409"
+    },
+    "u246": {
+      "meta": {},
+      "source_id": "JVASP-29867",
+      "target": "-0.85685"
+    },
+    "u247": {
+      "meta": {},
+      "source_id": "JVASP-29973",
+      "target": "-0.25116"
+    },
+    "u248": {
+      "meta": {},
+      "source_id": "JVASP-30182",
+      "target": "-3.00383"
+    },
+    "u249": {
+      "meta": {},
+      "source_id": "JVASP-30296",
+      "target": "-1.00221"
+    },
+    "u250": {
+      "meta": {},
+      "source_id": "JVASP-3081",
+      "target": "-0.73912"
+    },
+    "u251": {
+      "meta": {},
+      "source_id": "JVASP-30932",
+      "target": "-0.17832"
+    },
+    "u252": {
+      "meta": {},
+      "source_id": "JVASP-3171",
+      "target": "-3.14635"
+    },
+    "u253": {
+      "meta": {},
+      "source_id": "JVASP-32159",
+      "target": "-0.41145"
+    },
+    "u254": {
+      "meta": {},
+      "source_id": "JVASP-32348",
+      "target": "0.58814"
+    },
+    "u255": {
+      "meta": {},
+      "source_id": "JVASP-34276",
+      "target": "-2.75637"
+    },
+    "u256": {
+      "meta": {},
+      "source_id": "JVASP-34430",
+      "target": "-1.77211"
+    },
+    "u257": {
+      "meta": {},
+      "source_id": "JVASP-3468",
+      "target": "-0.36001"
+    },
+    "u258": {
+      "meta": {},
+      "source_id": "JVASP-3495",
+      "target": "-0.24704"
+    },
+    "u259": {
+      "meta": {},
+      "source_id": "JVASP-34995",
+      "target": "-1.54524"
+    },
+    "u260": {
+      "meta": {},
+      "source_id": "JVASP-35014",
+      "target": "-0.46916"
+    },
+    "u261": {
+      "meta": {},
+      "source_id": "JVASP-35440",
+      "target": "-0.67322"
+    },
+    "u262": {
+      "meta": {},
+      "source_id": "JVASP-35648",
+      "target": "-1.01177"
+    },
+    "u263": {
+      "meta": {},
+      "source_id": "JVASP-35829",
+      "target": "-0.44888"
+    },
+    "u264": {
+      "meta": {},
+      "source_id": "JVASP-35887",
+      "target": "-0.25275"
+    },
+    "u265": {
+      "meta": {},
+      "source_id": "JVASP-35980",
+      "target": "-1.14463"
+    },
+    "u266": {
+      "meta": {},
+      "source_id": "JVASP-36138",
+      "target": "0.17532"
+    },
+    "u267": {
+      "meta": {},
+      "source_id": "JVASP-36297",
+      "target": "-0.5238"
+    },
+    "u268": {
+      "meta": {},
+      "source_id": "JVASP-36369",
+      "target": "-1.13576"
+    },
+    "u269": {
+      "meta": {},
+      "source_id": "JVASP-36424",
+      "target": "-0.4232"
+    },
+    "u270": {
+      "meta": {},
+      "source_id": "JVASP-36570",
+      "target": "0.26737"
+    },
+    "u271": {
+      "meta": {},
+      "source_id": "JVASP-36584",
+      "target": "-1.61484"
+    },
+    "u272": {
+      "meta": {},
+      "source_id": "JVASP-36717",
+      "target": "-2.60736"
+    },
+    "u273": {
+      "meta": {},
+      "source_id": "JVASP-36806",
+      "target": "-0.84872"
+    },
+    "u274": {
+      "meta": {},
+      "source_id": "JVASP-36807",
+      "target": "-0.23157"
+    },
+    "u275": {
+      "meta": {},
+      "source_id": "JVASP-36878",
+      "target": "-1.55609"
+    },
+    "u276": {
+      "meta": {},
+      "source_id": "JVASP-36954",
+      "target": "-0.76558"
+    },
+    "u277": {
+      "meta": {},
+      "source_id": "JVASP-3705",
+      "target": "-1.71826"
+    },
+    "u278": {
+      "meta": {},
+      "source_id": "JVASP-37322",
+      "target": "-0.95252"
+    },
+    "u279": {
+      "meta": {},
+      "source_id": "JVASP-37660",
+      "target": "-1.04196"
+    },
+    "u280": {
+      "meta": {},
+      "source_id": "JVASP-38204",
+      "target": "0.11515"
+    },
+    "u281": {
+      "meta": {},
+      "source_id": "JVASP-38634",
+      "target": "0.17613"
+    },
+    "u282": {
+      "meta": {},
+      "source_id": "JVASP-38799",
+      "target": "-0.45275"
+    },
+    "u283": {
+      "meta": {},
+      "source_id": "JVASP-38876",
+      "target": "-0.71552"
+    },
+    "u284": {
+      "meta": {},
+      "source_id": "JVASP-38904",
+      "target": "-0.49802"
+    },
+    "u285": {
+      "meta": {},
+      "source_id": "JVASP-38942",
+      "target": "0.29756"
+    },
+    "u286": {
+      "meta": {},
+      "source_id": "JVASP-39244",
+      "target": "-0.98063"
+    },
+    "u287": {
+      "meta": {},
+      "source_id": "JVASP-39771",
+      "target": "-0.78587"
+    },
+    "u288": {
+      "meta": {},
+      "source_id": "JVASP-39827",
+      "target": "-1.24756"
+    },
+    "u289": {
+      "meta": {},
+      "source_id": "JVASP-39850",
+      "target": "-0.25429"
+    },
+    "u290": {
+      "meta": {},
+      "source_id": "JVASP-39971",
+      "target": "-0.58379"
+    },
+    "u291": {
+      "meta": {},
+      "source_id": "JVASP-40300",
+      "target": "-1.89334"
+    },
+    "u292": {
+      "meta": {},
+      "source_id": "JVASP-40413",
+      "target": "-0.7998"
+    },
+    "u293": {
+      "meta": {},
+      "source_id": "JVASP-40430",
+      "target": "-0.70788"
+    },
+    "u294": {
+      "meta": {},
+      "source_id": "JVASP-40592",
+      "target": "-0.70914"
+    },
+    "u295": {
+      "meta": {},
+      "source_id": "JVASP-40615",
+      "target": "-0.74062"
+    },
+    "u296": {
+      "meta": {},
+      "source_id": "JVASP-40704",
+      "target": "-2.96598"
+    },
+    "u297": {
+      "meta": {},
+      "source_id": "JVASP-41304",
+      "target": "-0.52227"
+    },
+    "u298": {
+      "meta": {},
+      "source_id": "JVASP-4140",
+      "target": "-1.07468"
+    },
+    "u299": {
+      "meta": {},
+      "source_id": "JVASP-41504",
+      "target": "-0.55104"
+    },
+    "u300": {
+      "meta": {},
+      "source_id": "JVASP-41564",
+      "target": "-0.59624"
+    },
+    "u301": {
+      "meta": {},
+      "source_id": "JVASP-41931",
+      "target": "-0.05186"
+    },
+    "u302": {
+      "meta": {},
+      "source_id": "JVASP-42130",
+      "target": "-0.35988"
+    },
+    "u303": {
+      "meta": {},
+      "source_id": "JVASP-42372",
+      "target": "-1.48288"
+    },
+    "u304": {
+      "meta": {},
+      "source_id": "JVASP-42637",
+      "target": "-2.04478"
+    },
+    "u305": {
+      "meta": {},
+      "source_id": "JVASP-42675",
+      "target": "-3.10897"
+    },
+    "u306": {
+      "meta": {},
+      "source_id": "JVASP-42695",
+      "target": "-1.65662"
+    },
+    "u307": {
+      "meta": {},
+      "source_id": "JVASP-42750",
+      "target": "-2.06516"
+    },
+    "u308": {
+      "meta": {},
+      "source_id": "JVASP-42983",
+      "target": "-1.41601"
+    },
+    "u309": {
+      "meta": {},
+      "source_id": "JVASP-43002",
+      "target": "-2.66997"
+    },
+    "u310": {
+      "meta": {},
+      "source_id": "JVASP-43118",
+      "target": "-2.08165"
+    },
+    "u311": {
+      "meta": {},
+      "source_id": "JVASP-4373",
+      "target": "0.26597"
+    },
+    "u312": {
+      "meta": {},
+      "source_id": "JVASP-43849",
+      "target": "-2.69584"
+    },
+    "u313": {
+      "meta": {},
+      "source_id": "JVASP-43908",
+      "target": "-1.45358"
+    },
+    "u314": {
+      "meta": {},
+      "source_id": "JVASP-43957",
+      "target": "-2.7317"
+    },
+    "u315": {
+      "meta": {},
+      "source_id": "JVASP-44228",
+      "target": "-2.73009"
+    },
+    "u316": {
+      "meta": {},
+      "source_id": "JVASP-44367",
+      "target": "-2.40026"
+    },
+    "u317": {
+      "meta": {},
+      "source_id": "JVASP-44390",
+      "target": "-1.96866"
+    },
+    "u318": {
+      "meta": {},
+      "source_id": "JVASP-44407",
+      "target": "-1.73416"
+    },
+    "u319": {
+      "meta": {},
+      "source_id": "JVASP-45356",
+      "target": "-0.503"
+    },
+    "u320": {
+      "meta": {},
+      "source_id": "JVASP-45920",
+      "target": "-2.0867"
+    },
+    "u321": {
+      "meta": {},
+      "source_id": "JVASP-45954",
+      "target": "-1.45928"
+    },
+    "u322": {
+      "meta": {},
+      "source_id": "JVASP-45973",
+      "target": "-1.14496"
+    },
+    "u323": {
+      "meta": {},
+      "source_id": "JVASP-45997",
+      "target": "-0.25457"
+    },
+    "u324": {
+      "meta": {},
+      "source_id": "JVASP-46182",
+      "target": "-2.53841"
+    },
+    "u325": {
+      "meta": {},
+      "source_id": "JVASP-46299",
+      "target": "-1.38749"
+    },
+    "u326": {
+      "meta": {},
+      "source_id": "JVASP-46767",
+      "target": "-2.66005"
+    },
+    "u327": {
+      "meta": {},
+      "source_id": "JVASP-46893",
+      "target": "-2.20406"
+    },
+    "u328": {
+      "meta": {},
+      "source_id": "JVASP-47539",
+      "target": "-1.29831"
+    },
+    "u329": {
+      "meta": {},
+      "source_id": "JVASP-4792",
+      "target": "-2.69005"
+    },
+    "u330": {
+      "meta": {},
+      "source_id": "JVASP-48612",
+      "target": "-2.27682"
+    },
+    "u331": {
+      "meta": {},
+      "source_id": "JVASP-48885",
+      "target": "-2.31856"
+    },
+    "u332": {
+      "meta": {},
+      "source_id": "JVASP-49842",
+      "target": "-2.62696"
+    },
+    "u333": {
+      "meta": {},
+      "source_id": "JVASP-49914",
+      "target": "-3.47006"
+    },
+    "u334": {
+      "meta": {},
+      "source_id": "JVASP-49978",
+      "target": "-3.44665"
+    },
+    "u335": {
+      "meta": {},
+      "source_id": "JVASP-50203",
+      "target": "-2.7962"
+    },
+    "u336": {
+      "meta": {},
+      "source_id": "JVASP-50438",
+      "target": "-0.95087"
+    },
+    "u337": {
+      "meta": {},
+      "source_id": "JVASP-50791",
+      "target": "-1.0857"
+    },
+    "u338": {
+      "meta": {},
+      "source_id": "JVASP-50910",
+      "target": "-3.38914"
+    },
+    "u339": {
+      "meta": {},
+      "source_id": "JVASP-5095",
+      "target": "-0.62568"
+    },
+    "u340": {
+      "meta": {},
+      "source_id": "JVASP-51150",
+      "target": "0.73413"
+    },
+    "u341": {
+      "meta": {},
+      "source_id": "JVASP-51724",
+      "target": "-0.40596"
+    },
+    "u342": {
+      "meta": {},
+      "source_id": "JVASP-51767",
+      "target": "-1.3343"
+    },
+    "u343": {
+      "meta": {},
+      "source_id": "JVASP-52091",
+      "target": "-0.39688"
+    },
+    "u344": {
+      "meta": {},
+      "source_id": "JVASP-52194",
+      "target": "-2.91268"
+    },
+    "u345": {
+      "meta": {},
+      "source_id": "JVASP-52408",
+      "target": "-0.83685"
+    },
+    "u346": {
+      "meta": {},
+      "source_id": "JVASP-52430",
+      "target": "-2.49435"
+    },
+    "u347": {
+      "meta": {},
+      "source_id": "JVASP-53404",
+      "target": "-0.60164"
+    },
+    "u348": {
+      "meta": {},
+      "source_id": "JVASP-53573",
+      "target": "-2.62698"
+    },
+    "u349": {
+      "meta": {},
+      "source_id": "JVASP-54869",
+      "target": "-0.53235"
+    },
+    "u350": {
+      "meta": {},
+      "source_id": "JVASP-55306",
+      "target": "-1.53792"
+    },
+    "u351": {
+      "meta": {},
+      "source_id": "JVASP-55312",
+      "target": "-1.94514"
+    },
+    "u352": {
+      "meta": {},
+      "source_id": "JVASP-5536",
+      "target": "-0.94091"
+    },
+    "u353": {
+      "meta": {},
+      "source_id": "JVASP-55605",
+      "target": "-1.01344"
+    },
+    "u354": {
+      "meta": {},
+      "source_id": "JVASP-56916",
+      "target": "-0.3042"
+    },
+    "u355": {
+      "meta": {},
+      "source_id": "JVASP-57159",
+      "target": "-3.56582"
+    },
+    "u356": {
+      "meta": {},
+      "source_id": "JVASP-58253",
+      "target": "-3.40633"
+    },
+    "u357": {
+      "meta": {},
+      "source_id": "JVASP-58463",
+      "target": "-3.0358"
+    },
+    "u358": {
+      "meta": {},
+      "source_id": "JVASP-59088",
+      "target": "-0.89716"
+    },
+    "u359": {
+      "meta": {},
+      "source_id": "JVASP-59542",
+      "target": "-0.17615"
+    },
+    "u360": {
+      "meta": {},
+      "source_id": "JVASP-59574",
+      "target": "-1.82903"
+    },
+    "u361": {
+      "meta": {},
+      "source_id": "JVASP-59598",
+      "target": "-1.88968"
+    },
+    "u362": {
+      "meta": {},
+      "source_id": "JVASP-60071",
+      "target": "-2.60982"
+    },
+    "u363": {
+      "meta": {},
+      "source_id": "JVASP-60637",
+      "target": "-2.38061"
+    },
+    "u364": {
+      "meta": {},
+      "source_id": "JVASP-61306",
+      "target": "-0.45882"
+    },
+    "u365": {
+      "meta": {},
+      "source_id": "JVASP-63216",
+      "target": "-0.78007"
+    },
+    "u366": {
+      "meta": {},
+      "source_id": "JVASP-64101",
+      "target": "0.3421"
+    },
+    "u367": {
+      "meta": {},
+      "source_id": "JVASP-64816",
+      "target": "0.87961"
+    },
+    "u368": {
+      "meta": {},
+      "source_id": "JVASP-64866",
+      "target": "0.30746"
+    },
+    "u369": {
+      "meta": {},
+      "source_id": "JVASP-65137",
+      "target": "0.52825"
+    },
+    "u370": {
+      "meta": {},
+      "source_id": "JVASP-65204",
+      "target": "0.77594"
+    },
+    "u371": {
+      "meta": {},
+      "source_id": "JVASP-65315",
+      "target": "0.47106"
+    },
+    "u372": {
+      "meta": {},
+      "source_id": "JVASP-65573",
+      "target": "-0.9531"
+    },
+    "u373": {
+      "meta": {},
+      "source_id": "JVASP-65691",
+      "target": "0.4564"
+    },
+    "u374": {
+      "meta": {},
+      "source_id": "JVASP-65705",
+      "target": "-0.1994"
+    },
+    "u375": {
+      "meta": {},
+      "source_id": "JVASP-66040",
+      "target": "-0.65665"
+    },
+    "u376": {
+      "meta": {},
+      "source_id": "JVASP-66164",
+      "target": "0.53646"
+    },
+    "u377": {
+      "meta": {},
+      "source_id": "JVASP-66166",
+      "target": "0.2304"
+    },
+    "u378": {
+      "meta": {},
+      "source_id": "JVASP-66659",
+      "target": "0.00076"
+    },
+    "u379": {
+      "meta": {},
+      "source_id": "JVASP-66854",
+      "target": "0.24276"
+    },
+    "u380": {
+      "meta": {},
+      "source_id": "JVASP-67204",
+      "target": "0.41821"
+    },
+    "u381": {
+      "meta": {},
+      "source_id": "JVASP-67440",
+      "target": "0.27113"
+    },
+    "u382": {
+      "meta": {},
+      "source_id": "JVASP-67581",
+      "target": "-0.21636"
+    },
+    "u383": {
+      "meta": {},
+      "source_id": "JVASP-67902",
+      "target": "0.3426"
+    },
+    "u384": {
+      "meta": {},
+      "source_id": "JVASP-68318",
+      "target": "0.89468"
+    },
+    "u385": {
+      "meta": {},
+      "source_id": "JVASP-68473",
+      "target": "0.34314"
+    },
+    "u386": {
+      "meta": {},
+      "source_id": "JVASP-68848",
+      "target": "0.45499"
+    },
+    "u387": {
+      "meta": {},
+      "source_id": "JVASP-68936",
+      "target": "0.81621"
+    },
+    "u388": {
+      "meta": {},
+      "source_id": "JVASP-69057",
+      "target": "0.57772"
+    },
+    "u389": {
+      "meta": {},
+      "source_id": "JVASP-69104",
+      "target": "0.57811"
+    },
+    "u390": {
+      "meta": {},
+      "source_id": "JVASP-69125",
+      "target": "-0.83631"
+    },
+    "u391": {
+      "meta": {},
+      "source_id": "JVASP-70027",
+      "target": "0.10722"
+    },
+    "u392": {
+      "meta": {},
+      "source_id": "JVASP-70119",
+      "target": "0.36992"
+    },
+    "u393": {
+      "meta": {},
+      "source_id": "JVASP-70529",
+      "target": "0.54453"
+    },
+    "u394": {
+      "meta": {},
+      "source_id": "JVASP-70541",
+      "target": "-0.11167"
+    },
+    "u395": {
+      "meta": {},
+      "source_id": "JVASP-71238",
+      "target": "0.0253"
+    },
+    "u396": {
+      "meta": {},
+      "source_id": "JVASP-71652",
+      "target": "-0.25336"
+    },
+    "u397": {
+      "meta": {},
+      "source_id": "JVASP-71869",
+      "target": "0.37391"
+    },
+    "u398": {
+      "meta": {},
+      "source_id": "JVASP-72054",
+      "target": "-0.11346"
+    },
+    "u399": {
+      "meta": {},
+      "source_id": "JVASP-73958",
+      "target": "0.22883"
+    },
+    "u400": {
+      "meta": {},
+      "source_id": "JVASP-74194",
+      "target": "-0.70132"
+    },
+    "u401": {
+      "meta": {},
+      "source_id": "JVASP-74244",
+      "target": "0.33673"
+    },
+    "u402": {
+      "meta": {},
+      "source_id": "JVASP-74256",
+      "target": "0.75779"
+    },
+    "u403": {
+      "meta": {},
+      "source_id": "JVASP-74399",
+      "target": "0.73195"
+    },
+    "u404": {
+      "meta": {},
+      "source_id": "JVASP-74435",
+      "target": "-0.23544"
+    },
+    "u405": {
+      "meta": {},
+      "source_id": "JVASP-74942",
+      "target": "0.06854"
+    },
+    "u406": {
+      "meta": {},
+      "source_id": "JVASP-75594",
+      "target": "-0.03257"
+    },
+    "u407": {
+      "meta": {},
+      "source_id": "JVASP-75603",
+      "target": "-0.25183"
+    },
+    "u408": {
+      "meta": {},
+      "source_id": "JVASP-75626",
+      "target": "-0.61231"
+    },
+    "u409": {
+      "meta": {},
+      "source_id": "JVASP-75859",
+      "target": "0.13035"
+    },
+    "u410": {
+      "meta": {},
+      "source_id": "JVASP-77477",
+      "target": "0.07924"
+    },
+    "u411": {
+      "meta": {},
+      "source_id": "JVASP-7754",
+      "target": "-3.47044"
+    },
+    "u412": {
+      "meta": {},
+      "source_id": "JVASP-78314",
+      "target": "-0.03035"
+    },
+    "u413": {
+      "meta": {},
+      "source_id": "JVASP-78803",
+      "target": "-0.03568"
+    },
+    "u414": {
+      "meta": {},
+      "source_id": "JVASP-78849",
+      "target": "-1.56072"
+    },
+    "u415": {
+      "meta": {},
+      "source_id": "JVASP-78876",
+      "target": "-1.252"
+    },
+    "u416": {
+      "meta": {},
+      "source_id": "JVASP-79021",
+      "target": "-0.43168"
+    },
+    "u417": {
+      "meta": {},
+      "source_id": "JVASP-79029",
+      "target": "0.21124"
+    },
+    "u418": {
+      "meta": {},
+      "source_id": "JVASP-7926",
+      "target": "-1.08033"
+    },
+    "u419": {
+      "meta": {},
+      "source_id": "JVASP-79420",
+      "target": "1.00102"
+    },
+    "u420": {
+      "meta": {},
+      "source_id": "JVASP-79481",
+      "target": "0.08359"
+    },
+    "u421": {
+      "meta": {},
+      "source_id": "JVASP-79505",
+      "target": "-0.79202"
+    },
+    "u422": {
+      "meta": {},
+      "source_id": "JVASP-79545",
+      "target": "3.19024"
+    },
+    "u423": {
+      "meta": {},
+      "source_id": "JVASP-79751",
+      "target": "1.04282"
+    },
+    "u424": {
+      "meta": {},
+      "source_id": "JVASP-79810",
+      "target": "-2.24198"
+    },
+    "u425": {
+      "meta": {},
+      "source_id": "JVASP-8008",
+      "target": "-0.24512"
+    },
+    "u426": {
+      "meta": {},
+      "source_id": "JVASP-80162",
+      "target": "0.26303"
+    },
+    "u427": {
+      "meta": {},
+      "source_id": "JVASP-8057",
+      "target": "-2.67788"
+    },
+    "u428": {
+      "meta": {},
+      "source_id": "JVASP-80626",
+      "target": "-0.08739"
+    },
+    "u429": {
+      "meta": {},
+      "source_id": "JVASP-8070",
+      "target": "-0.04044"
+    },
+    "u430": {
+      "meta": {},
+      "source_id": "JVASP-81432",
+      "target": "-1.59729"
+    },
+    "u431": {
+      "meta": {},
+      "source_id": "JVASP-81708",
+      "target": "0.06649"
+    },
+    "u432": {
+      "meta": {},
+      "source_id": "JVASP-81847",
+      "target": "-0.06136"
+    },
+    "u433": {
+      "meta": {},
+      "source_id": "JVASP-8219",
+      "target": "-0.9796"
+    },
+    "u434": {
+      "meta": {},
+      "source_id": "JVASP-8275",
+      "target": "-0.1116"
+    },
+    "u435": {
+      "meta": {},
+      "source_id": "JVASP-8343",
+      "target": "-0.09152"
+    },
+    "u436": {
+      "meta": {},
+      "source_id": "JVASP-85333",
+      "target": "-0.50235"
+    },
+    "u437": {
+      "meta": {},
+      "source_id": "JVASP-85416",
+      "target": "-0.07359"
+    },
+    "u438": {
+      "meta": {},
+      "source_id": "JVASP-85602",
+      "target": "-0.37751"
+    },
+    "u439": {
+      "meta": {},
+      "source_id": "JVASP-86255",
+      "target": "-0.28157"
+    },
+    "u440": {
+      "meta": {},
+      "source_id": "JVASP-8630",
+      "target": "-1.83139"
+    },
+    "u441": {
+      "meta": {},
+      "source_id": "JVASP-86588",
+      "target": "-2.80792"
+    },
+    "u442": {
+      "meta": {},
+      "source_id": "JVASP-86680",
+      "target": "-0.62322"
+    },
+    "u443": {
+      "meta": {},
+      "source_id": "JVASP-87040",
+      "target": "-0.3635"
+    },
+    "u444": {
+      "meta": {},
+      "source_id": "JVASP-87902",
+      "target": "-2.43813"
+    },
+    "u445": {
+      "meta": {},
+      "source_id": "JVASP-87934",
+      "target": "-1.68108"
+    },
+    "u446": {
+      "meta": {},
+      "source_id": "JVASP-88148",
+      "target": "-3.03558"
+    },
+    "u447": {
+      "meta": {},
+      "source_id": "JVASP-8820",
+      "target": "-1.76331"
+    },
+    "u448": {
+      "meta": {},
+      "source_id": "JVASP-90119",
+      "target": "0.0037"
+    },
+    "u449": {
+      "meta": {},
+      "source_id": "JVASP-90632",
+      "target": "-0.79296"
+    },
+    "u450": {
+      "meta": {},
+      "source_id": "JVASP-90734",
+      "target": "-0.45876"
+    },
+    "u451": {
+      "meta": {},
+      "source_id": "JVASP-90810",
+      "target": "-0.41685"
+    },
+    "u452": {
+      "meta": {},
+      "source_id": "JVASP-90857",
+      "target": "-0.09429"
+    },
+    "u453": {
+      "meta": {},
+      "source_id": "JVASP-9104",
+      "target": "-0.73704"
+    },
+    "u454": {
+      "meta": {},
+      "source_id": "JVASP-91398",
+      "target": "-0.43369"
+    },
+    "u455": {
+      "meta": {},
+      "source_id": "JVASP-91474",
+      "target": "-1.24861"
+    },
+    "u456": {
+      "meta": {},
+      "source_id": "JVASP-9164",
+      "target": "-2.71763"
+    },
+    "u457": {
+      "meta": {},
+      "source_id": "JVASP-92414",
+      "target": "-0.74701"
+    },
+    "u458": {
+      "meta": {},
+      "source_id": "JVASP-92453",
+      "target": "-0.31897"
+    },
+    "u459": {
+      "meta": {},
+      "source_id": "JVASP-9257",
+      "target": "-2.48463"
+    },
+    "u460": {
+      "meta": {},
+      "source_id": "JVASP-92646",
+      "target": "-0.1633"
+    },
+    "u461": {
+      "meta": {},
+      "source_id": "JVASP-92811",
+      "target": "-1.00028"
+    },
+    "u462": {
+      "meta": {},
+      "source_id": "JVASP-92942",
+      "target": "-0.05037"
+    },
+    "u463": {
+      "meta": {},
+      "source_id": "JVASP-93104",
+      "target": "0.23439"
+    },
+    "u464": {
+      "meta": {},
+      "source_id": "JVASP-93210",
+      "target": "0.14323"
+    },
+    "u465": {
+      "meta": {},
+      "source_id": "JVASP-9322",
+      "target": "-0.62778"
+    },
+    "u466": {
+      "meta": {},
+      "source_id": "JVASP-93259",
+      "target": "-0.20584"
+    },
+    "u467": {
+      "meta": {},
+      "source_id": "JVASP-9338",
+      "target": "-2.28893"
+    },
+    "u468": {
+      "meta": {},
+      "source_id": "JVASP-9354",
+      "target": "-1.93738"
+    },
+    "u469": {
+      "meta": {},
+      "source_id": "JVASP-93620",
+      "target": "-0.69918"
+    },
+    "u470": {
+      "meta": {},
+      "source_id": "JVASP-9379",
+      "target": "-1.85429"
+    },
+    "u471": {
+      "meta": {},
+      "source_id": "JVASP-9430",
+      "target": "-0.43912"
+    },
+    "u472": {
+      "meta": {},
+      "source_id": "JVASP-94425",
+      "target": "-0.08793"
+    },
+    "u473": {
+      "meta": {},
+      "source_id": "JVASP-9490",
+      "target": "-2.83241"
+    },
+    "u474": {
+      "meta": {},
+      "source_id": "JVASP-95163",
+      "target": "-1.46767"
+    },
+    "u475": {
+      "meta": {},
+      "source_id": "JVASP-95175",
+      "target": "-1.46694"
+    },
+    "u476": {
+      "meta": {},
+      "source_id": "JVASP-95486",
+      "target": "-3.18476"
+    },
+    "u477": {
+      "meta": {},
+      "source_id": "JVASP-95497",
+      "target": "-2.53992"
+    },
+    "u478": {
+      "meta": {},
+      "source_id": "JVASP-95650",
+      "target": "-1.88559"
+    },
+    "u479": {
+      "meta": {},
+      "source_id": "JVASP-9625",
+      "target": "-1.83568"
+    },
+    "u480": {
+      "meta": {},
+      "source_id": "JVASP-9671",
+      "target": "-1.93995"
+    },
+    "u481": {
+      "meta": {},
+      "source_id": "JVASP-96791",
+      "target": "-0.24175"
+    },
+    "u482": {
+      "meta": {},
+      "source_id": "JVASP-9691",
+      "target": "-3.40059"
+    },
+    "u483": {
+      "meta": {},
+      "source_id": "JVASP-96919",
+      "target": "-0.23088"
+    },
+    "u484": {
+      "meta": {},
+      "source_id": "JVASP-96943",
+      "target": "-1.22453"
+    },
+    "u485": {
+      "meta": {},
+      "source_id": "JVASP-96981",
+      "target": "-0.91948"
+    },
+    "u486": {
+      "meta": {},
+      "source_id": "JVASP-97479",
+      "target": "-1.35296"
+    },
+    "u487": {
+      "meta": {},
+      "source_id": "JVASP-9750",
+      "target": "-3.52265"
+    },
+    "u488": {
+      "meta": {},
+      "source_id": "JVASP-97754",
+      "target": "-0.30008"
+    },
+    "u489": {
+      "meta": {},
+      "source_id": "JVASP-97769",
+      "target": "-1.07041"
+    },
+    "u490": {
+      "meta": {},
+      "source_id": "JVASP-98044",
+      "target": "-0.82358"
+    },
+    "u491": {
+      "meta": {},
+      "source_id": "JVASP-98298",
+      "target": "-1.54274"
+    },
+    "u492": {
+      "meta": {},
+      "source_id": "JVASP-98880",
+      "target": "-0.43914"
+    },
+    "u493": {
+      "meta": {},
+      "source_id": "JVASP-99661",
+      "target": "-0.61326"
+    },
+    "u494": {
+      "meta": {},
+      "source_id": "JVASP-99668",
+      "target": "-0.02894"
+    },
+    "u495": {
+      "meta": {},
+      "source_id": "JVASP-99785",
+      "target": "-0.40311"
+    },
+    "u496": {
+      "meta": {},
+      "source_id": "JVASP-99871",
+      "target": "-2.64303"
+    },
+    "u497": {
+      "meta": {},
+      "source_id": "JVASP-99875",
+      "target": "-1.24131"
+    },
+    "u498": {
+      "meta": {},
+      "source_id": "JVASP-99877",
+      "target": "-1.30639"
+    },
+    "u499": {
+      "meta": {},
+      "source_id": "JVASP-99892",
+      "target": "-1.01093"
+    },
+    "u500": {
+      "meta": {},
+      "source_id": "JVASP-99937",
+      "target": "0.45383"
+    }
+  },
+  "version": "1"
+}

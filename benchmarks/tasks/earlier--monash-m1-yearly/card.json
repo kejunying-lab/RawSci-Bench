@@ -1,0 +1,68 @@
+{
+  "id": "monash-m1-yearly",
+  "title": "Six-year forecasts for annual time series",
+  "version": "2",
+  "domain": "Health records and society",
+  "record_type": "time_series",
+  "question": "forecast",
+  "source": {
+    "name": "Monash Time Series Forecasting Archive M1 Yearly",
+    "url": "https://arxiv.org/html/2105.06643",
+    "data_url": "https://zenodo.org/records/4656193/files/m1_yearly_dataset.zip",
+    "licence": "CC BY 4.0",
+    "access": "public",
+    "retrieved": "2026-11-23",
+    "files": [
+      {
+        "path": "m1_yearly_dataset.zip",
+        "sha256": "334ecda7a9bb5ca15764716958e0087b0db3229ec40d253ffa7603f2ae7d0cf1"
+      }
+    ]
+  },
+  "unit": "One annual time series",
+  "context": "Each observation is one year apart. The values are ordered from oldest to most recent.",
+  "question_text": "What will the next six annual values be, in order and on the same numerical scale?",
+  "observations": [
+    {
+      "name": "First observation year",
+      "kind": "value",
+      "column": "first_year"
+    },
+    {
+      "name": "Observed annual values",
+      "kind": "text",
+      "column": "history"
+    }
+  ],
+  "target": {
+    "column": "future",
+    "type": "number_list",
+    "length": 6
+  },
+  "metric": {
+    "id": "mase",
+    "direction": "lower",
+    "scale_column": "scale"
+  },
+  "split": {
+    "description": "The first M1 frequency in Table 2 is the separately scored yearly configuration. The archive's fixed-origin protocol holds out the final six values of each series. All earlier observations are supplied, and rawbench draws 40 series without replacement.",
+    "test_units_total": 181,
+    "sample": 40,
+    "seed": 20261123
+  },
+  "bars": {
+    "specialist": {
+      "name": "ARIMA_PLUS",
+      "score": 3.429,
+      "locator": "Section 5.1.1, Table 1, M1 Yearly row, MASE column",
+      "snippet": "M1 Yearly | yearly | 181 | 6 | 121751.68 | 139974.80 | 17.080 | 16.778 | 3.429",
+      "url": "https://arxiv.org/html/2510.24452#S5.SS1.SSS1"
+    },
+    "floor": {
+      "kind": "Training-set mean per series evaluated on the six held-out years",
+      "score": 10.007302645880522
+    },
+    "human": null
+  },
+  "comparability": "Same annual test split and mean MASE. The published specialist and calculated floor use all 181 series. Each scale is the mean absolute one-year difference in the pre-holdout history as defined by the benchmark."
+}

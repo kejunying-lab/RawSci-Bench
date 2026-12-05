@@ -1,0 +1,48 @@
+{
+  "declared_source_units": 20,
+  "floor_on_sample": 0.0,
+  "frozen": {
+    "card.json": "8254dc832dcb79deb610b4ec2cff5e6e7fa2fae40c89a2d70e50997b00705607",
+    "checks.json": "2d67be7f48ea1cf84e69d4fe63a1bdb571691b26e1b5a712eee438617cb1b5f0",
+    "grading.json": "44847dc0164fbc5b1a49402a9d2aad6f1c066d3b8f3da191c9fee42d7b1bd323",
+    "prompts.jsonl": "a5f67240cd56d56b527f87b9816524fafed91f0f7746c10aeb49e284d0386df4",
+    "records.csv": "0096b680660ddcae3faf1017b4d9b2212071f62b38bc1e635fc81d76b7830f79"
+  },
+  "grading_sha256": "44847dc0164fbc5b1a49402a9d2aad6f1c066d3b8f3da191c9fee42d7b1bd323",
+  "max_prompt_chars": 8180,
+  "oracle": 1.0,
+  "original": 20,
+  "prompts_sha256": "a5f67240cd56d56b527f87b9816524fafed91f0f7746c10aeb49e284d0386df4",
+  "quotas": {
+    "all": 20
+  },
+  "recovered": null,
+  "recovered_records_sha256": null,
+  "seed": 20261123,
+  "selected": [
+    "seed1108_diff2",
+    "seed1206_diff2",
+    "seed1457_diff2",
+    "seed1508_diff2",
+    "seed1560_diff2",
+    "seed1665_diff2",
+    "seed1743_diff2",
+    "seed210_diff2",
+    "seed300016_diff1",
+    "seed300025_diff1",
+    "seed300042_diff1",
+    "seed300060_diff1",
+    "seed300069_diff1",
+    "seed300078_diff1",
+    "seed300087_diff1",
+    "seed300092_diff1",
+    "seed300116_diff1",
+    "seed300119_diff1",
+    "seed44_diff2",
+    "seed503_diff2"
+  ],
+  "source_pool_units": 20,
+  "strata": null,
+  "tool_sha256": "265d01d7a53be48cc2f037c5addfa774c69b9a9cf29822e4084adb4431a68b39",
+  "units": 20
+}

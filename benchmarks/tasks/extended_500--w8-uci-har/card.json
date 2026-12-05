@@ -1,0 +1,119 @@
+{
+  "bars": {
+    "floor": {
+      "answers": {
+        "strategy": "constant",
+        "value": "6"
+      },
+      "kind": "Training majority class (lying down)"
+    },
+    "human": null,
+    "specialist": {
+      "locator": "Raja Sekaran et al. (2025), Table 9 and Section 4.2.1, subject-independent UCI HAR, normalized inputs",
+      "name": "Light-PTNet",
+      "score": 0.9803,
+      "snippet": "The proposed Light-PTNet dominated the existing HAR solutions by achieving an accuracy of 98.03%.",
+      "url": "https://doi.org/10.1371/journal.pone.0331135"
+    }
+  },
+  "comparability": "Preserves the released nine inertial channels and their decimal samples. The direct sample has 40 windows from the official holdout. Light-PTNet reports a 21/9 participant split and 128 samples per channel with model-side normalization. Figure 6 class supports match the archive and its diagonal reproduces the full-split bar at the published precision. Per-window specialist predictions were not located. The waveform prompts may be redistributed under CC BY 4.0 with attribution and the encoding change.",
+  "context": "A smartphone was worn at the waist. Each axis has 128 successive readings at 50 Hz. Acceleration is in g and angular velocity is in radians per second.",
+  "domain": "Signals and images",
+  "id": "w8-uci-har",
+  "metric": {
+    "direction": "higher",
+    "id": "accuracy"
+  },
+  "observations": [
+    {
+      "column": "total_acc_x",
+      "kind": "text",
+      "name": "Total acceleration X"
+    },
+    {
+      "column": "total_acc_y",
+      "kind": "text",
+      "name": "Total acceleration Y"
+    },
+    {
+      "column": "total_acc_z",
+      "kind": "text",
+      "name": "Total acceleration Z"
+    },
+    {
+      "column": "body_acc_x",
+      "kind": "text",
+      "name": "Body acceleration X"
+    },
+    {
+      "column": "body_acc_y",
+      "kind": "text",
+      "name": "Body acceleration Y"
+    },
+    {
+      "column": "body_acc_z",
+      "kind": "text",
+      "name": "Body acceleration Z"
+    },
+    {
+      "column": "body_gyro_x",
+      "kind": "text",
+      "name": "Angular velocity X"
+    },
+    {
+      "column": "body_gyro_y",
+      "kind": "text",
+      "name": "Angular velocity Y"
+    },
+    {
+      "column": "body_gyro_z",
+      "kind": "text",
+      "name": "Angular velocity Z"
+    }
+  ],
+  "question": "infer",
+  "question_text": "What activity was the person performing during this window?",
+  "record_type": "physio_signal",
+  "source": {
+    "access": "public",
+    "data_url": "https://archive.ics.uci.edu/static/public/240/human+activity+recognition+using+smartphones.zip",
+    "files": [
+      {
+        "path": "source/uci-har.zip",
+        "sha256": "c00b803081a5c797cd5e4b83700a9810b38d53d9d84e01917e090e1fdbc81031"
+      },
+      {
+        "path": "source/light-ptnet.pdf",
+        "sha256": "914fb9f6456e97e296b857d11c9e2ff3beabb3aeeb079cd1a6c41fb02c8e2b72"
+      }
+    ],
+    "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+    "name": "UCI Human Activity Recognition Using Smartphones",
+    "retrieved": "2026-11-25",
+    "url": "https://archive.ics.uci.edu/dataset/240/human+activity+recognition+using+smartphones"
+  },
+  "split": {
+    "description": "The original UCI held-out participant test directory.",
+    "kind": "official",
+    "sample": 40,
+    "seed": 20261123,
+    "strata": "class",
+    "test_units_total": 2947
+  },
+  "target": {
+    "column": "class",
+    "labels": {
+      "1": "walking",
+      "2": "walking upstairs",
+      "3": "walking downstairs",
+      "4": "sitting",
+      "5": "standing",
+      "6": "lying down"
+    },
+    "type": "label"
+  },
+  "title": "Human activity from smartphone inertial signals",
+  "track": "direct",
+  "unit": "One 2.56-second inertial window",
+  "version": "1"
+}

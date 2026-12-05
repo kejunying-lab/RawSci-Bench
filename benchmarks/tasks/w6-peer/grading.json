@@ -1,0 +1,207 @@
+{
+  "seed": 20261123,
+  "task_id": "w6-peer",
+  "units": {
+    "u001": {
+      "meta": {},
+      "source_id": "gfp-source-row-00963",
+      "target": "3.5870614051818848"
+    },
+    "u002": {
+      "meta": {},
+      "source_id": "gfp-source-row-01472",
+      "target": "1.3010300397872925"
+    },
+    "u003": {
+      "meta": {},
+      "source_id": "gfp-source-row-01652",
+      "target": "1.6424314975738525"
+    },
+    "u004": {
+      "meta": {},
+      "source_id": "gfp-source-row-01739",
+      "target": "1.3010300397872925"
+    },
+    "u005": {
+      "meta": {},
+      "source_id": "gfp-source-row-01989",
+      "target": "1.511273741722107"
+    },
+    "u006": {
+      "meta": {},
+      "source_id": "gfp-source-row-02419",
+      "target": "3.514503240585327"
+    },
+    "u007": {
+      "meta": {},
+      "source_id": "gfp-source-row-02910",
+      "target": "3.4353373050689697"
+    },
+    "u008": {
+      "meta": {},
+      "source_id": "gfp-source-row-03306",
+      "target": "1.300991177558899"
+    },
+    "u009": {
+      "meta": {},
+      "source_id": "gfp-source-row-03628",
+      "target": "1.3017370700836182"
+    },
+    "u010": {
+      "meta": {},
+      "source_id": "gfp-source-row-05240",
+      "target": "1.302333950996399"
+    },
+    "u011": {
+      "meta": {},
+      "source_id": "gfp-source-row-05681",
+      "target": "1.3769111633300781"
+    },
+    "u012": {
+      "meta": {},
+      "source_id": "gfp-source-row-06091",
+      "target": "1.3011502027511597"
+    },
+    "u013": {
+      "meta": {},
+      "source_id": "gfp-source-row-08901",
+      "target": "1.371752142906189"
+    },
+    "u014": {
+      "meta": {},
+      "source_id": "gfp-source-row-08918",
+      "target": "1.7108021974563599"
+    },
+    "u015": {
+      "meta": {},
+      "source_id": "gfp-source-row-09238",
+      "target": "3.257617235183716"
+    },
+    "u016": {
+      "meta": {},
+      "source_id": "gfp-source-row-10704",
+      "target": "3.5221006870269775"
+    },
+    "u017": {
+      "meta": {},
+      "source_id": "gfp-source-row-11211",
+      "target": "3.4202845096588135"
+    },
+    "u018": {
+      "meta": {},
+      "source_id": "gfp-source-row-12367",
+      "target": "3.137350082397461"
+    },
+    "u019": {
+      "meta": {},
+      "source_id": "gfp-source-row-12734",
+      "target": "3.3956265449523926"
+    },
+    "u020": {
+      "meta": {},
+      "source_id": "gfp-source-row-13910",
+      "target": "1.7437467575073242"
+    },
+    "u021": {
+      "meta": {},
+      "source_id": "gfp-source-row-15291",
+      "target": "1.589356780052185"
+    },
+    "u022": {
+      "meta": {},
+      "source_id": "gfp-source-row-15438",
+      "target": "3.218147039413452"
+    },
+    "u023": {
+      "meta": {},
+      "source_id": "gfp-source-row-16182",
+      "target": "1.4900575876235962"
+    },
+    "u024": {
+      "meta": {},
+      "source_id": "gfp-source-row-17672",
+      "target": "3.4468560218811035"
+    },
+    "u025": {
+      "meta": {},
+      "source_id": "gfp-source-row-18365",
+      "target": "1.4325053691864014"
+    },
+    "u026": {
+      "meta": {},
+      "source_id": "gfp-source-row-18522",
+      "target": "3.251424789428711"
+    },
+    "u027": {
+      "meta": {},
+      "source_id": "gfp-source-row-18865",
+      "target": "1.5492724180221558"
+    },
+    "u028": {
+      "meta": {},
+      "source_id": "gfp-source-row-21385",
+      "target": "3.6558237075805664"
+    },
+    "u029": {
+      "meta": {},
+      "source_id": "gfp-source-row-21445",
+      "target": "3.338559627532959"
+    },
+    "u030": {
+      "meta": {},
+      "source_id": "gfp-source-row-21462",
+      "target": "1.6342854499816895"
+    },
+    "u031": {
+      "meta": {},
+      "source_id": "gfp-source-row-21657",
+      "target": "1.571131944656372"
+    },
+    "u032": {
+      "meta": {},
+      "source_id": "gfp-source-row-22087",
+      "target": "3.720560312271118"
+    },
+    "u033": {
+      "meta": {},
+      "source_id": "gfp-source-row-23830",
+      "target": "1.3010300397872925"
+    },
+    "u034": {
+      "meta": {},
+      "source_id": "gfp-source-row-24115",
+      "target": "1.5142836570739746"
+    },
+    "u035": {
+      "meta": {},
+      "source_id": "gfp-source-row-24734",
+      "target": "1.4103635549545288"
+    },
+    "u036": {
+      "meta": {},
+      "source_id": "gfp-source-row-24806",
+      "target": "1.4536808729171753"
+    },
+    "u037": {
+      "meta": {},
+      "source_id": "gfp-source-row-24838",
+      "target": "1.4497624635696411"
+    },
+    "u038": {
+      "meta": {},
+      "source_id": "gfp-source-row-26340",
+      "target": "1.3021918535232544"
+    },
+    "u039": {
+      "meta": {},
+      "source_id": "gfp-source-row-26634",
+      "target": "1.3010293245315552"
+    },
+    "u040": {
+      "meta": {},
+      "source_id": "gfp-source-row-26946",
+      "target": "1.3010300397872925"
+    }
+  },
+  "version": "1"
+}

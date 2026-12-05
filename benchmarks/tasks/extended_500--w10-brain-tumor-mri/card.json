@@ -1,0 +1,70 @@
+{
+  "bars": {
+    "floor": {
+      "kind": "majority class on official dataset",
+      "score": 0.4654
+    },
+    "human": null,
+    "specialist": {
+      "locator": "Deepak & Ameer, Computers in Biology and Medicine 2019, 5-fold patient-level CV on Cheng 3,064 CE-MRI",
+      "name": "GoogLeNet transfer learning (Deepak & Ameer, 2019)",
+      "score": 0.971,
+      "snippet": "GoogLeNet 5-fold patient-level CV accuracy 97.1%",
+      "url": "https://doi.org/10.1016/j.compbiomed.2019.103345"
+    }
+  },
+  "comparability": "published split",
+  "context": "Each image is a T1-weighted contrast-enhanced (Gd-DTPA) clinical brain MRI slice (512 by 512 pixels, 0.49 by 0.49 mm in-plane resolution) from a patient with one of three brain tumor types: meningioma, glioma, or pituitary tumor.",
+  "domain": "Signals and images",
+  "id": "w10-brain-tumor-mri",
+  "metric": {
+    "direction": "higher",
+    "id": "accuracy"
+  },
+  "observations": [
+    {
+      "column": "image_path",
+      "describe": "512 by 512 grayscale T1-weighted contrast-enhanced clinical brain MRI slice.",
+      "kind": "image",
+      "name": "Brain MRI slice"
+    }
+  ],
+  "question": "infer",
+  "question_text": "Which brain tumor type is present in this T1-weighted contrast-enhanced MRI slice? Choose one of: meningioma, glioma, pituitary tumor.",
+  "record_type": "med_image",
+  "source": {
+    "access": "public",
+    "data_url": "https://figshare.com/articles/dataset/brain_tumor_dataset/1512427",
+    "files": [
+      {
+        "path": "source/cvind.mat",
+        "sha256": "b4310122ee77e08cab74332c11d77ee4c34754fbcd9d5376cbbb88f7debbd5e8"
+      }
+    ],
+    "licence": "CC BY 4.0",
+    "name": "Cheng et al. (2015) Figshare Brain Tumor CE-MRI",
+    "retrieved": "2026-11-26",
+    "url": "https://doi.org/10.6084/m9.figshare.1512427"
+  },
+  "split": {
+    "description": "Official patient-disjoint Fold 1 of the Cheng et al. (2015) Figshare CE-MRI 5-fold cross-validation split (cvind.mat, 542 slices across held-out patients).",
+    "kind": "official",
+    "sample": 40,
+    "seed": 20261126,
+    "strata": "label",
+    "test_units_total": 40
+  },
+  "target": {
+    "column": "label",
+    "labels": {
+      "glioma": "glioma",
+      "meningioma": "meningioma",
+      "pituitary tumor": "pituitary tumor"
+    },
+    "type": "label"
+  },
+  "title": "Brain tumor diagnosis from T1-CE MRI",
+  "track": "direct",
+  "unit": "One 512 by 512 T1-weighted contrast-enhanced human brain MRI slice",
+  "version": "1"
+}

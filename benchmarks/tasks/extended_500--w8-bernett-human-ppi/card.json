@@ -1,0 +1,89 @@
+{
+  "bars": {
+    "floor": {
+      "answers": {
+        "strategy": "constant",
+        "value": "0"
+      },
+      "kind": "Training majority with ties assigned to do not interact",
+      "score": 0.5
+    },
+    "human": null,
+    "specialist": {
+      "locator": "NaderiAlizadeh and Singh, preprint Table 1, test ESM-2 650M SWE on TE accuracy",
+      "name": "Sliced Wasserstein Embedding with ESM-2 650M (SWE on TE)",
+      "score": 0.657,
+      "snippet": "0.657 ± 0.002",
+      "url": "https://openreview.net/pdf/28ae3c102ca454d61e56ee1efc1e4458d6bcbdcf.pdf"
+    }
+  },
+  "comparability": "Uses release v3 Intra-2 and pooled accuracy from the original Gold standard dataset report. The frozen sampler selects the same 20 positives and 20 negatives from the full 52,048-pair population before the sequences are expanded into records.csv. The published specialist reports the average of five seeds on the full test cohort. Its per-pair predictions were not verified as public. Published positives are curated interactions. Negative pairs were sampled by the benchmark authors to match expected node degree and may include unobserved positives. Abstentions count as incorrect on the same 40 pairs in every view. The matched replacement permutes each partner's amino acids while retaining each sequence's length and composition. Converted prompts may be redistributed with CC BY 4.0 attribution.",
+  "context": "Two human protein sequences are given from their amino termini to their carboxyl termini.",
+  "domain": "Sequences",
+  "id": "w8-bernett-human-ppi",
+  "metric": {
+    "direction": "higher",
+    "id": "accuracy"
+  },
+  "observations": [
+    {
+      "column": "sequence_a",
+      "kind": "text",
+      "name": "Protein A sequence"
+    },
+    {
+      "column": "sequence_b",
+      "kind": "text",
+      "name": "Protein B sequence"
+    }
+  ],
+  "question": "infer",
+  "question_text": "Are these two proteins likely to interact physically?",
+  "record_type": "protein_seq",
+  "source": {
+    "access": "public",
+    "data_url": "https://doi.org/10.6084/m9.figshare.21591618.v3",
+    "files": [
+      {
+        "path": "source/Intra2_neg_rr.txt",
+        "sha256": "0772009d9855c47103ebc57216d79a6936ce929a65bca7e768d8dc06996486a7"
+      },
+      {
+        "path": "source/Intra2_pos_rr.txt",
+        "sha256": "5932f357c1b287467497c22370ea7e0e5074f312f8b73f631852b3c023239a0f"
+      },
+      {
+        "path": "source/figshare-v3.json",
+        "sha256": "65ce8160dedd707c39b4db91024149b3df20e097e884011135d7f2c21cf5b0aa"
+      },
+      {
+        "path": "source/human_swissprot_oneliner.fasta",
+        "sha256": "b44887cb4838a272c00173c3c4164366beb4c07295013641fa3ecd879443c366"
+      }
+    ],
+    "licence": "The Figshare v3 release lists “CC BY 4.0”. Retain Bernett et al. attribution, the licence link and identification of the adaptation.",
+    "name": "Bernett Gold Standard human PPI v3",
+    "retrieved": "2026-11-25",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10939362/"
+  },
+  "split": {
+    "description": "Official Bernett Gold Standard v3 Intra-2 test pairs, from Intra2_pos_rr.txt and Intra2_neg_rr.txt.",
+    "kind": "official",
+    "sample": 40,
+    "seed": 20261123,
+    "strata": "class",
+    "test_units_total": 52048
+  },
+  "target": {
+    "column": "class",
+    "labels": {
+      "0": "do not interact",
+      "1": "interact"
+    },
+    "type": "label"
+  },
+  "title": "Human protein interaction from sequences",
+  "track": "direct",
+  "unit": "One pair of human protein sequences",
+  "version": "1"
+}

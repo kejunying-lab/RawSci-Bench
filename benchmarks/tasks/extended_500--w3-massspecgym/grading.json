@@ -1,0 +1,2507 @@
+{
+  "seed": 20261123,
+  "task_id": "w3-massspecgym",
+  "units": {
+    "u001": {
+      "meta": {},
+      "source_id": "MassSpecGymID0032150",
+      "target": "[\"CC1=C(C(=CC=C1)C)OCC(=O)N[C@@H](CC2=CC=CC=C2)[C@H](C[C@H](CC3=CC=CC=C3)NC(=O)[C@H](C(C)C)N4CCCNC4=O)O\"]"
+    },
+    "u002": {
+      "meta": {},
+      "source_id": "MassSpecGymID0041223",
+      "target": "[\"CCC1C(C(C(C(=O)C(CC(C(C(C(C(C(=O)O1)C)OC2CC(C(C(O2)C)O)(C)OC)C)OC3C(C(CC(O3)C)NC)O)(C)OC)C)C)O)(C)O\"]"
+    },
+    "u003": {
+      "meta": {},
+      "source_id": "MassSpecGymID0046570",
+      "target": "[\"CC[C@H](C)[C@@H]1[C@H](C=C[C@@]2(O1)C[C@@H]3C[C@H](O2)C/C=C(/[C@H]([C@H](/C=C/C=C/4\\\\CO[C@H]5[C@@]4([C@@H](C=C([C@H]5O)C)C(=O)O3)O)C)O[C@H]6C[C@@H]([C@H]([C@@H](O6)C)O[C@H]7C[C@H]([C@@H]([C@H](O7)C)NC)OC)OC)\\\\C)C\"]"
+    },
+    "u004": {
+      "meta": {},
+      "source_id": "MassSpecGymID0047735",
+      "target": "[\"CC(C)(C1=CC=C(C=C1)C(=O)CCCN2CCCC(C2)C(C3=CC=CC=C3)(C4=CC=CC=C4)O)C(=O)O\"]"
+    },
+    "u005": {
+      "meta": {},
+      "source_id": "MassSpecGymID0051464",
+      "target": "[\"C1CN2C(=NN=C2C(F)(F)F)CN1C(=O)CC(CC3=CC(=C(C=C3F)F)F)NS(=O)(=O)O\"]"
+    },
+    "u006": {
+      "meta": {},
+      "source_id": "MassSpecGymID0058372",
+      "target": "[\"CC1=NC=C(C(=N1)N)CN(C=O)C(=C(CCO)SSC(=C(C)N(CC2=CN=C(N=C2N)C)C=O)CCO)C\"]"
+    },
+    "u007": {
+      "meta": {},
+      "source_id": "MassSpecGymID0072914",
+      "target": "[\"CC[C@@H](C)[C@H]1C(=O)N[C@H](C(=O)N([C@H](C(=O)N[C@H](C(=O)NCCCC[C@H](C(=O)N1)NC(=O)N[C@@H](CC2=CC=C(C=C2)O)C(=O)O)CC3=CC=CC=C3)C)C)CCC4=CC=C(C=C4)O\"]"
+    },
+    "u008": {
+      "meta": {},
+      "source_id": "MassSpecGymID0080728",
+      "target": "[\"C1CC1N2CCC(CC2)NC(=O)C3=NC4=C(N3CC5=NOC(=C5)C6=CC=C(S6)Cl)C=CC(=C4)C(=O)O\"]"
+    },
+    "u009": {
+      "meta": {},
+      "source_id": "MassSpecGymID0090300",
+      "target": "[\"C1COCCC1(C(=O)NO)NS(=O)(=O)C2=CC=C(C=C2)OC3=CC=C(C=C3)F\"]"
+    },
+    "u010": {
+      "meta": {},
+      "source_id": "MassSpecGymID0116279",
+      "target": "[\"C=C[C@@H]1[C@H](C(=CO[C@H]1O[C@H]2[C@@H]([C@H]([C@@H]([C@H](O2)CO)O)O)O)C(=O)O)CC3=NC=CC4=C3NC5=CC=CC=C45\"]"
+    },
+    "u011": {
+      "meta": {},
+      "source_id": "MassSpecGymID0129131",
+      "target": "[\"CCN1CC2(CCC(C34C2C(C(C31)(C5(CC(C6CC4C5C6OC)OC)O)O)OC)OC)COC(=O)C7=CC=CC=C7N\"]"
+    },
+    "u012": {
+      "meta": {},
+      "source_id": "MassSpecGymID0189206",
+      "target": "[\"CC1[C@@]2(O1)CN([C@H]3C[C@@H]2C([C@@]45[C@@]3(NC6=CC=CC=C64)OC(=O)C5)(COC(=O)/C=C/C7=CC=CC=C7)C(=O)OC)C\"]"
+    },
+    "u013": {
+      "meta": {},
+      "source_id": "MassSpecGymID0198024",
+      "target": "[\"CCCCC/C=C\\\\C=C\\\\C(=O)O[C@@H]1[C@@H]([C@]2(C(C=C(C[C@]3(C2C=C(C3=O)C)O)CO)C4[C@@]1(C4(C)C)OC(=O)C(C)CC)O)C\"]"
+    },
+    "u014": {
+      "meta": {},
+      "source_id": "MassSpecGymID0203892",
+      "target": "[\"CC(C)NC(=O)C1=CC=CC=C1OCC2CCN(CC2)C(=O)CC3=CC=CC=C3Cl\"]"
+    },
+    "u015": {
+      "meta": {},
+      "source_id": "MassSpecGymID0205143",
+      "target": "[\"CC1=C(C=CC=C1NC(=O)CN2C=NC3=C2N(C(=O)N(C3=O)C)C)C4=NC5=C(O4)C=CC(=C5)Cl\"]"
+    },
+    "u016": {
+      "meta": {},
+      "source_id": "MassSpecGymID0211204",
+      "target": "[\"CC(C1=CC(=C(C=C1)OC)OC)NC(=O)C2CCN(CC2)C3=CC4=NC=CN=C4N=C3\"]"
+    },
+    "u017": {
+      "meta": {},
+      "source_id": "MassSpecGymID0215662",
+      "target": "[\"C1=CC(=CC(=C1)OC(F)(F)F)CC(=O)NC2=NN=C(C=C2)CCCCC3=NN=C(S3)N\"]"
+    },
+    "u018": {
+      "meta": {},
+      "source_id": "MassSpecGymID0219473",
+      "target": "[\"CCN1CCN(CC1)CC2=C(C=C(C=C2)NC(=O)C3=CC(=C(C=C3)C)OC4=C5C=CNC5=NC=C4)C(F)(F)F\"]"
+    },
+    "u019": {
+      "meta": {},
+      "source_id": "MassSpecGymID0219608",
+      "target": "[\"C1=CC=C(C=C1)C(C2=CC=CC=C2)C(=O)NC(C(Cl)(Cl)Cl)NC(=S)NC3=CC(=C(C=C3)F)[N+](=O)[O-]\"]"
+    },
+    "u020": {
+      "meta": {},
+      "source_id": "MassSpecGymID0221641",
+      "target": "[\"CCC1=CC=C(C=C1)S(=O)(=O)NC2=CC(=NN2C3=CC=CC=C3)C4=CC=CS4\"]"
+    },
+    "u021": {
+      "meta": {},
+      "source_id": "MassSpecGymID0225204",
+      "target": "[\"COC1=CC=CC(=C1)N2C(=NN=C2SCC(=O)O)C3=CC=CC=N3\"]"
+    },
+    "u022": {
+      "meta": {},
+      "source_id": "MassSpecGymID0227257",
+      "target": "[\"CC(C)(CS(=O)(=O)NC1=CC2=C(CN(CC2)C(=O)COC3=CN=CC=C3)C=C1)O\"]"
+    },
+    "u023": {
+      "meta": {},
+      "source_id": "MassSpecGymID0229650",
+      "target": "[\"CCC(CC)N1C=CC2=C(C=C(C=C21)C#N)C(=O)NCC3=C(C=C(NC3=O)C)C\"]"
+    },
+    "u024": {
+      "meta": {},
+      "source_id": "MassSpecGymID0230848",
+      "target": "[\"CNC(=O)C1=CC2=C(C=CN=C2C=C1OC)OC3=C(C=C(C=C3)NC(=S)NC(=O)CC4=CC=CC=C4)F\"]"
+    },
+    "u025": {
+      "meta": {},
+      "source_id": "MassSpecGymID0233951",
+      "target": "[\"C[C@@H]1CN(C[C@@H](N1)C)C(=O)C2=CC=C(C=C2)NC(=O)C3=NN=C(C(=C3)O[C@H](C)C4=C(C=CC(=C4Cl)F)Cl)N\"]"
+    },
+    "u026": {
+      "meta": {},
+      "source_id": "MassSpecGymID0248063",
+      "target": "[\"CC1CC2C(C2(C)C)C3C=C(C(C4(C1(C3=O)C=C(C4O)C)O)O)CO\"]"
+    },
+    "u027": {
+      "meta": {},
+      "source_id": "MassSpecGymID0258410",
+      "target": "[\"CCC(=CCCC(C)(C1CCC2(C1C(CC3C2CC(C4C3(CCC(C4(C)C)O)C)OC5C(C(C(C(O5)CO)O)O)OC6C(C(C(C(O6)C)O)O)O)O)C)O)C\"]"
+    },
+    "u028": {
+      "meta": {},
+      "source_id": "MassSpecGymID0262671",
+      "target": "[\"CC(=CCCC(C)(C1CCC2(C1C(CC3C2(CCC4C3(CCC(C4(C)C)OC5C(C(C(C(O5)CO)O)O)OC6C(C(C(C(O6)CO)O)O)O)C)C)O)C)O)C\"]"
+    },
+    "u029": {
+      "meta": {},
+      "source_id": "MassSpecGymID0262850",
+      "target": "[\"CC(=CCCC(C)(C1CCC2(C1C(CC3C2(CCC4C3(CCC(C4(C)C)OC5C(C(C(C(O5)CO)O)O)OC6C(C(C(C(O6)CO)O)O)O)C)C)O)C)O)C\"]"
+    },
+    "u030": {
+      "meta": {},
+      "source_id": "MassSpecGymID0290227",
+      "target": "[\"C1=CC(=CC=C1C=CC(=O)NCCCN(CCCCN(CCCNC(=O)C=CC2=CC=C(C=C2)O)C(=O)C=CC3=CC=C(C=C3)O)C(=O)C=CC4=CC=C(C=C4)O)O\"]"
+    },
+    "u031": {
+      "meta": {},
+      "source_id": "MassSpecGymID0297756",
+      "target": "[\"CC(=CCCC(=C)C1CCC2(C1C(CC3C2(CCC4C3(CCC(C4(C)C)OC5C(C(C(C(O5)CO)O)O)OC6C(C(C(C(O6)CO)O)O)O)C)C)O)C)C\"]"
+    },
+    "u032": {
+      "meta": {},
+      "source_id": "MassSpecGymID0325359",
+      "target": "[\"CC(C)CC(C(=O)NC(CCCN=C(N)N)C(=O)O)NC(=O)C(CC1=CC=CC=C1)NC(=O)COC2=CC(=C3C(=C2)OC=C(C3=O)C4=CC5=C(C=C4)OCCO5)O\"]"
+    },
+    "u033": {
+      "meta": {},
+      "source_id": "MassSpecGymID0333364",
+      "target": "[\"CCCCCCCCCCCC(=O)OC12CC(C34C=C(C(C3(C(C(=CC(C1C2(C)C)C4=O)CO)O)O)O)C)C\"]"
+    },
+    "u034": {
+      "meta": {},
+      "source_id": "MassSpecGymID0367334",
+      "target": "[\"CC(=O)NC1CCC2=CC(=C(C(=C2C3=CC=C(C(=O)C=C13)NC(CCSC)C(=O)N4CC5=CC(=C(C=C5CC4C(=O)N)OC)OC)OC)OC)OC\"]"
+    },
+    "u035": {
+      "meta": {},
+      "source_id": "MassSpecGymID0370818",
+      "target": "[\"CC1CC2=C(C(C(=C(N2)C)C(=O)OC)C3=CC(=CC=C3)Br)C(=O)C14C(=O)C5=C(O4)C(=C(C=C5OC)OC)Cl\"]"
+    },
+    "u036": {
+      "meta": {},
+      "source_id": "MassSpecGymID0372033",
+      "target": "[\"CC(C)C(C(=O)NC(CC1=CNC2=CC=CC=C21)C(=O)O)NC3=CC=C4C(=CC3=O)C(CCC5=CC(=C(C(=C54)OC)OC)OC)NC(=O)C\"]"
+    },
+    "u037": {
+      "meta": {},
+      "source_id": "MassSpecGymID0379062",
+      "target": "[\"CC1=CC(=C2C(=C1)C3(C4C(C(N3)CCC(=O)N)C(=O)N(C4=O)CCC5=CC=CC=C5)C(=O)N2)C\"]"
+    },
+    "u038": {
+      "meta": {},
+      "source_id": "MassSpecGymID0383398",
+      "target": "[\"CC1C2=CC(=C(C=C2CCN1S(=O)(=O)C3=CC4=C(C=C3)OCCOCCOC5=C(C=C(C=C5)S(=O)(=O)N6CCC7=CC(=C(C=C7C6C)OC)OC)OCCOCCO4)OC)OC\"]"
+    },
+    "u039": {
+      "meta": {},
+      "source_id": "MassSpecGymID0386181",
+      "target": "[\"CC(C)CC1=C(N=C(S1)NC(=O)C(CCSC)NC2=CC=C3C(=CC2=O)C(CCC4=CC(=C(C(=C43)OC)OC)OC)NC(=O)C)C(=O)OC\"]"
+    },
+    "u040": {
+      "meta": {},
+      "source_id": "MassSpecGymID0386336",
+      "target": "[\"CC1=CC2=C(C(=CNC3=CC=C(C=C3)S(=O)(=O)N)C(=O)C(=C2C(C)C)O)C(=C1C4=C(C5=C(C=C4C)C(=C(C(=O)C5=CNC6=CC=C(C=C6)S(=O)(=O)N)O)C(C)C)O)O\"]"
+    },
+    "u041": {
+      "meta": {},
+      "source_id": "MassSpecGymID0000482",
+      "target": "[\"C[C@@H]1CCC2[C@@]([C@@]13CC4=C(C=C5C(=C4O3)CN(C5=O)CCCC[C@@H](C(=O)O)N6CC7=C8C(=C(C=C7C6=O)O)C[C@@]9(O8)[C@@H](CCC1[C@@]9(C[C@H]([C@H](C1(C)C)O)O)C)C)O)(CC[C@H](C2(C)C)O)C\"]"
+    },
+    "u042": {
+      "meta": {},
+      "source_id": "MassSpecGymID0001334",
+      "target": "[\"C[C@@H]1CCC2[C@@]([C@@]13CC4=C(C=C5C(=C4O3)CN(C5=O)[C@@H](CCCCN6CC7=C8C(=C(C=C7C6=O)O)C[C@@]9(O8)[C@@H](CCC1[C@@]9(C[C@H]([C@H](C1(C)C)O)O)C)C)C(=O)O)O)(CC[C@H](C2(C)C)O)C\"]"
+    },
+    "u043": {
+      "meta": {},
+      "source_id": "MassSpecGymID0005683",
+      "target": "[\"CC1=C(C(=O)C(=C(C1=O)OC)OC)C/C=C(\\\\C)/CC/C=C(\\\\C)/CC/C=C(\\\\C)/CC/C=C(\\\\C)/CC/C=C(\\\\C)/CC/C=C(\\\\C)/CC/C=C(\\\\C)/CC/C=C(\\\\C)/CC/C=C(\\\\C)/CCC=C(C)C\"]"
+    },
+    "u044": {
+      "meta": {},
+      "source_id": "MassSpecGymID0005689",
+      "target": "[\"CC1=C(C(=O)C(=C(C1=O)OC)OC)C/C=C(\\\\C)/CC/C=C(\\\\C)/CC/C=C(\\\\C)/CC/C=C(\\\\C)/CC/C=C(\\\\C)/CC/C=C(\\\\C)/CC/C=C(\\\\C)/CC/C=C(\\\\C)/CC/C=C(\\\\C)/CCC=C(C)C\"]"
+    },
+    "u045": {
+      "meta": {},
+      "source_id": "MassSpecGymID0005692",
+      "target": "[\"CC1=C(C(=O)C(=C(C1=O)OC)OC)C/C=C(\\\\C)/CC/C=C(\\\\C)/CC/C=C(\\\\C)/CC/C=C(\\\\C)/CC/C=C(\\\\C)/CC/C=C(\\\\C)/CC/C=C(\\\\C)/CC/C=C(\\\\C)/CC/C=C(\\\\C)/CCC=C(C)C\"]"
+    },
+    "u046": {
+      "meta": {},
+      "source_id": "MassSpecGymID0005754",
+      "target": "[\"CC1=C(C(=O)C(=C(C1=O)OC)OC)C/C=C(\\\\C)/CC/C=C(\\\\C)/CC/C=C(\\\\C)/CC/C=C(\\\\C)/CC/C=C(\\\\C)/CC/C=C(\\\\C)/CC/C=C(\\\\C)/CC/C=C(\\\\C)/CC/C=C(\\\\C)/CCC=C(C)C\"]"
+    },
+    "u047": {
+      "meta": {},
+      "source_id": "MassSpecGymID0012705",
+      "target": "[\"CC[C@@H]1[C@@]([C@@H]([C@H](C(=O)[C@@H](C[C@@]([C@@H]([C@H]([C@@H]([C@H](C(=O)O1)C)O[C@H]2C[C@@]([C@H]([C@@H](O2)C)O)(C)OC)C)O[C@H]3[C@@H]([C@H](C[C@H](O3)C)N(C)C)O)(C)O)C)C)O)(C)O\"]"
+    },
+    "u048": {
+      "meta": {},
+      "source_id": "MassSpecGymID0012733",
+      "target": "[\"CC[C@@H]1[C@@]([C@@H]([C@H](C(=O)[C@@H](C[C@@]([C@@H]([C@H]([C@@H]([C@H](C(=O)O1)C)O[C@H]2C[C@@]([C@H]([C@@H](O2)C)O)(C)OC)C)O[C@H]3[C@@H]([C@H](C[C@H](O3)C)N(C)C)O)(C)O)C)C)O)(C)O\"]"
+    },
+    "u049": {
+      "meta": {},
+      "source_id": "MassSpecGymID0014718",
+      "target": "[\"CC(C)C(CCCN(C)CCC1=CC(=C(C=C1)OC)OC)(C#N)C2=CC(=C(C=C2)OC)OC\"]"
+    },
+    "u050": {
+      "meta": {},
+      "source_id": "MassSpecGymID0014726",
+      "target": "[\"CC(C)C(CCCN(C)CCC1=CC(=C(C=C1)OC)OC)(C#N)C2=CC(=C(C=C2)OC)OC\"]"
+    },
+    "u051": {
+      "meta": {},
+      "source_id": "MassSpecGymID0018530",
+      "target": "[\"CS(=O)(=O)C1=CC(=C(C=C1)C(=O)C2C(=O)CCCC2=O)[N+](=O)[O-]\"]"
+    },
+    "u052": {
+      "meta": {},
+      "source_id": "MassSpecGymID0023816",
+      "target": "[\"CC(C)CN(C[C@H]([C@H](CC1=CC=CC=C1)NC(=O)O[C@H]2CO[C@@H]3[C@H]2CCO3)O)S(=O)(=O)C4=CC=C(C=C4)N\"]"
+    },
+    "u053": {
+      "meta": {},
+      "source_id": "MassSpecGymID0027373",
+      "target": "[\"CC1=C(C=C(C=C1)NC(=O)C2=CC=C(C=C2)CN3CCN(CC3)C)NC4=NC=CC(=N4)C5=CN=CC=C5\"]"
+    },
+    "u054": {
+      "meta": {},
+      "source_id": "MassSpecGymID0027401",
+      "target": "[\"CC1=C(C=C(C=C1)NC(=O)C2=CC=C(C=C2)CN3CCN(CC3)C)NC4=NC=CC(=N4)C5=CN=CC=C5\"]"
+    },
+    "u055": {
+      "meta": {},
+      "source_id": "MassSpecGymID0027973",
+      "target": "[\"CO/C=C(\\\\C1=CC=CC=C1OC2=NC=NC(=C2)OC3=CC=CC=C3C#N)/C(=O)OC\"]"
+    },
+    "u056": {
+      "meta": {},
+      "source_id": "MassSpecGymID0028416",
+      "target": "[\"CCOC1=NC2=CC=CC(=C2N1CC3=CC=C(C=C3)C4=CC=CC=C4C5=NNN=N5)C(=O)O\"]"
+    },
+    "u057": {
+      "meta": {},
+      "source_id": "MassSpecGymID0028448",
+      "target": "[\"CCOC1=NC2=CC=CC(=C2N1CC3=CC=C(C=C3)C4=CC=CC=C4C5=NNN=N5)C(=O)O\"]"
+    },
+    "u058": {
+      "meta": {},
+      "source_id": "MassSpecGymID0028467",
+      "target": "[\"CCOC1=NC2=CC=CC(=C2N1CC3=CC=C(C=C3)C4=CC=CC=C4C5=NNN=N5)C(=O)O\"]"
+    },
+    "u059": {
+      "meta": {},
+      "source_id": "MassSpecGymID0030187",
+      "target": "[\"CCOC(=O)C1=CN2C(=CC(=N2)OP(=S)(OCC)OCC)N=C1C\"]"
+    },
+    "u060": {
+      "meta": {},
+      "source_id": "MassSpecGymID0030198",
+      "target": "[\"CCOC(=O)C1=CN2C(=CC(=N2)OP(=S)(OCC)OCC)N=C1C\"]"
+    },
+    "u061": {
+      "meta": {},
+      "source_id": "MassSpecGymID0030201",
+      "target": "[\"CCOC(=O)C1=CN2C(=CC(=N2)OP(=S)(OCC)OCC)N=C1C\"]"
+    },
+    "u062": {
+      "meta": {},
+      "source_id": "MassSpecGymID0030210",
+      "target": "[\"CCOC(=O)C1=CN2C(=CC(=N2)OP(=S)(OCC)OCC)N=C1C\"]"
+    },
+    "u063": {
+      "meta": {},
+      "source_id": "MassSpecGymID0032147",
+      "target": "[\"CC1=C(C(=CC=C1)C)OCC(=O)N[C@@H](CC2=CC=CC=C2)[C@H](C[C@H](CC3=CC=CC=C3)NC(=O)[C@H](C(C)C)N4CCCNC4=O)O\"]"
+    },
+    "u064": {
+      "meta": {},
+      "source_id": "MassSpecGymID0032151",
+      "target": "[\"CC1=C(C(=CC=C1)C)OCC(=O)N[C@@H](CC2=CC=CC=C2)[C@H](C[C@H](CC3=CC=CC=C3)NC(=O)[C@H](C(C)C)N4CCCNC4=O)O\"]"
+    },
+    "u065": {
+      "meta": {},
+      "source_id": "MassSpecGymID0032385",
+      "target": "[\"CC1=CC=CC=C1N=NC2=CC(=C(C=C2)N=NC3=C(C=CC4=CC=CC=C43)O)C\"]"
+    },
+    "u066": {
+      "meta": {},
+      "source_id": "MassSpecGymID0032388",
+      "target": "[\"CC1=CC=CC=C1N=NC2=CC(=C(C=C2)N=NC3=C(C=CC4=CC=CC=C43)O)C\"]"
+    },
+    "u067": {
+      "meta": {},
+      "source_id": "MassSpecGymID0034859",
+      "target": "[\"C1CN2C(=NN=C2C(F)(F)F)CN1C(=O)C[C@@H](CC3=CC(=C(C=C3F)F)F)N\"]"
+    },
+    "u068": {
+      "meta": {},
+      "source_id": "MassSpecGymID0035485",
+      "target": "[\"COC1=C(C=C(C=C1)Cl)C(=O)NCCC2=CC=C(C=C2)S(=O)(=O)NC(=O)NC3CCCCC3\"]"
+    },
+    "u069": {
+      "meta": {},
+      "source_id": "MassSpecGymID0037581",
+      "target": "[\"CCCCC1=NC2(CCCC2)C(=O)N1CC3=CC=C(C=C3)C4=CC=CC=C4C5=NNN=N5\"]"
+    },
+    "u070": {
+      "meta": {},
+      "source_id": "MassSpecGymID0037597",
+      "target": "[\"CCCCC1=NC2(CCCC2)C(=O)N1CC3=CC=C(C=C3)C4=CC=CC=C4C5=NNN=N5\"]"
+    },
+    "u071": {
+      "meta": {},
+      "source_id": "MassSpecGymID0037628",
+      "target": "[\"CCCCC1=NC2(CCCC2)C(=O)N1CC3=CC=C(C=C3)C4=CC=CC=C4C5=NNN=N5\"]"
+    },
+    "u072": {
+      "meta": {},
+      "source_id": "MassSpecGymID0037629",
+      "target": "[\"CCCCC1=NC2(CCCC2)C(=O)N1CC3=CC=C(C=C3)C4=CC=CC=C4C5=NNN=N5\"]"
+    },
+    "u073": {
+      "meta": {},
+      "source_id": "MassSpecGymID0037642",
+      "target": "[\"CCCCC1=NC2(CCCC2)C(=O)N1CC3=CC=C(C=C3)C4=CC=CC=C4C5=NNN=N5\"]"
+    },
+    "u074": {
+      "meta": {},
+      "source_id": "MassSpecGymID0037675",
+      "target": "[\"CCCCC1=NC2(CCCC2)C(=O)N1CC3=CC=C(C=C3)C4=CC=CC=C4C5=NNN=N5\"]"
+    },
+    "u075": {
+      "meta": {},
+      "source_id": "MassSpecGymID0039569",
+      "target": "[\"CS(=O)(=O)C1=CC(=C(C=C1)C(=O)C2C(=O)CCCC2=O)Cl\"]"
+    },
+    "u076": {
+      "meta": {},
+      "source_id": "MassSpecGymID0039572",
+      "target": "[\"CS(=O)(=O)C1=CC(=C(C=C1)C(=O)C2C(=O)CCCC2=O)Cl\"]"
+    },
+    "u077": {
+      "meta": {},
+      "source_id": "MassSpecGymID0039575",
+      "target": "[\"CS(=O)(=O)C1=CC(=C(C=C1)C(=O)C2C(=O)CCCC2=O)Cl\"]"
+    },
+    "u078": {
+      "meta": {},
+      "source_id": "MassSpecGymID0040149",
+      "target": "[\"CCCCC1=C(C2=CC=CC=C2O1)C(=O)C3=CC(=C(C(=C3)I)OCCN(CC)CC)I\"]"
+    },
+    "u079": {
+      "meta": {},
+      "source_id": "MassSpecGymID0040155",
+      "target": "[\"CCCCC1=C(C2=CC=CC=C2O1)C(=O)C3=CC(=C(C(=C3)I)OCCN(CC)CC)I\"]"
+    },
+    "u080": {
+      "meta": {},
+      "source_id": "MassSpecGymID0040162",
+      "target": "[\"CCCCC1=C(C2=CC=CC=C2O1)C(=O)C3=CC(=C(C(=C3)I)OCCN(CC)CC)I\"]"
+    },
+    "u081": {
+      "meta": {},
+      "source_id": "MassSpecGymID0041224",
+      "target": "[\"CCC1C(C(C(C(=O)C(CC(C(C(C(C(C(=O)O1)C)OC2CC(C(C(O2)C)O)(C)OC)C)OC3C(C(CC(O3)C)NC)O)(C)OC)C)C)O)(C)O\"]"
+    },
+    "u082": {
+      "meta": {},
+      "source_id": "MassSpecGymID0043258",
+      "target": "[\"C[C@H](C(=O)NC1C(SC1(C)C)(C)C)NC(=O)[C@H](CC(=O)O)N\"]"
+    },
+    "u083": {
+      "meta": {},
+      "source_id": "MassSpecGymID0044175",
+      "target": "[\"CC[C@@H]1[C@@]([C@@H]([C@H](N(C[C@@H](C[C@@]([C@@H]([C@H]([C@@H]([C@H](C(=O)O1)C)O[C@H]2C[C@@]([C@H]([C@@H](O2)C)O)(C)OC)C)O[C@H]3[C@@H]([C@H](C[C@H](O3)C)N(C)C)O)(C)O)C)C)C)O)(C)O\"]"
+    },
+    "u084": {
+      "meta": {},
+      "source_id": "MassSpecGymID0044179",
+      "target": "[\"CCC1C(C(C(N(CC(CC(C(C(C(C(C(=O)O1)C)OC2CC(C(C(O2)C)O)(C)OC)C)OC3C(C(CC(O3)C)N(C)C)O)(C)O)C)C)C)O)(C)O\"]"
+    },
+    "u085": {
+      "meta": {},
+      "source_id": "MassSpecGymID0046283",
+      "target": "[\"COC1=C(C=CC(=C1)CCNC(=O)C(C2=CC=C(C=C2)Cl)OCC#C)OCC#C\"]"
+    },
+    "u086": {
+      "meta": {},
+      "source_id": "MassSpecGymID0046302",
+      "target": "[\"COC1=C(C=CC(=C1)CCNC(=O)C(C2=CC=C(C=C2)Cl)OCC#C)OCC#C\"]"
+    },
+    "u087": {
+      "meta": {},
+      "source_id": "MassSpecGymID0046510",
+      "target": "[\"COCC(=O)NC1=C(C=CC(=C1)SC2=CC=CC=C2)N=C(NC(=O)OC)NC(=O)OC\"]"
+    },
+    "u088": {
+      "meta": {},
+      "source_id": "MassSpecGymID0046517",
+      "target": "[\"COCC(=O)NC1=C(C=CC(=C1)SC2=CC=CC=C2)N=C(NC(=O)OC)NC(=O)OC\"]"
+    },
+    "u089": {
+      "meta": {},
+      "source_id": "MassSpecGymID0046619",
+      "target": "[\"C1=CC=C(C(=C1)C2=CC=C(C=C2)C(=O)O)C3=NNN=N3\"]"
+    },
+    "u090": {
+      "meta": {},
+      "source_id": "MassSpecGymID0047739",
+      "target": "[\"CC(C)(C1=CC=C(C=C1)C(=O)CCCN2CCCC(C2)C(C3=CC=CC=C3)(C4=CC=CC=C4)O)C(=O)O\"]"
+    },
+    "u091": {
+      "meta": {},
+      "source_id": "MassSpecGymID0051186",
+      "target": "[\"CC1(C2C(C3C(C(=O)C(=C(C3(C(=O)C2=C(C4=C1C=CC=C4O)O)O)O)C(=O)N)N(C)C)O)O\"]"
+    },
+    "u092": {
+      "meta": {},
+      "source_id": "MassSpecGymID0051455",
+      "target": "[\"C1CN2C(=NN=C2C(F)(F)F)CN1C(=O)CC(CC3=CC(=C(C=C3F)F)F)NS(=O)(=O)O\"]"
+    },
+    "u093": {
+      "meta": {},
+      "source_id": "MassSpecGymID0051501",
+      "target": "[\"COC=C(C1=CC=CC=C1OC2=NC=NC(=C2)OC3=CC=CC=C3C#N)C(=O)OC\"]"
+    },
+    "u094": {
+      "meta": {},
+      "source_id": "MassSpecGymID0051726",
+      "target": "[\"CCC(CC)COC(=O)C(C)NP(=O)(OCC1C(C(C(O1)(C#N)C2=CC=C3N2N=CN=C3N)O)O)OC4=CC=CC=C4\"]"
+    },
+    "u095": {
+      "meta": {},
+      "source_id": "MassSpecGymID0052944",
+      "target": "[\"C(COP(=O)(O)O)C(C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F\"]"
+    },
+    "u096": {
+      "meta": {},
+      "source_id": "MassSpecGymID0052961",
+      "target": "[\"C(COP(=O)(O)O)C(C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F\"]"
+    },
+    "u097": {
+      "meta": {},
+      "source_id": "MassSpecGymID0054353",
+      "target": "[\"C1=CC=NC(=C1)NS(=O)(=O)C2=CC=C(C=C2)N=NC3=CC(=C(C=C3)O)C(=O)O\"]"
+    },
+    "u098": {
+      "meta": {},
+      "source_id": "MassSpecGymID0055283",
+      "target": "[\"CC1=NC=C(C=C1)C2=C(C=C(C=N2)Cl)C3=CC=C(C=C3)S(=O)(=O)C\"]"
+    },
+    "u099": {
+      "meta": {},
+      "source_id": "MassSpecGymID0055285",
+      "target": "[\"CC1=NC=C(C=C1)C2=C(C=C(C=N2)Cl)C3=CC=C(C=C3)S(=O)(=O)C\"]"
+    },
+    "u100": {
+      "meta": {},
+      "source_id": "MassSpecGymID0058063",
+      "target": "[\"CCC(C)C1C(C=CC2(O1)CC3CC(O2)CC=C(C(C(C=CC=C4COC5C4(C(C=C(C5O)C)C(=O)O3)O)C)OC6CC(C(C(O6)C)OC7CC(C(C(O7)C)NC(=O)C)OC)OC)C)C\"]"
+    },
+    "u101": {
+      "meta": {},
+      "source_id": "MassSpecGymID0058126",
+      "target": "[\"CCC(C)C1C(C=CC2(O1)CC3CC(O2)CC=C(C(C(C=CC=C4COC5C4(C(C=C(C5O)C)C(=O)O3)O)C)OC6CC(C(C(O6)C)OC7CC(C(C(O7)C)NC(=O)C)OC)OC)C)C\"]"
+    },
+    "u102": {
+      "meta": {},
+      "source_id": "MassSpecGymID0058378",
+      "target": "[\"CC1=NC=C(C(=N1)N)CN(C=O)C(=C(CCO)SSC(=C(C)N(CC2=CN=C(N=C2N)C)C=O)CCO)C\"]"
+    },
+    "u103": {
+      "meta": {},
+      "source_id": "MassSpecGymID0059195",
+      "target": "[\"CC(C)(C)C1=CC=C(C=C1)C(CCCN2CCC(CC2)C(C3=CC=CC=C3)(C4=CC=CC=C4)O)O\"]"
+    },
+    "u104": {
+      "meta": {},
+      "source_id": "MassSpecGymID0061347",
+      "target": "[\"CC1C2C(C3C(C(=O)C(=C(C3(C(=O)C2=C(C4=C1C=CC=C4O)O)O)O)C(=O)N)N(C)C)O\"]"
+    },
+    "u105": {
+      "meta": {},
+      "source_id": "MassSpecGymID0061349",
+      "target": "[\"CC1C2C(C3C(C(=O)C(=C(C3(C(=O)C2=C(C4=C1C=CC=C4O)O)O)O)C(=O)N)N(C)C)O\"]"
+    },
+    "u106": {
+      "meta": {},
+      "source_id": "MassSpecGymID0061367",
+      "target": "[\"CC1C2C(C3C(C(=O)C(=C(C3(C(=O)C2=C(C4=C1C=CC=C4O)O)O)O)C(=O)N)N(C)C)O\"]"
+    },
+    "u107": {
+      "meta": {},
+      "source_id": "MassSpecGymID0071670",
+      "target": "[\"CCOP(=S)(C1=CC=CC=C1)OC2=CC=C(C=C2)[N+](=O)[O-]\"]"
+    },
+    "u108": {
+      "meta": {},
+      "source_id": "MassSpecGymID0071930",
+      "target": "[\"CCCCC1=C(C2=C(C=C(C=C2)OCC3=CC=CC=C3C(=COC)C(=O)OC)OC1=O)C\"]"
+    },
+    "u109": {
+      "meta": {},
+      "source_id": "MassSpecGymID0072356",
+      "target": "[\"CC[C@@H]1[C@@]([C@@H]([C@H](C(=O)[C@@H](C[C@@]([C@@H]([C@H]([C@@H]([C@H](C(=O)O1)C)OC2CC(C(C(O2)C)O)(C)OC)C)OC3C(C(CC(O3)C)N(C)C)O)(C)OC)C)C)O)(C)O\"]"
+    },
+    "u110": {
+      "meta": {},
+      "source_id": "MassSpecGymID0072921",
+      "target": "[\"CC[C@@H](C)[C@H]1C(=O)N[C@H](C(=O)N([C@H](C(=O)N[C@H](C(=O)NCCCC[C@H](C(=O)N1)NC(=O)N[C@@H](CC2=CC=C(C=C2)O)C(=O)O)CC3=CC=CC=C3)C)C)CCC4=CC=C(C=C4)O\"]"
+    },
+    "u111": {
+      "meta": {},
+      "source_id": "MassSpecGymID0072925",
+      "target": "[\"CC[C@@H](C)[C@H]1C(=O)N[C@H](C(=O)N([C@H](C(=O)N[C@H](C(=O)NCCCC[C@H](C(=O)N1)NC(=O)N[C@@H](CC2=CC=C(C=C2)O)C(=O)O)CC3=CC=CC=C3)C)C)CCC4=CC=C(C=C4)O\"]"
+    },
+    "u112": {
+      "meta": {},
+      "source_id": "MassSpecGymID0072928",
+      "target": "[\"CC[C@@H](C)[C@H]1C(=O)N[C@H](C(=O)N([C@H](C(=O)N[C@H](C(=O)NCCCC[C@H](C(=O)N1)NC(=O)N[C@@H](CC2=CC=C(C=C2)O)C(=O)O)CC3=CC=CC=C3)C)C)CCC4=CC=C(C=C4)O\"]"
+    },
+    "u113": {
+      "meta": {},
+      "source_id": "MassSpecGymID0073974",
+      "target": "[\"CC(=CC1C(C1(C)C)C(=O)OCC2=COC(=C2)CC3=CC=CC=C3)C\"]"
+    },
+    "u114": {
+      "meta": {},
+      "source_id": "MassSpecGymID0075385",
+      "target": "[\"C1=CC(=CC=C1CSC(=NC2=C(C=C(C=C2)Cl)Cl)CN3C=NC=N3)Cl\"]"
+    },
+    "u115": {
+      "meta": {},
+      "source_id": "MassSpecGymID0075820",
+      "target": "[\"CC1(C(C1C(=O)OCC2=CC(=CC=C2)OC3=CC=CC=C3)C=C(Cl)Cl)C\"]"
+    },
+    "u116": {
+      "meta": {},
+      "source_id": "MassSpecGymID0076482",
+      "target": "[\"C[C@@]1([C@H]2C[C@H]3[C@@H](C(=O)C(=C([C@]3(C(=O)C2=C(C4=C1C=CC=C4O)O)O)O)C(=O)N)N(C)C)O\"]"
+    },
+    "u117": {
+      "meta": {},
+      "source_id": "MassSpecGymID0076533",
+      "target": "[\"C[C@@]1([C@H]2C[C@H]3[C@@H](C(=O)C(=C([C@]3(C(=O)C2=C(C4=C1C=CC=C4O)O)O)O)C(=O)N)N(C)C)O\"]"
+    },
+    "u118": {
+      "meta": {},
+      "source_id": "MassSpecGymID0077285",
+      "target": "[\"CC1C(=O)NC(C(=O)NCCCCC(C(=O)NC(C(=O)NC(C(=O)N1C)CCC2=CC=C(C=C2)O)C(C)C)NC(=O)NC(CC3=CC=C(C=C3)O)C(=O)O)CC4=CC=CC=C4\"]"
+    },
+    "u119": {
+      "meta": {},
+      "source_id": "MassSpecGymID0077859",
+      "target": "[\"CN(C)C1C2CC3CC4=C(C=CC(=C4C(=C3C(=O)C2(C(=C(C1=O)C(=O)N)O)O)O)O)N(C)C\"]"
+    },
+    "u120": {
+      "meta": {},
+      "source_id": "MassSpecGymID0079324",
+      "target": "[\"CC(C)(CNC1=NC=C2C(=CC(=O)N(C2=N1)C)OC3=C(C=C(C=C3)F)F)O\"]"
+    },
+    "u121": {
+      "meta": {},
+      "source_id": "MassSpecGymID0079326",
+      "target": "[\"CC(C)(CNC1=NC=C2C(=CC(=O)N(C2=N1)C)OC3=C(C=C(C=C3)F)F)O\"]"
+    },
+    "u122": {
+      "meta": {},
+      "source_id": "MassSpecGymID0079327",
+      "target": "[\"CC(C)(CNC1=NC=C2C(=CC(=O)N(C2=N1)C)OC3=C(C=C(C=C3)F)F)O\"]"
+    },
+    "u123": {
+      "meta": {},
+      "source_id": "MassSpecGymID0079407",
+      "target": "[\"C1=CSC(=C1)/C=C/S(=O)(=O)NC(=O)C2=C(C=C(C=C2)F)Br\"]"
+    },
+    "u124": {
+      "meta": {},
+      "source_id": "MassSpecGymID0080736",
+      "target": "[\"C1CC1N2CCC(CC2)NC(=O)C3=NC4=C(N3CC5=NOC(=C5)C6=CC=C(S6)Cl)C=CC(=C4)C(=O)O\"]"
+    },
+    "u125": {
+      "meta": {},
+      "source_id": "MassSpecGymID0081280",
+      "target": "[\"CN1C2=NC(=NC=C2CN(C1=O)C3=CC=CC=C3Br)NC4=CC5=C(C=C4)OC(CO5)CO\"]"
+    },
+    "u126": {
+      "meta": {},
+      "source_id": "MassSpecGymID0081415",
+      "target": "[\"CCOC(=O)COC1=CC2=C(CCC(C2)NCC(C3=CC(=CC=C3)Cl)O)C=C1\"]"
+    },
+    "u127": {
+      "meta": {},
+      "source_id": "MassSpecGymID0081652",
+      "target": "[\"C1CCC(C1)(C(=O)NO)N(CCC(=O)O)S(=O)(=O)C2=CC=C(C=C2)OC3=CC=C(C=C3)F\"]"
+    },
+    "u128": {
+      "meta": {},
+      "source_id": "MassSpecGymID0081837",
+      "target": "[\"CC1=CN(C2=C1C=C(C=C2)F)NC(=O)C3=CN=C(N=C3C)C4=CC=CC=N4\"]"
+    },
+    "u129": {
+      "meta": {},
+      "source_id": "MassSpecGymID0081886",
+      "target": "[\"CCN1CCC2(CC1)COC3=C2C=C4C(=C3)CCN4C(=O)C5=CC=C(C=C5)C6=C(C=C(C=C6)C7=NN=C(O7)C)C\"]"
+    },
+    "u130": {
+      "meta": {},
+      "source_id": "MassSpecGymID0081992",
+      "target": "[\"CC(C)C1=C(C(=CC=C1)C(C)C)NC(=O)NS(=O)(=O)C2=CC(=CO2)C(C)(C)O\"]"
+    },
+    "u131": {
+      "meta": {},
+      "source_id": "MassSpecGymID0082892",
+      "target": "[\"CCCC1=C(C=CC(=C1O)C(=O)C)OCCCOC2=CC=C(C=C2)OCC(=O)O\"]"
+    },
+    "u132": {
+      "meta": {},
+      "source_id": "MassSpecGymID0082914",
+      "target": "[\"C1=CC=C(C=C1)/C=C/S(=O)(=O)NC(=O)C2=C(C=C(C=C2)F)Cl\"]"
+    },
+    "u133": {
+      "meta": {},
+      "source_id": "MassSpecGymID0085954",
+      "target": "[\"CC(=O)N1CCC23C1N4CCC25C(NC6=CC=CC=C36)N(C7=CC=CC(=C57)C4C8C(O8)(C)C)C\"]"
+    },
+    "u134": {
+      "meta": {},
+      "source_id": "MassSpecGymID0085986",
+      "target": "[\"CC(C)C1C(=O)N(C(C(=O)OC(C(=O)N(C(C(=O)OC(C(=O)N(C(C(=O)O1)CC2=CC=CC=C2)C)C(C)C)CC3=CC=CC=C3)C)C(C)C)CC4=CC=CC=C4)C\"]"
+    },
+    "u135": {
+      "meta": {},
+      "source_id": "MassSpecGymID0088823",
+      "target": "[\"C1=CC=NC(=C1)NS(=O)(=O)C2=CC=C(C=C2)N=NC3=CC(=C(C=C3)O)C(=O)O\"]"
+    },
+    "u136": {
+      "meta": {},
+      "source_id": "MassSpecGymID0088824",
+      "target": "[\"C1=CC=NC(=C1)NS(=O)(=O)C2=CC=C(C=C2)N=NC3=CC(=C(C=C3)O)C(=O)O\"]"
+    },
+    "u137": {
+      "meta": {},
+      "source_id": "MassSpecGymID0088836",
+      "target": "[\"C1=CC=NC(=C1)NS(=O)(=O)C2=CC=C(C=C2)N=NC3=CC(=C(C=C3)O)C(=O)O\"]"
+    },
+    "u138": {
+      "meta": {},
+      "source_id": "MassSpecGymID0088994",
+      "target": "[\"CCOC(=O)COC1=C(C=C(C(=C1)C2=NN(C(=C2Cl)OC(F)F)C)F)Cl\"]"
+    },
+    "u139": {
+      "meta": {},
+      "source_id": "MassSpecGymID0089006",
+      "target": "[\"C[C@H](C(=O)O)OC1=CC(=C(C=C1)CNC(=O)C2=C(N=CC=C2)OC3=CC4=C(C=C3)OCO4)F\"]"
+    },
+    "u140": {
+      "meta": {},
+      "source_id": "MassSpecGymID0090309",
+      "target": "[\"C1COCCC1(C(=O)NO)NS(=O)(=O)C2=CC=C(C=C2)OC3=CC=C(C=C3)F\"]"
+    },
+    "u141": {
+      "meta": {},
+      "source_id": "MassSpecGymID0090310",
+      "target": "[\"C1COCCC1(C(=O)NO)NS(=O)(=O)C2=CC=C(C=C2)OC3=CC=C(C=C3)F\"]"
+    },
+    "u142": {
+      "meta": {},
+      "source_id": "MassSpecGymID0092599",
+      "target": "[\"CC1=C(C2=C(CCC(O2)(C)COC3=CC=C(C=C3)CC4C(=O)NC(=O)S4)C(=C1O)C)C\"]"
+    },
+    "u143": {
+      "meta": {},
+      "source_id": "MassSpecGymID0102761",
+      "target": "[\"CCN1C[C@@]2([C@@H](C[C@@H]([C@@]34[C@@H]2[C@H]([C@@H](C31)[C@@]5([C@@H]6[C@H]4C[C@@]([C@@H]6OC(=O)C7=CC=CC=C7)([C@H]([C@@H]5O)OC)O)OC(=O)C)OC)OC)O)COC\"]"
+    },
+    "u144": {
+      "meta": {},
+      "source_id": "MassSpecGymID0114067",
+      "target": "[\"CCN1C[C@@]2(CC[C@@H](C34[C@@H]2CC(C31)[C@]5(C[C@@H]([C@H]6C[C@@H]4[C@@]5([C@H]6OC)O)OC)O)OC)OC(=O)C7=CC=CC=C7N\"]"
+    },
+    "u145": {
+      "meta": {},
+      "source_id": "MassSpecGymID0115239",
+      "target": "[\"CC(=CCCC(C)(C1CCC2(C1C(CC3C2(CC(C4C3(CCC(C4(C)C)O)C)O)C)O)C)OC5C(C(C(C(O5)COC6C(C(C(CO6)O)O)O)O)O)O)C\"]"
+    },
+    "u146": {
+      "meta": {},
+      "source_id": "MassSpecGymID0116283",
+      "target": "[\"C=C[C@@H]1[C@H](C(=CO[C@H]1O[C@H]2[C@@H]([C@H]([C@@H]([C@H](O2)CO)O)O)O)C(=O)O)CC3=NC=CC4=C3NC5=CC=CC=C45\"]"
+    },
+    "u147": {
+      "meta": {},
+      "source_id": "MassSpecGymID0116288",
+      "target": "[\"C=C[C@@H]1[C@H](C(=CO[C@H]1O[C@H]2[C@@H]([C@H]([C@@H]([C@H](O2)CO)O)O)O)C(=O)O)CC3=NC=CC4=C3NC5=CC=CC=C45\"]"
+    },
+    "u148": {
+      "meta": {},
+      "source_id": "MassSpecGymID0116289",
+      "target": "[\"C=C[C@@H]1[C@H](C(=CO[C@H]1O[C@H]2[C@@H]([C@H]([C@@H]([C@H](O2)CO)O)O)O)C(=O)O)CC3=NC=CC4=C3NC5=CC=CC=C45\"]"
+    },
+    "u149": {
+      "meta": {},
+      "source_id": "MassSpecGymID0125572",
+      "target": "[\"COC1=C(C=CC(=C1)C2C(C3=C(O2)C(=CC(=C3)C4C(C(=O)C5=C(C=C(C=C5O4)O)O)O)O)CO)O\"]"
+    },
+    "u150": {
+      "meta": {},
+      "source_id": "MassSpecGymID0126631",
+      "target": "[\"C=CC1C(C(=COC1OC2C(C(C(C(O2)CO)O)O)O)C(=O)O)CC3=NC=CC4=C3NC5=CC=CC=C45\"]"
+    },
+    "u151": {
+      "meta": {},
+      "source_id": "MassSpecGymID0134313",
+      "target": "[\"C=CCS(=O)CC(C(=O)O)NCC1(C(C(C(CO1)O)O)O)O\"]"
+    },
+    "u152": {
+      "meta": {},
+      "source_id": "MassSpecGymID0134725",
+      "target": "[\"CCN1CC2(C(CC(C34C2C(C(C31)C5(C6C4CC(C6OC(=O)C7=CC=CC=C7)(C(C5O)OC)O)OC(=O)C)OC)OC)OC(=O)C)COC\"]"
+    },
+    "u153": {
+      "meta": {},
+      "source_id": "MassSpecGymID0135809",
+      "target": "[\"COC(=O)C1=COC(C(C1CC2C3=C(CC(N2)C(=O)O)C4=CC=CC=C4N3)C=C)OC5C(C(C(C(O5)CO)O)O)O\"]"
+    },
+    "u154": {
+      "meta": {},
+      "source_id": "MassSpecGymID0141985",
+      "target": "[\"C1=CC=NC(=C1)NS(=O)(=O)C2=CC=C(C=C2)N=NC3=CC(=C(C=C3)O)C(=O)O\"]"
+    },
+    "u155": {
+      "meta": {},
+      "source_id": "MassSpecGymID0142434",
+      "target": "[\"CC1(C2C(C3C(C(=O)C(=C(C3(C(=O)C2=C(C4=C1C=CC=C4O)O)O)O)C(=O)N)N(C)C)O)O\"]"
+    },
+    "u156": {
+      "meta": {},
+      "source_id": "MassSpecGymID0142445",
+      "target": "[\"CCOC(=O)C1(CCN(CC1)CCC(C#N)(C2=CC=CC=C2)C3=CC=CC=C3)C4=CC=CC=C4\"]"
+    },
+    "u157": {
+      "meta": {},
+      "source_id": "MassSpecGymID0142532",
+      "target": "[\"COC1=C(C=C2C(=C1)C(=NC(=N2)N3CCN(CC3)C(=O)C4=CC=CO4)N)OC\"]"
+    },
+    "u158": {
+      "meta": {},
+      "source_id": "MassSpecGymID0146923",
+      "target": "[\"CCN1CC2(CCC(C34C2C(C(C31)(C5(CC(C6CC4C5C6OC)OC)O)O)OC)OC)COC(=O)C7=CC=CC=C7N8C(=O)CC(C8=O)C\"]"
+    },
+    "u159": {
+      "meta": {},
+      "source_id": "MassSpecGymID0147550",
+      "target": "[\"C1=CC2=C(C(=C1)OC3C(C(C(C(O3)CO)O)O)O)C(=O)C4=C(C2C5C6=C(C(=CC=C6)OC7C(C(C(C(O7)CO)O)O)O)C(=O)C8=C5C=C(C=C8O)C(=O)O)C=C(C=C4O)C(=O)O\"]"
+    },
+    "u160": {
+      "meta": {},
+      "source_id": "MassSpecGymID0153789",
+      "target": "[\"CC(=O)OC1CC2(C(CC3C2(O3)C4(C1C5(C=CC(=O)C(C5=C(C4=O)O)(C)C)C)C)C6=COC=C6)C\"]"
+    },
+    "u161": {
+      "meta": {},
+      "source_id": "MassSpecGymID0153803",
+      "target": "[\"CC(=O)OC1CC2(C(CC3C2(O3)C4(C1C5(C=CC(=O)C(C5=C(C4=O)O)(C)C)C)C)C6=COC=C6)C\"]"
+    },
+    "u162": {
+      "meta": {},
+      "source_id": "MassSpecGymID0153857",
+      "target": "[\"C[C@H]1[C@@H]([C@H]([C@H]([C@@H](O1)O[C@@H]2[C@H]([C@@H](O[C@@H]([C@H]2OC(=O)/C=C/C3=CC(=C(C=C3)O)O)CO[C@H]4[C@@H]([C@H]([C@H](CO4)O)O)O)OCCC5=CC(=C(C=C5)O)O)O)O)O)O\"]"
+    },
+    "u163": {
+      "meta": {},
+      "source_id": "MassSpecGymID0153994",
+      "target": "[\"CCCCC[C@H](CC(=O)NO)C(=O)N[C@@H](C(C)C)C(=O)N1CCC[C@H]1CO\"]"
+    },
+    "u164": {
+      "meta": {},
+      "source_id": "MassSpecGymID0154794",
+      "target": "[\"C/C=C(\\\\C)/C[C@H](C)C[C@H](C)[C@@H]1C(C=CC(=O)O1)OC(=O)/C=C/C(=C/[C@H](CCO)CO)/C\"]"
+    },
+    "u165": {
+      "meta": {},
+      "source_id": "MassSpecGymID0157386",
+      "target": "[\"CCC(C(C)O)(C(=O)OCC1=CC=CC=C1NC(=O)CCC(=O)O)O\"]"
+    },
+    "u166": {
+      "meta": {},
+      "source_id": "MassSpecGymID0158050",
+      "target": "[\"CCC(C)C(C(C)(/C=C/C1=CC2=CC(=O)C(C(C2CO1)O)(C)O)O)O\"]"
+    },
+    "u167": {
+      "meta": {},
+      "source_id": "MassSpecGymID0158967",
+      "target": "[\"C[C@@]12CC[C@H](C[C@H]1[C@@H](C(=O)C=C2)CCC3([C@@H]4C[C@@H](CC[C@]4(C=CC3=O)C)C(=C)C(=O)O)O)C(=C)C(=O)O\"]"
+    },
+    "u168": {
+      "meta": {},
+      "source_id": "MassSpecGymID0162174",
+      "target": "[\"CC1=CC2=C(C(=C(C(=C2C(C)C)O)O)C=O)C(=C1C3=C(C4=C(C=C3C)C(=C(C(=C4C=O)O)O)C(C)C)O)O\"]"
+    },
+    "u169": {
+      "meta": {},
+      "source_id": "MassSpecGymID0162492",
+      "target": "[\"CCCCCCCCCCCC(=O)O[C@@]12C[C@H]([C@]3([C@H]([C@@H]1C2(C)C)[C@H]4[C@](O4)([C@H]([C@]5(C3C=C(C5=O)C)O)O)CO)O)C\"]"
+    },
+    "u170": {
+      "meta": {},
+      "source_id": "MassSpecGymID0162852",
+      "target": "[\"COC1=CC(=CC(=C1O)OC)/C=C/C(=O)OC[C@@H]2[C@H]([C@@H]([C@H]([C@@H](O2)OC[C@@H]3[C@H]([C@@H]([C@H]([C@@H](O3)O[C@H]4[C@H]5[C@H](CC=C5CO)C(=CO4)C(=O)OC)O)O)O)O)O)O\"]"
+    },
+    "u171": {
+      "meta": {},
+      "source_id": "MassSpecGymID0164056",
+      "target": "[\"CC(CCO)/C=C(\\\\C)/C=C/C1=CC2=CC(=O)C(C(C2=CO1)O)(C)O\"]"
+    },
+    "u172": {
+      "meta": {},
+      "source_id": "MassSpecGymID0164880",
+      "target": "[\"CC1=C(CC(OC1=O)C(C)C2CCC3C2(CCC4C3CC=C5C4(C(CC(C5)OC6C(C(C(C(O6)COC7C(C(C(C(O7)CO)O)O)O)O)O)O)O)C)C)CO\"]"
+    },
+    "u173": {
+      "meta": {},
+      "source_id": "MassSpecGymID0180523",
+      "target": "[\"CC1(C2CC3C(C(=O)C(=C(C3(C(=O)C2=C(C4=C1C=CC=C4O)O)O)O)C(=O)N)N(C)C)O\"]"
+    },
+    "u174": {
+      "meta": {},
+      "source_id": "MassSpecGymID0182776",
+      "target": "[\"CC(CCCCC(=O)NC1=CC=C(C=C1)C(F)(F)F)NCCC2=CN=CN2\"]"
+    },
+    "u175": {
+      "meta": {},
+      "source_id": "MassSpecGymID0186136",
+      "target": "[\"CCCCCCCCCC1C(C(C(C(=O)NC(C(=O)NC(C(=O)NC(C(=O)O1)CO)C(C)O)C(C)C)C)O)C\"]"
+    },
+    "u176": {
+      "meta": {},
+      "source_id": "MassSpecGymID0187098",
+      "target": "[\"CCCCCC(CC(CC(=O)OC(CCCCC)CC(CC(=O)OC(CCCCC)CC(CC(=O)OC(CCCCC)CC(CC(=O)O)O)O)O)O)O\"]"
+    },
+    "u177": {
+      "meta": {},
+      "source_id": "MassSpecGymID0187123",
+      "target": "[\"C[C@H]1[C@@H]([C@H]([C@H]([C@@H](O1)OC[C@@H]2[C@H]([C@@H]([C@H]([C@@H](O2)OCCC3=CC(=C(C=C3)O)O)O)O)OC(=O)/C=C/C4=CC(=C(C=C4)O)O)O)O)O\"]"
+    },
+    "u178": {
+      "meta": {},
+      "source_id": "MassSpecGymID0189091",
+      "target": "[\"C[C@H]1/C=C/C([C@@H]([C@@H]([C@H](C(=C)[C@@H]([C@H]2[C@H]([C@](C[C@@]2(C1=O)O)(C)OC(=O)C)OC(=O)C(C)C)OC(=O)C(C)C)OC(=O)C3=CC=CC=C3)OC(=O)C)OC(=O)C)(C)C\"]"
+    },
+    "u179": {
+      "meta": {},
+      "source_id": "MassSpecGymID0189292",
+      "target": "[\"CCCCCCCCCCCCCCCC(=O)O[C@@]12C[C@H]([C@@]3([C@@H]4C=C(C(=O)[C@]4([C@@H]([C@]([C@H]([C@H]3[C@@H]1C2(C)C)O)(CO)O)O)O)C)O)C\"]"
+    },
+    "u180": {
+      "meta": {},
+      "source_id": "MassSpecGymID0189294",
+      "target": "[\"CCCCCCCCCCCCCCCC(=O)O[C@@]12C[C@H]([C@@]3([C@@H]4C=C(C(=O)[C@]4([C@@H]([C@]([C@H]([C@H]3[C@@H]1C2(C)C)O)(CO)O)O)O)C)O)C\"]"
+    },
+    "u181": {
+      "meta": {},
+      "source_id": "MassSpecGymID0189658",
+      "target": "[\"CC1CC2C(C2(C)C)C3C=C(C(C4(C1(C3=O)C=C(C4OC(=O)C5=CC=CC=C5NC(=O)C6=C(C(=CC=C6)O)NC(=O)C7=CC=CC=C7NC)C)O)O)COC(=O)C\"]"
+    },
+    "u182": {
+      "meta": {},
+      "source_id": "MassSpecGymID0191336",
+      "target": "[\"C/C=C(/C)\\\\C(=O)O[C@@H]1C[C@H](C2(C3C(C2C(=O)C=C3C)C1(C)C)C)OC(=O)CC(C)C\"]"
+    },
+    "u183": {
+      "meta": {},
+      "source_id": "MassSpecGymID0191387",
+      "target": "[\"CC1=C2COC(=O)C2=C(C3=C1OC4(CC(C56C(OC(O5)(CCC6(C4C3)C)O)(C)C)O)C)OC\"]"
+    },
+    "u184": {
+      "meta": {},
+      "source_id": "MassSpecGymID0192772",
+      "target": "[\"CC1CC2(C(C1OC(=O)C3=CC=CC=C3)/C=C(\\\\C(C(C(C(/C=C/C(C2OC(=O)C)C)(C)C)OC(=O)C)OC(=O)C)O)/C)OC(=O)C\"]"
+    },
+    "u185": {
+      "meta": {},
+      "source_id": "MassSpecGymID0192810",
+      "target": "[\"C/C=C/C=C/C1=C2C3C4(C(=C(C5C(C2=O)(C6(C3(OC4(C5(O6)C)O)C)O)C)C(=O)CC(/C=C/C)O)O1)C\"]"
+    },
+    "u186": {
+      "meta": {},
+      "source_id": "MassSpecGymID0193693",
+      "target": "[\"C[C@H]1C[C@]2([C@H]([C@H]1OC(=O)C3=CC=CC=C3)C=C([C@@H](C[C@H](C(/C=C/[C@@H]([C@@H]2OC(=O)C)C)(C)C)OC(=O)C)OC(=O)C)C)O\"]"
+    },
+    "u187": {
+      "meta": {},
+      "source_id": "MassSpecGymID0193873",
+      "target": "[\"C[C@H]1[C@@H]([C@H]([C@H]([C@@H](O1)O[C@@H]2[C@H]([C@@H]([C@H](O[C@H]2O[C@H]3CC[C@@]4(C5CC[C@@H]([C@]6([C@@]5(CCC4C3(C)C)C)CC(=O)OC6)[C@@H](C)[C@H](C[C@@H]7C=C(C(=O)O7)C)OC(=O)C)C)CO)O)O)O)O)O\"]"
+    },
+    "u188": {
+      "meta": {},
+      "source_id": "MassSpecGymID0194207",
+      "target": "[\"CCC(C)/C=C(\\\\C)/C=C/C1=CC2=C(C(=O)C(C(=O)C2(C(O1)OC)O)(C)O)Cl\"]"
+    },
+    "u189": {
+      "meta": {},
+      "source_id": "MassSpecGymID0194311",
+      "target": "[\"COC1=C(C=CC(=C1)C2C3COC4(C3C(=CC2C4=O)C5C(C(=O)C6=C(C=C(C=C6O5)O)O)O)O)O\"]"
+    },
+    "u190": {
+      "meta": {},
+      "source_id": "MassSpecGymID0195884",
+      "target": "[\"CCC(C)/C=C(\\\\C)/C=C/C1=CC2=C(C(=O)C(C(=O)C2=CN1C(C)C(=O)O)(C)OC(=O)C)Cl\"]"
+    },
+    "u191": {
+      "meta": {},
+      "source_id": "MassSpecGymID0197150",
+      "target": "[\"CC(C(C(C)O)(C(=O)OCC1=CC=CC=C1NC(=O)CCC(=O)O)O)O\"]"
+    },
+    "u192": {
+      "meta": {},
+      "source_id": "MassSpecGymID0197168",
+      "target": "[\"C[C@H]1[C@@H]([C@H]([C@H]([C@@H](O1)OC2=C(OC3=CC(=CC(=C3C2=O)O)O)C4=CC=C(C=C4)O)O)OC(=O)/C=C/C5=CC=C(C=C5)O)OC(=O)/C=C/C6=CC=C(C=C6)O\"]"
+    },
+    "u193": {
+      "meta": {},
+      "source_id": "MassSpecGymID0198046",
+      "target": "[\"CC[C@H](C)[C@H]1C(=O)N[C@@H](C(=O)N[C@@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@@H](C(=O)NC(C(=O)N[C@@H](C(=O)N1)C)C(C)CC)CCCCN)C(C)C)[C@@H](C)CC)CC2=CC=CC=C2)CC(C)C\"]"
+    },
+    "u194": {
+      "meta": {},
+      "source_id": "MassSpecGymID0198476",
+      "target": "[\"C1C(C(OC2=CC(=CC(=C21)O)O)C3=CC(=C(C=C3)O)O)OC(=O)C4=CC(=C(C(=C4)O)O)O\"]"
+    },
+    "u195": {
+      "meta": {},
+      "source_id": "MassSpecGymID0199585",
+      "target": "[\"CCCCCCCCCCCCCC(=O)O[C@@H]1[C@H]([C@]2([C@@H](C=C(C[C@]3([C@H]2C=C(C3=O)C)O)CO)[C@H]4[C@@]1(C4(C)C)OC(=O)C)O)C\"]"
+    },
+    "u196": {
+      "meta": {},
+      "source_id": "MassSpecGymID0202383",
+      "target": "[\"CCOC(=O)C1=CN=C(C=C1)C#CC2=CC3=C(C=C2)SCCC3(C)C\"]"
+    },
+    "u197": {
+      "meta": {},
+      "source_id": "MassSpecGymID0203168",
+      "target": "[\"CC1=CC(=O)C2=C(C3=C(C=C(C=C3C=C2O1)OC)O[C@H]4[C@@H]([C@H]([C@@H]([C@H](O4)CO[C@H]5[C@@H]([C@H]([C@@H]([C@H](O5)CO)O)O[C@H]6[C@@H]([C@H]([C@@H]([C@H](O6)CO[C@H]7[C@@H]([C@H]([C@@H]([C@H](O7)CO)O)O)O)O)O)O)O)O)O)O)O\"]"
+    },
+    "u198": {
+      "meta": {},
+      "source_id": "MassSpecGymID0203612",
+      "target": "[\"CC1=C(SC(=C1C#N)NC(=O)C(C(F)(F)F)(OC)F)C(=O)N2CCCCC2\"]"
+    },
+    "u199": {
+      "meta": {},
+      "source_id": "MassSpecGymID0203810",
+      "target": "[\"CC1=C2C(=C(C=C1)C)SC(=N2)N(C)CC(=O)NC3=NC(=C(S3)C)C\"]"
+    },
+    "u200": {
+      "meta": {},
+      "source_id": "MassSpecGymID0203916",
+      "target": "[\"CC1=NC2=C(C(=O)N1/N=C\\\\C3=CC=C(C=C3)Cl)SC(=S)N2C4=CC=CC=C4\"]"
+    },
+    "u201": {
+      "meta": {},
+      "source_id": "MassSpecGymID0203920",
+      "target": "[\"COC1=CC=C(C=C1)NC(=O)C2CC(=O)N(C(=NC3=CC=C(C=C3)OC)S2)CCN4CCOCC4\"]"
+    },
+    "u202": {
+      "meta": {},
+      "source_id": "MassSpecGymID0203931",
+      "target": "[\"CC1=C(C(=O)OC2=CC(=C(C=C12)Cl)OC)CC(=O)NC3CS(=O)(=O)C=C3\"]"
+    },
+    "u203": {
+      "meta": {},
+      "source_id": "MassSpecGymID0203964",
+      "target": "[\"CC(C)OC1=CC=C(C=C1)C(=O)NC2CCC3=NN(C(=O)C=C3C2)C\"]"
+    },
+    "u204": {
+      "meta": {},
+      "source_id": "MassSpecGymID0204053",
+      "target": "[\"C1CCC(CC1)/C=N\\\\NC(=O)C2=CC=C(O2)C(=O)N/N=C\\\\C3CCCCC3\"]"
+    },
+    "u205": {
+      "meta": {},
+      "source_id": "MassSpecGymID0204077",
+      "target": "[\"CC1=CC(=CC=C1)N(CC2=CC=C(O2)C(=O)OC)S(=O)(=O)C3=CC=CN4C3=NN=C4C\"]"
+    },
+    "u206": {
+      "meta": {},
+      "source_id": "MassSpecGymID0204176",
+      "target": "[\"CCC1=NC2=C(S1)C(=NN(C2=O)CC(=O)N3CCCCC3)C\"]"
+    },
+    "u207": {
+      "meta": {},
+      "source_id": "MassSpecGymID0204340",
+      "target": "[\"CCNC(=O)NCC1=NN(C(=O)C2=CC=CC=C21)CCN3CCCC3\"]"
+    },
+    "u208": {
+      "meta": {},
+      "source_id": "MassSpecGymID0204426",
+      "target": "[\"CC1=CC(=C(C=C1)CC(=O)NC2=NC3=C(S2)C(=O)CC(C3)(C)C)C\"]"
+    },
+    "u209": {
+      "meta": {},
+      "source_id": "MassSpecGymID0204796",
+      "target": "[\"C1=CC=C(C=C1)C(=O)CN2C=CSC2=NC(=O)C(F)(F)F\"]"
+    },
+    "u210": {
+      "meta": {},
+      "source_id": "MassSpecGymID0205107",
+      "target": "[\"C1CCC2=C(C1)C(=C(S2)NC(=O)C3=CC=CC=C3F)CN4CCN(CC4)C(=O)C5=CC=CO5\"]"
+    },
+    "u211": {
+      "meta": {},
+      "source_id": "MassSpecGymID0205225",
+      "target": "[\"CC1=CC(=C(C=C1Cl)OC)NC(=O)CN2C3=NC=CN=C3C(=O)N(C2=O)CCC4=CC=CC=C4\"]"
+    },
+    "u212": {
+      "meta": {},
+      "source_id": "MassSpecGymID0205371",
+      "target": "[\"C1CCC2=NOC(=C2C1)C(=O)N3CC4CN(CC4C3)C5=NC=CS5\"]"
+    },
+    "u213": {
+      "meta": {},
+      "source_id": "MassSpecGymID0205530",
+      "target": "[\"CC(=O)N1CCC(CC1)C(=O)NC2=CN(N=C2)CC3CCOCC3\"]"
+    },
+    "u214": {
+      "meta": {},
+      "source_id": "MassSpecGymID0205579",
+      "target": "[\"CN(CCCNC(=O)C1=CC2=C(C=C1)N3CCCCC3C(=O)N2)C4CCCCC4\"]"
+    },
+    "u215": {
+      "meta": {},
+      "source_id": "MassSpecGymID0205647",
+      "target": "[\"COC1=CC(=C(C=C1)NC(=O)N2CC(C2)OCC3CCOC3)OC\"]"
+    },
+    "u216": {
+      "meta": {},
+      "source_id": "MassSpecGymID0205710",
+      "target": "[\"COC(=O)C1=C(SC(=N1)NC(=O)CN2C=NN=N2)CC3=CC=CC=C3\"]"
+    },
+    "u217": {
+      "meta": {},
+      "source_id": "MassSpecGymID0206013",
+      "target": "[\"CC1=CC(=CC=C1)NC(=O)COC2=CC(=NN2C3=NC(=CC(=N3)C)C)C(C)(C)C\"]"
+    },
+    "u218": {
+      "meta": {},
+      "source_id": "MassSpecGymID0206104",
+      "target": "[\"C1CCC(C1)C(=O)N(CC2=CN=CC=C2)C3=NC4=C(S3)C=C(C=C4)F\"]"
+    },
+    "u219": {
+      "meta": {},
+      "source_id": "MassSpecGymID0206306",
+      "target": "[\"CC1=C(C=NC=C1)NC2=NC(=CS2)CN3C(=O)CCC3=O\"]"
+    },
+    "u220": {
+      "meta": {},
+      "source_id": "MassSpecGymID0206897",
+      "target": "[\"COC1=CC(=CC(=C1)N2C=NN=N2)NC(=O)CCC3CCCC3\"]"
+    },
+    "u221": {
+      "meta": {},
+      "source_id": "MassSpecGymID0206903",
+      "target": "[\"CCCCN(CC)C(=O)CSC1=NN=C2N1C=CN(C2=O)CC3=CC=CC=C3F\"]"
+    },
+    "u222": {
+      "meta": {},
+      "source_id": "MassSpecGymID0207353",
+      "target": "[\"CCCCNC(=O)C1=CC=CC=C1NC(=O)C2CCN(CC2)C(=O)C(C)(C)C\"]"
+    },
+    "u223": {
+      "meta": {},
+      "source_id": "MassSpecGymID0207407",
+      "target": "[\"CC1=NN(N=C1C(=O)NC2=CC=CC(=C2)C3OCCCO3)C4=CC=CC=C4\"]"
+    },
+    "u224": {
+      "meta": {},
+      "source_id": "MassSpecGymID0207601",
+      "target": "[\"C1=COC(=C1)C2=CC(=NO2)C(=O)N(CC3=COC=C3)CC4=CC=CS4\"]"
+    },
+    "u225": {
+      "meta": {},
+      "source_id": "MassSpecGymID0207732",
+      "target": "[\"CC1CCC(CC1)NC2=C(N=C3N2C=CC=N3)C4=CC(=CC=C4)F\"]"
+    },
+    "u226": {
+      "meta": {},
+      "source_id": "MassSpecGymID0207830",
+      "target": "[\"CC1=CC=C(C=C1)S(=O)(=O)N/N=C/2\\\\C/C(=N/NS(=O)(=O)C3=CC=C(C=C3)C)/C4=CC=CC=C24\"]"
+    },
+    "u227": {
+      "meta": {},
+      "source_id": "MassSpecGymID0207977",
+      "target": "[\"COC(=O)C1=C(C=CS1)NC(=O)CN2CCCN(S2(=O)=O)CC3=CC=CC=C3F\"]"
+    },
+    "u228": {
+      "meta": {},
+      "source_id": "MassSpecGymID0208053",
+      "target": "[\"CC1=CC(=C(C=C1)C)NC(=O)CCC(=O)N/N=C\\\\C2=C(C=CC3=CC=CC=C32)OC\"]"
+    },
+    "u229": {
+      "meta": {},
+      "source_id": "MassSpecGymID0208127",
+      "target": "[\"CC1=CC(=C(C=C1)C)OC2=NC(=NC(=C2)N3C(=C(C=N3)C(=O)OC)N)C\"]"
+    },
+    "u230": {
+      "meta": {},
+      "source_id": "MassSpecGymID0208973",
+      "target": "[\"COC1=C(C(=CC(=C1)C2C3=C(CCCC3=O)N(C4=C2C(=O)CCC4)CCC(=O)O)Cl)OCC#C\"]"
+    },
+    "u231": {
+      "meta": {},
+      "source_id": "MassSpecGymID0208985",
+      "target": "[\"C1CCC(C1)C2=NC(=CS2)CN3CCCN(CC3)S(=O)(=O)C4CC4\"]"
+    },
+    "u232": {
+      "meta": {},
+      "source_id": "MassSpecGymID0209045",
+      "target": "[\"CC1=C(C2=C(S1)N=CN(C2=O)/N=C\\\\C3=CC=CC=N3)C4=CC=CC=C4\"]"
+    },
+    "u233": {
+      "meta": {},
+      "source_id": "MassSpecGymID0209120",
+      "target": "[\"CCC1=CC=C(C=C1)OC(C)C(=O)NC2=CC(=CC=C2)OCC3CCCO3\"]"
+    },
+    "u234": {
+      "meta": {},
+      "source_id": "MassSpecGymID0209147",
+      "target": "[\"CC1=CC(=NC(=N1)NC(=NC2CCCC2)NC(=O)NC3=CC=CC=C3)C\"]"
+    },
+    "u235": {
+      "meta": {},
+      "source_id": "MassSpecGymID0209289",
+      "target": "[\"CC1=CC(=C(C=C1)C(C)C)OCC(=O)NNC2=C(CCC2)C(=O)C(F)(F)F\"]"
+    },
+    "u236": {
+      "meta": {},
+      "source_id": "MassSpecGymID0209325",
+      "target": "[\"C1CCN(CC1)C2=C3C(=CN=N2)SC4=C(N=NC=C4S3)N5CCCCC5\"]"
+    },
+    "u237": {
+      "meta": {},
+      "source_id": "MassSpecGymID0209444",
+      "target": "[\"CC1=C(SC(=N1)C)C(=O)N2CCC(C2)S(=O)(=O)C3=CC=C(C=C3)Cl\"]"
+    },
+    "u238": {
+      "meta": {},
+      "source_id": "MassSpecGymID0210075",
+      "target": "[\"C1CC(N(C1)S(=O)(=O)C2=C(C=C3C(=C2)OCC(=O)N3)Cl)C(=O)N4CCOCC4\"]"
+    },
+    "u239": {
+      "meta": {},
+      "source_id": "MassSpecGymID0210262",
+      "target": "[\"CC1=NC2=CC=NN2C(=C1)N(C)C3CN(C3)C4=NC(=C(C(=O)N4)F)C(C)C\"]"
+    },
+    "u240": {
+      "meta": {},
+      "source_id": "MassSpecGymID0210728",
+      "target": "[\"CCCOC1=C(C=C(C=C1)/C=N\\\\N2C(=O)C(=NNC2=S)C)OC\"]"
+    },
+    "u241": {
+      "meta": {},
+      "source_id": "MassSpecGymID0210879",
+      "target": "[\"CCOC(=O)CNC(=O)CSC1=C(C=CC=N1)C2=NC3=CC=CC=C3N2\"]"
+    },
+    "u242": {
+      "meta": {},
+      "source_id": "MassSpecGymID0211334",
+      "target": "[\"CCOC1=CC2=C(C(=CN=C2C=C1)C(=O)OCC)SC3=C(C(=CC(=N3)C)C)C#N\"]"
+    },
+    "u243": {
+      "meta": {},
+      "source_id": "MassSpecGymID0211464",
+      "target": "[\"CNC(=O)NC(=O)CSC1=C2CCCCC2=NC3=NC=NN13\"]"
+    },
+    "u244": {
+      "meta": {},
+      "source_id": "MassSpecGymID0211737",
+      "target": "[\"CN(C)C(=O)CSC1=NC2CS(=O)(=O)CC2N1C3=C(C=CC(=C3)OC)OC\"]"
+    },
+    "u245": {
+      "meta": {},
+      "source_id": "MassSpecGymID0211761",
+      "target": "[\"CC1=CC=C(C=C1)SCC2=CC(=O)NC(=N2)NC3=NC(=C4C=C(C(=CC4=N3)C)C)C\"]"
+    },
+    "u246": {
+      "meta": {},
+      "source_id": "MassSpecGymID0211780",
+      "target": "[\"C1COC2=C(O1)C=CC(=C2)CC3=NN4C(=NN=C4S3)COC5=CC=C(C=C5)F\"]"
+    },
+    "u247": {
+      "meta": {},
+      "source_id": "MassSpecGymID0212277",
+      "target": "[\"CC1=C(N2C=CC=CC2=N1)C(=O)NNS(=O)(=O)C3=CC=C(C=C3)C(C)(C)C\"]"
+    },
+    "u248": {
+      "meta": {},
+      "source_id": "MassSpecGymID0212381",
+      "target": "[\"C1CN(C(=O)CN1C(=O)CCC2=CC=CC=C2F)C3=NC=C(C=N3)F\"]"
+    },
+    "u249": {
+      "meta": {},
+      "source_id": "MassSpecGymID0212496",
+      "target": "[\"CC1=NC2=C(S1)C(=NN=C2SCC(=O)OC)C3=CC=CC=C3\"]"
+    },
+    "u250": {
+      "meta": {},
+      "source_id": "MassSpecGymID0212518",
+      "target": "[\"C1CN(CCN1CC2=NC3=C(N2C4=CC=CC=C4)N=CC=C3)C(=O)NC5=CC(=CC=C5)Br\"]"
+    },
+    "u251": {
+      "meta": {},
+      "source_id": "MassSpecGymID0212579",
+      "target": "[\"CCNC1=NC(=NC=C1)N2CCN(CC2)C3=CC(=O)N(C(=O)N3C)C\"]"
+    },
+    "u252": {
+      "meta": {},
+      "source_id": "MassSpecGymID0212757",
+      "target": "[\"C1=CC(=C(C(=C1)F)NC2=NC(=CS2)C3=COC=C3)F\"]"
+    },
+    "u253": {
+      "meta": {},
+      "source_id": "MassSpecGymID0212837",
+      "target": "[\"CC1=C(C(=CC=C1)NC(=O)COC(=O)C2C3CCC(C3)C2C(=O)C4=CC=CC=C4)C\"]"
+    },
+    "u254": {
+      "meta": {},
+      "source_id": "MassSpecGymID0213096",
+      "target": "[\"CC1CC(CN(C1)C2=C(C(=O)N(N=C2)CC3=CC=C(C=C3)F)Cl)C\"]"
+    },
+    "u255": {
+      "meta": {},
+      "source_id": "MassSpecGymID0213454",
+      "target": "[\"COC1=CC(=CC(=C1OC)OC)C2=NOC(=N2)C3=CC=CC=C3NC(=O)C4=CN=CC=C4\"]"
+    },
+    "u256": {
+      "meta": {},
+      "source_id": "MassSpecGymID0213628",
+      "target": "[\"CC1=NN=C(N(C1=O)COC(=O)COC2=CC=CC=C2F)SC\"]"
+    },
+    "u257": {
+      "meta": {},
+      "source_id": "MassSpecGymID0213673",
+      "target": "[\"CCNC1=NC(=C(S1)NC(=O)C2=C(N(C(=C2)C3=CC=C(C=C3)F)C)C)C(=O)N\"]"
+    },
+    "u258": {
+      "meta": {},
+      "source_id": "MassSpecGymID0213770",
+      "target": "[\"CC(C)(C)OC(=O)N1CCC2=NC(=NC=C2C1)S(=O)(=O)C\"]"
+    },
+    "u259": {
+      "meta": {},
+      "source_id": "MassSpecGymID0213970",
+      "target": "[\"C1CN(CC(=O)N1)C2CN(C2)C3=NC4=C(O3)C=C(C=C4)Cl\"]"
+    },
+    "u260": {
+      "meta": {},
+      "source_id": "MassSpecGymID0213998",
+      "target": "[\"C1CCC(=CC1)CCNC(=O)C2=CC(=CC=C2)C(=O)NCCC3=CCCCC3\"]"
+    },
+    "u261": {
+      "meta": {},
+      "source_id": "MassSpecGymID0214245",
+      "target": "[\"CC(C(=O)NCC1=CC=CS1)N2C(=O)C3=CC=CC=C3N=N2\"]"
+    },
+    "u262": {
+      "meta": {},
+      "source_id": "MassSpecGymID0214284",
+      "target": "[\"CCCN(CCC)CC1=CC=C(O1)CNC(=O)C2CCCN(C2)C3=NN=C(S3)N4CCCC4=O\"]"
+    },
+    "u263": {
+      "meta": {},
+      "source_id": "MassSpecGymID0215157",
+      "target": "[\"CC1=C(C(=CC=C1)NC(=O)C2=NN(C(=C2)C3=CC=CO3)C4CCS(=O)(=O)C4)C\"]"
+    },
+    "u264": {
+      "meta": {},
+      "source_id": "MassSpecGymID0215191",
+      "target": "[\"CC1=NC2=C(N1C(C)C)C=C(C=C2F)C3=NC(=NC=C3F)Cl\"]"
+    },
+    "u265": {
+      "meta": {},
+      "source_id": "MassSpecGymID0215193",
+      "target": "[\"CC1=C(C=CC(=N1)C2=C(N(N=N2)C)CO)O[C@H]3CCC[C@@H](C3)C(=O)OC(C)C\"]"
+    },
+    "u266": {
+      "meta": {},
+      "source_id": "MassSpecGymID0215239",
+      "target": "[\"CC1=C(N=C(S1)C)C(=O)NC2=CC3=C(C=C2)N=CN(C3=O)C4CC4\"]"
+    },
+    "u267": {
+      "meta": {},
+      "source_id": "MassSpecGymID0215316",
+      "target": "[\"CN1C(=NN=N1)SC2=C(C=CC=N2)C(=O)OC3=CC=C(C=C3)F\"]"
+    },
+    "u268": {
+      "meta": {},
+      "source_id": "MassSpecGymID0215378",
+      "target": "[\"CC1=C(C(=NN1)C)S(=O)(=O)N2CCCNCC2\"]"
+    },
+    "u269": {
+      "meta": {},
+      "source_id": "MassSpecGymID0215379",
+      "target": "[\"CC1=C(C(=NN1)C)S(=O)(=O)N2CCCNCC2\"]"
+    },
+    "u270": {
+      "meta": {},
+      "source_id": "MassSpecGymID0215684",
+      "target": "[\"CC1=C(C=C(C=C1)NC(=O)C2=CC=C(C=C2)CN3CCNCC3)NC4=NC=CC(=N4)C5=CN=CC=C5\"]"
+    },
+    "u271": {
+      "meta": {},
+      "source_id": "MassSpecGymID0215941",
+      "target": "[\"CC(C)C1=CC=CC2=C1NC=C(C2=O)C(=O)N[C@@H](CC3=CC=CC=C3)CO\"]"
+    },
+    "u272": {
+      "meta": {},
+      "source_id": "MassSpecGymID0216443",
+      "target": "[\"CCOC1=CC=C(C=C1)NC2=NC(=NC(=N2)N3CCOCC3)NC4=CC=C(C=C4)OCC\"]"
+    },
+    "u273": {
+      "meta": {},
+      "source_id": "MassSpecGymID0218746",
+      "target": "[\"CC(C)(C)OC(=O)N1CCN(CC1)C(=O)N[C@@H](CC2=CC=CC=C2)C(=O)NCC3=CC=C(C=C3)OC\"]"
+    },
+    "u274": {
+      "meta": {},
+      "source_id": "MassSpecGymID0219092",
+      "target": "[\"CC1(C2=C(CN1C(=O)N[C@H](CN(C)C)C3=CC=CC=C3)C(=NN2)NC(=O)C4=CC=C(C=C4)NC(=O)C=C)C\"]"
+    },
+    "u275": {
+      "meta": {},
+      "source_id": "MassSpecGymID0219119",
+      "target": "[\"C1=CC(=C(C(=C1)F)C(=O)NC2=NN(C=C2)CC3=C(C=C(C=C3)O)C(F)(F)F)F\"]"
+    },
+    "u276": {
+      "meta": {},
+      "source_id": "MassSpecGymID0219269",
+      "target": "[\"C1=CC=C(C=C1)NC2=NC(=NC(=N2)N)COC(=O)C3=CC=C(C=C3)[N+](=O)[O-]\"]"
+    },
+    "u277": {
+      "meta": {},
+      "source_id": "MassSpecGymID0219376",
+      "target": "[\"CC1=NN(C=N1)C2=NC=C(C3=C2N(C=C3C(=O)C(=O)N4CCN(CC4)C(=O)C5=CC=CC=C5)COP(=O)(O)O)OC\"]"
+    },
+    "u278": {
+      "meta": {},
+      "source_id": "MassSpecGymID0219609",
+      "target": "[\"C1=CC=C(C=C1)C(C2=CC=CC=C2)C(=O)NC(C(Cl)(Cl)Cl)NC(=S)NC3=CC(=C(C=C3)F)[N+](=O)[O-]\"]"
+    },
+    "u279": {
+      "meta": {},
+      "source_id": "MassSpecGymID0219610",
+      "target": "[\"C1=CC=C(C=C1)C(C2=CC=CC=C2)C(=O)NC(C(Cl)(Cl)Cl)NC(=S)NC3=CC(=C(C=C3)F)[N+](=O)[O-]\"]"
+    },
+    "u280": {
+      "meta": {},
+      "source_id": "MassSpecGymID0219723",
+      "target": "[\"CC1=CC(=C(C(=O)N1)CNC(=O)C2=C3C(=CN(C3=CC(=C2)C4=CN=C(C=C4)N5CCN(CC5)C)C(C)C)C)C\"]"
+    },
+    "u281": {
+      "meta": {},
+      "source_id": "MassSpecGymID0220671",
+      "target": "[\"CC1=CC2=C(C=C1)NC(=O)OC23CCN(CC3)CCC4=C(OC(=N4)C5=CC=CC=C5)C\"]"
+    },
+    "u282": {
+      "meta": {},
+      "source_id": "MassSpecGymID0220813",
+      "target": "[\"CCNC(=O)NS(=O)(=O)C1=C(C=C(S1)CC(C)C)C2=CC=C(C=C2)CN3C(=C(N=C3C4=CC=CC=C4)OC)C=O\"]"
+    },
+    "u283": {
+      "meta": {},
+      "source_id": "MassSpecGymID0220814",
+      "target": "[\"CCNC(=O)NS(=O)(=O)C1=C(C=C(S1)CC(C)C)C2=CC=C(C=C2)CN3C(=C(N=C3C4=CC=CC=C4)OC)C=O\"]"
+    },
+    "u284": {
+      "meta": {},
+      "source_id": "MassSpecGymID0220854",
+      "target": "[\"C1CN(CCC1NC(=O)C2=CC(=O)C3=C(O2)C=CC(=C3)F)CC4=CC5=C(C=C4)OCO5\"]"
+    },
+    "u285": {
+      "meta": {},
+      "source_id": "MassSpecGymID0220874",
+      "target": "[\"CC1=C(C=CC=C1Cl)S(=O)(=O)NC2=NC(=NC3=C2CN(CC3)CC4=CC=CC=C4)NCCC5=CC=CC=C5\"]"
+    },
+    "u286": {
+      "meta": {},
+      "source_id": "MassSpecGymID0221057",
+      "target": "[\"COC1=CC=CC=C1C2=CC(=NC=N2)NC3=CC=CC(=C3)CS(=O)(=O)N\"]"
+    },
+    "u287": {
+      "meta": {},
+      "source_id": "MassSpecGymID0221673",
+      "target": "[\"CC(C)[C@@H](C(=O)N[C@@H](CC(=O)O)C(=O)COC1=C(C=CC=C1F)F)NC(=O)C2=NC3=CC=CC=C3C=C2\"]"
+    },
+    "u288": {
+      "meta": {},
+      "source_id": "MassSpecGymID0221739",
+      "target": "[\"C1COCCN1CCN=C2N=C(N(S2)C3=CC=CC=C3)C4=CC=CC=C4\"]"
+    },
+    "u289": {
+      "meta": {},
+      "source_id": "MassSpecGymID0221883",
+      "target": "[\"CCN1CCN(CC1)C(C2=CN=CC=C2)C3=CC(=C4C=CC=NC4=C3O)Cl\"]"
+    },
+    "u290": {
+      "meta": {},
+      "source_id": "MassSpecGymID0222086",
+      "target": "[\"CC(C)N1C2=C(C(=O)N([C@H]2C3=CC=C(C=C3)Cl)C4=CC(=CN(C4=O)C)Cl)N=C1C5=CN=C(N=C5OC)OC\"]"
+    },
+    "u291": {
+      "meta": {},
+      "source_id": "MassSpecGymID0222137",
+      "target": "[\"CC1=CC=C(C=C1)C[C@H]([C@]23C=C[C@H](O2)C(=C3C(=O)OC)C(=O)OC)NC4=CC=CC=C4\"]"
+    },
+    "u292": {
+      "meta": {},
+      "source_id": "MassSpecGymID0222188",
+      "target": "[\"CCCC1=NN(C2=C1N=C(NC2=O)C3=C(C=CC(=C3)S(=O)(=O)N4CCN(CC4)CCO)OCC)C\"]"
+    },
+    "u293": {
+      "meta": {},
+      "source_id": "MassSpecGymID0222364",
+      "target": "[\"C1CCC(C1)C2=C(C=CC(=C2)C3=CNC4=C3C=C(C=N4)C5=CC=CC=C5)C(=O)O\"]"
+    },
+    "u294": {
+      "meta": {},
+      "source_id": "MassSpecGymID0222549",
+      "target": "[\"CC(C)OC(=O)CCC/C=C\\\\C[C@H]1[C@H](C[C@H]([C@@H]1/C=C/[C@H](COC2=CC=CC(=C2)C(F)(F)F)O)O)O\"]"
+    },
+    "u295": {
+      "meta": {},
+      "source_id": "MassSpecGymID0222733",
+      "target": "[\"C1CC2=CC(=NC=C2OC1)CNC3CCN(CC3)C[C@@H]4CN5C(=O)C=CC6=C5N4C(=O)C=N6\"]"
+    },
+    "u296": {
+      "meta": {},
+      "source_id": "MassSpecGymID0222818",
+      "target": "[\"CC1=CC=C(C=C1)C2=C(N(C3=NC=NC(=C23)N)CCCO)C(=O)CCl\"]"
+    },
+    "u297": {
+      "meta": {},
+      "source_id": "MassSpecGymID0222900",
+      "target": "[\"CN(C1=C(C=CC=N1)CNC2=NC(=NC=C2C(F)(F)F)NC3=CC4=C(C=C3)NC(=O)C4)S(=O)(=O)C\"]"
+    },
+    "u298": {
+      "meta": {},
+      "source_id": "MassSpecGymID0222921",
+      "target": "[\"COC1=C(C=C(C=C1)CNC2=NC(=NC=C2C(=O)NCC3=NC=CC=N3)N4CCC[C@H]4CO)Cl\"]"
+    },
+    "u299": {
+      "meta": {},
+      "source_id": "MassSpecGymID0223058",
+      "target": "[\"C[C@@H](C1=CC=C(C=C1)C(=O)O)NC(=O)C2=C(N(N=C2C(F)F)C)OC3=CC=CC(=C3)C(F)(F)F\"]"
+    },
+    "u300": {
+      "meta": {},
+      "source_id": "MassSpecGymID0223601",
+      "target": "[\"C1CCN(CC1)CCOC2=CC=CC(=C2)C3=NNC4=C3C=C(C=C4)C5=NC=NN5\"]"
+    },
+    "u301": {
+      "meta": {},
+      "source_id": "MassSpecGymID0223838",
+      "target": "[\"C[C@H]1[C@@H]([C@H]([C@H]([C@@H](O1)O[C@H]2[C@@H]([C@H](O[C@H]([C@@H]2O)OCCC3=CC(=C(C=C3)O)O)COC(=O)/C=C/C4=CC(=C(C=C4)O)O)O)O)O)O\"]"
+    },
+    "u302": {
+      "meta": {},
+      "source_id": "MassSpecGymID0223843",
+      "target": "[\"C[C@H]1[C@@H]([C@H]([C@H]([C@@H](O1)O[C@H]2[C@@H]([C@H](O[C@H]([C@@H]2O)OCCC3=CC(=C(C=C3)O)O)COC(=O)/C=C/C4=CC(=C(C=C4)O)O)O)O)O)O\"]"
+    },
+    "u303": {
+      "meta": {},
+      "source_id": "MassSpecGymID0223873",
+      "target": "[\"CCNC(=O)[C@@]12CC[C@@]3([C@@H]([C@@H]1CC(CC2)(C)C)C(=O)C=C4[C@]3(CC[C@@H]5[C@@]4(C=C(C(=O)C5(C)C)C#N)C)C)C\"]"
+    },
+    "u304": {
+      "meta": {},
+      "source_id": "MassSpecGymID0224399",
+      "target": "[\"COC1=CC=C(C=C1)C2=C(N(C(=N2)C3=CC(=CC(=C3)C(F)(F)F)C(F)(F)F)CC4=CC=C(C=C4)C(=O)N)C5=CC=C(C=C5)OC\"]"
+    },
+    "u305": {
+      "meta": {},
+      "source_id": "MassSpecGymID0224808",
+      "target": "[\"CC1=CC(=CC(=C1C2=CSC(=N2)NC(=O)C3=CC=NC=C3)C)SC4=NC=C(N=C4)OCCOC\"]"
+    },
+    "u306": {
+      "meta": {},
+      "source_id": "MassSpecGymID0225130",
+      "target": "[\"C[C@@H]1CCC2=C(C=C(C=N2)F)[C@H]3CCCN3C4=NC5=C(C=NN5C=C4)C(=O)N1\"]"
+    },
+    "u307": {
+      "meta": {},
+      "source_id": "MassSpecGymID0225302",
+      "target": "[\"CC1=CC=CC=C1CSC2=NN=C(C=C2)C3=CC=CC=N3\"]"
+    },
+    "u308": {
+      "meta": {},
+      "source_id": "MassSpecGymID0225405",
+      "target": "[\"CC1=CC(=C(N1C2=CN=CC=C2)C)/C=C\\\\3/C(=O)N(C(=O)S3)C4=CC=CC=C4\"]"
+    },
+    "u309": {
+      "meta": {},
+      "source_id": "MassSpecGymID0225497",
+      "target": "[\"CC(C)CC1(CCN(CC1)C(=O)C2=CC=C(C=C2)NS(=O)(=O)C3=CC=CC4=NC=CN=C43)O\"]"
+    },
+    "u310": {
+      "meta": {},
+      "source_id": "MassSpecGymID0225573",
+      "target": "[\"CN1C=C(C=N1)C2=C3N=C(C(=C(N3N=C2)N)Br)[C@H]4CCCNC4\"]"
+    },
+    "u311": {
+      "meta": {},
+      "source_id": "MassSpecGymID0225734",
+      "target": "[\"C1=CC=C(C=C1)CN2C(=NC3=CC=CC=C3C2=O)/C=C/C4=CN=CC=C4\"]"
+    },
+    "u312": {
+      "meta": {},
+      "source_id": "MassSpecGymID0225800",
+      "target": "[\"C1COCCN1CCOC2=CC=C(C=C2)C3=CN=C(C=C3)CC(=O)NCC4=CC=CC=C4\"]"
+    },
+    "u313": {
+      "meta": {},
+      "source_id": "MassSpecGymID0225946",
+      "target": "[\"CC(C)(C)C1=CC(=NO1)NC(=O)NC2=CC=C(C=C2)C3=CC=CC4=C3C=CN=C4N\"]"
+    },
+    "u314": {
+      "meta": {},
+      "source_id": "MassSpecGymID0226355",
+      "target": "[\"CCOC(=O)C1=C(N=C(C(=C1)C#N)N2CCC(CC2)C(=O)NS(=O)(=O)CC3=CC=CC=C3)C\"]"
+    },
+    "u315": {
+      "meta": {},
+      "source_id": "MassSpecGymID0226584",
+      "target": "[\"CC1=C(C(=O)N(N1C)C2=CC=CC=C2)C(=O)NC3=CC(=C(C=C3)OC4=C5C=CC(=CC5=NC=C4)OCC(C)(C)O)F\"]"
+    },
+    "u316": {
+      "meta": {},
+      "source_id": "MassSpecGymID0226609",
+      "target": "[\"CC1=NC=C(C=N1)C2=CC3=C(C=C2)N(N=C3C(=O)C)CC(=O)N4C[C@@H](C[C@H]4C(=O)NC5=NC(=CC=C5)Br)F\"]"
+    },
+    "u317": {
+      "meta": {},
+      "source_id": "MassSpecGymID0226956",
+      "target": "[\"C1CCN(C1)C2CCN(CC2)C(=O)C3=CC=C(C=C3)NC4=NC=CC(=N4)C5=CC6=CC=CC=C6S5\"]"
+    },
+    "u318": {
+      "meta": {},
+      "source_id": "MassSpecGymID0227189",
+      "target": "[\"C1CN(CCC1NC2=NN=C(S2)NC(=O)CC3=CC=CC=C3)C4=NN=C(S4)NC(=O)CC5=CC=CC=C5\"]"
+    },
+    "u319": {
+      "meta": {},
+      "source_id": "MassSpecGymID0227385",
+      "target": "[\"CCOC1=C(C=CC(=C1)C(=O)N2CCC(CC2)N3CCN(CC3)C)NC4=NC=C5C(=N4)N(C6=CC=CC=C6C(=O)N5C)S(=O)(=O)C\"]"
+    },
+    "u320": {
+      "meta": {},
+      "source_id": "MassSpecGymID0227770",
+      "target": "[\"C1CO[C@@H]1CN2C3=C(C=CC(=C3)C(=O)O)N=C2CN4CCC(CC4)C5=NC(=CC=C5)OCC6=C(C=C(C=C6)C#N)F\"]"
+    },
+    "u321": {
+      "meta": {},
+      "source_id": "MassSpecGymID0228209",
+      "target": "[\"C1=CC(=CC(=C1)C(=O)O)C2=CC(=CC=C2)NCCNC[C@@H](C3=CC(=CC=C3)Cl)O\"]"
+    },
+    "u322": {
+      "meta": {},
+      "source_id": "MassSpecGymID0228444",
+      "target": "[\"CC1=CC=C(O1)C2=C3C(=NC(=N2)N)N(N=N3)CC4=NC(=CC=C4)CO[C@H]5CCOC5\"]"
+    },
+    "u323": {
+      "meta": {},
+      "source_id": "MassSpecGymID0228821",
+      "target": "[\"C1CN([C@@H](C[C@H]1NC(=O)C2=CC=NC3=CC=CC=C23)CC4=CC=C(C=C4)Cl)C(=O)C5=CC(=CC(=C5)C(F)(F)F)C(F)(F)F\"]"
+    },
+    "u324": {
+      "meta": {},
+      "source_id": "MassSpecGymID0228921",
+      "target": "[\"C[C@H](C(C)(C)C)N=C(NC#N)NC1=CC=C(C=C1)C#N\"]"
+    },
+    "u325": {
+      "meta": {},
+      "source_id": "MassSpecGymID0228955",
+      "target": "[\"CCCOC1=CC=C(C=C1)CCC2=NC3=C(N2CCN4CCOCC4)C=CC(=C3)C5=C(ON=C5C)C\"]"
+    },
+    "u326": {
+      "meta": {},
+      "source_id": "MassSpecGymID0229030",
+      "target": "[\"COC1=CC=CC(=C1)C2=CC(=C(C(=C2)F)NC3=C(C=CC=N3)C(=O)O)F\"]"
+    },
+    "u327": {
+      "meta": {},
+      "source_id": "MassSpecGymID0229038",
+      "target": "[\"CC1=C(C(=NO1)C)C2=C(C=C3C(=C2)N=CC4=C3N(C(=O)N4)[C@H](C)C5=CC=CC=N5)OC\"]"
+    },
+    "u328": {
+      "meta": {},
+      "source_id": "MassSpecGymID0229475",
+      "target": "[\"CCOP(=O)(C(=CC1=CC(=C(C(=C1)C(C)(C)C)O)C(C)(C)C)P(=O)(OCC)OCC)OCC\"]"
+    },
+    "u329": {
+      "meta": {},
+      "source_id": "MassSpecGymID0229780",
+      "target": "[\"C1=CC=C2C(=C1)C=CC(=C2N=NC3=NC=CS3)O\"]"
+    },
+    "u330": {
+      "meta": {},
+      "source_id": "MassSpecGymID0230048",
+      "target": "[\"CC1=C(C(=O)N2C=CSC2=N1)CCN3CCC(=C(C4=CC=CC=C4)C5=CC=C(C=C5)F)CC3\"]"
+    },
+    "u331": {
+      "meta": {},
+      "source_id": "MassSpecGymID0230359",
+      "target": "[\"C1CC2=C(C(=CC(=C2)F)F)NC(=O)[C@H]1NC(=O)C3=NNC(=N3)CC4=CC=CC=C4\"]"
+    },
+    "u332": {
+      "meta": {},
+      "source_id": "MassSpecGymID0230603",
+      "target": "[\"CC1=C(C=CC=C1F)NC(=O)NC2=C(C(=C(C=C2)Cl)S(=O)(=O)[C@H]3CCCNC3)O\"]"
+    },
+    "u333": {
+      "meta": {},
+      "source_id": "MassSpecGymID0230986",
+      "target": "[\"CC(C)(C)NC(=O)NC1=C(C=C2C=NC(=NC2=N1)N)C3=CC(=CC(=C3)OC)OC\"]"
+    },
+    "u334": {
+      "meta": {},
+      "source_id": "MassSpecGymID0231043",
+      "target": "[\"C1=C(SC=C1Br)COC2=NC(=NC3=C2N=CN3CCCCCCCCO[C@H]4[C@@H]([C@H]([C@@H]([C@H](O4)CO)O)O)O)N\"]"
+    },
+    "u335": {
+      "meta": {},
+      "source_id": "MassSpecGymID0231396",
+      "target": "[\"CC1=C(C=CC2=C1N=C(N2C)NC3=C(C=C(C=C3)F)F)OC4=CC(=NC=C4)NC(=O)C\"]"
+    },
+    "u336": {
+      "meta": {},
+      "source_id": "MassSpecGymID0231429",
+      "target": "[\"CC1=CC=C(O1)C2=CSC3=C2C(=O)N(C=N3)CC4CCN(CC4)C(=O)C\"]"
+    },
+    "u337": {
+      "meta": {},
+      "source_id": "MassSpecGymID0231535",
+      "target": "[\"C[C@H](C1=CC=CC2=CC=CC=C21)N[C@H]3CCN(C3)C4=CC=C(C=C4)CC(=O)O\"]"
+    },
+    "u338": {
+      "meta": {},
+      "source_id": "MassSpecGymID0231536",
+      "target": "[\"C[C@H](C1=CC=CC2=CC=CC=C21)N[C@H]3CCN(C3)C4=CC=C(C=C4)CC(=O)O\"]"
+    },
+    "u339": {
+      "meta": {},
+      "source_id": "MassSpecGymID0231562",
+      "target": "[\"COCCN1CCC(CC1)N(CC2=CC=C(C=C2)C3=CC=C(C=C3)C(F)(F)F)C(=O)CN4C5=CC=CC=C5C(=O)C=C4SCC6=C(C(=CC=C6)F)F\"]"
+    },
+    "u340": {
+      "meta": {},
+      "source_id": "MassSpecGymID0231854",
+      "target": "[\"CC1=CN2C(=CC(=N2)[C@@H]3CCCCN3C(=O)C4=C(C=CC(=C4)Cl)NS(=O)(=O)C)N=C1N5CC[C@@H](C5)N\"]"
+    },
+    "u341": {
+      "meta": {},
+      "source_id": "MassSpecGymID0231886",
+      "target": "[\"C1CCN(C1)[C@H]2CCC3=C(CC2)C=C(C=C3)NC4=NN(C(=N4)N)C5=NN=C6C(=C5)CCCC7=CC=CC=C76\"]"
+    },
+    "u342": {
+      "meta": {},
+      "source_id": "MassSpecGymID0232226",
+      "target": "[\"CC1=C(C=CC(=C1)C2=CC(=CC(=C2)C(=O)NC)C(=O)NC)O[C@@H]3[C@H]([C@H]([C@@H]([C@H](O3)CO)O)O)O\"]"
+    },
+    "u343": {
+      "meta": {},
+      "source_id": "MassSpecGymID0232393",
+      "target": "[\"CCN1CCN(CC1)CC2=CN=C(C=C2)NC3=NC=C(C(=N3)C4=CC5=C(C(=C4)F)N=C(N5C(C)C)C)F\"]"
+    },
+    "u344": {
+      "meta": {},
+      "source_id": "MassSpecGymID0232397",
+      "target": "[\"CCN1CCN(CC1)CC2=CN=C(C=C2)NC3=NC=C(C(=N3)C4=CC5=C(C(=C4)F)N=C(N5C(C)C)C)F\"]"
+    },
+    "u345": {
+      "meta": {},
+      "source_id": "MassSpecGymID0232610",
+      "target": "[\"CC1CCC2=C(C=CC=N2)C(=O)OCC3(C4C(C(C5(C(C(C(C(C5(C4OC(=O)C)O3)(C)O)OC1=O)OC(=O)C6=CC=CC=C6)OC(=O)C)COC(=O)C)OC(=O)C)OC(=O)C)C\"]"
+    },
+    "u346": {
+      "meta": {},
+      "source_id": "MassSpecGymID0232637",
+      "target": "[\"CC1CCC2=C(C=CC=N2)C(=O)OCC3(C4C(C(C5(C(C(C(C(C5(C4OC(=O)C)O3)(C)O)OC1=O)OC(=O)C6=CC=CC=C6)OC(=O)C)COC(=O)C)OC(=O)C)OC(=O)C)C\"]"
+    },
+    "u347": {
+      "meta": {},
+      "source_id": "MassSpecGymID0232789",
+      "target": "[\"CN1C2=NC(=NC=C2C=C(C1=O)OC3=C(C=C(C=C3)F)F)NC(CCO)CCO\"]"
+    },
+    "u348": {
+      "meta": {},
+      "source_id": "MassSpecGymID0233645",
+      "target": "[\"C[C@@H](C(=O)OCC1=CC=CC=C1)NP(=O)(OC[C@@H]2[C@H](C[C@@H](O2)N3C=C(C(=O)NC3=O)F)O)OC4=CC=CC5=CC=CC=C54\"]"
+    },
+    "u349": {
+      "meta": {},
+      "source_id": "MassSpecGymID0233769",
+      "target": "[\"CC1=C(C(=CC=C1)C)CNC2=CC(=CN3C2=NC(=C3C)C)C(=O)NCCO\"]"
+    },
+    "u350": {
+      "meta": {},
+      "source_id": "MassSpecGymID0234009",
+      "target": "[\"CCC(=O)N[C@H]1CC[C@H](C1)C(=O)N(C)C2=CC=C(C=C2)C3=NC4=CC=CC=C4O3\"]"
+    },
+    "u351": {
+      "meta": {},
+      "source_id": "MassSpecGymID0234301",
+      "target": "[\"CC1=NC=C(C(=N1)N)CN(C=O)/C(=C(\\\\CCO)/SSCC2CCCO2)/C\"]"
+    },
+    "u352": {
+      "meta": {},
+      "source_id": "MassSpecGymID0235017",
+      "target": "[\"CC(C)(C)OC[C@@H]1C(=O)NCCN1C(=O)C[C@@H](CC2=CC(=C(C=C2F)F)F)N\"]"
+    },
+    "u353": {
+      "meta": {},
+      "source_id": "MassSpecGymID0236339",
+      "target": "[\"C[C@@](C1CCN(CC1)C(=O)NC2=NOC=C2)(F)S(=O)(=O)C3=CN(N=C3C(F)F)C\"]"
+    },
+    "u354": {
+      "meta": {},
+      "source_id": "MassSpecGymID0236393",
+      "target": "[\"C1=CC=C(C=C1)CSCC2=NS(=O)(=O)C3=CC(=C(C=C3N2)Cl)S(=O)(=O)N\"]"
+    },
+    "u355": {
+      "meta": {},
+      "source_id": "MassSpecGymID0236627",
+      "target": "[\"C[C@H]1[C@@H]([C@H]([C@H]([C@@H](O1)O[C@@H]2[C@H]([C@@H](O[C@@H]([C@H]2OC(=O)/C=C/C3=CC(=C(C=C3)O)O)CO)OCCC4=CC(=C(C=C4)O)O)O)O)O)O\"]"
+    },
+    "u356": {
+      "meta": {},
+      "source_id": "MassSpecGymID0237057",
+      "target": "[\"CN(C)[C@H]1[C@@H]2C[C@@H]3[C@@H](C4=C(C=CC(=C4C(=C3C(=O)[C@@]2(C(=C(C1=O)C(=O)N)O)O)O)O)Cl)O\"]"
+    },
+    "u357": {
+      "meta": {},
+      "source_id": "MassSpecGymID0237068",
+      "target": "[\"C1=CC(=C(C=C1F)F)NC(=S)NCCCN2C=CN=C2\"]"
+    },
+    "u358": {
+      "meta": {},
+      "source_id": "MassSpecGymID0237280",
+      "target": "[\"CN(C)CCCN1C2=C3C(=C(C=C2)[N+](=O)[O-])NC4=C(C3=N1)C=C(C=C4)OC\"]"
+    },
+    "u359": {
+      "meta": {},
+      "source_id": "MassSpecGymID0237808",
+      "target": "[\"CC(=CC(=O)CCC(=O)N1CCN(CC1)CC2=CC3=C(S2)C(=NC(=N3)C4=C5C=NNC5=CC=C4)N6CCOCC6)C\"]"
+    },
+    "u360": {
+      "meta": {},
+      "source_id": "MassSpecGymID0238215",
+      "target": "[\"CC1=NN=C(S1)SCC2=C(N3[C@@H]([C@@H](C3=O)NC(=O)CN4C=C(C(=O)C(=C4)Cl)Cl)SC2)C(=O)O\"]"
+    },
+    "u361": {
+      "meta": {},
+      "source_id": "MassSpecGymID0238431",
+      "target": "[\"C1CN(CCN1)C(=O)C2=CC=C(C=C2)/C=C/C3=NNC4=CC=CC=C43\"]"
+    },
+    "u362": {
+      "meta": {},
+      "source_id": "MassSpecGymID0238750",
+      "target": "[\"CCC1=C(N=C(C(=N1)C(=O)N)NC2=CC(=C(C=C2)N3CCC(CC3)N4CCN(CC4)C)OC)NC5CCOCC5\"]"
+    },
+    "u363": {
+      "meta": {},
+      "source_id": "MassSpecGymID0238851",
+      "target": "[\"C[C@H](CSC(=O)C1=CC=CC=C1)C(=O)N2C[C@H](C[C@H]2C(=O)O)SC3=CC=CC=C3\"]"
+    },
+    "u364": {
+      "meta": {},
+      "source_id": "MassSpecGymID0238964",
+      "target": "[\"C1CCN(C1)CC2=CC=C(C=C2)OCCCCN(CCC3=CC=CC=C3)CC4=CC=C(C=C4)C5=NN(N=N5)CC(=O)O\"]"
+    },
+    "u365": {
+      "meta": {},
+      "source_id": "MassSpecGymID0239962",
+      "target": "[\"C1CC(N(C1)C2=NC(=CS2)C3=CC=C(C=C3)Br)C(=O)OCC4=CC=CC=C4\"]"
+    },
+    "u366": {
+      "meta": {},
+      "source_id": "MassSpecGymID0243859",
+      "target": "[\"CC1=C(C=CC=C1Cl)N=NC2=C(C(=C(N(C2=O)CCO)O)C#N)C\"]"
+    },
+    "u367": {
+      "meta": {},
+      "source_id": "MassSpecGymID0245312",
+      "target": "[\"COC1=C(C=CC(=C1)C2C3CCCCC3(CCN2CC(=O)NC4=C(C5=C(S4)CCCC5)C(=O)OC)O)O\"]"
+    },
+    "u368": {
+      "meta": {},
+      "source_id": "MassSpecGymID0246074",
+      "target": "[\"CC(C)(C)OC(=O)NC(CC1=CN(C=N1)C2=C(C=C(C=C2)[N+](=O)[O-])[N+](=O)[O-])C(=O)O\"]"
+    },
+    "u369": {
+      "meta": {},
+      "source_id": "MassSpecGymID0246136",
+      "target": "[\"CC1=C(C2=C(N1)C(=C(C=C2)Cl)Cl)CCNC(=O)CN3C(=O)C4=CC=CC=C4C(=N3)C5=CC=C(C=C5)Cl\"]"
+    },
+    "u370": {
+      "meta": {},
+      "source_id": "MassSpecGymID0247876",
+      "target": "[\"CC1=CC(=CC=C1)OCCN2C3=C(C=C(C=C3)C(F)(F)F)N=C4C2=NC(=O)NC4=O\"]"
+    },
+    "u371": {
+      "meta": {},
+      "source_id": "MassSpecGymID0248311",
+      "target": "[\"CC(C(=O)NN=CC1=CC=CC=C1)NC2=NNC(=O)NC2=O\"]"
+    },
+    "u372": {
+      "meta": {},
+      "source_id": "MassSpecGymID0248578",
+      "target": "[\"CCOC1=C(C(=CC(=C1)C2C3=C(CC(CC3=O)C4=CC=CS4)NC5=CC=CC=C5N2)Br)O\"]"
+    },
+    "u373": {
+      "meta": {},
+      "source_id": "MassSpecGymID0253430",
+      "target": "[\"CC1C2C(C3C(C(=O)C(=C(C3(C(=O)C2=C(C4=C1C=CC=C4O)O)O)O)C(=O)N)N(C)C)O\"]"
+    },
+    "u374": {
+      "meta": {},
+      "source_id": "MassSpecGymID0258029",
+      "target": "[\"C1C(C(OC2=CC(=CC(=C21)O)O)C3=CC(=C(C(=C3)O)O)O)OC(=O)C4=CC(=C(C(=C4)O)O)O\"]"
+    },
+    "u375": {
+      "meta": {},
+      "source_id": "MassSpecGymID0258200",
+      "target": "[\"C1C(C(OC2=CC(=CC(=C21)O)O)C3=CC(=C(C(=C3)O)O)O)OC(=O)C4=CC(=C(C(=C4)O)O)O\"]"
+    },
+    "u376": {
+      "meta": {},
+      "source_id": "MassSpecGymID0258441",
+      "target": "[\"CCC(=CCCC(C)(C1CCC2(C1C(CC3C2CC(C4C3(CCC(C4(C)C)O)C)OC5C(C(C(C(O5)CO)O)O)OC6C(C(C(C(O6)C)O)O)O)O)C)O)C\"]"
+    },
+    "u377": {
+      "meta": {},
+      "source_id": "MassSpecGymID0258459",
+      "target": "[\"CCC(=CCCC(C)(C1CCC2(C1C(CC3C2CC(C4C3(CCC(C4(C)C)O)C)OC5C(C(C(C(O5)CO)O)O)OC6C(C(C(C(O6)C)O)O)O)O)C)O)C\"]"
+    },
+    "u378": {
+      "meta": {},
+      "source_id": "MassSpecGymID0258592",
+      "target": "[\"CCC(=CCCC(C)(C1CCC2(C1C(CC3C2CC(C4C3(CCC(C4(C)C)O)C)OC5C(C(C(C(O5)CO)O)O)OC6C(C(C(C(O6)C)O)O)O)O)C)O)C\"]"
+    },
+    "u379": {
+      "meta": {},
+      "source_id": "MassSpecGymID0258924",
+      "target": "[\"CC(=CCCC(C)(C1CCC2(C1C(CC3C2(CC(C4C3(CCC(C4(C)C)O)C)OC5C(C(C(C(O5)CO)O)O)O)C)O)C)OC6C(C(C(C(O6)CO)O)O)O)C\"]"
+    },
+    "u380": {
+      "meta": {},
+      "source_id": "MassSpecGymID0259042",
+      "target": "[\"CC(=CCCC(C)(C1CCC2(C1C(CC3C2(CC(C4C3(CCC(C4(C)C)O)C)OC5C(C(C(C(O5)CO)O)O)O)C)O)C)OC6C(C(C(C(O6)CO)O)O)O)C\"]"
+    },
+    "u381": {
+      "meta": {},
+      "source_id": "MassSpecGymID0262559",
+      "target": "[\"CC(=CCCC(C)(C1CCC2(C1C(CC3C2(CCC4C3(CCC(C4(C)C)OC5C(C(C(C(O5)CO)O)O)OC6C(C(C(C(O6)CO)O)O)O)C)C)O)C)O)C\"]"
+    },
+    "u382": {
+      "meta": {},
+      "source_id": "MassSpecGymID0262586",
+      "target": "[\"CC(=CCCC(C)(C1CCC2(C1C(CC3C2(CCC4C3(CCC(C4(C)C)OC5C(C(C(C(O5)CO)O)O)OC6C(C(C(C(O6)CO)O)O)O)C)C)O)C)O)C\"]"
+    },
+    "u383": {
+      "meta": {},
+      "source_id": "MassSpecGymID0262635",
+      "target": "[\"CC(=CCCC(C)(C1CCC2(C1C(CC3C2(CCC4C3(CCC(C4(C)C)OC5C(C(C(C(O5)CO)O)O)OC6C(C(C(C(O6)CO)O)O)O)C)C)O)C)O)C\"]"
+    },
+    "u384": {
+      "meta": {},
+      "source_id": "MassSpecGymID0262670",
+      "target": "[\"CC(=CCCC(C)(C1CCC2(C1C(CC3C2(CCC4C3(CCC(C4(C)C)OC5C(C(C(C(O5)CO)O)O)OC6C(C(C(C(O6)CO)O)O)O)C)C)O)C)O)C\"]"
+    },
+    "u385": {
+      "meta": {},
+      "source_id": "MassSpecGymID0262701",
+      "target": "[\"CC(=CCCC(C)(C1CCC2(C1C(CC3C2(CCC4C3(CCC(C4(C)C)OC5C(C(C(C(O5)CO)O)O)OC6C(C(C(C(O6)CO)O)O)O)C)C)O)C)O)C\"]"
+    },
+    "u386": {
+      "meta": {},
+      "source_id": "MassSpecGymID0262714",
+      "target": "[\"CC(=CCCC(C)(C1CCC2(C1C(CC3C2(CCC4C3(CCC(C4(C)C)OC5C(C(C(C(O5)CO)O)O)OC6C(C(C(C(O6)CO)O)O)O)C)C)O)C)O)C\"]"
+    },
+    "u387": {
+      "meta": {},
+      "source_id": "MassSpecGymID0262748",
+      "target": "[\"CC(=CCCC(C)(C1CCC2(C1C(CC3C2(CCC4C3(CCC(C4(C)C)OC5C(C(C(C(O5)CO)O)O)OC6C(C(C(C(O6)CO)O)O)O)C)C)O)C)O)C\"]"
+    },
+    "u388": {
+      "meta": {},
+      "source_id": "MassSpecGymID0262749",
+      "target": "[\"CC(=CCCC(C)(C1CCC2(C1C(CC3C2(CCC4C3(CCC(C4(C)C)OC5C(C(C(C(O5)CO)O)O)OC6C(C(C(C(O6)CO)O)O)O)C)C)O)C)O)C\"]"
+    },
+    "u389": {
+      "meta": {},
+      "source_id": "MassSpecGymID0262876",
+      "target": "[\"CC(=CCCC(C)(C1CCC2(C1C(CC3C2(CCC4C3(CCC(C4(C)C)OC5C(C(C(C(O5)CO)O)O)OC6C(C(C(C(O6)CO)O)O)O)C)C)O)C)O)C\"]"
+    },
+    "u390": {
+      "meta": {},
+      "source_id": "MassSpecGymID0262898",
+      "target": "[\"CC(=CCCC(C)(C1CCC2(C1C(CC3C2(CCC4C3(CCC(C4(C)C)OC5C(C(C(C(O5)CO)O)O)OC6C(C(C(C(O6)CO)O)O)O)C)C)O)C)O)C\"]"
+    },
+    "u391": {
+      "meta": {},
+      "source_id": "MassSpecGymID0262922",
+      "target": "[\"CC(=CCCC(C)(C1CCC2(C1C(CC3C2(CCC4C3(CCC(C4(C)C)OC5C(C(C(C(O5)CO)O)O)OC6C(C(C(C(O6)CO)O)O)O)C)C)O)C)O)C\"]"
+    },
+    "u392": {
+      "meta": {},
+      "source_id": "MassSpecGymID0262958",
+      "target": "[\"CC(=CCCC(C)(C1CCC2(C1C(CC3C2(CCC4C3(CCC(C4(C)C)OC5C(C(C(C(O5)CO)O)O)OC6C(C(C(C(O6)CO)O)O)O)C)C)O)C)O)C\"]"
+    },
+    "u393": {
+      "meta": {},
+      "source_id": "MassSpecGymID0262970",
+      "target": "[\"CC(=CCCC(C)(C1CCC2(C1C(CC3C2(CCC4C3(CCC(C4(C)C)OC5C(C(C(C(O5)CO)O)O)OC6C(C(C(C(O6)CO)O)O)O)C)C)O)C)O)C\"]"
+    },
+    "u394": {
+      "meta": {},
+      "source_id": "MassSpecGymID0263051",
+      "target": "[\"CC(=CCCC(C)(C1CCC2(C1C(CC3C2(CCC4C3(CCC(C4(C)C)OC5C(C(C(C(O5)CO)O)O)OC6C(C(C(C(O6)CO)O)O)O)C)C)O)C)O)C\"]"
+    },
+    "u395": {
+      "meta": {},
+      "source_id": "MassSpecGymID0263119",
+      "target": "[\"CC(=CCCC(C)(C1CCC2(C1C(CC3C2(CCC4C3(CCC(C4(C)C)OC5C(C(C(C(O5)CO)O)O)OC6C(C(C(C(O6)CO)O)O)O)C)C)O)C)O)C\"]"
+    },
+    "u396": {
+      "meta": {},
+      "source_id": "MassSpecGymID0263161",
+      "target": "[\"CC(=CCCC(C)(C1CCC2(C1C(CC3C2(CCC4C3(CCC(C4(C)C)OC5C(C(C(C(O5)CO)O)O)OC6C(C(C(C(O6)CO)O)O)O)C)C)O)C)O)C\"]"
+    },
+    "u397": {
+      "meta": {},
+      "source_id": "MassSpecGymID0263188",
+      "target": "[\"CC(=CCCC(C)(C1CCC2(C1C(CC3C2(CCC4C3(CCC(C4(C)C)OC5C(C(C(C(O5)CO)O)O)OC6C(C(C(C(O6)CO)O)O)O)C)C)O)C)O)C\"]"
+    },
+    "u398": {
+      "meta": {},
+      "source_id": "MassSpecGymID0276001",
+      "target": "[\"CC(C)C(=CC(=O)OC1CC2C3(CCC(CC3=CCC2(C4(C1(C(CC4)(C(=O)C)O)C)O)O)O)C)C\"]"
+    },
+    "u399": {
+      "meta": {},
+      "source_id": "MassSpecGymID0276010",
+      "target": "[\"CC(C)C(=CC(=O)OC1CC2C3(CCC(CC3=CCC2(C4(C1(C(CC4)(C(=O)C)O)C)O)O)O)C)C\"]"
+    },
+    "u400": {
+      "meta": {},
+      "source_id": "MassSpecGymID0277376",
+      "target": "[\"CCN1CC2(CCC(C34C2CC(C31)C5(CC(C6CC4C5(C6OC)O)OC)O)OC)OC(=O)C7=CC=CC=C7NC(=O)C\"]"
+    },
+    "u401": {
+      "meta": {},
+      "source_id": "MassSpecGymID0278542",
+      "target": "[\"C=CC1C2CCOC(=O)C2=COC1OC3C(C(C(C(O3)CO)O)O)OC(=O)C4=C(C=C(C=C4O)O)C5=CC(=CC=C5)O\"]"
+    },
+    "u402": {
+      "meta": {},
+      "source_id": "MassSpecGymID0278564",
+      "target": "[\"C=CC1C2CCOC(=O)C2=COC1OC3C(C(C(C(O3)CO)O)O)OC(=O)C4=C(C=C(C=C4O)O)C5=CC(=CC=C5)O\"]"
+    },
+    "u403": {
+      "meta": {},
+      "source_id": "MassSpecGymID0278579",
+      "target": "[\"C=CC1C2CCOC(=O)C2=COC1OC3C(C(C(C(O3)CO)O)O)OC(=O)C4=C(C=C(C=C4O)O)C5=CC(=CC=C5)O\"]"
+    },
+    "u404": {
+      "meta": {},
+      "source_id": "MassSpecGymID0290201",
+      "target": "[\"C1=CC(=CC=C1C=CC(=O)NCCCN(CCCCN(CCCNC(=O)C=CC2=CC=C(C=C2)O)C(=O)C=CC3=CC=C(C=C3)O)C(=O)C=CC4=CC=C(C=C4)O)O\"]"
+    },
+    "u405": {
+      "meta": {},
+      "source_id": "MassSpecGymID0290266",
+      "target": "[\"C1=CC(=CC=C1C=CC(=O)NCCCN(CCCCN(CCCNC(=O)C=CC2=CC=C(C=C2)O)C(=O)C=CC3=CC=C(C=C3)O)C(=O)C=CC4=CC=C(C=C4)O)O\"]"
+    },
+    "u406": {
+      "meta": {},
+      "source_id": "MassSpecGymID0293696",
+      "target": "[\"CC(=CCCC(=CCCC(=CCCC=C(C)CCC=C(C)CCC=C(C)C)C)C)C\"]"
+    },
+    "u407": {
+      "meta": {},
+      "source_id": "MassSpecGymID0293702",
+      "target": "[\"CC(=CCCC(=CCCC(=CCCC=C(C)CCC=C(C)CCC=C(C)C)C)C)C\"]"
+    },
+    "u408": {
+      "meta": {},
+      "source_id": "MassSpecGymID0296560",
+      "target": "[\"CC(=CCCC(C)(C1CCC2(C1C(CC3C2(CCC4C3(CCC(C4(C)C)OC5C(C(C(C(O5)CO)O)O)O)C)C)O)C)OC6C(C(C(C(O6)CO)O)O)O)C\"]"
+    },
+    "u409": {
+      "meta": {},
+      "source_id": "MassSpecGymID0296610",
+      "target": "[\"CC(=CCCC(C)(C1CCC2(C1C(CC3C2(CCC4C3(CCC(C4(C)C)OC5C(C(C(C(O5)CO)O)O)O)C)C)O)C)OC6C(C(C(C(O6)CO)O)O)O)C\"]"
+    },
+    "u410": {
+      "meta": {},
+      "source_id": "MassSpecGymID0296647",
+      "target": "[\"CC(=CCCC(C)(C1CCC2(C1C(CC3C2(CCC4C3(CCC(C4(C)C)OC5C(C(C(C(O5)CO)O)O)O)C)C)O)C)OC6C(C(C(C(O6)CO)O)O)O)C\"]"
+    },
+    "u411": {
+      "meta": {},
+      "source_id": "MassSpecGymID0297744",
+      "target": "[\"CC(=CCCC(=C)C1CCC2(C1C(CC3C2(CCC4C3(CCC(C4(C)C)OC5C(C(C(C(O5)CO)O)O)OC6C(C(C(C(O6)CO)O)O)O)C)C)O)C)C\"]"
+    },
+    "u412": {
+      "meta": {},
+      "source_id": "MassSpecGymID0297747",
+      "target": "[\"CC(=CCCC(=C)C1CCC2(C1C(CC3C2(CCC4C3(CCC(C4(C)C)OC5C(C(C(C(O5)CO)O)O)OC6C(C(C(C(O6)CO)O)O)O)C)C)O)C)C\"]"
+    },
+    "u413": {
+      "meta": {},
+      "source_id": "MassSpecGymID0300318",
+      "target": "[\"CC1=CC(=C(C2=C1C(=O)C=C(O2)CC(C)O)C3C(C(C(C(O3)CO)O)O)OC(=O)C=CC4=CC=C(C=C4)O)OC\"]"
+    },
+    "u414": {
+      "meta": {},
+      "source_id": "MassSpecGymID0308998",
+      "target": "[\"CC1C=C2C(C3C1C4(C(C3O)C5C(C(C4OC(=O)C)OC(=O)C)C6(C(CC7C(C6OC(=O)C)O7)C(=O)C5O)C)C)(C(C(=O)O2)(C)O)C\"]"
+    },
+    "u415": {
+      "meta": {},
+      "source_id": "MassSpecGymID0309172",
+      "target": "[\"C1C(C(OC2=CC(=CC(=C21)O)O)C3=CC(=O)C(=C4C(=C3)C(=CC(=C4O)O)C5C(CC6=C(C=C(C=C6O5)O)O)OC(=O)C7=CC(=C(C(=C7)O)O)O)O)O\"]"
+    },
+    "u416": {
+      "meta": {},
+      "source_id": "MassSpecGymID0309874",
+      "target": "[\"CC1C=C2C(C3C1C4(C(C3OC(=O)C)C5C(C(C4OC(=O)C)OC(=O)C)C6(C(CC7C(C6OC(=O)C)O7)C(=O)C5O)C)C)(C(C(=O)O2)(C)O)C\"]"
+    },
+    "u417": {
+      "meta": {},
+      "source_id": "MassSpecGymID0325357",
+      "target": "[\"CC(C)CC(C(=O)NC(CCCN=C(N)N)C(=O)O)NC(=O)C(CC1=CC=CC=C1)NC(=O)COC2=CC(=C3C(=C2)OC=C(C3=O)C4=CC5=C(C=C4)OCCO5)O\"]"
+    },
+    "u418": {
+      "meta": {},
+      "source_id": "MassSpecGymID0328611",
+      "target": "[\"CC(CCC(=O)NCCC[N+](C)(C)CC(CS(=O)(=O)[O-])O)C1CCC2C1(C(CC3C2C(CC4C3(CCC(C4)O)C)O)O)C\"]"
+    },
+    "u419": {
+      "meta": {},
+      "source_id": "MassSpecGymID0328633",
+      "target": "[\"CC(CCC(=O)NCCC[N+](C)(C)CC(CS(=O)(=O)[O-])O)C1CCC2C1(C(CC3C2C(CC4C3(CCC(C4)O)C)O)O)C\"]"
+    },
+    "u420": {
+      "meta": {},
+      "source_id": "MassSpecGymID0328648",
+      "target": "[\"CC(CCC(=O)NCCC[N+](C)(C)CC(CS(=O)(=O)[O-])O)C1CCC2C1(C(CC3C2C(CC4C3(CCC(C4)O)C)O)O)C\"]"
+    },
+    "u421": {
+      "meta": {},
+      "source_id": "MassSpecGymID0328663",
+      "target": "[\"CC(CCC(=O)NCCC[N+](C)(C)CC(CS(=O)(=O)[O-])O)C1CCC2C1(C(CC3C2C(CC4C3(CCC(C4)O)C)O)O)C\"]"
+    },
+    "u422": {
+      "meta": {},
+      "source_id": "MassSpecGymID0330492",
+      "target": "[\"COC1=C(C=C2C(=C1)C3C(CO2)OC4=C(C3=O)C=CC5=C4CC(O5)C(=C)COC6C(C(C(C(O6)COC7C(C(C(CO7)O)O)O)O)O)O)OC\"]"
+    },
+    "u423": {
+      "meta": {},
+      "source_id": "MassSpecGymID0331345",
+      "target": "[\"CC(C)CC(C(=O)OC(C)(C)C)NC(=O)C(C(C)C)NC(=O)C1C(C(C(C(O1)OC2=C(C(=C3C(=C2)OC(=CC3=O)C4=CC=CC=C4)O)O)O)O)O\"]"
+    },
+    "u424": {
+      "meta": {},
+      "source_id": "MassSpecGymID0333413",
+      "target": "[\"CCCCCCCCCCCC(=O)OC12CC(C34C=C(C(C3(C(C(=CC(C1C2(C)C)C4=O)CO)O)O)O)C)C\"]"
+    },
+    "u425": {
+      "meta": {},
+      "source_id": "MassSpecGymID0334817",
+      "target": "[\"CCN1CC2(C(CC(C34C2C(C(C31)C5(C6C4CC(C6OC(=O)C7=CC=CC=C7)(C(C5O)OC)O)O)OC)OC)O)COC\"]"
+    },
+    "u426": {
+      "meta": {},
+      "source_id": "MassSpecGymID0335153",
+      "target": "[\"CCN1CC2(CCC(C34C2C(C(C31)C5(CC(C6(CC4C5C6C(=O)C7=CC=C(C=C7)OC)O)OC)OC(=O)C)OC)OC)COC\"]"
+    },
+    "u427": {
+      "meta": {},
+      "source_id": "MassSpecGymID0335163",
+      "target": "[\"CCN1CC2(CCC(C34C2C(C(C31)C5(CC(C6(CC4C5C6C(=O)C7=CC=C(C=C7)OC)O)OC)OC(=O)C)OC)OC)COC\"]"
+    },
+    "u428": {
+      "meta": {},
+      "source_id": "MassSpecGymID0335340",
+      "target": "[\"CC1C(C(C(C(O1)OC2C(C(OC(C2OC(=O)C=CC3=CC(=C(C=C3)O)OC)COC4C(C(C(CO4)O)O)O)OCCC5=CC(=C(C=C5)OC)O)O)O)O)O\"]"
+    },
+    "u429": {
+      "meta": {},
+      "source_id": "MassSpecGymID0336088",
+      "target": "[\"CC1=C(C(=O)CC2(C1CC3C45C2C(C(C(C4C(C(=O)O3)OC(=O)C=C(C)C(C)C)(OC5)C(=O)OC)O)O)C)O\"]"
+    },
+    "u430": {
+      "meta": {},
+      "source_id": "MassSpecGymID0336883",
+      "target": "[\"CC1C(C(C(C(O1)OC2C(C(C(OC2OC3CC4(C(CC(C5C4(CCC5C(=C)CCC=C(C)C)C)O)C6(C3C(C(CC6)O)(C)C)C)C)CO)O)O)O)O)O\"]"
+    },
+    "u431": {
+      "meta": {},
+      "source_id": "MassSpecGymID0336894",
+      "target": "[\"CC1C(C(C(C(O1)OC2C(C(C(OC2OC3CC4(C(CC(C5C4(CCC5C(=C)CCC=C(C)C)C)O)C6(C3C(C(CC6)O)(C)C)C)C)CO)O)O)O)O)O\"]"
+    },
+    "u432": {
+      "meta": {},
+      "source_id": "MassSpecGymID0336914",
+      "target": "[\"CC1C(C(C(C(O1)OC2C(C(C(OC2OC3CC4(C(CC(C5C4(CCC5C(=C)CCC=C(C)C)C)O)C6(C3C(C(CC6)O)(C)C)C)C)CO)O)O)O)O)O\"]"
+    },
+    "u433": {
+      "meta": {},
+      "source_id": "MassSpecGymID0336949",
+      "target": "[\"CC1C(C(C(C(O1)OC2C(C(C(OC2OC3CC4(C(CC(C5C4(CCC5C(=C)CCC=C(C)C)C)O)C6(C3C(C(CC6)O)(C)C)C)C)CO)O)O)O)O)O\"]"
+    },
+    "u434": {
+      "meta": {},
+      "source_id": "MassSpecGymID0337002",
+      "target": "[\"CC1C(C(C(C(O1)OC2C(C(C(OC2OC3CC4(C(CC(C5C4(CCC5C(=C)CCC=C(C)C)C)O)C6(C3C(C(CC6)O)(C)C)C)C)CO)O)O)O)O)O\"]"
+    },
+    "u435": {
+      "meta": {},
+      "source_id": "MassSpecGymID0337016",
+      "target": "[\"CC1C(C(C(C(O1)OC2C(C(C(OC2OC3CC4(C(CC(C5C4(CCC5C(=C)CCC=C(C)C)C)O)C6(C3C(C(CC6)O)(C)C)C)C)CO)O)O)O)O)O\"]"
+    },
+    "u436": {
+      "meta": {},
+      "source_id": "MassSpecGymID0337064",
+      "target": "[\"CC(=O)OC1=CC2=C(CC(C(O2)C3=CC(=C(C(=C3)OC(=O)C)OC(=O)C)OC(=O)C)OC(=O)C4=CC(=C(C(=C4)OC(=O)C)OC(=O)C)OC(=O)C)C(=C1)OC(=O)C\"]"
+    },
+    "u437": {
+      "meta": {},
+      "source_id": "MassSpecGymID0340248",
+      "target": "[\"CCN1CC2(CCC(C34C2C(C(C31)C5(C6C4CC(C6OC(=O)C7=CC=CC=C7)(C(C5O)OC)O)OC(=O)C)OC)OC)COC\"]"
+    },
+    "u438": {
+      "meta": {},
+      "source_id": "MassSpecGymID0340553",
+      "target": "[\"CC1C(C(C(C(O1)OC2C(C(OC(C2OC(=O)C=CC3=CC(=C(C=C3)O)OC)COC4C(C(C(C(O4)CO)O)O)O)OCCC5=CC(=C(C=C5)O)O)O)O)O)O\"]"
+    },
+    "u439": {
+      "meta": {},
+      "source_id": "MassSpecGymID0341737",
+      "target": "[\"CCN1CC2(CCC(C34C2CC(C31)(C5(CC(C6CC4C5(C6OC)O)OC)O)O)OC)OC(=O)C7=CC=CC=C7NC(=O)C\"]"
+    },
+    "u440": {
+      "meta": {},
+      "source_id": "MassSpecGymID0342003",
+      "target": "[\"CCN1CC2(C(CC(C34C2C(C(C31)C5(CC(C6(CC4C5C6OC(=O)C7=CC=C(C=C7)OC)O)OC)OCC)OC)OC)O)COC\"]"
+    },
+    "u441": {
+      "meta": {},
+      "source_id": "MassSpecGymID0343274",
+      "target": "[\"CC=C(C)C(=O)OC1C(=CC23C1(C(C(=CC(C2=O)C4C(C4(C)C)CC3C)COC(=O)C)O)O)C\"]"
+    },
+    "u442": {
+      "meta": {},
+      "source_id": "MassSpecGymID0343770",
+      "target": "[\"CC1C(C(C(C(O1)OC2C(C(OC(C2OC(=O)C)OCCC3=CC(=C(C=C3)O)O)CO)OC(=O)C=CC4=CC(=C(C=C4)O)O)O)O)O\"]"
+    },
+    "u443": {
+      "meta": {},
+      "source_id": "MassSpecGymID0345089",
+      "target": "[\"CCN1CC2(C(CC(C34C2C(C(C31)C5(CC(C6(CC4C5C6OC(=O)C7=CC=C(C=C7)OC)O)OC)OC(=O)C)OC)OC)O)COC\"]"
+    },
+    "u444": {
+      "meta": {},
+      "source_id": "MassSpecGymID0345093",
+      "target": "[\"CCN1CC2(C(CC(C34C2C(C(C31)C5(CC(C6(CC4C5C6OC(=O)C7=CC=C(C=C7)OC)O)OC)OC(=O)C)OC)OC)O)COC\"]"
+    },
+    "u445": {
+      "meta": {},
+      "source_id": "MassSpecGymID0345099",
+      "target": "[\"CCN1CC2(C(CC(C34C2C(C(C31)C5(CC(C6(CC4C5C6OC(=O)C7=CC=C(C=C7)OC)O)OC)OC(=O)C)OC)OC)O)COC\"]"
+    },
+    "u446": {
+      "meta": {},
+      "source_id": "MassSpecGymID0345102",
+      "target": "[\"CCN1CC2(C(CC(C34C2C(C(C31)C5(CC(C6(CC4C5C6OC(=O)C7=CC=C(C=C7)OC)O)OC)OC(=O)C)OC)OC)O)COC\"]"
+    },
+    "u447": {
+      "meta": {},
+      "source_id": "MassSpecGymID0345109",
+      "target": "[\"CCN1CC2(C(CC(C34C2C(C(C31)C5(CC(C6(CC4C5C6OC(=O)C7=CC=C(C=C7)OC)O)OC)OC(=O)C)OC)OC)O)COC\"]"
+    },
+    "u448": {
+      "meta": {},
+      "source_id": "MassSpecGymID0345134",
+      "target": "[\"CCN1CC2(C(CC(C34C2C(C(C31)C5(CC(C6(CC4C5C6OC(=O)C7=CC=C(C=C7)OC)O)OC)OC(=O)C)OC)OC)O)COC\"]"
+    },
+    "u449": {
+      "meta": {},
+      "source_id": "MassSpecGymID0350714",
+      "target": "[\"CCN1CC2(CCC(C34C2C(C(C31)C5(CC(C6(CC4C5C6OC(=O)C7=CC=C(C=C7)OC)O)OC)OC(=O)C)OC)OC)COC\"]"
+    },
+    "u450": {
+      "meta": {},
+      "source_id": "MassSpecGymID0352181",
+      "target": "[\"CN1CC2(CCC(C34C2C(C(C31)C5(C6C4CC(C6OC(=O)C7=CC=CC=C7)(C(C5O)OC)O)O)OC)OC)COC\"]"
+    },
+    "u451": {
+      "meta": {},
+      "source_id": "MassSpecGymID0366286",
+      "target": "[\"CC(=O)NC1CCC2=CC(=C(C(=C2C3=CC=C(C(=O)C=C13)NC(CCSC)C(=O)NCCN4C=NC5=CC=CC=C54)OC)OC)OC\"]"
+    },
+    "u452": {
+      "meta": {},
+      "source_id": "MassSpecGymID0366318",
+      "target": "[\"CC(=O)NC1CCC2=CC(=C(C(=C2C3=CC=C(C(=O)C=C13)NC(CCSC)C(=O)NCCN4C=NC5=CC=CC=C54)OC)OC)OC\"]"
+    },
+    "u453": {
+      "meta": {},
+      "source_id": "MassSpecGymID0366407",
+      "target": "[\"CC1=CC2=C(C(=C(C(=C2C(C)C)O)O)C=NC3=C(C(=CC=C3)Cl)C)C(=C1C4=C(C5=C(C=C4C)C(=C(C(=C5C=NC6=C(C(=CC=C6)Cl)C)O)O)C(C)C)O)O\"]"
+    },
+    "u454": {
+      "meta": {},
+      "source_id": "MassSpecGymID0367608",
+      "target": "[\"CC(C)C1=C(N=C(S1)NC(=O)CCCCCNC2=CC=C3C(=CC2=O)C(CCC4=CC(=C(C(=C43)OC)OC)OC)NC(=O)C)C(=O)OC\"]"
+    },
+    "u455": {
+      "meta": {},
+      "source_id": "MassSpecGymID0369324",
+      "target": "[\"CC1CCC2C(C13CCC(O3)(CCOC(=O)C4=CC=CC=C4)COC(=O)C5=CC=CC=C5)(CCC(C2(C)COC(=O)C6=CC=CC=C6)OC(=O)C7=CC=CC=C7)C\"]"
+    },
+    "u456": {
+      "meta": {},
+      "source_id": "MassSpecGymID0369331",
+      "target": "[\"CC1CCC2C(C13CCC(O3)(CCOC(=O)C4=CC=CC=C4)COC(=O)C5=CC=CC=C5)(CCC(C2(C)COC(=O)C6=CC=CC=C6)OC(=O)C7=CC=CC=C7)C\"]"
+    },
+    "u457": {
+      "meta": {},
+      "source_id": "MassSpecGymID0369435",
+      "target": "[\"CCC(C)C1C(C=CC2(O1)CC3CC(O2)CC=C(C(C(C=CC=C4COC5C4(C(C=C(C5O)C)C(=O)O3)O)C)OC6CC(C(C(O6)C)OC7CC(C(C(O7)C)O)OC)OC)C)C\"]"
+    },
+    "u458": {
+      "meta": {},
+      "source_id": "MassSpecGymID0369736",
+      "target": "[\"CC1=CC(=C(C(=O)N1)C(CC(=O)OC)C2=CC=C(O2)C3=CC=C(C=C3)C(=O)O)O\"]"
+    },
+    "u459": {
+      "meta": {},
+      "source_id": "MassSpecGymID0369737",
+      "target": "[\"CC1=CC(=C(C(=O)N1)C(CC(=O)OC)C2=CC=C(O2)C3=CC=C(C=C3)C(=O)O)O\"]"
+    },
+    "u460": {
+      "meta": {},
+      "source_id": "MassSpecGymID0370887",
+      "target": "[\"CCC(C)C(C(=O)N1CCN(CC1)C(=O)C2=CC=CO2)NC3=CC=C4C(=CC3=O)C(CCC5=CC(=C(C(=C54)OC)OC)OC)NC(=O)C\"]"
+    },
+    "u461": {
+      "meta": {},
+      "source_id": "MassSpecGymID0370904",
+      "target": "[\"CCC(C)C(C(=O)N1CCN(CC1)C(=O)C2=CC=CO2)NC3=CC=C4C(=CC3=O)C(CCC5=CC(=C(C(=C54)OC)OC)OC)NC(=O)C\"]"
+    },
+    "u462": {
+      "meta": {},
+      "source_id": "MassSpecGymID0370952",
+      "target": "[\"CC(=O)NC1CCC2=CC(=C(C(=C2C3=CC=C(C(=O)C=C13)NC(CCSC)C(=O)N4CCN(CC4)C5=CC=C(C=C5)OC)OC)OC)OC\"]"
+    },
+    "u463": {
+      "meta": {},
+      "source_id": "MassSpecGymID0372095",
+      "target": "[\"COC1=CC(=CC(=C1OC)OC)C2C3=CC(=C(C=C3CCN2CC4=CC(=O)C(=C(O4)C(CC(=O)OC)C5=CC=NC6=CC=CC=C56)O)OC)OC\"]"
+    },
+    "u464": {
+      "meta": {},
+      "source_id": "MassSpecGymID0372099",
+      "target": "[\"COC1=CC(=CC(=C1OC)OC)C2C3=CC(=C(C=C3CCN2CC4=CC(=O)C(=C(O4)C(CC(=O)OC)C5=CC=NC6=CC=CC=C56)O)OC)OC\"]"
+    },
+    "u465": {
+      "meta": {},
+      "source_id": "MassSpecGymID0373887",
+      "target": "[\"CC1=CC(=C(C(=O)N1CCC2=CNC3=CC=CC=C32)C(CC(=O)OC)C4=CC(=C(C(=C4)OC)OC)OC)O\"]"
+    },
+    "u466": {
+      "meta": {},
+      "source_id": "MassSpecGymID0374029",
+      "target": "[\"CC(=O)NC1CCC2=CC(=C(C(=C2C3=CC=C(C(=O)C=C13)NCCCC(=O)NCC4=CC5=C(C=C4)OCO5)OC)OC)OC\"]"
+    },
+    "u467": {
+      "meta": {},
+      "source_id": "MassSpecGymID0376604",
+      "target": "[\"CC1=C(C(=C2C(=C1O)C3(C(=CC(=O)C(=C(C)NCC(=O)N4CCC5=CC=CC=C5C4)C3=O)O2)C)C(=O)C)O\"]"
+    },
+    "u468": {
+      "meta": {},
+      "source_id": "MassSpecGymID0376632",
+      "target": "[\"CC1=C(C(=C2C(=C1O)C3(C(=CC(=O)C(=C(C)NCC(=O)N4CCC5=CC=CC=C5C4)C3=O)O2)C)C(=O)C)O\"]"
+    },
+    "u469": {
+      "meta": {},
+      "source_id": "MassSpecGymID0376822",
+      "target": "[\"CC(=O)NC1CCC2=CC(=C(C(=C2C3=CC=C(C(=O)C=C13)NC(CCSC)C(=O)N4CCCC4C5=NC6=CC=CC=C6S5)OC)OC)OC\"]"
+    },
+    "u470": {
+      "meta": {},
+      "source_id": "MassSpecGymID0377596",
+      "target": "[\"CC(=O)NC1CCC2=CC(=C(C(=C2C3=CC=C(C(=O)C=C13)NCCCCCC(=O)NC4=NC5=C(S4)CCC5)OC)OC)OC\"]"
+    },
+    "u471": {
+      "meta": {},
+      "source_id": "MassSpecGymID0377631",
+      "target": "[\"CC(=O)NC1CCC2=CC(=C(C(=C2C3=CC=C(C(=O)C=C13)NCCCCCC(=O)NC4=NC5=C(S4)CCC5)OC)OC)OC\"]"
+    },
+    "u472": {
+      "meta": {},
+      "source_id": "MassSpecGymID0377812",
+      "target": "[\"CCC(C)C(C(=O)NC1=NC(=C(S1)C2=CC=CC=C2)C(=O)OC)NC3=CC=C4C(=CC3=O)C(CCC5=CC(=C(C(=C54)OC)OC)OC)NC(=O)C\"]"
+    },
+    "u473": {
+      "meta": {},
+      "source_id": "MassSpecGymID0378150",
+      "target": "[\"CC1=C(C(=O)OC2=C1C=CC3=C2CN(CO3)CC4=CC=CO4)CC(=O)OC\"]"
+    },
+    "u474": {
+      "meta": {},
+      "source_id": "MassSpecGymID0379303",
+      "target": "[\"CCOC(=O)N1CCN(CC1)C(=O)CCCNC2=CC=C3C(=CC2=O)C(CCC4=CC(=C(C(=C43)OC)OC)OC)NC(=O)C\"]"
+    },
+    "u475": {
+      "meta": {},
+      "source_id": "MassSpecGymID0379330",
+      "target": "[\"CCOC(=O)N1CCN(CC1)C(=O)CCCNC2=CC=C3C(=CC2=O)C(CCC4=CC(=C(C(=C43)OC)OC)OC)NC(=O)C\"]"
+    },
+    "u476": {
+      "meta": {},
+      "source_id": "MassSpecGymID0379363",
+      "target": "[\"CCOC(=O)N1CCN(CC1)C(=O)CCCNC2=CC=C3C(=CC2=O)C(CCC4=CC(=C(C(=C43)OC)OC)OC)NC(=O)C\"]"
+    },
+    "u477": {
+      "meta": {},
+      "source_id": "MassSpecGymID0379530",
+      "target": "[\"CC(C)C(C(=O)N1CCC2=C(C1)C3=C(N2)C(=CC=C3)Br)NC4=CC=C5C(=CC4=O)C(CCC6=CC(=C(C(=C65)OC)OC)OC)NC(=O)C\"]"
+    },
+    "u478": {
+      "meta": {},
+      "source_id": "MassSpecGymID0379812",
+      "target": "[\"CC1=CC2=C(C(=CNC3=CC(=C(C(=C3)C(C)(C)C)O)C(C)(C)C)C(=O)C(=C2C(C)C)O)C(=C1C4=C(C5=C(C=C4C)C(=C(C(=O)C5=CNC6=CC(=C(C(=C6)C(C)(C)C)O)C(C)(C)C)O)C(C)C)O)O\"]"
+    },
+    "u479": {
+      "meta": {},
+      "source_id": "MassSpecGymID0380562",
+      "target": "[\"CC(=O)NC1CCC2=CC(=C(C(=C2C3=CC=C(C(=O)C=C13)NC(CCSC)C(=O)N4CCCC4C5=C(C=C(C=C5)OC)OC)OC)OC)OC\"]"
+    },
+    "u480": {
+      "meta": {},
+      "source_id": "MassSpecGymID0380615",
+      "target": "[\"CC(=O)NC1CCC2=CC(=C(C(=C2C3=CC=C(C(=O)C=C13)NC(CCSC)C(=O)N4CCN(CC4)CC5=CC6=C(C=C5)OCO6)OC)OC)OC\"]"
+    },
+    "u481": {
+      "meta": {},
+      "source_id": "MassSpecGymID0381364",
+      "target": "[\"CC(C)C1=NC(=NN1)NC(=O)C(CCSC)NC2=CC=C3C(=CC2=O)C(CCC4=CC(=C(C(=C43)OC)OC)OC)NC(=O)C\"]"
+    },
+    "u482": {
+      "meta": {},
+      "source_id": "MassSpecGymID0382162",
+      "target": "[\"CCC1=CC=C(C=C1)C2CN3C(=O)CN(C(=O)C3(C4=C2C5=CC=CC=C5N4)C)CC6=CC(=C(C(=C6)OC)OC)OC\"]"
+    },
+    "u483": {
+      "meta": {},
+      "source_id": "MassSpecGymID0382577",
+      "target": "[\"CCC1C(C(C(C(=NOCOCCOC)C(CC(C(C(C(C(C(=O)O1)C)OC2CC(C(C(O2)C)O)(C)OC)C)OC3C(C(CC(O3)C)N(C)C)O)(C)O)C)C)O)(C)O\"]"
+    },
+    "u484": {
+      "meta": {},
+      "source_id": "MassSpecGymID0383302",
+      "target": "[\"CCN1CC2(C(CC(C34C2C(C(C31)C5(C6C4CC(C6OC(=O)C7=CC=CC=C7)(C(C5O)OC)O)OC(=O)C)OC)OC)OC(=O)CCl)COC\"]"
+    },
+    "u485": {
+      "meta": {},
+      "source_id": "MassSpecGymID0384105",
+      "target": "[\"CCC(C)C(C(=O)NC1=CC=CC(=C1)NC(=O)C)NC2=CC=C3C(=CC2=O)C(CCC4=CC(=C(C(=C43)OC)OC)OC)NC(=O)C\"]"
+    },
+    "u486": {
+      "meta": {},
+      "source_id": "MassSpecGymID0385171",
+      "target": "[\"CC1=CC2=C(C(=C(C(=C2C(C)C)O)O)C=NC(C)C3=CC=CC=C3)C(=C1C4=C(C5=C(C=C4C)C(=C(C(=C5C=NC(C)C6=CC=CC=C6)O)O)C(C)C)O)O\"]"
+    },
+    "u487": {
+      "meta": {},
+      "source_id": "MassSpecGymID0385274",
+      "target": "[\"COC1=C(C=C(C=C1)C(C2=C(N(C(=S)NC2=O)CCC3=CCCCC3)O)C4=C(N(C(=S)NC4=O)CCC5=CCCCC5)[O-])C[NH+]6CC7CC(C6)C8=CC=CC(=O)N8C7\"]"
+    },
+    "u488": {
+      "meta": {},
+      "source_id": "MassSpecGymID0386139",
+      "target": "[\"CC(=O)NC1CCC2=CC(=C(C(=C2C3=CC=C(C(=O)C=C13)NCCCC(=O)N4CCC(CC4)NC(=O)OC(C)(C)C)OC)OC)OC\"]"
+    },
+    "u489": {
+      "meta": {},
+      "source_id": "MassSpecGymID0386170",
+      "target": "[\"CC(C)CC1=C(N=C(S1)NC(=O)C(CCSC)NC2=CC=C3C(=CC2=O)C(CCC4=CC(=C(C(=C43)OC)OC)OC)NC(=O)C)C(=O)OC\"]"
+    },
+    "u490": {
+      "meta": {},
+      "source_id": "MassSpecGymID0387232",
+      "target": "[\"CC(=O)NC1CCC2=CC(=C(C(=C2C3=CC=C(C(=O)C=C13)NC(CCSC)C(=O)NC4=NC5=CC=CC=C5S4)OC)OC)OC\"]"
+    },
+    "u491": {
+      "meta": {},
+      "source_id": "MassSpecGymID0387253",
+      "target": "[\"CC(=O)NC1CCC2=CC(=C(C(=C2C3=CC=C(C(=O)C=C13)NC(CCSC)C(=O)NC4=NC5=CC=CC=C5S4)OC)OC)OC\"]"
+    },
+    "u492": {
+      "meta": {},
+      "source_id": "MassSpecGymID0387261",
+      "target": "[\"CC(=O)NC1CCC2=CC(=C(C(=C2C3=CC=C(C(=O)C=C13)NC(CCSC)C(=O)NC4=NC5=CC=CC=C5S4)OC)OC)OC\"]"
+    },
+    "u493": {
+      "meta": {},
+      "source_id": "MassSpecGymID0388250",
+      "target": "[\"CC1=CC=C(C=C1)OCC2=NN=C(N2C3CCCC3)SC4C(C(C(C(O4)COC(=O)C)OC(=O)C)OC(=O)C)NC(=O)C\"]"
+    },
+    "u494": {
+      "meta": {},
+      "source_id": "MassSpecGymID0390186",
+      "target": "[\"CC(=O)OCC1C(C(C(C(O1)SC2=C(C(=O)N(N=C2)C3=CC=CC=C3)SC4C(C(C(C(O4)COC(=O)C)OC(=O)C)OC(=O)C)OC(=O)C)OC(=O)C)OC(=O)C)OC(=O)C\"]"
+    },
+    "u495": {
+      "meta": {},
+      "source_id": "MassSpecGymID0395767",
+      "target": "[\"C[C@H]1[C@@H](OC(=O)C2=CSC(=N2)[C@@H](COC(=O)C3=CSC(=N3)[C@@H](OC1=O)C(C)C)O)CCCC(C)(Cl)Cl\"]"
+    },
+    "u496": {
+      "meta": {},
+      "source_id": "MassSpecGymID0396783",
+      "target": "[\"CCC(C)C(=O)C1=C(C2(CC(C(C(=C2OC1=O)C(CC(=O)O)C3=CC=CC=C3)(C)C)CC=C(C)C)CC=C(C)C)O\"]"
+    },
+    "u497": {
+      "meta": {},
+      "source_id": "MassSpecGymID0396786",
+      "target": "[\"CC(C)C(=O)C1=C(C2(CC(C(C(=C2OC1=O)C(CC(=O)O)C3=CC=CC=C3)(C)C)CC=C(C)C)CC=C(C)C)O\"]"
+    },
+    "u498": {
+      "meta": {},
+      "source_id": "MassSpecGymID0397892",
+      "target": "[\"CCCC[C@H]1CCCCC[C@H](C2=CC(=O)C(=C(C2=O)O)[C@H](CCCCC[C@H](C3=CC(=C1C(=C3)O)O)C)CCCC)C\"]"
+    },
+    "u499": {
+      "meta": {},
+      "source_id": "MassSpecGymID0397948",
+      "target": "[\"COC1=CC(=CC(=C1OC)OC)C(CC2=C(C(=C(C(=C2SC)O)SC)SC)O)C3=CN=C(N=C3N)N\"]"
+    },
+    "u500": {
+      "meta": {},
+      "source_id": "MassSpecGymID0402409",
+      "target": "[\"CC(C(=O)N1CCCC1)N2CCN(CC2)S(=O)(=O)C3=CC=C(C=C3)C(C)(C)C\"]"
+    }
+  },
+  "version": "1"
+}

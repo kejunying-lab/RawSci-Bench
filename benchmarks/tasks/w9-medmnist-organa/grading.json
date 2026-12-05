@@ -1,0 +1,167 @@
+{
+  "seed": 20261125,
+  "task_id": "w9-medmnist-organa",
+  "units": {
+    "u001": {
+      "source_id": "organamnist_00779",
+      "target": "4"
+    },
+    "u002": {
+      "source_id": "organamnist_00899",
+      "target": "0"
+    },
+    "u003": {
+      "source_id": "organamnist_00967",
+      "target": "9"
+    },
+    "u004": {
+      "source_id": "organamnist_01622",
+      "target": "3"
+    },
+    "u005": {
+      "source_id": "organamnist_02369",
+      "target": "7"
+    },
+    "u006": {
+      "source_id": "organamnist_02550",
+      "target": "4"
+    },
+    "u007": {
+      "source_id": "organamnist_05066",
+      "target": "5"
+    },
+    "u008": {
+      "source_id": "organamnist_05472",
+      "target": "6"
+    },
+    "u009": {
+      "source_id": "organamnist_06012",
+      "target": "5"
+    },
+    "u010": {
+      "source_id": "organamnist_06071",
+      "target": "4"
+    },
+    "u011": {
+      "source_id": "organamnist_06073",
+      "target": "7"
+    },
+    "u012": {
+      "source_id": "organamnist_06096",
+      "target": "6"
+    },
+    "u013": {
+      "source_id": "organamnist_06544",
+      "target": "10"
+    },
+    "u014": {
+      "source_id": "organamnist_07242",
+      "target": "9"
+    },
+    "u015": {
+      "source_id": "organamnist_07920",
+      "target": "5"
+    },
+    "u016": {
+      "source_id": "organamnist_08355",
+      "target": "6"
+    },
+    "u017": {
+      "source_id": "organamnist_08375",
+      "target": "6"
+    },
+    "u018": {
+      "source_id": "organamnist_08384",
+      "target": "4"
+    },
+    "u019": {
+      "source_id": "organamnist_08466",
+      "target": "8"
+    },
+    "u020": {
+      "source_id": "organamnist_09906",
+      "target": "4"
+    },
+    "u021": {
+      "source_id": "organamnist_10639",
+      "target": "2"
+    },
+    "u022": {
+      "source_id": "organamnist_11339",
+      "target": "0"
+    },
+    "u023": {
+      "source_id": "organamnist_12226",
+      "target": "5"
+    },
+    "u024": {
+      "source_id": "organamnist_12420",
+      "target": "8"
+    },
+    "u025": {
+      "source_id": "organamnist_12829",
+      "target": "8"
+    },
+    "u026": {
+      "source_id": "organamnist_13242",
+      "target": "7"
+    },
+    "u027": {
+      "source_id": "organamnist_14201",
+      "target": "3"
+    },
+    "u028": {
+      "source_id": "organamnist_14397",
+      "target": "9"
+    },
+    "u029": {
+      "source_id": "organamnist_14539",
+      "target": "10"
+    },
+    "u030": {
+      "source_id": "organamnist_14545",
+      "target": "1"
+    },
+    "u031": {
+      "source_id": "organamnist_14593",
+      "target": "8"
+    },
+    "u032": {
+      "source_id": "organamnist_14748",
+      "target": "10"
+    },
+    "u033": {
+      "source_id": "organamnist_15495",
+      "target": "6"
+    },
+    "u034": {
+      "source_id": "organamnist_15741",
+      "target": "10"
+    },
+    "u035": {
+      "source_id": "organamnist_15876",
+      "target": "7"
+    },
+    "u036": {
+      "source_id": "organamnist_16647",
+      "target": "9"
+    },
+    "u037": {
+      "source_id": "organamnist_16745",
+      "target": "6"
+    },
+    "u038": {
+      "source_id": "organamnist_17306",
+      "target": "6"
+    },
+    "u039": {
+      "source_id": "organamnist_17370",
+      "target": "2"
+    },
+    "u040": {
+      "source_id": "organamnist_17476",
+      "target": "1"
+    }
+  },
+  "version": "1"
+}

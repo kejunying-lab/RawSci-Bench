@@ -1,0 +1,2007 @@
+{
+  "seed": 20261125,
+  "task_id": "w9-tdc-ames",
+  "units": {
+    "u001": {
+      "source_id": "ames_0043",
+      "target": "0"
+    },
+    "u002": {
+      "source_id": "ames_0061",
+      "target": "1"
+    },
+    "u003": {
+      "source_id": "ames_0068",
+      "target": "0"
+    },
+    "u004": {
+      "source_id": "ames_0070",
+      "target": "1"
+    },
+    "u005": {
+      "source_id": "ames_0088",
+      "target": "1"
+    },
+    "u006": {
+      "source_id": "ames_0181",
+      "target": "0"
+    },
+    "u007": {
+      "source_id": "ames_0222",
+      "target": "1"
+    },
+    "u008": {
+      "source_id": "ames_0309",
+      "target": "1"
+    },
+    "u009": {
+      "source_id": "ames_0403",
+      "target": "1"
+    },
+    "u010": {
+      "source_id": "ames_0451",
+      "target": "0"
+    },
+    "u011": {
+      "source_id": "ames_0533",
+      "target": "1"
+    },
+    "u012": {
+      "source_id": "ames_0561",
+      "target": "1"
+    },
+    "u013": {
+      "source_id": "ames_0568",
+      "target": "0"
+    },
+    "u014": {
+      "source_id": "ames_0573",
+      "target": "1"
+    },
+    "u015": {
+      "source_id": "ames_0629",
+      "target": "0"
+    },
+    "u016": {
+      "source_id": "ames_0652",
+      "target": "0"
+    },
+    "u017": {
+      "source_id": "ames_0695",
+      "target": "0"
+    },
+    "u018": {
+      "source_id": "ames_0698",
+      "target": "1"
+    },
+    "u019": {
+      "source_id": "ames_0778",
+      "target": "1"
+    },
+    "u020": {
+      "source_id": "ames_0813",
+      "target": "0"
+    },
+    "u021": {
+      "source_id": "ames_0818",
+      "target": "0"
+    },
+    "u022": {
+      "source_id": "ames_0819",
+      "target": "0"
+    },
+    "u023": {
+      "source_id": "ames_0854",
+      "target": "1"
+    },
+    "u024": {
+      "source_id": "ames_0881",
+      "target": "0"
+    },
+    "u025": {
+      "source_id": "ames_0882",
+      "target": "0"
+    },
+    "u026": {
+      "source_id": "ames_0929",
+      "target": "1"
+    },
+    "u027": {
+      "source_id": "ames_1000",
+      "target": "1"
+    },
+    "u028": {
+      "source_id": "ames_1045",
+      "target": "0"
+    },
+    "u029": {
+      "source_id": "ames_1064",
+      "target": "0"
+    },
+    "u030": {
+      "source_id": "ames_1088",
+      "target": "1"
+    },
+    "u031": {
+      "source_id": "ames_1111",
+      "target": "1"
+    },
+    "u032": {
+      "source_id": "ames_1123",
+      "target": "1"
+    },
+    "u033": {
+      "source_id": "ames_1132",
+      "target": "1"
+    },
+    "u034": {
+      "source_id": "ames_1177",
+      "target": "1"
+    },
+    "u035": {
+      "source_id": "ames_1283",
+      "target": "1"
+    },
+    "u036": {
+      "source_id": "ames_1297",
+      "target": "1"
+    },
+    "u037": {
+      "source_id": "ames_1304",
+      "target": "1"
+    },
+    "u038": {
+      "source_id": "ames_1317",
+      "target": "1"
+    },
+    "u039": {
+      "source_id": "ames_1430",
+      "target": "1"
+    },
+    "u040": {
+      "source_id": "ames_1442",
+      "target": "0"
+    },
+    "u041": {
+      "source_id": "ames_0006",
+      "target": "1"
+    },
+    "u042": {
+      "source_id": "ames_0007",
+      "target": "1"
+    },
+    "u043": {
+      "source_id": "ames_0008",
+      "target": "1"
+    },
+    "u044": {
+      "source_id": "ames_0015",
+      "target": "0"
+    },
+    "u045": {
+      "source_id": "ames_0020",
+      "target": "0"
+    },
+    "u046": {
+      "source_id": "ames_0022",
+      "target": "1"
+    },
+    "u047": {
+      "source_id": "ames_0023",
+      "target": "0"
+    },
+    "u048": {
+      "source_id": "ames_0026",
+      "target": "0"
+    },
+    "u049": {
+      "source_id": "ames_0028",
+      "target": "0"
+    },
+    "u050": {
+      "source_id": "ames_0033",
+      "target": "1"
+    },
+    "u051": {
+      "source_id": "ames_0036",
+      "target": "1"
+    },
+    "u052": {
+      "source_id": "ames_0038",
+      "target": "0"
+    },
+    "u053": {
+      "source_id": "ames_0039",
+      "target": "1"
+    },
+    "u054": {
+      "source_id": "ames_0044",
+      "target": "1"
+    },
+    "u055": {
+      "source_id": "ames_0045",
+      "target": "1"
+    },
+    "u056": {
+      "source_id": "ames_0050",
+      "target": "1"
+    },
+    "u057": {
+      "source_id": "ames_0053",
+      "target": "1"
+    },
+    "u058": {
+      "source_id": "ames_0055",
+      "target": "1"
+    },
+    "u059": {
+      "source_id": "ames_0062",
+      "target": "1"
+    },
+    "u060": {
+      "source_id": "ames_0063",
+      "target": "1"
+    },
+    "u061": {
+      "source_id": "ames_0064",
+      "target": "1"
+    },
+    "u062": {
+      "source_id": "ames_0072",
+      "target": "1"
+    },
+    "u063": {
+      "source_id": "ames_0078",
+      "target": "1"
+    },
+    "u064": {
+      "source_id": "ames_0080",
+      "target": "1"
+    },
+    "u065": {
+      "source_id": "ames_0084",
+      "target": "0"
+    },
+    "u066": {
+      "source_id": "ames_0086",
+      "target": "1"
+    },
+    "u067": {
+      "source_id": "ames_0087",
+      "target": "1"
+    },
+    "u068": {
+      "source_id": "ames_0091",
+      "target": "1"
+    },
+    "u069": {
+      "source_id": "ames_0092",
+      "target": "0"
+    },
+    "u070": {
+      "source_id": "ames_0096",
+      "target": "1"
+    },
+    "u071": {
+      "source_id": "ames_0099",
+      "target": "1"
+    },
+    "u072": {
+      "source_id": "ames_0100",
+      "target": "1"
+    },
+    "u073": {
+      "source_id": "ames_0102",
+      "target": "0"
+    },
+    "u074": {
+      "source_id": "ames_0110",
+      "target": "1"
+    },
+    "u075": {
+      "source_id": "ames_0113",
+      "target": "0"
+    },
+    "u076": {
+      "source_id": "ames_0124",
+      "target": "1"
+    },
+    "u077": {
+      "source_id": "ames_0127",
+      "target": "0"
+    },
+    "u078": {
+      "source_id": "ames_0130",
+      "target": "1"
+    },
+    "u079": {
+      "source_id": "ames_0132",
+      "target": "1"
+    },
+    "u080": {
+      "source_id": "ames_0133",
+      "target": "1"
+    },
+    "u081": {
+      "source_id": "ames_0137",
+      "target": "0"
+    },
+    "u082": {
+      "source_id": "ames_0138",
+      "target": "0"
+    },
+    "u083": {
+      "source_id": "ames_0141",
+      "target": "0"
+    },
+    "u084": {
+      "source_id": "ames_0142",
+      "target": "0"
+    },
+    "u085": {
+      "source_id": "ames_0144",
+      "target": "0"
+    },
+    "u086": {
+      "source_id": "ames_0146",
+      "target": "0"
+    },
+    "u087": {
+      "source_id": "ames_0152",
+      "target": "0"
+    },
+    "u088": {
+      "source_id": "ames_0153",
+      "target": "0"
+    },
+    "u089": {
+      "source_id": "ames_0157",
+      "target": "1"
+    },
+    "u090": {
+      "source_id": "ames_0162",
+      "target": "1"
+    },
+    "u091": {
+      "source_id": "ames_0175",
+      "target": "0"
+    },
+    "u092": {
+      "source_id": "ames_0177",
+      "target": "1"
+    },
+    "u093": {
+      "source_id": "ames_0178",
+      "target": "1"
+    },
+    "u094": {
+      "source_id": "ames_0185",
+      "target": "1"
+    },
+    "u095": {
+      "source_id": "ames_0188",
+      "target": "0"
+    },
+    "u096": {
+      "source_id": "ames_0193",
+      "target": "1"
+    },
+    "u097": {
+      "source_id": "ames_0200",
+      "target": "1"
+    },
+    "u098": {
+      "source_id": "ames_0201",
+      "target": "1"
+    },
+    "u099": {
+      "source_id": "ames_0203",
+      "target": "1"
+    },
+    "u100": {
+      "source_id": "ames_0204",
+      "target": "0"
+    },
+    "u101": {
+      "source_id": "ames_0211",
+      "target": "1"
+    },
+    "u102": {
+      "source_id": "ames_0215",
+      "target": "0"
+    },
+    "u103": {
+      "source_id": "ames_0218",
+      "target": "1"
+    },
+    "u104": {
+      "source_id": "ames_0220",
+      "target": "0"
+    },
+    "u105": {
+      "source_id": "ames_0221",
+      "target": "0"
+    },
+    "u106": {
+      "source_id": "ames_0223",
+      "target": "1"
+    },
+    "u107": {
+      "source_id": "ames_0224",
+      "target": "1"
+    },
+    "u108": {
+      "source_id": "ames_0225",
+      "target": "1"
+    },
+    "u109": {
+      "source_id": "ames_0227",
+      "target": "1"
+    },
+    "u110": {
+      "source_id": "ames_0228",
+      "target": "1"
+    },
+    "u111": {
+      "source_id": "ames_0231",
+      "target": "1"
+    },
+    "u112": {
+      "source_id": "ames_0235",
+      "target": "0"
+    },
+    "u113": {
+      "source_id": "ames_0238",
+      "target": "0"
+    },
+    "u114": {
+      "source_id": "ames_0245",
+      "target": "1"
+    },
+    "u115": {
+      "source_id": "ames_0246",
+      "target": "1"
+    },
+    "u116": {
+      "source_id": "ames_0248",
+      "target": "0"
+    },
+    "u117": {
+      "source_id": "ames_0253",
+      "target": "0"
+    },
+    "u118": {
+      "source_id": "ames_0267",
+      "target": "1"
+    },
+    "u119": {
+      "source_id": "ames_0268",
+      "target": "1"
+    },
+    "u120": {
+      "source_id": "ames_0272",
+      "target": "1"
+    },
+    "u121": {
+      "source_id": "ames_0273",
+      "target": "0"
+    },
+    "u122": {
+      "source_id": "ames_0275",
+      "target": "1"
+    },
+    "u123": {
+      "source_id": "ames_0276",
+      "target": "1"
+    },
+    "u124": {
+      "source_id": "ames_0283",
+      "target": "1"
+    },
+    "u125": {
+      "source_id": "ames_0295",
+      "target": "1"
+    },
+    "u126": {
+      "source_id": "ames_0296",
+      "target": "0"
+    },
+    "u127": {
+      "source_id": "ames_0298",
+      "target": "1"
+    },
+    "u128": {
+      "source_id": "ames_0302",
+      "target": "1"
+    },
+    "u129": {
+      "source_id": "ames_0310",
+      "target": "1"
+    },
+    "u130": {
+      "source_id": "ames_0312",
+      "target": "1"
+    },
+    "u131": {
+      "source_id": "ames_0316",
+      "target": "1"
+    },
+    "u132": {
+      "source_id": "ames_0321",
+      "target": "0"
+    },
+    "u133": {
+      "source_id": "ames_0322",
+      "target": "0"
+    },
+    "u134": {
+      "source_id": "ames_0324",
+      "target": "1"
+    },
+    "u135": {
+      "source_id": "ames_0328",
+      "target": "0"
+    },
+    "u136": {
+      "source_id": "ames_0329",
+      "target": "0"
+    },
+    "u137": {
+      "source_id": "ames_0331",
+      "target": "1"
+    },
+    "u138": {
+      "source_id": "ames_0334",
+      "target": "1"
+    },
+    "u139": {
+      "source_id": "ames_0337",
+      "target": "0"
+    },
+    "u140": {
+      "source_id": "ames_0340",
+      "target": "1"
+    },
+    "u141": {
+      "source_id": "ames_0342",
+      "target": "1"
+    },
+    "u142": {
+      "source_id": "ames_0343",
+      "target": "1"
+    },
+    "u143": {
+      "source_id": "ames_0346",
+      "target": "0"
+    },
+    "u144": {
+      "source_id": "ames_0350",
+      "target": "1"
+    },
+    "u145": {
+      "source_id": "ames_0351",
+      "target": "1"
+    },
+    "u146": {
+      "source_id": "ames_0356",
+      "target": "1"
+    },
+    "u147": {
+      "source_id": "ames_0360",
+      "target": "0"
+    },
+    "u148": {
+      "source_id": "ames_0361",
+      "target": "0"
+    },
+    "u149": {
+      "source_id": "ames_0362",
+      "target": "1"
+    },
+    "u150": {
+      "source_id": "ames_0365",
+      "target": "1"
+    },
+    "u151": {
+      "source_id": "ames_0368",
+      "target": "1"
+    },
+    "u152": {
+      "source_id": "ames_0373",
+      "target": "0"
+    },
+    "u153": {
+      "source_id": "ames_0375",
+      "target": "0"
+    },
+    "u154": {
+      "source_id": "ames_0380",
+      "target": "1"
+    },
+    "u155": {
+      "source_id": "ames_0381",
+      "target": "1"
+    },
+    "u156": {
+      "source_id": "ames_0384",
+      "target": "1"
+    },
+    "u157": {
+      "source_id": "ames_0389",
+      "target": "1"
+    },
+    "u158": {
+      "source_id": "ames_0401",
+      "target": "1"
+    },
+    "u159": {
+      "source_id": "ames_0404",
+      "target": "1"
+    },
+    "u160": {
+      "source_id": "ames_0408",
+      "target": "0"
+    },
+    "u161": {
+      "source_id": "ames_0410",
+      "target": "0"
+    },
+    "u162": {
+      "source_id": "ames_0412",
+      "target": "0"
+    },
+    "u163": {
+      "source_id": "ames_0413",
+      "target": "1"
+    },
+    "u164": {
+      "source_id": "ames_0414",
+      "target": "0"
+    },
+    "u165": {
+      "source_id": "ames_0415",
+      "target": "1"
+    },
+    "u166": {
+      "source_id": "ames_0417",
+      "target": "1"
+    },
+    "u167": {
+      "source_id": "ames_0418",
+      "target": "1"
+    },
+    "u168": {
+      "source_id": "ames_0419",
+      "target": "1"
+    },
+    "u169": {
+      "source_id": "ames_0422",
+      "target": "1"
+    },
+    "u170": {
+      "source_id": "ames_0426",
+      "target": "0"
+    },
+    "u171": {
+      "source_id": "ames_0428",
+      "target": "0"
+    },
+    "u172": {
+      "source_id": "ames_0429",
+      "target": "1"
+    },
+    "u173": {
+      "source_id": "ames_0439",
+      "target": "1"
+    },
+    "u174": {
+      "source_id": "ames_0442",
+      "target": "0"
+    },
+    "u175": {
+      "source_id": "ames_0446",
+      "target": "0"
+    },
+    "u176": {
+      "source_id": "ames_0450",
+      "target": "0"
+    },
+    "u177": {
+      "source_id": "ames_0452",
+      "target": "0"
+    },
+    "u178": {
+      "source_id": "ames_0456",
+      "target": "0"
+    },
+    "u179": {
+      "source_id": "ames_0459",
+      "target": "0"
+    },
+    "u180": {
+      "source_id": "ames_0460",
+      "target": "0"
+    },
+    "u181": {
+      "source_id": "ames_0461",
+      "target": "0"
+    },
+    "u182": {
+      "source_id": "ames_0467",
+      "target": "0"
+    },
+    "u183": {
+      "source_id": "ames_0469",
+      "target": "0"
+    },
+    "u184": {
+      "source_id": "ames_0475",
+      "target": "1"
+    },
+    "u185": {
+      "source_id": "ames_0478",
+      "target": "0"
+    },
+    "u186": {
+      "source_id": "ames_0481",
+      "target": "0"
+    },
+    "u187": {
+      "source_id": "ames_0482",
+      "target": "0"
+    },
+    "u188": {
+      "source_id": "ames_0483",
+      "target": "0"
+    },
+    "u189": {
+      "source_id": "ames_0489",
+      "target": "1"
+    },
+    "u190": {
+      "source_id": "ames_0492",
+      "target": "0"
+    },
+    "u191": {
+      "source_id": "ames_0493",
+      "target": "1"
+    },
+    "u192": {
+      "source_id": "ames_0497",
+      "target": "0"
+    },
+    "u193": {
+      "source_id": "ames_0498",
+      "target": "0"
+    },
+    "u194": {
+      "source_id": "ames_0503",
+      "target": "0"
+    },
+    "u195": {
+      "source_id": "ames_0504",
+      "target": "0"
+    },
+    "u196": {
+      "source_id": "ames_0506",
+      "target": "0"
+    },
+    "u197": {
+      "source_id": "ames_0507",
+      "target": "1"
+    },
+    "u198": {
+      "source_id": "ames_0511",
+      "target": "1"
+    },
+    "u199": {
+      "source_id": "ames_0516",
+      "target": "1"
+    },
+    "u200": {
+      "source_id": "ames_0517",
+      "target": "1"
+    },
+    "u201": {
+      "source_id": "ames_0526",
+      "target": "1"
+    },
+    "u202": {
+      "source_id": "ames_0534",
+      "target": "1"
+    },
+    "u203": {
+      "source_id": "ames_0536",
+      "target": "0"
+    },
+    "u204": {
+      "source_id": "ames_0538",
+      "target": "0"
+    },
+    "u205": {
+      "source_id": "ames_0544",
+      "target": "1"
+    },
+    "u206": {
+      "source_id": "ames_0547",
+      "target": "1"
+    },
+    "u207": {
+      "source_id": "ames_0560",
+      "target": "1"
+    },
+    "u208": {
+      "source_id": "ames_0563",
+      "target": "0"
+    },
+    "u209": {
+      "source_id": "ames_0571",
+      "target": "0"
+    },
+    "u210": {
+      "source_id": "ames_0572",
+      "target": "0"
+    },
+    "u211": {
+      "source_id": "ames_0575",
+      "target": "1"
+    },
+    "u212": {
+      "source_id": "ames_0577",
+      "target": "0"
+    },
+    "u213": {
+      "source_id": "ames_0579",
+      "target": "0"
+    },
+    "u214": {
+      "source_id": "ames_0580",
+      "target": "0"
+    },
+    "u215": {
+      "source_id": "ames_0583",
+      "target": "1"
+    },
+    "u216": {
+      "source_id": "ames_0586",
+      "target": "1"
+    },
+    "u217": {
+      "source_id": "ames_0587",
+      "target": "1"
+    },
+    "u218": {
+      "source_id": "ames_0588",
+      "target": "1"
+    },
+    "u219": {
+      "source_id": "ames_0589",
+      "target": "0"
+    },
+    "u220": {
+      "source_id": "ames_0591",
+      "target": "1"
+    },
+    "u221": {
+      "source_id": "ames_0593",
+      "target": "0"
+    },
+    "u222": {
+      "source_id": "ames_0595",
+      "target": "1"
+    },
+    "u223": {
+      "source_id": "ames_0596",
+      "target": "1"
+    },
+    "u224": {
+      "source_id": "ames_0597",
+      "target": "1"
+    },
+    "u225": {
+      "source_id": "ames_0600",
+      "target": "1"
+    },
+    "u226": {
+      "source_id": "ames_0604",
+      "target": "1"
+    },
+    "u227": {
+      "source_id": "ames_0606",
+      "target": "1"
+    },
+    "u228": {
+      "source_id": "ames_0607",
+      "target": "0"
+    },
+    "u229": {
+      "source_id": "ames_0608",
+      "target": "1"
+    },
+    "u230": {
+      "source_id": "ames_0610",
+      "target": "1"
+    },
+    "u231": {
+      "source_id": "ames_0611",
+      "target": "1"
+    },
+    "u232": {
+      "source_id": "ames_0615",
+      "target": "0"
+    },
+    "u233": {
+      "source_id": "ames_0616",
+      "target": "1"
+    },
+    "u234": {
+      "source_id": "ames_0623",
+      "target": "1"
+    },
+    "u235": {
+      "source_id": "ames_0634",
+      "target": "0"
+    },
+    "u236": {
+      "source_id": "ames_0642",
+      "target": "1"
+    },
+    "u237": {
+      "source_id": "ames_0648",
+      "target": "1"
+    },
+    "u238": {
+      "source_id": "ames_0650",
+      "target": "1"
+    },
+    "u239": {
+      "source_id": "ames_0660",
+      "target": "1"
+    },
+    "u240": {
+      "source_id": "ames_0661",
+      "target": "1"
+    },
+    "u241": {
+      "source_id": "ames_0665",
+      "target": "0"
+    },
+    "u242": {
+      "source_id": "ames_0666",
+      "target": "0"
+    },
+    "u243": {
+      "source_id": "ames_0667",
+      "target": "1"
+    },
+    "u244": {
+      "source_id": "ames_0672",
+      "target": "0"
+    },
+    "u245": {
+      "source_id": "ames_0675",
+      "target": "1"
+    },
+    "u246": {
+      "source_id": "ames_0678",
+      "target": "1"
+    },
+    "u247": {
+      "source_id": "ames_0679",
+      "target": "1"
+    },
+    "u248": {
+      "source_id": "ames_0680",
+      "target": "1"
+    },
+    "u249": {
+      "source_id": "ames_0682",
+      "target": "1"
+    },
+    "u250": {
+      "source_id": "ames_0683",
+      "target": "1"
+    },
+    "u251": {
+      "source_id": "ames_0688",
+      "target": "1"
+    },
+    "u252": {
+      "source_id": "ames_0690",
+      "target": "1"
+    },
+    "u253": {
+      "source_id": "ames_0696",
+      "target": "1"
+    },
+    "u254": {
+      "source_id": "ames_0697",
+      "target": "1"
+    },
+    "u255": {
+      "source_id": "ames_0701",
+      "target": "1"
+    },
+    "u256": {
+      "source_id": "ames_0703",
+      "target": "1"
+    },
+    "u257": {
+      "source_id": "ames_0705",
+      "target": "1"
+    },
+    "u258": {
+      "source_id": "ames_0708",
+      "target": "1"
+    },
+    "u259": {
+      "source_id": "ames_0710",
+      "target": "1"
+    },
+    "u260": {
+      "source_id": "ames_0718",
+      "target": "1"
+    },
+    "u261": {
+      "source_id": "ames_0723",
+      "target": "1"
+    },
+    "u262": {
+      "source_id": "ames_0725",
+      "target": "0"
+    },
+    "u263": {
+      "source_id": "ames_0731",
+      "target": "1"
+    },
+    "u264": {
+      "source_id": "ames_0734",
+      "target": "1"
+    },
+    "u265": {
+      "source_id": "ames_0737",
+      "target": "1"
+    },
+    "u266": {
+      "source_id": "ames_0738",
+      "target": "1"
+    },
+    "u267": {
+      "source_id": "ames_0746",
+      "target": "1"
+    },
+    "u268": {
+      "source_id": "ames_0749",
+      "target": "1"
+    },
+    "u269": {
+      "source_id": "ames_0756",
+      "target": "0"
+    },
+    "u270": {
+      "source_id": "ames_0760",
+      "target": "1"
+    },
+    "u271": {
+      "source_id": "ames_0770",
+      "target": "1"
+    },
+    "u272": {
+      "source_id": "ames_0773",
+      "target": "1"
+    },
+    "u273": {
+      "source_id": "ames_0774",
+      "target": "1"
+    },
+    "u274": {
+      "source_id": "ames_0775",
+      "target": "1"
+    },
+    "u275": {
+      "source_id": "ames_0776",
+      "target": "1"
+    },
+    "u276": {
+      "source_id": "ames_0777",
+      "target": "1"
+    },
+    "u277": {
+      "source_id": "ames_0781",
+      "target": "1"
+    },
+    "u278": {
+      "source_id": "ames_0788",
+      "target": "0"
+    },
+    "u279": {
+      "source_id": "ames_0791",
+      "target": "1"
+    },
+    "u280": {
+      "source_id": "ames_0799",
+      "target": "0"
+    },
+    "u281": {
+      "source_id": "ames_0801",
+      "target": "0"
+    },
+    "u282": {
+      "source_id": "ames_0802",
+      "target": "1"
+    },
+    "u283": {
+      "source_id": "ames_0805",
+      "target": "0"
+    },
+    "u284": {
+      "source_id": "ames_0807",
+      "target": "0"
+    },
+    "u285": {
+      "source_id": "ames_0815",
+      "target": "0"
+    },
+    "u286": {
+      "source_id": "ames_0816",
+      "target": "1"
+    },
+    "u287": {
+      "source_id": "ames_0821",
+      "target": "0"
+    },
+    "u288": {
+      "source_id": "ames_0823",
+      "target": "0"
+    },
+    "u289": {
+      "source_id": "ames_0824",
+      "target": "0"
+    },
+    "u290": {
+      "source_id": "ames_0826",
+      "target": "0"
+    },
+    "u291": {
+      "source_id": "ames_0829",
+      "target": "0"
+    },
+    "u292": {
+      "source_id": "ames_0830",
+      "target": "1"
+    },
+    "u293": {
+      "source_id": "ames_0833",
+      "target": "0"
+    },
+    "u294": {
+      "source_id": "ames_0836",
+      "target": "0"
+    },
+    "u295": {
+      "source_id": "ames_0837",
+      "target": "0"
+    },
+    "u296": {
+      "source_id": "ames_0838",
+      "target": "0"
+    },
+    "u297": {
+      "source_id": "ames_0840",
+      "target": "0"
+    },
+    "u298": {
+      "source_id": "ames_0844",
+      "target": "0"
+    },
+    "u299": {
+      "source_id": "ames_0849",
+      "target": "0"
+    },
+    "u300": {
+      "source_id": "ames_0850",
+      "target": "1"
+    },
+    "u301": {
+      "source_id": "ames_0852",
+      "target": "0"
+    },
+    "u302": {
+      "source_id": "ames_0856",
+      "target": "1"
+    },
+    "u303": {
+      "source_id": "ames_0858",
+      "target": "0"
+    },
+    "u304": {
+      "source_id": "ames_0862",
+      "target": "0"
+    },
+    "u305": {
+      "source_id": "ames_0868",
+      "target": "0"
+    },
+    "u306": {
+      "source_id": "ames_0869",
+      "target": "0"
+    },
+    "u307": {
+      "source_id": "ames_0875",
+      "target": "1"
+    },
+    "u308": {
+      "source_id": "ames_0877",
+      "target": "1"
+    },
+    "u309": {
+      "source_id": "ames_0880",
+      "target": "1"
+    },
+    "u310": {
+      "source_id": "ames_0884",
+      "target": "0"
+    },
+    "u311": {
+      "source_id": "ames_0886",
+      "target": "1"
+    },
+    "u312": {
+      "source_id": "ames_0887",
+      "target": "0"
+    },
+    "u313": {
+      "source_id": "ames_0890",
+      "target": "1"
+    },
+    "u314": {
+      "source_id": "ames_0891",
+      "target": "1"
+    },
+    "u315": {
+      "source_id": "ames_0892",
+      "target": "0"
+    },
+    "u316": {
+      "source_id": "ames_0897",
+      "target": "1"
+    },
+    "u317": {
+      "source_id": "ames_0899",
+      "target": "1"
+    },
+    "u318": {
+      "source_id": "ames_0900",
+      "target": "0"
+    },
+    "u319": {
+      "source_id": "ames_0902",
+      "target": "1"
+    },
+    "u320": {
+      "source_id": "ames_0903",
+      "target": "1"
+    },
+    "u321": {
+      "source_id": "ames_0905",
+      "target": "1"
+    },
+    "u322": {
+      "source_id": "ames_0908",
+      "target": "1"
+    },
+    "u323": {
+      "source_id": "ames_0913",
+      "target": "1"
+    },
+    "u324": {
+      "source_id": "ames_0918",
+      "target": "1"
+    },
+    "u325": {
+      "source_id": "ames_0921",
+      "target": "0"
+    },
+    "u326": {
+      "source_id": "ames_0934",
+      "target": "0"
+    },
+    "u327": {
+      "source_id": "ames_0940",
+      "target": "0"
+    },
+    "u328": {
+      "source_id": "ames_0942",
+      "target": "1"
+    },
+    "u329": {
+      "source_id": "ames_0943",
+      "target": "1"
+    },
+    "u330": {
+      "source_id": "ames_0947",
+      "target": "0"
+    },
+    "u331": {
+      "source_id": "ames_0948",
+      "target": "0"
+    },
+    "u332": {
+      "source_id": "ames_0952",
+      "target": "1"
+    },
+    "u333": {
+      "source_id": "ames_0953",
+      "target": "0"
+    },
+    "u334": {
+      "source_id": "ames_0964",
+      "target": "0"
+    },
+    "u335": {
+      "source_id": "ames_0965",
+      "target": "1"
+    },
+    "u336": {
+      "source_id": "ames_0968",
+      "target": "0"
+    },
+    "u337": {
+      "source_id": "ames_0978",
+      "target": "0"
+    },
+    "u338": {
+      "source_id": "ames_0979",
+      "target": "0"
+    },
+    "u339": {
+      "source_id": "ames_0980",
+      "target": "1"
+    },
+    "u340": {
+      "source_id": "ames_0985",
+      "target": "0"
+    },
+    "u341": {
+      "source_id": "ames_0987",
+      "target": "0"
+    },
+    "u342": {
+      "source_id": "ames_0991",
+      "target": "1"
+    },
+    "u343": {
+      "source_id": "ames_0992",
+      "target": "0"
+    },
+    "u344": {
+      "source_id": "ames_0993",
+      "target": "0"
+    },
+    "u345": {
+      "source_id": "ames_0994",
+      "target": "0"
+    },
+    "u346": {
+      "source_id": "ames_0996",
+      "target": "1"
+    },
+    "u347": {
+      "source_id": "ames_0999",
+      "target": "0"
+    },
+    "u348": {
+      "source_id": "ames_1001",
+      "target": "0"
+    },
+    "u349": {
+      "source_id": "ames_1007",
+      "target": "0"
+    },
+    "u350": {
+      "source_id": "ames_1009",
+      "target": "1"
+    },
+    "u351": {
+      "source_id": "ames_1010",
+      "target": "1"
+    },
+    "u352": {
+      "source_id": "ames_1011",
+      "target": "1"
+    },
+    "u353": {
+      "source_id": "ames_1019",
+      "target": "0"
+    },
+    "u354": {
+      "source_id": "ames_1022",
+      "target": "0"
+    },
+    "u355": {
+      "source_id": "ames_1023",
+      "target": "1"
+    },
+    "u356": {
+      "source_id": "ames_1027",
+      "target": "1"
+    },
+    "u357": {
+      "source_id": "ames_1029",
+      "target": "0"
+    },
+    "u358": {
+      "source_id": "ames_1030",
+      "target": "1"
+    },
+    "u359": {
+      "source_id": "ames_1033",
+      "target": "1"
+    },
+    "u360": {
+      "source_id": "ames_1036",
+      "target": "1"
+    },
+    "u361": {
+      "source_id": "ames_1043",
+      "target": "0"
+    },
+    "u362": {
+      "source_id": "ames_1044",
+      "target": "1"
+    },
+    "u363": {
+      "source_id": "ames_1050",
+      "target": "1"
+    },
+    "u364": {
+      "source_id": "ames_1051",
+      "target": "1"
+    },
+    "u365": {
+      "source_id": "ames_1053",
+      "target": "1"
+    },
+    "u366": {
+      "source_id": "ames_1054",
+      "target": "1"
+    },
+    "u367": {
+      "source_id": "ames_1058",
+      "target": "1"
+    },
+    "u368": {
+      "source_id": "ames_1065",
+      "target": "0"
+    },
+    "u369": {
+      "source_id": "ames_1067",
+      "target": "1"
+    },
+    "u370": {
+      "source_id": "ames_1069",
+      "target": "0"
+    },
+    "u371": {
+      "source_id": "ames_1070",
+      "target": "1"
+    },
+    "u372": {
+      "source_id": "ames_1073",
+      "target": "1"
+    },
+    "u373": {
+      "source_id": "ames_1074",
+      "target": "1"
+    },
+    "u374": {
+      "source_id": "ames_1079",
+      "target": "1"
+    },
+    "u375": {
+      "source_id": "ames_1081",
+      "target": "0"
+    },
+    "u376": {
+      "source_id": "ames_1082",
+      "target": "1"
+    },
+    "u377": {
+      "source_id": "ames_1083",
+      "target": "0"
+    },
+    "u378": {
+      "source_id": "ames_1086",
+      "target": "0"
+    },
+    "u379": {
+      "source_id": "ames_1087",
+      "target": "1"
+    },
+    "u380": {
+      "source_id": "ames_1091",
+      "target": "0"
+    },
+    "u381": {
+      "source_id": "ames_1098",
+      "target": "0"
+    },
+    "u382": {
+      "source_id": "ames_1100",
+      "target": "0"
+    },
+    "u383": {
+      "source_id": "ames_1101",
+      "target": "0"
+    },
+    "u384": {
+      "source_id": "ames_1103",
+      "target": "1"
+    },
+    "u385": {
+      "source_id": "ames_1108",
+      "target": "1"
+    },
+    "u386": {
+      "source_id": "ames_1109",
+      "target": "1"
+    },
+    "u387": {
+      "source_id": "ames_1110",
+      "target": "0"
+    },
+    "u388": {
+      "source_id": "ames_1112",
+      "target": "1"
+    },
+    "u389": {
+      "source_id": "ames_1114",
+      "target": "1"
+    },
+    "u390": {
+      "source_id": "ames_1116",
+      "target": "0"
+    },
+    "u391": {
+      "source_id": "ames_1121",
+      "target": "1"
+    },
+    "u392": {
+      "source_id": "ames_1122",
+      "target": "1"
+    },
+    "u393": {
+      "source_id": "ames_1126",
+      "target": "1"
+    },
+    "u394": {
+      "source_id": "ames_1134",
+      "target": "0"
+    },
+    "u395": {
+      "source_id": "ames_1136",
+      "target": "0"
+    },
+    "u396": {
+      "source_id": "ames_1137",
+      "target": "1"
+    },
+    "u397": {
+      "source_id": "ames_1138",
+      "target": "1"
+    },
+    "u398": {
+      "source_id": "ames_1139",
+      "target": "0"
+    },
+    "u399": {
+      "source_id": "ames_1140",
+      "target": "1"
+    },
+    "u400": {
+      "source_id": "ames_1144",
+      "target": "0"
+    },
+    "u401": {
+      "source_id": "ames_1145",
+      "target": "1"
+    },
+    "u402": {
+      "source_id": "ames_1146",
+      "target": "0"
+    },
+    "u403": {
+      "source_id": "ames_1150",
+      "target": "1"
+    },
+    "u404": {
+      "source_id": "ames_1151",
+      "target": "1"
+    },
+    "u405": {
+      "source_id": "ames_1154",
+      "target": "1"
+    },
+    "u406": {
+      "source_id": "ames_1157",
+      "target": "1"
+    },
+    "u407": {
+      "source_id": "ames_1158",
+      "target": "1"
+    },
+    "u408": {
+      "source_id": "ames_1163",
+      "target": "0"
+    },
+    "u409": {
+      "source_id": "ames_1166",
+      "target": "0"
+    },
+    "u410": {
+      "source_id": "ames_1170",
+      "target": "1"
+    },
+    "u411": {
+      "source_id": "ames_1171",
+      "target": "0"
+    },
+    "u412": {
+      "source_id": "ames_1174",
+      "target": "1"
+    },
+    "u413": {
+      "source_id": "ames_1175",
+      "target": "1"
+    },
+    "u414": {
+      "source_id": "ames_1179",
+      "target": "1"
+    },
+    "u415": {
+      "source_id": "ames_1181",
+      "target": "0"
+    },
+    "u416": {
+      "source_id": "ames_1184",
+      "target": "1"
+    },
+    "u417": {
+      "source_id": "ames_1185",
+      "target": "1"
+    },
+    "u418": {
+      "source_id": "ames_1186",
+      "target": "0"
+    },
+    "u419": {
+      "source_id": "ames_1189",
+      "target": "0"
+    },
+    "u420": {
+      "source_id": "ames_1190",
+      "target": "1"
+    },
+    "u421": {
+      "source_id": "ames_1200",
+      "target": "1"
+    },
+    "u422": {
+      "source_id": "ames_1202",
+      "target": "1"
+    },
+    "u423": {
+      "source_id": "ames_1203",
+      "target": "0"
+    },
+    "u424": {
+      "source_id": "ames_1204",
+      "target": "1"
+    },
+    "u425": {
+      "source_id": "ames_1210",
+      "target": "1"
+    },
+    "u426": {
+      "source_id": "ames_1215",
+      "target": "0"
+    },
+    "u427": {
+      "source_id": "ames_1216",
+      "target": "0"
+    },
+    "u428": {
+      "source_id": "ames_1221",
+      "target": "1"
+    },
+    "u429": {
+      "source_id": "ames_1227",
+      "target": "0"
+    },
+    "u430": {
+      "source_id": "ames_1234",
+      "target": "1"
+    },
+    "u431": {
+      "source_id": "ames_1235",
+      "target": "1"
+    },
+    "u432": {
+      "source_id": "ames_1241",
+      "target": "1"
+    },
+    "u433": {
+      "source_id": "ames_1242",
+      "target": "1"
+    },
+    "u434": {
+      "source_id": "ames_1244",
+      "target": "1"
+    },
+    "u435": {
+      "source_id": "ames_1250",
+      "target": "0"
+    },
+    "u436": {
+      "source_id": "ames_1252",
+      "target": "0"
+    },
+    "u437": {
+      "source_id": "ames_1253",
+      "target": "1"
+    },
+    "u438": {
+      "source_id": "ames_1254",
+      "target": "1"
+    },
+    "u439": {
+      "source_id": "ames_1258",
+      "target": "1"
+    },
+    "u440": {
+      "source_id": "ames_1260",
+      "target": "1"
+    },
+    "u441": {
+      "source_id": "ames_1262",
+      "target": "1"
+    },
+    "u442": {
+      "source_id": "ames_1270",
+      "target": "0"
+    },
+    "u443": {
+      "source_id": "ames_1272",
+      "target": "0"
+    },
+    "u444": {
+      "source_id": "ames_1273",
+      "target": "0"
+    },
+    "u445": {
+      "source_id": "ames_1278",
+      "target": "0"
+    },
+    "u446": {
+      "source_id": "ames_1286",
+      "target": "1"
+    },
+    "u447": {
+      "source_id": "ames_1292",
+      "target": "1"
+    },
+    "u448": {
+      "source_id": "ames_1298",
+      "target": "0"
+    },
+    "u449": {
+      "source_id": "ames_1299",
+      "target": "0"
+    },
+    "u450": {
+      "source_id": "ames_1309",
+      "target": "1"
+    },
+    "u451": {
+      "source_id": "ames_1311",
+      "target": "0"
+    },
+    "u452": {
+      "source_id": "ames_1316",
+      "target": "1"
+    },
+    "u453": {
+      "source_id": "ames_1318",
+      "target": "0"
+    },
+    "u454": {
+      "source_id": "ames_1322",
+      "target": "0"
+    },
+    "u455": {
+      "source_id": "ames_1326",
+      "target": "0"
+    },
+    "u456": {
+      "source_id": "ames_1330",
+      "target": "1"
+    },
+    "u457": {
+      "source_id": "ames_1331",
+      "target": "1"
+    },
+    "u458": {
+      "source_id": "ames_1334",
+      "target": "1"
+    },
+    "u459": {
+      "source_id": "ames_1341",
+      "target": "1"
+    },
+    "u460": {
+      "source_id": "ames_1342",
+      "target": "1"
+    },
+    "u461": {
+      "source_id": "ames_1344",
+      "target": "1"
+    },
+    "u462": {
+      "source_id": "ames_1346",
+      "target": "0"
+    },
+    "u463": {
+      "source_id": "ames_1349",
+      "target": "1"
+    },
+    "u464": {
+      "source_id": "ames_1350",
+      "target": "1"
+    },
+    "u465": {
+      "source_id": "ames_1351",
+      "target": "1"
+    },
+    "u466": {
+      "source_id": "ames_1356",
+      "target": "1"
+    },
+    "u467": {
+      "source_id": "ames_1358",
+      "target": "0"
+    },
+    "u468": {
+      "source_id": "ames_1360",
+      "target": "1"
+    },
+    "u469": {
+      "source_id": "ames_1365",
+      "target": "1"
+    },
+    "u470": {
+      "source_id": "ames_1367",
+      "target": "1"
+    },
+    "u471": {
+      "source_id": "ames_1368",
+      "target": "1"
+    },
+    "u472": {
+      "source_id": "ames_1370",
+      "target": "0"
+    },
+    "u473": {
+      "source_id": "ames_1371",
+      "target": "1"
+    },
+    "u474": {
+      "source_id": "ames_1374",
+      "target": "1"
+    },
+    "u475": {
+      "source_id": "ames_1375",
+      "target": "0"
+    },
+    "u476": {
+      "source_id": "ames_1376",
+      "target": "0"
+    },
+    "u477": {
+      "source_id": "ames_1379",
+      "target": "1"
+    },
+    "u478": {
+      "source_id": "ames_1382",
+      "target": "1"
+    },
+    "u479": {
+      "source_id": "ames_1389",
+      "target": "1"
+    },
+    "u480": {
+      "source_id": "ames_1390",
+      "target": "1"
+    },
+    "u481": {
+      "source_id": "ames_1393",
+      "target": "1"
+    },
+    "u482": {
+      "source_id": "ames_1394",
+      "target": "1"
+    },
+    "u483": {
+      "source_id": "ames_1401",
+      "target": "0"
+    },
+    "u484": {
+      "source_id": "ames_1402",
+      "target": "1"
+    },
+    "u485": {
+      "source_id": "ames_1405",
+      "target": "0"
+    },
+    "u486": {
+      "source_id": "ames_1407",
+      "target": "1"
+    },
+    "u487": {
+      "source_id": "ames_1410",
+      "target": "0"
+    },
+    "u488": {
+      "source_id": "ames_1411",
+      "target": "1"
+    },
+    "u489": {
+      "source_id": "ames_1415",
+      "target": "0"
+    },
+    "u490": {
+      "source_id": "ames_1416",
+      "target": "1"
+    },
+    "u491": {
+      "source_id": "ames_1426",
+      "target": "1"
+    },
+    "u492": {
+      "source_id": "ames_1427",
+      "target": "1"
+    },
+    "u493": {
+      "source_id": "ames_1437",
+      "target": "0"
+    },
+    "u494": {
+      "source_id": "ames_1439",
+      "target": "0"
+    },
+    "u495": {
+      "source_id": "ames_1445",
+      "target": "1"
+    },
+    "u496": {
+      "source_id": "ames_1451",
+      "target": "1"
+    },
+    "u497": {
+      "source_id": "ames_1452",
+      "target": "1"
+    },
+    "u498": {
+      "source_id": "ames_1454",
+      "target": "0"
+    },
+    "u499": {
+      "source_id": "ames_1455",
+      "target": "1"
+    },
+    "u500": {
+      "source_id": "ames_1456",
+      "target": "0"
+    }
+  },
+  "version": "1"
+}
