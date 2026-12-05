@@ -93,11 +93,8 @@ def scratch(root):
                     os.environ[key] = value
 
 
-def load(folder):
-    rb = paper.tool()
-    for name in ("card.json", "prompts.jsonl", "grading.json", "checks.json", "records.csv"):
-        paper.required(folder / name)
-    card, prompts, grading, checks = rb.verified_conversion(folder)
+def load(folder, verify_sources=False):
+    card, prompts, grading, checks = paper.scoring_inputs(folder, verify_sources)
     return {"folder": folder, "card": card, "prompts": prompts, "grading": grading,
             "units": grading["units"], "checks": checks}
 
@@ -109,7 +106,7 @@ def copy_ignores(_directory, names):
             or name.lower().startswith((".env", "token.", "tokens.", "credential", "keychain"))}
 
 
-def stage(source, work):
+def stage(source, work, verify_sources=False):
     rb = paper.tool()
     card = rb.load_json(paper.required(source / "card.json"))
     task_id = card["id"]
@@ -126,7 +123,7 @@ def stage(source, work):
                 (copy / ".venv").symlink_to((source / ".venv").resolve(), target_is_directory=True)
             rb.atomic_write(copy / MARKER, rb.json_bytes(manifest))
             # Validate before making the staged conversion visible to score/report.
-            conversion = load(copy)
+            conversion = load(copy, verify_sources)
             try:
                 copy.rename(folder)
                 return {**conversion, "folder": folder}
@@ -135,7 +132,7 @@ def stage(source, work):
                     raise
     if rb.load_json(paper.required(owned_child(folder, MARKER))) != manifest:
         raise ValueError(f"{folder}: already contains a different conversion")
-    return load(folder)
+    return load(folder, verify_sources)
 
 
 def prompt_row(folder, row):
@@ -151,7 +148,7 @@ def export_prompts(args):
     source = args.conversion_dir.expanduser().resolve()
     destination = output_path(args.out, source)
     with scratch(destination.parent):
-        conv = load(source)
+        conv = load(source, args.verify_sources)
         payload = paper.tool().jsonl_bytes(prompt_row(source, prompt) for prompt in conv["prompts"])
         # Publish a complete file and reserve the requested path without clobbering it.
         with tempfile.NamedTemporaryFile(dir=destination.parent) as temporary:
@@ -283,7 +280,7 @@ def collect(args):
     source = args.conversion_dir.expanduser().resolve()
     work = output_path(args.work, source)
     with scratch(work):
-        conv = stage(source, work)
+        conv = stage(source, work, args.verify_sources)
         root = owned_child(conv["folder"], "runs")
         root.mkdir(exist_ok=True)
         run = owned_child(root, args.name)
@@ -325,14 +322,16 @@ def staged_runs(work, name):
             yield folder, run
 
 
-def score_one(folder, run):
+def score_one(folder, run, verify_sources=False):
     rb = paper.tool()
-    conv = load(folder)
-    card, units = conv["card"], conv["units"]
+    conv = load(folder, verify_sources)
+    units = conv["units"]
     metadata, rows = rb.read_run(run, conv["prompts"], conv["grading"])
     # A covered arm is a manuscript result even if the other requested arm failed.
     complete = {view for view in rb.VIEWS if all((view, item) in rows for item in units)}
     eligible = {key: row for key, row in rows.items() if key[0] in complete}
+    card = paper.scoring_card(conv["card"], folder) if eligible else conv["card"]
+    conv["card"] = card
     result = rb.score_run(card, units, metadata, eligible, folder)
     references = paper.bars(card, folder)
     answers = {view: paper.accepted(card, units, eligible, view) for view in rb.VIEWS}
@@ -379,7 +378,7 @@ def score_runs(args):
     with scratch(work):
         for folder, run in runs:
             try:
-                scored = score_one(folder, run)
+                scored = score_one(folder, run, args.verify_sources)
                 issues += bool(scored["incomplete_views"])
                 if scored["incomplete_views"]:
                     print(f"{folder.name}: incomplete views: {', '.join(scored['incomplete_views'])}", file=sys.stderr)
@@ -471,8 +470,11 @@ def report(args):
 
 def arguments(argv):
     parser = argparse.ArgumentParser(description=__doc__)
+    verify_help = "require and verify all source files listed by the conversion"
+    parser.add_argument("--verify-sources", action="store_true", help=verify_help)
     commands = parser.add_subparsers(dest="action", required=True)
     prompts = commands.add_parser("prompts", help="export sampled prompts as JSONL")
+    prompts.add_argument("--verify-sources", action="store_true", default=argparse.SUPPRESS, help=verify_help)
     prompts.add_argument("conversion_dir", type=Path)
     prompts.add_argument("--out", type=Path, required=True)
     prompts.set_defaults(handler=export_prompts)
@@ -483,6 +485,8 @@ def arguments(argv):
         ("report", "write the cross-benchmark CSV and Markdown tables", report),
     ):
         sub = commands.add_parser(action, help=help_text)
+        if action != "report":
+            sub.add_argument("--verify-sources", action="store_true", default=argparse.SUPPRESS, help=verify_help)
         if action in ("run", "import"):
             sub.add_argument("conversion_dir", type=Path)
         elif action == "score":
@@ -506,6 +510,8 @@ def main(argv=None):
         parser.exit(1, "rawbench-eval: Python 3.10 or newer is required by the frozen tool\n")
     try:
         paper.require_data()
+        if args.action == "report" and args.verify_sources:
+            raise ValueError("--verify-sources applies to prompts, run, import, and score")
         return int(args.handler(args) or 0)
     except (OSError, ValueError, KeyError, subprocess.SubprocessError) as error:
         parser.exit(1, f"rawbench-eval: {error}\n")

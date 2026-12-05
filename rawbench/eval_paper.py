@@ -2,6 +2,7 @@
 
 from contextlib import contextmanager
 import importlib.util
+import json
 import os
 from pathlib import Path
 import sys
@@ -55,6 +56,47 @@ WATER = "w4-neon-prospective"
 CONTACTS = "w7-protein-post-contacts"
 NOWCAST = paper_suite.NOWCAST
 
+# Files read by the frozen scorer or its imports. Other card sources document
+# conversion provenance and are only needed to rebuild or verify a conversion.
+SCORER_INPUTS = {
+    "w3-massspecgym": ("source/utils.py", "source/de_novo_base.py"),
+    "w3-pathmnist": ("source/official_evaluator.py",),
+    "w3-stargazer-easy": (
+        "source/benchmark.jsonl",
+        *(f"stargazer/{name}.py" for name in (
+            "bank", "config", "engine_rebound", "env", "evaluator", "forward_keplerian",
+            "matching", "noise", "priors", "schedule", "task_factory", "utils_time", "utils_units",
+        )),
+    ),
+    "w6-completerxn": tuple(
+        f"source/official/src/completerxn/{name}.py"
+        for name in ("__init__", "balance", "equivalence", "io", "scoring")
+    ),
+    "w6-flusight": ("score-flusight.R", "../../../downloads/wave4-h5/flu-r/lib/R/bin/exec/R"),
+    "w6-moleculeace-ar": ("source/official_utils.py",),
+    "w6-nmrarena": ("source/data_analysis.ipynb",),
+    "w6-peer": ("source/official-metric.py",),
+    "w6-ptb-xl": ("selection.json", "source/benchmarking-utils.py"),
+    "w6-tdc-caco2": ("source/tdc-evaluator.py",),
+    "w8-cafa3-mfo-nk": (
+        "source/mfo-ancestors.txt", "source/upstream/precrec/precRec.py",
+        *(f"source/upstream/Ontology/{name}.py" for name in (
+            "__init__", "Data", "Graph", "IdResolver", "Stats", "IO/__init__",
+            "IO/EnrichmentIO", "IO/GoaIO", "IO/GraphIO", "IO/Interfaces", "IO/NexoIO",
+            "IO/OboIO", "IO/PrettyIO",
+        )),
+    ),
+    "w8-nine-species-yeast": ("source/instanovo-code-metrics.py", "source/instanovo-base.yaml"),
+    **dict.fromkeys(
+        ("w8-archiveii-full", "w8-bprna-new", "w8-bprna-ts0-macro"),
+        ("source/loss_and_metric.py",),
+    ),
+    **dict.fromkeys(
+        ("w8-uspto-50k", "w8-uspto-mit", "w8-uspto-mit-rand"),
+        ("source/g2s-data-utils.py", "source/g2s-predict.py"),
+    ),
+}
+
 
 def require_data():
     if not FROZEN.is_dir():
@@ -83,6 +125,60 @@ def tool():
     rb = load_module("u1_frozen_rawbench", TOOL_DIR / "rawbench.py")
     install(vars(rb))
     return rb
+
+
+def scoring_inputs(folder, verify_sources):
+    rb = tool()
+    card = rb.load_json(required(folder / "card.json"))
+    checks = rb.load_json(required(folder / "checks.json"))
+    rb.require(isinstance(checks, dict), f"{folder / 'checks.json'}: expected a JSON object")
+    rb.validate_card(card)
+
+    def checked_bytes(name, field):
+        path = required(folder / name)
+        raw = path.read_bytes()
+        rb.require(rb.sha_bytes(raw) == checks.get(field), f"SHA-256 mismatch: {path}")
+        return raw
+
+    prompts_raw = checked_bytes("prompts.jsonl", "prompts_sha256")
+    grading_raw = checked_bytes("grading.json", "grading_sha256")
+    prompts = [json.loads(line, object_pairs_hook=rb.unique_object)
+               for line in prompts_raw.split(b"\n") if line]
+    grading = json.loads(grading_raw, object_pairs_hook=rb.unique_object)
+    attachments = {}
+    for row in prompts:
+        for entry in row.get("attachments", ()):
+            path = rb.attachment_path(folder, entry["path"])
+            if path not in attachments:
+                attachments[path] = path.stat().st_size, rb.sha_file(path)
+            size, digest = attachments[path]
+            rb.require("bytes" not in entry or entry["bytes"] == size, f"Size mismatch: {path}")
+            rb.require("sha256" not in entry or entry["sha256"] == digest, f"SHA-256 mismatch: {path}")
+
+    sources = {item["path"]: item for item in checks.get("source_files", ())}
+    sources.update({item["path"]: item for item in card["source"]["files"]})
+    rb.check_sources(folder, {"files": [
+        item for name, item in sources.items()
+        if verify_sources or (path := folder / name).exists() or path.is_symlink()
+    ]})
+    return card, prompts, grading, checks
+
+
+def scoring_card(card, folder):
+    metric = card["metric"]
+    if "scorer" not in metric:
+        return card
+    scorer = metric["scorer"]
+    command, *args = scorer["argv"]
+    if args and args[-1] == "scorer.py":
+        required(folder / args[-1])
+        for name in SCORER_INPUTS.get(card["id"].removesuffix("-k8"), ()):
+            required((folder / name).resolve())
+    if command == ".venv/bin/python" and not (folder / command).is_file():
+        # The archive carries the scorer and its requirements, without a
+        # machine-specific environment. Use the evaluator's interpreter.
+        return {**card, "metric": {**metric, "scorer": {**scorer, "argv": [sys.executable, *args]}}}
+    return card
 
 
 @cache
@@ -128,6 +224,8 @@ def difference(conv, record, removed):
 
 
 def nowcast_views(conv, rows, views):
+    for name in ("records.csv", "source/kit-national.csv"):
+        required(conv["folder"] / name)
     path = CODE / "workers/round_2026-12-03/w3/score_nowcast.py"
     module = load_module("u1_paper_nowcast", path, path.parent, TOOL_DIR)
     rb = module.rb = tool()
