@@ -1,100 +1,143 @@
 # RawSci-Bench
 
-**Benchmarking general-purpose frontier language models against domain-trained specialists on pure raw scientific records, with zero tools and zero fine-tuning.**
+RawSci-Bench tests general-purpose language models on the raw records that specialist scientific models are trained
+on: sequences, chemical strings, spectra and peak lists, tables, waveforms and images. Each of its 61 benchmarks keeps
+the test split, question, answer key and metric of a published benchmark, so that a language model can be placed among
+the specialist models evaluated on the same test data.
 
-[**Paper (PDF)**](https://albert-ying.github.io/RawSci-Bench/RawSci-Bench_paper.pdf) · [**Interactive Explorer**](https://albert-ying.github.io/RawSci-Bench/) · [**Companion Essay**](https://kejunying.com/blog/general-models-raw-scientific-data/)
+[Explorer](https://albert-ying.github.io/RawSci-Bench/) · [Data and model answers](«ZENODO_DATA_URL») ·
+[Code archive](«ZENODO_CODE_URL»)
 
-![RawSci-Bench interactive hero showcase](assets/hero.png)
+## Protocol
 
-## Overview
+Each benchmark has five parts, listed for every benchmark in `benchmarks/protocol.csv`.
 
-Most scientific AI benchmarks evaluate models on human-written summaries, textbooks, or multiple-choice questions. **RawSci-Bench** skips secondary text and hands frontier language models the raw scientific records directly (protein, RNA and DNA sequences, SMILES graphs, 1H/13C NMR peak lists, tandem MS/MS spectra, ranked single-cell gene expression, resting-state brain fMRI functional connectomes, 12-lead ECG, multi-channel and intracranial epilepsy EEG, crystal CIF files, clinical ICU series, and raw clinical brain MRI, pathology, dermatology, astronomical and satellite images) using each benchmark's own test split, units, question, and native evaluation code.
+| Part | Definition |
+|---|---|
+| Input | The raw record of one test unit, as text (52 benchmarks) or as an image (9), with the context stated by the source |
+| Question | The question of the benchmark |
+| Output | One label, number, probability or text, or one structured block such as a list of base pairs |
+| Ground truth | The answer that the source provides for the test unit, used by the scorer alone |
+| Success criterion | The metric used to rank the specialist models of the field, applied also to a trivial baseline that disregards the record |
 
-Every run executes as a single-turn pure LLM call inside an isolated empty directory with all tools, code execution, web search, and external context disabled (`0 tools · 0 code · 0 fine-tuning`).
+From the official test split of each benchmark, 40 units are drawn at random (all units when the split is smaller).
+Each unit is presented in a single call, from an empty directory, without tools, code execution, web search or
+examples.
 
-### Key findings
+## Suite
 
-Numbers follow the paper, *A benchmark of general language models on raw scientific records* ([PDF](https://albert-ying.github.io/RawSci-Bench/RawSci-Bench_paper.pdf)). 54 benchmarks plus 2 post-cutoff controls, 7 frontier models, 24,020 scored answers.
+The 61 benchmarks cover molecules and materials (19), sequences (18), signals and images (10), health records and
+society (6), cells and omics (4) and earth, space and physical systems (4). `benchmarks/specialists/published_specialists.csv`
+lists the published scores of specialist models for each benchmark with the source and the place in it that reports
+the score. On 57 benchmarks, 1,318 of these scores were obtained on the same test split with the same metric and input
+records (`benchmarks/specialists/benchmark_protocol.csv`). The specialist models of the other four were evaluated with
+a different protocol.
 
-- **Coverage:** Claude Fable 5.2, Claude Opus 5.5, GPT-6.2 Sol and GPT-6.2 Astra completed all 54 benchmarks plus both post-cutoff controls. Gemini 4 Neon, Gemini 4 Hydrogen and Gemini 3.8 Flash completed the 45 text benchmarks plus both controls; their text-only client cannot take the 9 image benchmarks.
-- **Ranked among published specialists:** each model score is placed among 1,667 published specialist scores verified at their sources (`data/published_specialists.csv`), on the 48 benchmarks whose specialists were scored on the same split with the same metric. The best of the seven models equals or beats **every published specialist on 14 of 48**, **at least half on 20**, at least one on 34, and none on 14. In all it equals or beats 903 of the 1,667 scores. Six benchmarks (influenza forecasting, brain tumour MRI, ABIDE fMRI, Bonn EEG, Nine-Species MS/MS, BigEarthNet land cover) have published specialists evaluated under another protocol and are not ranked (`data/benchmark_protocol.csv`).
-- **Sparse against dense records:** on sparse or symbolic records the best model reaches the upper half of the specialists on **20 of 36** benchmarks; on dense waveforms and images on **0 of 12**.
-- **Record removal:** removing the raw record lowers the score on **95 of 143** paired comparisons (Claude Opus 5.5 35 of 51, GPT-6.2 Sol 29 of 48, Gemini 4 Neon 31 of 44) and raises it on none.
-- **After the training cutoffs:** on NEON water-temperature forecasts measured after every cutoff, the models score 1.013 to 1.269 CRPS against 2.012 to 2.225 for three statistical baselines. On 40 PDB chains deposited July to November 2026 they predict long-range Cβ contacts at 25.5% to 39.2% precision, which falls to 1.8% to 2.7% on shuffled chains.
-- **Channel ablations:** randomizing every SMILES traversal on USPTO-MIT leaves accuracy at 0.925 to 0.950 (0.950 to 0.975 canonical); masking the four hormone markers on pancreas cell types leaves 0.850 to 0.925; removing 3D coordinates on ProteinShake changes nothing; 7 of 40 CARE proteins have their UniProt accession recalled from sequence.
+## Results of seven models
 
-## Frontier leaderboard
+| Model | Benchmarks | Interval above the trivial baseline | Median normalized score | Every specialist | At least half | At least one | Benchmarks with a list |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Claude Fable 5.2 | 61 | 47 of 58 | 0.53 | 18 | 21 | 36 | 57 |
+| Claude Opus 5.5 | 61 | 42 of 58 | 0.44 | 12 | 14 | 34 | 57 |
+| GPT-6.2 Astra | 61 | 42 of 58 | 0.41 | 9 | 15 | 29 | 57 |
+| GPT-6.2 Sol | 61 | 41 of 58 | 0.42 | 8 | 15 | 30 | 57 |
+| Gemini 4 Neon | 51 | 40 of 50 | 0.53 | 15 | 19 | 32 | 49 |
+| Gemini 4 Hydrogen | 51 | 37 of 50 | 0.47 | 10 | 16 | 31 | 49 |
+| Gemini 3.8 Flash | 44 | 26 of 43 | 0.31 | 4 | 10 | 21 | 42 |
+| Best of seven | | | | 19 | 24 | 40 | 57 |
 
-Skill maps the trivial baseline to `0` and the best possible value to `1`. The specialist columns count benchmarks by the share of published specialists that the model's point estimate equals or beats.
+The specialist columns count the benchmarks on which a model matched or exceeded every published specialist model, at
+least half of them or at least one. The normalized score places the trivial baseline at 0 and the best possible score
+at 1. The Gemini models were tested on the text benchmarks because their client accepts text alone.
 
-| Model | Median skill | Interval above baseline | Every specialist | At least half | At least one | Benchmarks with a list |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Claude Fable 5.2** | **0.522** | 42 / 51 | **12** | **19** | **33** | 48 |
-| **Gemini 4 Neon** | 0.500 | 33 / 44 | 10 | 14 | 26 | 41 |
-| **Claude Opus 5.5** | 0.441 | 36 / 51 | 9 | 13 | 29 | 48 |
-| **Gemini 4 Hydrogen** | 0.414 | 30 / 44 | 5 | 11 | 25 | 41 |
-| **GPT-6.2 Astra** | 0.405 | 35 / 51 | 5 | 11 | 23 | 48 |
-| **GPT-6.2 Sol** | 0.400 | 35 / 51 | 5 | 11 | 24 | 48 |
-| **Gemini 3.8 Flash** | 0.333 | 28 / 44 | 4 | 10 | 21 | 41 |
-| *Best of seven* | | | *14* | *20* | *34* | *48* |
+The best of the seven models reached the level of at least half of the published specialist models on 24 of 45
+benchmarks with sequences, chemical strings, peak lists or tables, and on none of the 12 with waveforms or images.
+Most scores were lower when the record was left out of the prompt.
 
-Median skill is over the benchmarks each model took (54, or 45 for the Gemini models). On the 45 text benchmarks all seven took, the medians are Claude Fable 5.2 0.526, Gemini 4 Neon 0.500, Claude Opus 5.5 0.442, Gemini 4 Hydrogen 0.414, GPT-6.2 Astra 0.370, GPT-6.2 Sol 0.351 and Gemini 3.8 Flash 0.333.
+## Evaluate a new model
 
-## Knowledge source and input channel
+Download the data archive, unzip it and give its folder in `RAWSCI_DATA`. Fifty of the 61 benchmarks can be scored
+directly from the archive; the other 11 are first rebuilt from their sources (see Licenses). The evaluator needs
+Python 3.10 or later and the scorer requirements of each benchmark (`scorer_requirements.txt` in the benchmark's
+folder, where present). The FluSight scorer calls R 4.5.3 and expects the R home at `downloads/wave4-h5/flu-r/lib/R`
+in the folder that contains the work folder; a symbolic link to an R installation is enough.
 
-The 48 benchmarks with a published list, by what could help the model and by how the record reaches it. Columns count benchmarks where the best of the seven models equals or beats the given share of published specialists.
+```sh
+export RAWSCI_DATA=/path/to/rawsci-bench-2026-12   # the folder created by unzipping the archive
+bench="$RAWSCI_DATA/experiment/exp1/conversions/w9-tdc-lipophilicity"
 
-| Group | Benchmarks | Every specialist | At least half | At least one | Median share beaten |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| Named entities and literature | 12 | 7 | 8 | 12 | 1.00 |
-| Domain rules and structural priors | 16 | 5 | 8 | 15 | 0.49 |
-| No named entity | 20 | 2 | 4 | 7 | 0.00 |
-| *No named entity, sparse* | 8 | 2 | 4 | 5 | 0.32 |
-| *No named entity, dense* | 12 | 0 | 0 | 2 | 0.00 |
-| **Sparse, discrete or symbolic records** | 36 | 14 | 20 | 32 | 0.68 |
-| **Dense waveforms and images** | 12 | 0 | 0 | 2 | 0.00 |
+# A model called from the command line: the prompt arrives on standard input, the answer is read from standard output.
+python3 rawbench/evaluate.py run "$bench" --name my-model --work my-runs --command "my-model-cli" --workers 4
 
-![Figure 2 of the paper: each model's score among the published specialists of every benchmark](assets/paper_fig2.png)
+# Answers produced elsewhere: export the prompts, then import one JSON line per unit and view (unit, view, answer).
+python3 rawbench/evaluate.py prompts "$bench" --out prompts.jsonl
+python3 rawbench/evaluate.py import "$bench" --name my-model --work my-runs --answers answers.jsonl
 
-## Repository Structure
-
-```text
-RawSci-Bench/
-├── rawbench/
-│   └── rawbench.py              # Core converter, runner, leakage checker, and native scorer harness
-├── benchmarks/
-│   ├── kept_v2_manifest.json    # Exact manifest of v2 tasks, post-cutoff controls, and ablations
-│   ├── specialists_strongest.json
-│   ├── specialists_spectrum.json # Earlier three-point specialist tables (superseded by data/published_specialists.csv)
-│   └── tasks/<task_id>/         # Per-benchmark card.json, checks.json, prepare.py, scorer.py, scores.json
-├── data/                        # All verified v2 summary CSVs powering the website and paper figures
-├── scripts/                     # Analysis, paired statistics, post-cutoff, and ablation audit scripts
-├── site/                        # Interactive explorer generator (build_site.py, template.html, DESIGN.md)
-├── figures/                     # Publication figure scripts (make_figures.py)
-└── assets/                      # README preview graphics
+python3 rawbench/evaluate.py score --name my-model --work my-runs
+python3 rawbench/evaluate.py report --name my-model --work my-runs
 ```
 
-## Quick Start
+Each unit is asked twice, with the record (`record`) and with the record removed (`record_removed`). For the image
+benchmarks, the paths of the images are passed as a JSON array in `RAWBENCH_ATTACHMENT_PATHS`, and the unit, view and
+benchmark in `RAWBENCH_UNIT`, `RAWBENCH_VIEW` and `RAWBENCH_TASK`. A call that exits with an error or prints nothing is
+recorded as a failure in `run.json`, and a view is scored only when every unit has an answer. The command should call
+the model without tools, code execution, web search or examples, as in the paper.
 
-Inspect the evaluation harness commands:
+`report` writes `my-runs/reports/my-model/report.csv` and `report.md` with four results for each benchmark: the score
+and its 95% interval with the trivial baseline and the normalized score; the position among the published specialist
+models (every, at least half, at least one or none); the score without the record and the paired difference; and, for
+the two tests of data measured after training (water temperature forecasts and protein contacts), their scores. The
+first two describe the accuracy of the predictions and the last two their dependence on the record. Check that the
+measurement dates of the two tests fall after the training cutoff of the new model. For the seven models above, one
+benchmark (40 calls) cost a median of US$0.37 to US$3.81 at list price.
 
-```bash
-python3 rawbench/rawbench.py --help
-```
+The test units, answer keys and scorers of a release are not changed, so models released at different times can be
+compared on it. New scores of specialist models enter the next release.
 
-Every score table behind the website and figures lives in `data/` (`tests.csv`, `scores.csv`, `published_specialists.csv` and `benchmark_protocol.csv` (the verified specialist lists used by the paper and the explorer), `specialist_spectrum.csv`, `specialist_spectrum_summary.csv` (earlier three-point tables), `pairs_strict.csv`, `paired_specialist.csv`, `channel_controls.csv`, `prospective.csv`, `post_contacts.csv`, and `memory_checks.csv`). Each task directory under `benchmarks/tasks/<task_id>/` stores its exact `card.json`, validation checks (`checks.json`), native scorer (`scorer.py` where custom), source manifest, and per-model scores (`scores.json`).
+## Repository layout
+
+| Path | Contents |
+|---|---|
+| `rawbench/rawbench.py` | Conversion, checks, model runs and scoring used for the paper |
+| `rawbench/evaluate.py` | Runs, scores and reports a new model |
+| `benchmarks/protocol.csv` | Input, question, output, ground truth, success criterion, source and license of each benchmark |
+| `benchmarks/tasks/<id>/` | Card, checks, prompts and scores of each conversion, with its preparation or rebuild script and scorer where it has its own |
+| `benchmarks/specialists/` | Published specialist scores with their sources, and the protocol of each list |
+| `data/` | The tables behind the figures and tables of the paper |
+| `scripts/analysis/` | The code that builds these tables from the model runs |
+| `figures/code/` | The code of the figures |
+| `site/` | The code of the explorer |
+
+The data archive holds, under `experiment/exp1/conversions/<id>/`, the records, prompts, answer keys and scorer of each
+benchmark and the answers of every model in `runs/<model>/`, with the run record of each call. `code/` holds the code
+used for the paper, `LICENCES.tsv` the license decision for each conversion, `SOURCES.tsv` the source of each file and
+`MANIFEST.tsv` the size and SHA-256 of every file.
+
+The tables in `data/` can be rebuilt from the archive with `scripts/analysis/replay_paper.py`. Of the 33 tables, 19 are
+rebuilt byte for byte. The others depend on conversions whose source terms do not allow redistribution, or on call
+records kept outside the archive (cost accounting, first-attempt usage), and are provided as computed.
+
+## Licenses
+
+The code is released under the MIT License. Each converted benchmark keeps the license of its source, given in the
+`License` column of `benchmarks/protocol.csv` and in `LICENCES.tsv` of the data archive. Sources whose terms do not
+allow redistribution of derived files (11 benchmarks) are provided as the card, the scorer and a script that rebuilds
+the conversion from the source; `REBUILD.tsv` of the data archive lists the source files with their URLs and SHA-256,
+the command and the package versions. Each rebuild reproduces the records of the paper byte for byte.
 
 ## Citation
 
+If you use RawSci-Bench, please cite the archive (`CITATION.cff`):
+
 ```bibtex
-@misc{ying2026rawscibench,
-  title  = {RawSci-Bench: General-purpose language models predict from raw scientific records},
-  author = {Ying, Kejun Albert},
-  year   = {2026},
-  url    = {https://github.com/albert-ying/RawSci-Bench}
+@misc{rawscibench2026,
+  title     = {{RawSci-Bench}},
+  author    = {Liu, Hanna and Ma, Carl and Mo, Kelvin and He, Zihuai and Lyu, Luna and de Lima Camillo, Lucas Paulo
+               and Edelson, Jacob and Wang, Tianze and Guo, Minghao and Cong, Le and Sun, Eric D.
+               and Ruohola-Baker, Hannele and Gladyshev, Vadim N. and Zou, James and Wyss-Coray, Tony and Ying, Kejun},
+  year      = {2026},
+  publisher = {Zenodo},
+  version   = {2026.12},
+  doi       = {«ZENODO_DOI»}
 }
 ```
-
-## License
-
-MIT License. Individual source scientific datasets retain their original licenses as documented in each task's `card.json` and `source-manifest.json`.

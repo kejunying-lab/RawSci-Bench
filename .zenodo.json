@@ -1,0 +1,85 @@
+{
+  "title": "RawSci-Bench code",
+  "description": "Code of RawSci-Bench, a benchmark that gives general-purpose language models the test records, questions, answer keys and metrics of 61 published benchmarks of specialist scientific models. The archive holds the conversion and scoring tool (rawbench), a program that runs, scores and reports any new model, the run scripts, and the analysis and figure code of the accompanying manuscript.",
+  "creators": [
+    {
+      "name": "Liu, Hanna",
+      "affiliation": "Massachusetts General Hospital"
+    },
+    {
+      "name": "Ma, Carl",
+      "affiliation": "Stanford University"
+    },
+    {
+      "name": "Mo, Kelvin",
+      "affiliation": "Harvard Medical School"
+    },
+    {
+      "name": "He, Zihuai",
+      "affiliation": "Stanford University School of Medicine"
+    },
+    {
+      "name": "Lyu, Luna",
+      "affiliation": "Stanford University"
+    },
+    {
+      "name": "de Lima Camillo, Lucas Paulo",
+      "affiliation": "University of Cambridge"
+    },
+    {
+      "name": "Edelson, Jacob",
+      "affiliation": "University of Washington"
+    },
+    {
+      "name": "Wang, Tianze",
+      "affiliation": "University of Washington"
+    },
+    {
+      "name": "Guo, Minghao",
+      "affiliation": "Massachusetts Institute of Technology"
+    },
+    {
+      "name": "Cong, Le",
+      "affiliation": "Stanford University School of Medicine"
+    },
+    {
+      "name": "Sun, Eric D.",
+      "affiliation": "Massachusetts Institute of Technology"
+    },
+    {
+      "name": "Ruohola-Baker, Hannele",
+      "affiliation": "University of Washington"
+    },
+    {
+      "name": "Gladyshev, Vadim N.",
+      "affiliation": "Brigham and Women's Hospital and Harvard Medical School"
+    },
+    {
+      "name": "Zou, James",
+      "affiliation": "Stanford University"
+    },
+    {
+      "name": "Wyss-Coray, Tony",
+      "affiliation": "Stanford University School of Medicine"
+    },
+    {
+      "name": "Ying, Kejun",
+      "affiliation": "Stanford University School of Medicine"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "benchmark",
+    "language models",
+    "scientific data",
+    "specialist models"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/albert-ying/RawSci-Bench",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "upload_type": "software"
+}
