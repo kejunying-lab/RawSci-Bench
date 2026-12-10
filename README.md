@@ -2,7 +2,7 @@
 
 **Benchmarking general-purpose frontier language models against domain-trained specialists on pure raw scientific records, with zero tools and zero fine-tuning.**
 
-[**Paper (PDF)**](https://albert-ying.github.io/RawSci-Bench/RawSci-Bench_paper.pdf) · [**Interactive Explorer**](https://albert-ying.github.io/RawSci-Bench/) · [**Companion Essay**](https://kejunying.com/blog/general-models-raw-scientific-data/)
+[**Paper (PDF)**](https://kejunying-lab.github.io/RawSci-Bench/RawSci-Bench_paper.pdf) · [**Interactive Explorer**](https://kejunying-lab.github.io/RawSci-Bench/) · [**Companion Essay**](https://kejunying.com/blog/general-models-raw-scientific-data/)
 
 ![RawSci-Bench interactive hero showcase](assets/hero.png)
 
@@ -14,7 +14,7 @@ Every run executes as a single-turn pure LLM call inside an isolated empty direc
 
 ### Key findings
 
-Numbers follow the paper, *A benchmark of general language models on raw scientific records* ([PDF](https://albert-ying.github.io/RawSci-Bench/RawSci-Bench_paper.pdf)). 54 benchmarks plus 2 post-cutoff controls, 7 frontier models, 24,020 scored answers.
+Numbers follow the paper, *A benchmark of general language models on raw scientific records* ([PDF](https://kejunying-lab.github.io/RawSci-Bench/RawSci-Bench_paper.pdf)). 54 benchmarks plus 2 post-cutoff controls, 7 frontier models, 24,020 scored answers.
 
 - **Coverage:** Claude Fable 5.2, Claude Opus 5.5, GPT-6.2 Sol and GPT-6.2 Astra completed all 54 benchmarks plus both post-cutoff controls. Gemini 4 Neon, Gemini 4 Hydrogen and Gemini 3.8 Flash completed the 45 text benchmarks plus both controls; their text-only client cannot take the 9 image benchmarks.
 - **Ranked among published specialists:** each model score is placed among 1,667 published specialist scores verified at their sources (`data/published_specialists.csv`), on the 48 benchmarks whose specialists were scored on the same split with the same metric. The best of the seven models equals or beats **every published specialist on 14 of 48**, **at least half on 20**, at least one on 34, and none on 14. In all it equals or beats 903 of the 1,667 scores. Six benchmarks (influenza forecasting, brain tumour MRI, ABIDE fMRI, Bonn EEG, Nine-Species MS/MS, BigEarthNet land cover) have published specialists evaluated under another protocol and are not ranked (`data/benchmark_protocol.csv`).
@@ -91,7 +91,7 @@ Every score table behind the website and figures lives in `data/` (`tests.csv`, 
   title  = {RawSci-Bench: General-purpose language models predict from raw scientific records},
   author = {Ying, Kejun Albert},
   year   = {2026},
-  url    = {https://github.com/albert-ying/RawSci-Bench}
+  url    = {https://github.com/kejunying-lab/RawSci-Bench}
 }
 ```
 
