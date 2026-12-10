@@ -5,7 +5,7 @@ on: sequences, chemical strings, spectra and peak lists, tables, waveforms and i
 the test split, question, answer key and metric of a published benchmark, so that a language model can be placed among
 the specialist models evaluated on the same test data.
 
-[Explorer](https://albert-ying.github.io/RawSci-Bench/) · [Data and model answers](«ZENODO_DATA_URL») ·
+[Explorer](https://kejunying-lab.github.io/RawSci-Bench/) · [Data and model answers](«ZENODO_DATA_URL») ·
 [Code archive](«ZENODO_CODE_URL»)
 
 ## Protocol

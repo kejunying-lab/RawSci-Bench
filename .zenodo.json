@@ -76,7 +76,7 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "https://github.com/albert-ying/RawSci-Bench",
+      "identifier": "https://github.com/kejunying-lab/RawSci-Bench",
       "relation": "isSupplementTo",
       "scheme": "url"
     }
