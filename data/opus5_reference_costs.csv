@@ -19,7 +19,7 @@ matbench-bulk-modulus,True,completed,completed runs of the suite,40,0,0,1.058585
 matbench-discovery-stability,True,completed,completed runs of the suite,40,0,0,3.420225,0.0566875,25.748928499999998,1810.5,0,0,0.0,0.0
 w5-protein-proteinshake,True,completed,completed runs of the suite,40,0,0,3.57477,0.07199,8.434785999999999,505.5,0,0,0.0,0.0
 w6-nmrarena,True,failed,incomplete runs,38,2,38,73.08777,0.7774075,371.1230135,30583.5,17,17,109.826315,109.826315
-w3-massspecgym,True,running,incomplete runs,10,0,2,24.246975,1.884195,903.3119565,74640.0,53,18,150.669445,118.377945
+w3-massspecgym,True,failed,incomplete runs,22,2,14,61.66815,2.40308,1323.6889145,95378.0,71,36,268.700465,236.408965
 w8-nine-species-yeast,True,failed,incomplete runs,39,0,39,56.5871645,1.032625,595.979293,39479,4,4,26.2045555,26.2045555
 w6-rxnmapper-v2,True,completed,completed runs of the suite,40,0,40,2.73095,0.0551125,17.835395,1835.5,0,0,0.0,0.0
 w8-uspto-50k,True,completed,completed runs of the suite,40,0,40,0.90548,0.0196425,6.152046,450.5,0,0,0.0,0.0
@@ -56,4 +56,4 @@ w4-neon-prospective,False,completed,tests after training,40,0,40,5.036735,0.1247
 w7-protein-post-contacts,False,completed,tests after training,40,0,40,20.83397,0.371095,173.796073,14383.0,0,0,0.0,0.0
 all completed runs of the suite,,,completed runs of the suite,1972,1,1392,253.353105,0.03757,12.330117000000001,826.0,18,0,0.21239,0.0
 all tests after training,,,tests after training,80,0,80,25.870705,0.1421725,53.673736500000004,5199.5,0,0,0.0,0.0
-all incomplete runs,,,incomplete runs,87,2,79,153.9219095,1.11645,579.762569,44120,74,39,286.7003155,254.4088155
+all incomplete runs,,,incomplete runs,99,4,91,191.3430845,1.237345,649.5717,47945,92,57,404.7313355,372.4398355

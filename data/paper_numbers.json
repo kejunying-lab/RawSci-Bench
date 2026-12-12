@@ -2067,12 +2067,48 @@
  "round_supplement": {
   "extended_sample": {
    "scored_by_model": {
-    "gpt-6.2-sol": 56,
-    "gemini-4-neon": 14
+    "gpt-6.2-sol": 58,
+    "gpt-6.2-astra": 55,
+    "gemini-4-neon": 48,
+    "gemini-4-hydrogen": 45
    },
-   "errors": 2,
-   "standing_changes": 9,
-   "source_fingerprint": "4b848fdb47ee39da0b1ced8dd00a583f1593bfed7fa026133d799cc589942cfd"
+   "errors": 0,
+   "standing_changes": 39,
+   "source_fingerprint": "42cf4b0f96c52de3bf33c3b830ec9e24caa4748374c4fc8e3ffd0d61329ab9ba",
+   "shared_benchmarks": 44,
+   "shared_extended_units_per_model": 19396,
+   "shared_standing_by_model": {
+    "gpt-6.2-sol": {
+     "benchmarks_with_list": 43,
+     "changed": 4,
+     "changed_fraction": 0.09302325581395349,
+     "higher": 2,
+     "lower": 2
+    },
+    "gpt-6.2-astra": {
+     "benchmarks_with_list": 43,
+     "changed": 8,
+     "changed_fraction": 0.18604651162790697,
+     "higher": 5,
+     "lower": 3
+    },
+    "gemini-4-neon": {
+     "benchmarks_with_list": 43,
+     "changed": 13,
+     "changed_fraction": 0.3023255813953488,
+     "higher": 8,
+     "lower": 5
+    },
+    "gemini-4-hydrogen": {
+     "benchmarks_with_list": 43,
+     "changed": 14,
+     "changed_fraction": 0.32558139534883723,
+     "higher": 8,
+     "lower": 6
+    }
+   },
+   "shared_original_units_per_model": 1760,
+   "integrated_csv_sha256": "91d5149cfb22384ddd2d62bf645363d282760e61a32b4bc00ba39b477141ea68"
   },
   "effort": {
    "planned": 24,

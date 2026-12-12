@@ -107,6 +107,7 @@ examples,gpt-6.2-sol,genomic-benchmarks-mouse-enhancers,0.125,-0.075000000000000
 examples,gpt-6.2-sol,matbench-discovery-stability,0.019607843137254943,-0.2091503267973856,0.32348484848484704,40,no difference,
 examples,gpt-6.2-sol,w3-bh-hte-ood,-0.01171875,-0.1147063873626374,0.10268542199488498,40,no difference,
 examples,gpt-6.2-sol,w3-massspecgym,0.075,0.0,0.15,40,no difference,
+examples,gemini-4-neon,care-enzyme-class,0.050000000000000044,-0.04999999999999993,0.15000000000000002,40,no difference,
 examples,gemini-4-neon,chemllmbench-iupac,0.07500000000000001,-0.025000000000000022,0.19999999999999996,40,no difference,
 examples,gemini-4-neon,g3-w2-hint-phase-i,-0.01388888888888895,-0.08647117794486223,0.04671717171717171,40,no difference,
 examples,gemini-4-neon,genomic-benchmarks-mouse-enhancers,0.125,-0.025000000000000022,0.275,40,no difference,

@@ -15,6 +15,7 @@ uspto_mit_canonical_vs_rand,w8-uspto-mit,Canonical patent SMILES vs randomized a
 uspto_mit_canonical_vs_rand,w8-uspto-mit,Canonical patent SMILES vs randomized atom-order + shuffled-component SMILES,gemini-4-neon,Top-1 exact canonical SMILES accuracy,higher,0.95,0.975,0.025,0.0,0.0756,no difference
 pancreas_matched,w6-scgpt-hpancreas-allgenes,All expressed genes with their measured values versus matched replacement values,claude-fable-5-2,Accuracy,higher,0.0,1.0,1.0,1.0,1.0,better
 pancreas_matched,w6-scgpt-hpancreas-allgenes,All expressed genes with their measured values versus matched replacement values,claude-opus-5-5,Accuracy,higher,0.0,0.95,0.95,0.875,1.0,better
+pancreas_matched,w6-scgpt-hpancreas-allgenes,All expressed genes with their measured values versus matched replacement values,gpt-6.2-sol,Accuracy,higher,0.0,1.0,1.0,1.0,1.0,better
 pancreas_matched,w6-scgpt-hpancreas-allgenes,All expressed genes with their measured values versus matched replacement values,gpt-6.2-astra,Accuracy,higher,0.0,1.0,1.0,1.0,1.0,better
 pancreas_matched,w6-scgpt-hpancreas-allgenes,All expressed genes with their measured values versus matched replacement values,gemini-4-neon,Accuracy,higher,0.0,1.0,1.0,1.0,1.0,better
 pancreas_matched,w6-scgpt-hpancreas-allgenes,All expressed genes with their measured values versus matched replacement values,gemini-4-hydrogen,Accuracy,higher,0.0,1.0,1.0,1.0,1.0,better
