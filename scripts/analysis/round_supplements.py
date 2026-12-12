@@ -178,28 +178,6 @@ def add_original_intervals(output=ROUND):
         os.environ["RAWBENCH_WORK"] = previous_work
 
 
-def effort():
-    directory = PROBES / "effort"
-    manifest = read(directory / "manifest.json")
-    counts = Counter()
-    declined = Counter()
-    both = 0
-    for test, entry in manifest["benchmarks"].items():
-        complete = []
-        for level in manifest["levels"]:
-            path = directory / test / f"claude-fable-5-2@{level}" / "run.json"
-            if path.is_file() and read(path)["state"] == "completed":
-                complete.append(level)
-            attempts = path.with_name("predictions.jsonl.checkpoint.sqlite3")
-            if attempts.is_file():
-                declined[level] += sum(did_stop(row) for row in first_attempts(attempts).values())
-        counts.update(complete)
-        both += len(complete) == len(manifest["levels"])
-    return {"planned": len(manifest["benchmarks"]), "complete_both": both,
-            "complete_by_level": {level: counts[level] for level in manifest["levels"]},
-            "declined_first_attempts": dict(declined)}
-
-
 def probe_tables():
     sys.path.insert(0, str(Path(os.environ.get("RAWSCI_CODE", ROOT / "scripts")) / "reviewer_probes_2026-11-30"))
     import completion_probe
@@ -403,7 +381,6 @@ def stopped_attempts(tests):
     }
     archives["before first-attempt restoration"] = (ROUND.parent / "record_declined_backup").glob(
         "*/claude-*/predictions.jsonl.checkpoint.sqlite3")
-    archives["effort"] = (PROBES / "effort").glob("*/claude-*/predictions.jsonl.checkpoint.sqlite3")
     archives["completion"] = (PROBES / "completion").glob("*/claude-*/predictions.jsonl.checkpoint.sqlite3")
     archives["identifier"] = (PROBES / "identifier/runs/full").glob("*/claude-*/predictions.jsonl.checkpoint.sqlite3")
     for root, paths in archives.items():
@@ -468,7 +445,7 @@ def main(mode="all"):
         save(ROUND / "probe_summary.json", {"completion": completion, "identifier": identifier})
         if mode == "probes":
             return
-    numbers = {"extended_sample": read(summary_path), "effort": effort(),
+    numbers = {"extended_sample": read(summary_path),
                **read(ROUND / "probe_summary.json"), "recall_cues": recall(), "untested_runs": missing_runs(tests, standard),
                "first_request_stops_with_later_answer": stopped_attempts(tests), "water_temperature_climatology": climatology(),
                "matched_replacement_controls": matched_controls(), "nowcast_matched_specialist": paired_nowcast()}

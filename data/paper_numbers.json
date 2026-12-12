@@ -85,9 +85,9 @@
  "answers_by_condition_all_models": {
   "record": 20798,
   "record removed": 6904,
-  "record with 8 examples": 800
+  "record with 8 examples": 840
  },
- "answers_all": 28502,
+ "answers_all": 28542,
  "above_baseline": {
   "claude-fable-5-2": {
    "above": 47,
@@ -1173,6 +1173,20 @@
    "control": "pancreas_matched",
    "test": "w6-scgpt-hpancreas-allgenes",
    "description": "All expressed genes with their measured values versus matched replacement values",
+   "model": "gpt-6.2-sol",
+   "metric": "Accuracy",
+   "direction": "higher",
+   "control_score": 0.0,
+   "full_score": 1.0,
+   "full_minus_control_better_pos": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "verdict": "better"
+  },
+  {
+   "control": "pancreas_matched",
+   "test": "w6-scgpt-hpancreas-allgenes",
+   "description": "All expressed genes with their measured values versus matched replacement values",
    "model": "gpt-6.2-astra",
    "metric": "Accuracy",
    "direction": "higher",
@@ -2051,17 +2065,17 @@
    "in_suite": null,
    "state": null,
    "group": "incomplete runs",
-   "calls": 87,
-   "declined": 2,
-   "calls_with_recorded_cache_split": 79,
-   "total_cost_usd": 153.9219095,
-   "median_cost_usd": 1.11645,
-   "median_seconds": 579.762569,
-   "median_output_tokens": 44120.0,
-   "failed_attempts": 74,
-   "failed_attempts_output_limit": 39,
-   "failed_attempt_cost_usd": 286.7003155,
-   "output_limit_attempt_cost_usd": 254.4088155
+   "calls": 99,
+   "declined": 4,
+   "calls_with_recorded_cache_split": 91,
+   "total_cost_usd": 191.3430845,
+   "median_cost_usd": 1.237345,
+   "median_seconds": 649.5717,
+   "median_output_tokens": 47945.0,
+   "failed_attempts": 92,
+   "failed_attempts_output_limit": 57,
+   "failed_attempt_cost_usd": 404.7313355,
+   "output_limit_attempt_cost_usd": 372.4398355
   }
  ],
  "round_supplement": {
@@ -2109,15 +2123,6 @@
    },
    "shared_original_units_per_model": 1760,
    "integrated_csv_sha256": "91d5149cfb22384ddd2d62bf645363d282760e61a32b4bc00ba39b477141ea68"
-  },
-  "effort": {
-   "planned": 24,
-   "complete_both": 6,
-   "complete_by_level": {
-    "low": 8,
-    "max": 6
-   },
-   "declined_first_attempts": {}
   },
   "completion": {
    "complete_arms": 72,

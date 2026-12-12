@@ -423,7 +423,8 @@ def main() -> None:
 
     supplement = ROUND / "supplement_numbers.json"
     if supplement.is_file():
-        N["round_supplement"] = json.loads(supplement.read_text())
+        N["round_supplement"] = {key: value for key, value in json.loads(supplement.read_text()).items()
+                                 if key != "effort"}
     if out.resolve() == rc.DATA.resolve():
         runpy.run_path(str(HERE / "list_sensitivity_2026-12-03/build.py"), run_name="__main__")
         N["standing_sensitivity"] = json.loads(pd.read_csv(out / "standing_sensitivity.csv").to_json(orient="records"))
