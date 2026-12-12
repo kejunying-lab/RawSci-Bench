@@ -2332,10 +2332,8 @@
    "window_days_either_side": 7
   },
   "matched_replacement_controls": {
-   "paired_rows": 11,
-   "incomplete_control_runs": [
-    "./workers/round_2026-12-03/w3/controls/w6-scgpt-hpancreas-allgenes-matched/runs/gpt-6.2-sol"
-   ]
+   "paired_rows": 12,
+   "incomplete_control_runs": []
   },
   "nowcast_matched_specialist": {
    "pairs": 6,
