@@ -164,8 +164,8 @@
  },
  "untested_runs": {
   "gemini-3.8-flash": 17,
-  "gemini-4-neon": 10,
-  "gemini-4-hydrogen": 10
+  "gemini-4-neon": 1,
+  "gemini-4-hydrogen": 1
  },
  "first_request_stops_with_later_answer": [
   {
@@ -256,11 +256,11 @@
   "incomplete_control_runs": []
  },
  "nowcast_matched_specialist": {
-  "pairs": 6,
+  "pairs": 7,
   "published_wis": 256.1101674082833,
   "sample_wis": 338.63732142857145,
   "verdicts": {
-   "better": 4,
+   "better": 5,
    "no difference": 2
   }
  }

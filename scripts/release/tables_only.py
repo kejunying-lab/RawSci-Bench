@@ -57,6 +57,9 @@ def main():
         shutil.copytree(ROOT / dirname, work / dirname)
     for dirname in ("experiment", "catalogue"):
         (work / dirname).symlink_to(ROOT / dirname, target_is_directory=True)
+    specialists = work / "benchmarks/specialists"
+    specialists.parent.mkdir()
+    specialists.symlink_to(CODE.parent / "benchmarks/specialists", target_is_directory=True)
     (work / "matplotlib").mkdir()
     env = dict(os.environ, RAWSCI_ROOT=str(work), RAWSCI_CODE=str(CODE),
                RAWSCI_SITE_CODE=str(CODE.parent / "site/build_site.py"),

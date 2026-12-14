@@ -226,7 +226,11 @@ def required_views(test, model):
 
 
 def retired_flash_benchmarks():
-    return {test for test in PENDING if untested_reason(test, "gemini-3.8-flash")}
+    results = EXPERIMENT / "results.json"
+    scored = json.loads(results.read_text())["tests"] if results.is_file() else {}
+    return {test for test in PENDING
+            if "gemini-3.8-flash" not in scored.get(test, {}).get("zero", {})
+            and untested_reason(test, "gemini-3.8-flash")}
 
 
 def run_gaps(frozen=FROZEN):
