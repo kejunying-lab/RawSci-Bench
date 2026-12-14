@@ -16,7 +16,7 @@ from collections import Counter, defaultdict
 from contextlib import closing
 from pathlib import Path
 
-from paper_suite import CASMI, EXPERIMENT, FROZEN, FRONTIER, NOWCAST, REPLACEMENTS, ROOT, ROUND, SPECIALISTS, W9, untested_reason
+from paper_suite import CASMI, EXPERIMENT, FROZEN, FRONTIER, NOWCAST, PRIOR_FRONTIER, REPLACEMENTS, ROOT, ROUND, SPECIALISTS, W9, untested_reason
 from replay_paper import load_tool, read, save
 
 DATA = ROOT / "data"
@@ -300,7 +300,7 @@ def matched_controls():
         assert first["units"] == replacement["units"], test
         card, units = first["card"], first["units"]
         keys = pair.rb.stored_keys(card, units)
-        for model in FRONTIER:
+        for model in PRIOR_FRONTIER:
             if untested_reason(test, model):
                 continue
             a = pair.answers(replacement, control / "runs" / model, "record")

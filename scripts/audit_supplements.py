@@ -18,7 +18,11 @@ OUT = Path(os.environ.get("RAWSCI_ROOT", Path(__file__).resolve().parents[2])) /
 OUT.mkdir(exist_ok=True)
 MANIFEST = json.loads((EXP / "kept_v2_manifest.json").read_text())
 MAIN_36 = MANIFEST.get("main_51") or MANIFEST["main_36"]
-NEWEST = ["claude-opus-5-5", "claude-fable-5-2", "gpt-6.2-sol", "gpt-6.2-astra", "gemini-4-neon", "gemini-4-hydrogen", "gemini-3.8-flash"]
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent / "analysis"))
+from paper_suite import ASTRA, PRIOR_FRONTIER, untested_reason
+NEWEST = ["claude-opus-5-5", "claude-fable-5-2", "gpt-6.2-sol", "gpt-6.2-astra", "gemini-4-neon", "gemini-4-hydrogen", "gemini-3.8-flash"] + [ASTRA]
+
 IMAGES = {
     "w3-geo-bench-bigearthnet", "w8-geobench-eurosat-rgb", "w8-galaxy10-decals",
     "w3-pathmnist", "w8-isic2018-task3", "w9-medmnist-blood", "w9-medmnist-pneumonia", "w9-medmnist-organa",
@@ -116,7 +120,7 @@ def client_budgets():
         out_toks, reas_toks, total_in_toks, cached_toks, secs, vis_chars = [], [], [], [], [], []
         n_calls = 0
         for cid in MAIN_36:
-            if cid == "w6-bend" and model.startswith("gemini-"):
+            if untested_reason(cid, model):
                 continue
             pf = EXP / "conversions" / cid / "runs" / model / "predictions.jsonl"
             if not pf.is_file():
@@ -208,6 +212,8 @@ def common_summary():
     rows = []
     rows += summarize("main_suite", main_res)
     rows += summarize("text_benchmarks", common33)
+    shared = {cid: t for cid, t in main_res.items() if set(NEWEST) <= t["zero"].keys()}
+    rows += summarize("all_eight_models", shared)
     rows += summarize("domain_trained_specialists", domain_only)
     rows += summarize("all_converted_benchmarks", pooled_res)
     write_csv("common_summary.csv", rows)
@@ -238,6 +244,8 @@ def paired_specialist():
         keys = rb.stored_keys(card, units)
         spec_sample = rb.measured_bar(folder, card, units, keys, spec_ans)
         for m in NEWEST:
+            if untested_reason(cid, m):
+                continue
             ans = cp.answers(conv, folder / "runs" / m, "record")
             if ans is None:
                 continue
@@ -280,7 +288,7 @@ def channel_controls():
         full_conv = cp.load(full_dir)
         ctl_conv = cp.load(ctl_dir)
         ctl_by_sid = {str(v["source_id"]): u for u, v in ctl_conv["units"].items()}
-        for m in NEWEST:
+        for m in PRIOR_FRONTIER:
             a_raw = cp.answers(ctl_conv, ctl_dir / "runs" / m, "record")
             b = cp.answers(full_conv, full_dir / "runs" / m, "record")
             if a_raw is None or b is None:
@@ -416,10 +424,12 @@ def specialist_spectrum():
 
 
 if __name__ == "__main__":
-    strong_baselines()
+    if not os.environ.get('RAWSCI_FRONTIER_ONLY'):
+        strong_baselines()
     client_budgets()
     dropped_sensitivity()
     common_summary()
     paired_specialist()
-    channel_controls()
+    if not os.environ.get('RAWSCI_FRONTIER_ONLY'):
+        channel_controls()
     specialist_spectrum()

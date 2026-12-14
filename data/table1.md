@@ -8,13 +8,13 @@
 | GEO-Bench land cover classification [21] | Earth, space and physical systems | geoscience | infer | Global micro-averaged multilabel F1 | 0 | TerraMind ViT Large (fine-tuned) [22, 23] 0.74 | Claude Opus 5.5 0.51 |
 | Stargazer Easy radial velocity inference [25] | Earth, space and physical systems | astronomy | infer | Stargazer pass rate | 0 | Classical Pipeline 0.95 | Gemini 4 Neon 0.2 |
 | Galaxy morphology from optical imagery | Earth, space and physical systems | astronomy | infer | Accuracy | 0.15 | Zoobot-pretrained ConvNeXt Base with full fine-tuning and seed 42 0.897 | GPT-6.2 Sol 0.65 |
-| Land cover from Sentinel-2 RGB imagery | Earth, space and physical systems | geoscience | infer | Accuracy | 0.1 | DINOv3 Web 7B with RGB task readout 0.97 | GPT-6.2 Sol 0.55 |
+| Land cover from Sentinel-2 RGB imagery | Earth, space and physical systems | geoscience | infer | Accuracy | 0.1 | DINOv3 Web 7B with RGB task readout 0.97 | Gemini 4 Neon 0.875 |
 | HINT phase I trial outcomes [26] | Health records and society | trial | intervene | AUROC | 0.5 | SPOT [27] 0.66 | Gemini 4 Neon 0.867 |
 | Six-year forecasts for annual time series [28] | Health records and society | time series | forecast | MASE (lower is better) | 10 | TimesFM-FT [29] 3.28 | Claude Opus 5.5 2.37 |
 | Probabilistic forecasts of weekly influenza admissions | Health records and society | epidemiology | forecast | Relative weighted interval score on log-transformed admissions (lower is better) | 1 | Google_SAI-FluEns 0.56 | Gemini 4 Neon 0.569 |
 | Phase I clinical trial duration | Health records and society | trial | forecast | Mean absolute error in years (lower is better) | 1.29 | TrialBench multimodal model 0.833 | Gemini 4 Neon 0.425 |
 | In-hospital mortality from the first 48 hours of ICU observations | Health records and society | ehr | forecast | Event 1 minimum of sensitivity and positive predictive value | 0 | Johnson et al. Bayesian ensemble 0.535 | Claude Opus 5.5 0.5 |
-| Pediatric chest X-ray pneumonia detection | Signals and images | med image | infer | AUROC | 0.5 | ResNet-50 (28x28), run 1 0.949 | GPT-6.2 Sol 0.807 |
+| Pediatric chest X-ray pneumonia detection | Signals and images | med image | infer | AUROC | 0.5 | ResNet-50 (28x28), run 1 0.949 | Gemini 4 Neon 0.877 |
 | Ames mutagenicity from molecular structure | Molecules and materials | small molecule | infer | AUROC | 0.5 | ZairaChem 0.871 | Gemini 4 Neon 0.888 |
 | Cardiac hERG channel blockade | Molecules and materials | small molecule | infer | AUROC | 0.5 | MapLight + GNN 0.88 | Gemini 4 Neon 0.873 |
 | ChemLLMBench molecular naming [10] | Molecules and materials | small molecule | infer | Accuracy | 0 | STOUT 0.55 | Gemini 4 Neon 0.425 |
@@ -53,11 +53,11 @@
 | Protein substitution fitness from sequence | Sequences | protein seq | intervene | Mean within-domain Spearman's ρ | 0.0987 | VenusREM 0.481 | Gemini 4 Neon 0.409 |
 | Clinical variant pathogenicity from sequence | Sequences | protein seq | intervene | AUROC | 0.5 | PoET (200M) 0.92 | Gemini 4 Neon 0.889 |
 | Brain tumor diagnosis from T1-CE MRI | Signals and images | med image | infer | Accuracy | 0.465 | GoogLeNet transfer (Deepak & Ameer) 0.971 | Claude Opus 5.5 0.925 |
-| PathMNIST tissue classification [42] | Signals and images | med image | infer | Macro one-vs-rest ROC AUC | 0.5 | ResNet-50 (28-to-224 resize), run 1 0.993 | GPT-6.2 Sol 0.79 |
+| PathMNIST tissue classification [42] | Signals and images | med image | infer | Macro one-vs-rest ROC AUC | 0.5 | ResNet-50 (28-to-224 resize), run 1 0.993 | Gemini 4 Neon 0.856 |
 | Sleep staging from EEG | Signals and images | neural | infer | Epoch accuracy | 0.425 | LGFNet 0.897 | Gemini 4 Neon 0.575 |
 | ECG diagnostic superclass classification | Signals and images | physio signal | infer | Macro AUROC | 0.5 | RA-ASFL 0.943 | Gemini 4 Neon 0.865 |
 | Four-class motor imagery from scalp EEG | Signals and images | neural | infer | Accuracy | 0.304 | DMB-EDN 0.964 | Claude Opus 5.5 0.44 |
-| Dermoscopy lesion diagnosis | Signals and images | med image | infer | Balanced multiclass accuracy | 0.143 | Sun et al. embedding ensemble 0.895 | Claude Opus 5.5 0.724 |
+| Dermoscopy lesion diagnosis | Signals and images | med image | infer | Balanced multiclass accuracy | 0.143 | Sun et al. embedding ensemble 0.895 | Gemini 4 Neon 0.729 |
 | Human activity from smartphone inertial signals | Signals and images | physio signal | infer | Accuracy | 0.175 | Light-PTNet 0.98 | Gemini 4 Neon 0.725 |
 | Abdominal CT organ classification (OrganAMNIST) | Signals and images | med image | infer | Accuracy | 0.175 | ResNet-50 (28x28), run 1 0.934 | GPT-6.2 Sol 0.375 |
 | ProteinShake enzyme class from structure [14] | Molecules and materials | structure | infer | Accuracy | 0.55 | Protein Structure Transformer (PST) [43] 0.883 | Claude Opus 5.5 0.9 |

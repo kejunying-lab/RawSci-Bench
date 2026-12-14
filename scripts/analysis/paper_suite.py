@@ -11,6 +11,8 @@ FROZEN = Path(os.environ.get("RAWSCI_EXPERIMENT", Path(os.environ.get("RAWSCI_RO
 W1 = ROOT / "workers/round_2026-12-03/w1"
 W9 = W1.with_name("w9")
 ROUND = W1.with_name("w11")
+W13 = ROUND.parent.parent / "round_2026-12-14_astra63/w13"
+ARTIFACTS = Path(os.environ.get("RAWSCI_ARTIFACTS", ROUND))
 EXPERIMENT = Path(os.environ.get("RAWSCI_EXPERIMENT", FROZEN))
 SPECIALISTS = ROOT / "workers/nature-2026-11-27/specialist-lists/output"
 SENSITIVITY_ONLY = ("ecg200", "w8-ogbg-molhiv")
@@ -41,8 +43,17 @@ GROUP_B = (
 CASMI = "w8-casmi-2016-cat1-resumed"
 NOWCAST = REPLACEMENTS["g4-german-covid-nowcast"]
 PENDING = (*REPLACEMENTS.values(), *GROUP_B, CASMI)
-FRONTIER = ("claude-fable-5-2", "claude-opus-5-5", "gpt-6.2-astra", "gpt-6.2-sol",
-            "gemini-4-neon", "gemini-4-hydrogen", "gemini-3.8-flash")
+ASTRA = "gpt-6.3-astra"
+PRIOR_FRONTIER = ("claude-fable-5-2", "claude-opus-5-5", "gpt-6.2-astra", "gpt-6.2-sol",
+                  "gemini-4-neon", "gemini-4-hydrogen", "gemini-3.8-flash")
+FRONTIER = (*PRIOR_FRONTIER, ASTRA)
+IMAGE_GEMINI = ("gemini-4-neon", "gemini-4-hydrogen")
+IMAGE_TESTS = (
+    "w9-medmnist-blood", "w9-medmnist-pneumonia", "w9-medmnist-organa", "w3-pathmnist",
+    "w10-brain-tumor-mri", "w8-isic2018-task3", "w8-geobench-eurosat-rgb",
+    "w3-geo-bench-bigearthnet", "w8-galaxy10-decals",
+)
+AFTER_TRAINING = ("w4-neon-prospective", "w7-protein-post-contacts")
 MELTOME = "w8-flip-meltome-mixed"
 TRUTH = ROOT / "workers/cell_2026-12-03/ground_truth.csv"
 TRUTH_FIELDS = ("truth_kind", "truth_facts", "truth_quote", "truth_url")
@@ -74,6 +85,8 @@ LIST_UPDATES = (*COMPARATOR_UPDATES, "matbench-bulk-modulus", "w8-galaxy10-decal
 def configure_common(common):
     """Provide new display metadata to analysis tools without editing figure code."""
     constants = common._site_constants()
+    common.FRONTIER = list(FRONTIER)
+    common.MODEL_LABEL[ASTRA] = "GPT-6.3 Astra"
     for test, (name, regime) in ADDED_LABELS.items():
         common.NAMES[test] = name
         constants["TASK_REGIME"][test] = regime
@@ -91,16 +104,20 @@ def archived_record_run(test, model, frozen=FROZEN):
     run = folder / "runs" / model
     result = dict(run_path=str(run), state="absent", ended_utc="", sampled_units="",
                   record_responses=0, prompts_sha256="", matching_peers="",
-                  prompt_mismatches="", eligible=False, missing_path="")
+                  prompt_mismatches="", eligible=False, missing_path="",
+                  predictions_sha256="", client="", client_version="", prompt_transport="")
     try:
         sampled = set(json.loads((folder / "grading.json").read_text())["units"])
         result["sampled_units"] = len(sampled)
         meta = json.loads((run / "run.json").read_text())
         result.update(state=meta["state"], ended_utc=meta.get("ended_utc"),
-                      prompts_sha256=meta["prompts_sha256"])
+                      **{key: meta.get(key, "") for key in (
+                          "prompts_sha256", "predictions_sha256", "client",
+                          "client_version", "prompt_transport")})
         raw = (run / "predictions.jsonl").read_bytes()
         records = [r for r in json_lines(raw) if r["view"] == "record" and not r.get("error")
-                   and isinstance(r.get("prediction"), str) and r["prediction"].strip()]
+                   and isinstance(r.get("prediction"), str)
+                   and (r["prediction"].strip() or r.get("tool_use"))]
         hashes = {r["item_id"]: r["prompt_sha256"] for r in records}
         result["record_responses"] = len(sampled & hashes.keys())
         if meta["state"] != "completed":
@@ -114,8 +131,13 @@ def archived_record_run(test, model, frozen=FROZEN):
             mismatches.append("frozen prompt schedule")
         if hashlib.sha256(raw).hexdigest() != meta["predictions_sha256"]:
             mismatches.append("prediction file digest")
+        if hashlib.sha256((folder / "grading.json").read_bytes()).hexdigest() != meta["grading_sha256"]:
+            mismatches.append("grading file digest")
+        if test in IMAGE_TESTS and model in IMAGE_GEMINI and (
+                result["client"], result["prompt_transport"]) != ("agy", "acp"):
+            mismatches.append("agy ACP transport")
         peers = []
-        for peer in FRONTIER:
+        for peer in PRIOR_FRONTIER:
             if peer == model:
                 continue
             peer_run = folder / "runs" / peer
@@ -141,7 +163,37 @@ def archived_record_run(test, model, frozen=FROZEN):
     return result
 
 
+def added_run(test, model):
+    return model == ASTRA or (model in IMAGE_GEMINI and test in IMAGE_TESTS)
+
+
+@lru_cache
+def run_inventory(path):
+    return {(r["test"], r["model"]): r for r in json.loads(Path(path).read_text())}
+
+
+def record_run_status(test, model, frozen=FROZEN):
+    inventory = os.environ.get("RAWSCI_RUN_INVENTORY")
+    if inventory and frozen == FROZEN and added_run(test, model):
+        return run_inventory(inventory)[test, model]
+    return archived_record_run(test, model, frozen)
+
+
 def untested_reason(test, model, frozen=FROZEN):
+    if model == ASTRA:
+        path = frozen / "conversions" / test / "runs" / model / "run.json"
+        # Astra has no arm scheduled on the excluded conversions or controls.
+        inventory = os.environ.get("RAWSCI_RUN_INVENTORY")
+        if inventory and frozen == FROZEN and (test, model) not in run_inventory(inventory):
+            return "GPT-6.3 Astra was not scheduled on this benchmark."
+        if not inventory and not path.is_file():
+            return "No completed GPT-6.3 Astra record run."
+        archive = record_run_status(test, model, frozen)
+        if archive["eligible"]:
+            return ""
+        if archive["state"] == "completed":
+            return "The archived run does not meet sampled record coverage or prompt integrity requirements."
+        return "No completed GPT-6.3 Astra record run."
     reason = ""
     if model == "gemini-3.8-flash" and test in PENDING:
         reason = "Gemini 3.8 Flash was retired from the client before these runs."
@@ -154,8 +206,10 @@ def untested_reason(test, model, frozen=FROZEN):
         card = json.loads(path.read_text())
         if any(observation.get("kind") == "image" for observation in card.get("observations", ())):
             reason = "The Gemini client accepts text only."
+            if model == "gemini-3.8-flash":
+                return reason
     if reason:
-        archive = archived_record_run(test, model, frozen)
+        archive = record_run_status(test, model, frozen)
         if archive["eligible"]:
             return ""
         if archive["state"] == "completed":
@@ -164,6 +218,8 @@ def untested_reason(test, model, frozen=FROZEN):
 
 
 def required_views(test, model):
+    if model == ASTRA:
+        return ("record",)
     return ("record", "metadata") if test in REPLACEMENTS.values() or test == CASMI or (
         test in GROUP_B and model in {"claude-opus-5-5", "gpt-6.2-sol", "gemini-4-neon"}
     ) else ("record",)
@@ -176,7 +232,7 @@ def retired_flash_benchmarks():
 def run_gaps(frozen=FROZEN):
     gaps = {}
     for test in PENDING:
-        for model in FRONTIER:
+        for model in PRIOR_FRONTIER:
             if untested_reason(test, model, frozen):
                 continue
             run = frozen / "conversions" / test / "runs" / model

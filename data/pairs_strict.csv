@@ -282,3 +282,12 @@ record,gemini-4-neon,w9-proteingym-clinical,0.38888888888888884,0.26691729323308
 record,gemini-4-neon,w9-tdc-ames,0.38802083333333337,0.25780658143939394,0.48119122257053293,40,better,exp1
 record,gemini-4-neon,w9-tdc-herg,0.49999999999999994,0.27663476562499995,0.7133749999999998,40,better,exp1
 record,gemini-4-neon,w9-tdc-lipophilicity,0.628,0.34774374999999996,0.9050875,40,better,exp1
+record,gemini-4-neon,w9-medmnist-blood,0.2,0.0,0.39999999999999997,40,no difference,exp1
+record,gemini-4-neon,w9-medmnist-pneumonia,0.40399999999999997,0.23732447916666674,0.5442829883312019,40,better,exp1
+record,gemini-4-neon,w9-medmnist-organa,0.125,-0.05000000000000002,0.30000000000000004,40,no difference,exp1
+record,gemini-4-neon,w3-pathmnist,0.33538101309128154,,,40,n/a,exp1
+record,gemini-4-neon,w10-brain-tumor-mri,0.47500000000000003,0.25,0.6749999999999999,40,better,exp1
+record,gemini-4-neon,w8-isic2018-task3,0.5857142857142856,,,40,n/a,exp1
+record,gemini-4-neon,w8-geobench-eurosat-rgb,0.775,0.6000000000000001,0.9,40,better,exp1
+record,gemini-4-neon,w3-geo-bench-bigearthnet,0.2555541396141052,0.15307316780090333,0.3591394629329443,40,better,exp1
+record,gemini-4-neon,w8-galaxy10-decals,0.5,0.32500000000000007,0.65,40,better,exp1

@@ -10,7 +10,7 @@ import sys
 from pathlib import Path
 
 CODE = Path(__file__).resolve().parents[1]
-ROOT = Path(os.environ.get("RAWSCI_RELEASE", CODE.parent))
+ROOT = Path(os.environ.get("RAWSCI_RELEASE", CODE.parent)).resolve()
 STEPS = (
     ("core", ("analysis/build_tables.py",)),
     ("common_summary", ("@audit", "common_summary")),
@@ -32,7 +32,7 @@ STEPS = (
 
 
 def files(data):
-    return {p.name: p for p in sorted(data.iterdir()) if p.suffix in {".csv", ".json"}}
+    return {p.name: p for p in sorted(data.iterdir()) if p.suffix in {".csv", ".json", ".md"}}
 
 
 def local(path):
@@ -107,7 +107,7 @@ def main():
     sys.path.insert(0, str(CODE / "release"))
     from add_runs import scrub
 
-    for name in sorted(expected.keys() | {n for n in regenerated if n.endswith((".csv", ".json"))}):
+    for name in sorted(expected.keys() | {n for n in regenerated if n.endswith((".csv", ".json", ".md"))}):
         output = work / "regenerated" / name
         ref = expected.get(name)
         if not output.exists():

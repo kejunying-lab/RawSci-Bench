@@ -102,17 +102,32 @@ def main():
                       **{field: truth.get(cid, {}).get(field, "") for field in TRUTH_FIELDS}})
     write("tests.csv", tests)
 
+    image_pairs = EXP / "neon_image_record_removal.json"
+    image = json.loads(image_pairs.read_text()) if image_pairs.is_file() else None
+    neon_metadata = []
+    care_shot = []
     scores = []
     for cid, t in res.items():
         for kind in ("zero", "shots", "removed"):
             for model, m in t[kind].items():
-                scores.append({"test": cid, "condition": {"zero": "record", "shots": "record with 8 examples",
+                row = {"test": cid, "condition": {"zero": "record", "shots": "record with 8 examples",
                                                           "removed": "record removed"}[kind],
                                "model": model, "score": m["score"], "lo": m["lo"], "hi": m["hi"],
                                "exact_lo": m.get("exact_lo"), "exact_hi": m.get("exact_hi"),
                                "units": m["units"], "answered": m.get("answered"), "parsed": m.get("parsed"),
                                "unparseable": m["unparseable"], "rejected": m.get("rejected", 0), "position": m["position"], "skill": m["skill"],
-                               "above_floor": m["above_floor"]})
+                               "above_floor": m["above_floor"]}
+                if image and kind == "removed" and model == image["model"] and cid in image["tests"]:
+                    neon_metadata.append(row)
+                elif image and kind == "shots" and model == image["model"] and cid == "care-enzyme-class":
+                    care_shot.append(row)
+                else:
+                    scores.append(row)
+    if image:
+        order = {test: i for i, test in enumerate(image["tests"])}
+        retained = [row for row in scores if row["condition"] != "record"]
+        records = [row for row in scores if row["condition"] == "record"]
+        scores = retained + care_shot + records + sorted(neon_metadata, key=lambda row: order[row["test"]])
     write("scores.csv", scores)
 
     for kind, data in (("pairs_strict.csv", pairs), ("pairs_lenient.csv", lenient)):
@@ -123,6 +138,12 @@ def main():
                     rows.append({"comparison": comparison, "pair": name, "test": cid, "diff_better_positive": r["diff"],
                                  "lo": r["lo"], "hi": r["hi"], "units": r["units"], "verdict": r["verdict"],
                                  "removed_from": r.get("removed_from", "")})
+        if image:
+            for cid, pair in image["pairs"][kind].items():
+                rows.append({"comparison": "record", "pair": image["model"], "test": cid,
+                             "diff_better_positive": pair["diff"], "lo": pair["lo"], "hi": pair["hi"],
+                             "units": pair["units"], "verdict": pair["verdict"],
+                             "removed_from": pair["removed_from"]})
         write(kind, rows)
 
     rows = []

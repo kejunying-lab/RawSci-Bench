@@ -7,6 +7,7 @@ exp1/memprobe.py score (probes/m1_units.csv). Skill = (score - baseline) / (best
 Run analysis/build_tables.py first. Writes fig2.pdf, fig3.pdf, fig4.pdf and review PNGs here.
 """
 import csv
+import os
 from pathlib import Path
 
 import matplotlib.pyplot as plt
@@ -19,8 +20,7 @@ from nature_figure_utils import (retro_style, figsize_nature, trim_axes, set_dom
 
 HERE = Path(__file__).resolve().parent
 DATA = HERE.parent / "data"
-M1_UNITS = Path("/Users/A.Y/Documents/Manual Library/Dendron/.cache/raw-data-bench-2026-11-22/"
-                "rawbench-work/exp1/probes/m1_units.csv")
+M1_UNITS = Path(os.environ.get("RAWSCI_EXPERIMENT", HERE.parent / "experiment/exp1")) / "probes/m1_units.csv"
 NAMES = {"care-enzyme-class": "CARE enzyme class", "chemllmbench-iupac": "IUPAC naming",
          "ecg200": "ECG200 heartbeat", "g3-w2-hint-phase-i": "HINT phase I trials",
          "g4-german-covid-nowcast": "COVID-19 nowcast", "genomic-benchmarks-mouse-enhancers": "Mouse enhancers",

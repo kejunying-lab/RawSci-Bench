@@ -1,10 +1,10 @@
 variant,coverage,suite_benchmarks,benchmarks,top,upper_half,any,sparse_benchmarks,sparse_top,sparse_upper_half,scores_matched,scores
-Main eligibility rules,all available models,61,57,19,24,40,45,19,24,603,1318
-Main eligibility rules,without retired Flash benchmarks,53,49,15,19,33,37,15,19,567,1252
-Main eligibility rules,all seven models tested,44,42,15,19,31,37,15,19,426,782
-Specialists above the trivial baseline,all available models,61,56,18,22,38,44,18,22,543,1258
-Specialists above the trivial baseline,without retired Flash benchmarks,53,48,14,17,32,36,14,17,509,1194
-Specialists above the trivial baseline,all seven models tested,44,41,14,17,30,36,14,17,369,725
-ECG200 included,all available models,62,58,19,24,40,45,19,24,603,1332
-ogbg-molhiv included,all available models,62,58,20,25,41,46,20,25,641,1356
-ECG200 and ogbg-molhiv included,all available models,63,59,20,25,41,46,20,25,641,1370
+Main eligibility rules,all available models,61,57,20,24,40,45,20,24,642,1318
+Main eligibility rules,without retired Flash benchmarks,53,49,16,19,33,37,16,19,606,1252
+Main eligibility rules,all seven models tested,44,42,16,19,31,37,16,19,436,782
+Specialists above the trivial baseline,all available models,61,56,19,22,38,44,19,22,582,1258
+Specialists above the trivial baseline,without retired Flash benchmarks,53,48,15,17,32,36,15,17,548,1194
+Specialists above the trivial baseline,all seven models tested,44,41,15,17,30,36,15,17,379,725
+ECG200 included,all available models,62,58,20,24,40,45,20,24,642,1332
+ogbg-molhiv included,all available models,62,58,21,25,41,46,21,25,680,1356
+ECG200 and ogbg-molhiv included,all available models,63,59,21,25,41,46,21,25,680,1370

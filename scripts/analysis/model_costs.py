@@ -18,7 +18,8 @@ from datetime import datetime, timezone
 from decimal import Decimal
 from pathlib import Path
 from tempfile import NamedTemporaryFile
-from paper_suite import ROUND, untested_reason
+from paper_suite import (ASTRA, FRONTIER, IMAGE_GEMINI, IMAGE_TESTS, PRIOR_FRONTIER,
+                         ROUND, record_run_status, untested_reason)
 
 MS = Path(os.environ.get("RAWSCI_ROOT", Path(__file__).resolve().parents[2]))
 EXP = (Path(os.environ.get("RAWSCI_EXPERIMENT", Path(os.environ.get("RAWSCI_ROOT", Path(__file__).resolve().parents[2])) / "experiment/exp1")))
@@ -33,6 +34,7 @@ CLAUDE_TTL = "https://code.claude.com/docs/en/prompt-caching.md#which-ttl-each-r
 CLAUDE_FALLBACK_BILLING = "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback#billing-and-rate-limits"
 SERVED = OUT.parent / "served_model"
 OPENAI_URL = "https://developers.openai.com/api/docs/pricing.md"
+ASTRA_RATES_URL = "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
 GOOGLE_URL = "https://aistudio.google.com/docs/pricing"
 CLAUDE_THINKING = "https://platform.claude.com/docs/en/build-with-claude/extended-thinking"
 CODEX_USAGE = "https://github.com/openai/codex/blob/main/codex-rs/exec/src/exec_events.rs"
@@ -40,10 +42,7 @@ OPENAI_CACHE = "https://developers.openai.com/api/docs/guides/prompt-caching"
 OPENAI_REASONING = "https://developers.openai.com/api/docs/guides/reasoning"
 GOOGLE_THINKING = "https://aistudio.google.com/docs/thinking#thinking-levels"
 AGY_USAGE = "https://antigravity.google/docs/cli/headless/"
-MODELS = (
-    "claude-fable-5-2", "claude-opus-5-5", "gpt-6.2-astra", "gpt-6.2-sol",
-    "gemini-4-neon", "gemini-4-hydrogen", "gemini-3.8-flash",
-)
+MODELS = FRONTIER
 FALLBACK = "claude-opus-5"
 COHORTS = ("with_record", "record_removed", "out_of_suite_control")
 MAIN, REMOVED, CONTROLS = "conversions", "removed/conversions", "controls/conversions"
@@ -79,7 +78,7 @@ def pricing():
         rate = Decimal(value) if value is not None else None
         rows.append(dict(model=model, service="standard", tier=tier, component=component,
                          usd_per_unit=rate, unit=unit, source_url=url, source_quote=quote,
-                         accessed=ACCESS_DATE, applicable_rule=qualified_by))
+                         accessed="2026-12-14" if model == ASTRA else ACCESS_DATE, applicable_rule=qualified_by))
         rates[model, tier, component] = rate
 
     for model, values in zip((*MODELS[:2], FALLBACK), [
@@ -100,6 +99,8 @@ def pricing():
                            ("16.00", "20.00", "0.80", "60.00", "40.00")),
         "gpt-6.2-sol": (("2.00", "2.50", "0.10", "10.00", "5.00"),
                          ("4.00", "5.00", "0.20", "15.00", "10.00")),
+        ASTRA: (("8.00", "10.00", "0.40", "40.00", "20.00"),
+                ("16.00", "20.00", "0.80", "60.00", "40.00")),
     }
     for model, rate_sets in openai.items():
         for tier, values in zip(("short_context", "long_context"), rate_sets):
@@ -109,9 +110,10 @@ def pricing():
                     "cache_write": ". 30-minute default rate",
                     "cache_write_12h": ". 12-hour sensitivity bound only",
                 }.get(component, "")
-                add(model, tier, component, value, OPENAI_URL, f"${value}", rule + retention)
+                add(model, tier, component, value, ASTRA_RATES_URL if model == ASTRA else OPENAI_URL,
+                    f"${value}", rule + retention)
 
-    for model, values in zip(MODELS[4:], [("3.00", "0.15", "15.00"),
+    for model, values in zip(PRIOR_FRONTIER[4:], [("3.00", "0.15", "15.00"),
                                             ("1.50", "0.075", "7.50"),
                                             ("0.75", "0.075", "3.75")]):
         url = f"{GOOGLE_URL}#{model}"
@@ -164,7 +166,7 @@ class Inputs:
                     self.issues.append(f"{path}:{number}: {exc}")
 
 
-def normalize(model, usage):
+def normalize(model, usage, *, prompt_transport=""):
     fields = dict.fromkeys(TOKEN_FIELDS)
     if not isinstance(usage, dict) or not usage:
         return fields, "missing"
@@ -196,9 +198,11 @@ def normalize(model, usage):
     parts = (uncached, write, read)
     total_input = (raw_input if model.startswith("gpt-") else
                    sum(parts) if None not in parts else None)
+    # ACP's aggregate includes cache reads. agy print's aggregate omits them.
+    reported_input = total_input if prompt_transport == "acp" else raw_input
     if (uncached is not None and uncached < 0 or
             reasoning is not None and output is not None and reasoning > output or
-            None not in (raw_total, raw_input, output) and raw_total != raw_input + output):
+            None not in (raw_total, reported_input, output) and raw_total != reported_input + output):
         return fields, "inconsistent"
     fields.update(zip(TOKEN_FIELDS, (*parts, output, total_input, reasoning)))
     return fields, "partial" if None in (*parts, output) else "complete"
@@ -356,8 +360,8 @@ class ClaudeSessions:
         return link, parts, terminal_parts, client_cost
 
 
-def price_stored_call(sessions, prediction, number, row, model, rates):
-    stored_fields, stored_status = normalize(model, row.get("usage"))
+def price_stored_call(sessions, prediction, number, row, model, rates, *, prompt_transport=""):
+    stored_fields, stored_status = normalize(model, row.get("usage"), prompt_transport=prompt_transport)
     fields, status = stored_fields, stored_status
     tier, amounts, cost = price_call(model, fields, rates)
     link, parts = {}, {}
@@ -453,9 +457,12 @@ def read_calls(inputs, suite, rates):
             if source == MAIN and prompt_data is not None:
                 expected_units[benchmark] = {item for view, item, _ in prompts if view == "record"}
             for model in MODELS:
-                if source == MAIN and untested_reason(benchmark, model):
+                if (source != MAIN and model == ASTRA
+                        or source == MAIN and untested_reason(benchmark, model)):
                     continue
                 prediction = directory / "runs" / model / "predictions.jsonl"
+                transport = (record_run_status(benchmark, model)["prompt_transport"]
+                             if source == MAIN and benchmark in IMAGE_TESTS and model in IMAGE_GEMINI else "")
                 intended = "with_record coverage" if source == MAIN else "control coverage"
                 data = inputs.read(prediction, intended)
                 if data is not None or prediction.parent.is_dir():
@@ -485,7 +492,8 @@ def read_calls(inputs, suite, rates):
                         rejected=score_row.get("rejected", False),
                         excluded_by_rejection=score_row.get("excluded", False),
                         tool_use=row.get("tool_use"), tool_steps=row.get("tool_steps"),
-                        **price_stored_call(sessions, prediction, number, row, model, rates),
+                        **price_stored_call(sessions, prediction, number, row, model, rates,
+                                            prompt_transport=transport),
                     ))
     return rows, expected_units, run_paths
 
@@ -525,7 +533,7 @@ def read_failed_attempts(inputs, run_paths, suite, rates):
             if row.get("error") is None:
                 continue
             failed_count += 1
-            fields, status = normalize(model, usage)
+            fields, status = normalize(model, usage, prompt_transport=run.get("prompt_transport", ""))
             _, _, cost = price_call(model, fields, rates)
             if model.startswith("claude-") and fields["cache_write_tokens"]:
                 cost = None  # Attempt counters do not identify the write duration.
@@ -929,7 +937,7 @@ def report(calls, prices, model_rows, benchmark_rows, fits, by_model, shared, ch
             pretty = json.dumps(json.loads(example["raw_usage_json"]), sort_keys=True)
             usage_examples.append(f"- `{model}` at `{example['prediction_path']}:{example['prediction_line']}`\n"
                                   f"  `{pretty}`")
-    covered = "All seven models have published model rates." if all(r["calls_with_cost"] for r in record) else (
+    covered = "All eight models have published model rates." if all(r["calls_with_cost"] for r in record) else (
         "See the per-call and price tables for unavailable costs."
     )
     usage_text = ("Every stored call has the usage counters required for token pricing." if not missing_usage else
@@ -1024,7 +1032,7 @@ Claude Code requests a one-hour cache for main-conversation requests within
 the included subscription usage, including non-interactive `-p` runs. The
 matched runner logs report {sum(values(claude, 'cache_write_1h_tokens')):,}
 one-hour and {sum(values(claude, 'cache_write_5m_tokens')):,} five-minute
-write tokens across {len(claude):,} priced Claude calls within the seven-model
+write tokens across {len(claude):,} priced Claude calls within the eight-model
 analysis. These are part of the 12,553 Claude rows linked in the wider
 attribution check. Each cost uses the recorded split for the serving model.
 [Claude Code cache duration]({CLAUDE_TTL}) ·
@@ -1102,7 +1110,7 @@ stored schema.
 The existing `data/client_budgets.csv` was produced by
 `exp1/audit_supplements.py`. The inspected `analysis/build_tables.py` handles
 the manuscript comparison tables. The legacy counter rules reproduce
-{budget_match} of {budget_checks} checked cells across the seven models.
+{budget_match} of {budget_checks} checked cells across the eight models.
 The cost ledger prices Claude from its matched session counters, retains the
 GPT input definition, adds Gemini cache reads to Gemini total input, retains
 reported zero reasoning counts, and includes the Gemini `thinking_tokens`
@@ -1156,7 +1164,7 @@ state can vary across calls.
 
 The separate control runs contributed {len(outside):,} stored calls across
 {len({r['benchmark'] for r in outside})} benchmarks for
-{dollar(cohort_total(outside), 2)} at list price. The table covers the seven
+{dollar(cohort_total(outside), 2)} at list price. The table covers the eight
 models specified for this cost analysis.
 
 {control_table}
@@ -1401,7 +1409,7 @@ The Claude rates also changed for the two controls already in v1.
 ## Rank and display comparison
 
 Ranks below are ascending in USD and describe the observed workload. All
-seven models and all v1 calls remain displayed. The Claude changes above
+eight models and all v1 calls remain displayed. The Claude changes above
 explain the shifts in the with-record rankings.
 
 {model_rank_table}
@@ -1475,7 +1483,8 @@ def main(*, paper_only=False):
             for rows in (model_rows, benchmark_rows):
                 assert observed == sum(row["observed_cost_subtotal_usd"] for row in rows
                                        if row["cohort"] == cohort and row["observed_cost_subtotal_usd"] is not None)
-        for name, rows in (("model_costs.csv", model_rows), ("model_costs_by_benchmark.csv", benchmark_rows)):
+        for name, rows in (("model_prices.csv", prices), ("model_costs.csv", model_rows),
+                           ("model_costs_by_benchmark.csv", benchmark_rows)):
             atomic_write(MS / "data" / name, csv_bytes(rows))
         print(f"Priced {len(calls):,} archived calls across record and control conditions.")
         for path, entry in inputs.missing.items():

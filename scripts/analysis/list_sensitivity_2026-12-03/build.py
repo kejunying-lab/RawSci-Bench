@@ -9,7 +9,7 @@ from pathlib import Path
 import pandas as pd
 
 ROOT = Path(os.environ.get("RAWSCI_ROOT", Path(__file__).resolve().parents[3]))
-sys.path[:0] = [str(ROOT / "analysis"), str(ROOT / "figures/code")]
+sys.path[:0] = [str(Path(__file__).resolve().parents[1]), str(Path(os.environ.get("RAWSCI_FIGURES_CODE", Path(__file__).resolve().parents[3] / "figures/code")))]
 import rawsci_common as rc
 from paper_suite import EXPERIMENT, SENSITIVITY_ONLY, configure_common, retired_flash_benchmarks
 

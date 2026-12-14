@@ -34,6 +34,16 @@ gpt-6.2-sol,standard,long_context,cache_write,5.00,million_tokens,https://develo
 gpt-6.2-sol,standard,long_context,cache_read,0.20,million_tokens,https://developers.openai.com/api/docs/pricing.md,$0.20,2026-11-29,"Over 272,000 total input tokens"
 gpt-6.2-sol,standard,long_context,output,15.00,million_tokens,https://developers.openai.com/api/docs/pricing.md,$15.00,2026-11-29,"Over 272,000 total input tokens"
 gpt-6.2-sol,standard,long_context,cache_write_12h,10.00,million_tokens,https://developers.openai.com/api/docs/pricing.md,$10.00,2026-11-29,"Over 272,000 total input tokens. 12-hour sensitivity bound only"
+gpt-6.3-astra,standard,short_context,uncached_input,8.00,million_tokens,https://developers.openai.com/api/docs/models/gpt-6.3-astra,$8.00,2026-12-14,"Up to 272,000 total input tokens"
+gpt-6.3-astra,standard,short_context,cache_write,10.00,million_tokens,https://developers.openai.com/api/docs/models/gpt-6.3-astra,$10.00,2026-12-14,"Up to 272,000 total input tokens. 30-minute default rate"
+gpt-6.3-astra,standard,short_context,cache_read,0.40,million_tokens,https://developers.openai.com/api/docs/models/gpt-6.3-astra,$0.40,2026-12-14,"Up to 272,000 total input tokens"
+gpt-6.3-astra,standard,short_context,output,40.00,million_tokens,https://developers.openai.com/api/docs/models/gpt-6.3-astra,$40.00,2026-12-14,"Up to 272,000 total input tokens"
+gpt-6.3-astra,standard,short_context,cache_write_12h,20.00,million_tokens,https://developers.openai.com/api/docs/models/gpt-6.3-astra,$20.00,2026-12-14,"Up to 272,000 total input tokens. 12-hour sensitivity bound only"
+gpt-6.3-astra,standard,long_context,uncached_input,16.00,million_tokens,https://developers.openai.com/api/docs/models/gpt-6.3-astra,$16.00,2026-12-14,"Over 272,000 total input tokens"
+gpt-6.3-astra,standard,long_context,cache_write,20.00,million_tokens,https://developers.openai.com/api/docs/models/gpt-6.3-astra,$20.00,2026-12-14,"Over 272,000 total input tokens. 30-minute default rate"
+gpt-6.3-astra,standard,long_context,cache_read,0.80,million_tokens,https://developers.openai.com/api/docs/models/gpt-6.3-astra,$0.80,2026-12-14,"Over 272,000 total input tokens"
+gpt-6.3-astra,standard,long_context,output,60.00,million_tokens,https://developers.openai.com/api/docs/models/gpt-6.3-astra,$60.00,2026-12-14,"Over 272,000 total input tokens"
+gpt-6.3-astra,standard,long_context,cache_write_12h,40.00,million_tokens,https://developers.openai.com/api/docs/models/gpt-6.3-astra,$40.00,2026-12-14,"Over 272,000 total input tokens. 12-hour sensitivity bound only"
 gemini-4-neon,standard,all_context,uncached_input,3.00,million_tokens,https://aistudio.google.com/docs/pricing#gemini-4-neon,$3.00,2026-11-29,Model rate applies at medium thinking.
 gemini-4-neon,standard,all_context,cache_read,0.15,million_tokens,https://aistudio.google.com/docs/pricing#gemini-4-neon,$0.15,2026-11-29,Model rate applies at medium thinking.
 gemini-4-neon,standard,all_context,output,15.00,million_tokens,https://aistudio.google.com/docs/pricing#gemini-4-neon,$15.00,2026-11-29,Model rate applies at medium thinking.
