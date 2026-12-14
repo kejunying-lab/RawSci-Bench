@@ -5,8 +5,7 @@ on: sequences, chemical strings, spectra and peak lists, tables, waveforms and i
 the test split, question, answer key and metric of a published benchmark, so that a language model can be placed among
 the specialist models evaluated on the same test data.
 
-[Explorer](https://kejunying-lab.github.io/RawSci-Bench/) · [Data and model answers](«ZENODO_DATA_URL») ·
-[Code archive](«ZENODO_CODE_URL»)
+[Explorer](https://kejunying-lab.github.io/RawSci-Bench/) · [Data and model answers](https://github.com/kejunying-lab/RawSci-Bench/releases/tag/v2026.12)
 
 ## Protocol
 
@@ -113,8 +112,8 @@ benchmark and the answers of every model in `runs/<model>/`, with the run record
 used for the paper, `LICENCES.tsv` the license decision for each conversion, `SOURCES.tsv` the source of each file and
 `MANIFEST.tsv` the size and SHA-256 of every file.
 
-The tables in `data/` can be rebuilt from the archive with `scripts/analysis/replay_paper.py`. Of the 33 tables, 19 are
-rebuilt byte for byte. The others depend on conversions whose source terms do not allow redistribution, or on call
+The tables in `data/` can be rebuilt from the archive with `scripts/analysis/replay_paper.py`. Of the 36 tables, 23 are
+rebuilt identically. The others depend on conversions whose source terms do not allow redistribution, or on call
 records kept outside the archive (cost accounting, first-attempt usage), and are provided as computed.
 
 ## Licenses
@@ -127,7 +126,7 @@ the command and the package versions. Each rebuild reproduces the records of the
 
 ## Citation
 
-If you use RawSci-Bench, please cite the archive (`CITATION.cff`):
+If you use RawSci-Bench, please cite the repository (`CITATION.cff`):
 
 ```bibtex
 @misc{rawscibench2026,
@@ -136,8 +135,7 @@ If you use RawSci-Bench, please cite the archive (`CITATION.cff`):
                and Edelson, Jacob and Wang, Tianze and Guo, Minghao and Cong, Le and Sun, Eric D.
                and Ruohola-Baker, Hannele and Gladyshev, Vadim N. and Zou, James and Wyss-Coray, Tony and Ying, Kejun},
   year      = {2026},
-  publisher = {Zenodo},
   version   = {2026.12},
-  doi       = {«ZENODO_DOI»}
+  url       = {https://github.com/kejunying-lab/RawSci-Bench}
 }
 ```

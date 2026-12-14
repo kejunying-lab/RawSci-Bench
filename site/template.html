@@ -595,7 +595,7 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 6px 28px; justify-content: s
     <section id="leaderboard">
       <h2>Leaderboard</h2>
       <div class="prose">
-        <p>Skill rescales each benchmark's own metric so that 0 is the trivial baseline and 1 is the metric ceiling. Position rescales it so that 1 is the strongest published specialist, and is left blank where a benchmark has no comparable list. The three Gemini models ran through a text-only client and have no result on the <span data-n="imgTests"></span> image benchmarks, so the common set compares all <span data-n="models"></span> models on the same <span data-n="textTests"></span> text benchmarks.</p>
+        <p>Skill rescales each benchmark's own metric so that 0 is the trivial baseline and 1 is the metric ceiling. Position rescales it so that 1 is the strongest published specialist, and is left blank where a benchmark has no comparable list. Gemini 3.8 Flash was tested on 44 benchmarks because its client stopped offering the model during the study.</p>
       </div>
       <div class="controls">
         <div class="seg" id="scope" role="group" aria-label="Benchmark set"></div>
@@ -631,7 +631,6 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 6px 28px; justify-content: s
         <span><i class="c t2" data-eg="t2"></i>At or above every specialist</span>
         <span><i class="c t1" data-eg="t1"></i>At or above half of the specialists</span>
         <span><i class="c muted" data-eg="muted"></i>95% CI overlaps baseline</span>
-        <span><i class="c na">img n/a</i>Gemini on image benchmarks</span>
         <span><i class="ramp"></i>skill from 0 to 1</span>
       </div>
       <div class="hm-wrap"><table class="hm" id="hm"></table></div>
@@ -828,7 +827,7 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 6px 28px; justify-content: s
   }
 
   /* ---------- models and tests ---------- */
-  const ORDER = ["claude-fable-5-2", "claude-opus-5-5", "gpt-6.2-sol", "gpt-6.2-astra", "gemini-4-neon", "gemini-4-hydrogen", "gemini-3.8-flash"];
+  const ORDER = ["claude-fable-5-2", "claude-opus-5-5", "gpt-6.2-sol", "gpt-6.2-astra", "gpt-6.3-astra", "gemini-4-neon", "gemini-4-hydrogen", "gemini-3.8-flash"];
   const FAMILY = { claude: "Claude", gpt: "GPT", gemini: "Gemini" };
   const SHAPES = ["dot", "diamond", "tri"];
   const ord = (id) => { const i = ORDER.indexOf(id); return i < 0 ? 99 : i; };
@@ -1495,7 +1494,7 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 6px 28px; justify-content: s
   /* ---------- leaderboard ---------- */
   (function () {
     const el = $("scope");
-    [["all", "All " + tests.length + " benchmarks"], ["text", "Common " + textTests.length + " text benchmarks"]].forEach((o) => {
+    (textTests.length < tests.length ? [["all", "All " + tests.length + " benchmarks"], ["text", "Common " + textTests.length + " text benchmarks"]] : []).forEach((o) => {
       const b = h("button", { type: "button", "aria-pressed": String(state.scope === o[0]) }, el, o[1]);
       b.addEventListener("click", () => {
         state.scope = o[0];

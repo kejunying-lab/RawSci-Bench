@@ -191,6 +191,7 @@ MODEL_CATALOG = [
     ("claude-opus-5-5", "Claude Opus 5.5", "Opus 5.5", "claude", "frontier"),
     ("gpt-6.2-astra", "GPT-6.2 Astra", "6.2 Astra", "gpt", "frontier"),
     ("gpt-6.2-sol", "GPT-6.2 Sol", "6.2 Sol", "gpt", "frontier"),
+    ("gpt-6.3-astra", "GPT-6.3 Astra", "6.3 Astra", "gpt", "frontier"),
     ("gemini-4-neon", "Gemini 4 Neon", "4 Neon", "gemini", "frontier"),
     ("gemini-4-hydrogen", "Gemini 4 Hydrogen", "4 Hydrogen", "gemini", "frontier"),
     ("gemini-3.8-flash", "Gemini 3.8 Flash", "3.8 Flash", "gemini", "frontier"),
@@ -359,7 +360,7 @@ def run_progress(main_ids):
     archived = {(row["test"], row["model"]): int(row["answered"] or row["units"] or 0)
                 for row in rows("scores.csv") if row["condition"] == "record"}
     for mid, label, short, fam, tier in MODEL_CATALOG:
-        eligible = [c for c in main_ids if not (fam == "gemini" and c in IMAGES)]
+        eligible = [c for c in main_ids if not (mid == "gemini-3.8-flash" and c in IMAGES)]
         done = 0
         running = 0
         for c in eligible:
@@ -661,8 +662,8 @@ def data():
             mid = m["id"]
             if mid in entry["models"]:
                 continue
-            if m["family"] == "gemini" and cid in IMAGES:
-                entry["missing"][mid] = "agy CLI cannot attach images"
+            if mid == "gemini-3.8-flash":
+                entry["missing"][mid] = "the client stopped offering this model"
             elif m["status"] == "running":
                 entry["missing"][mid] = "sweep running now"
             else:
@@ -672,7 +673,7 @@ def data():
 
     # Domain radar medians for primary frontier models + specialist
     radar_models = ["claude-opus-5-5", "gpt-6.2-sol", "gemini-4-neon"]
-    for extra in ("claude-fable-5-2", "gpt-6.2-astra", "gemini-4-hydrogen", "gemini-3.8-flash"):
+    for extra in ("claude-fable-5-2", "gpt-6.2-astra", "gpt-6.3-astra", "gemini-4-hydrogen", "gemini-3.8-flash"):
         if sum(1 for e in out if extra in e["models"]) >= 30:
             radar_models.append(extra)
     domain_radar = []
@@ -824,7 +825,7 @@ def main():
     (HERE / "index.html").write_text(html)
     print(f"index.html {len(html)} bytes; {len(d['tests'])} tests; {len(d['models'])} models tracked; {len(d['channel_controls'])} channel control rows")
     print("hero records: " + ", ".join(f"{sp['test']} {sp['item']} ({sp['prompt_chars']} chars)" for sp in d["specimens"]))
-    print("Verified specialist counts match data/paper_numbers.json for best of seven, each frontier model, and each displayed class")
+    print("Verified specialist counts match data/paper_numbers.json for the best model, each frontier model, and each displayed class")
 
 
 if __name__ == "__main__":
