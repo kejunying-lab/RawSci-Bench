@@ -1,0 +1,290 @@
+{
+  "tests": 61,
+  "eligible_lists": 56,
+  "included": 1268,
+  "excluded": 637,
+  "excluded_lists": [
+    "w10-brain-tumor-mri",
+    "w3-geo-bench-bigearthnet",
+    "w6-flusight",
+    "w8-casmi-2016-cat1-resumed",
+    "w8-nine-species-yeast"
+  ],
+  "normalized_duplicate_keys": 0,
+  "raw_lists": 67,
+  "raw_rows": 1995,
+  "galaxy_pairs": [
+    {
+      "source": "galaxy-aggregate.csv line 12",
+      "family": "aggregate",
+      "retained": "beit-base-patch16-224",
+      "excluded": "beit-base-patch16-224 (linear probe)"
+    },
+    {
+      "source": "galaxy-aggregate.csv line 13",
+      "family": "aggregate",
+      "retained": "beit-base-patch16-224-pt22k",
+      "excluded": "beit-base-patch16-224-pt22k (linear probe)"
+    },
+    {
+      "source": "galaxy-aggregate.csv line 14",
+      "family": "aggregate",
+      "retained": "beit-large-patch16-224-pt22k",
+      "excluded": "beit-large-patch16-224-pt22k (linear probe)"
+    },
+    {
+      "source": "galaxy-zoobot.csv line 5",
+      "family": "zoobot",
+      "retained": "ConvNeXt Base (Zoobot)",
+      "excluded": "ConvNeXt Base (Zoobot head only)"
+    },
+    {
+      "source": "galaxy-zoobot.csv line 4",
+      "family": "zoobot",
+      "retained": "ConvNeXt Nano (Zoobot)",
+      "excluded": "ConvNeXt Nano (Zoobot head only)"
+    },
+    {
+      "source": "galaxy-aggregate.csv line 38",
+      "family": "aggregate",
+      "retained": "convnextv2-atto-1k-224",
+      "excluded": "convnextv2-atto-1k-224 (linear probe)"
+    },
+    {
+      "source": "galaxy-aggregate.csv line 37",
+      "family": "aggregate",
+      "retained": "convnextv2-femto-1k-224",
+      "excluded": "convnextv2-femto-1k-224 (linear probe)"
+    },
+    {
+      "source": "galaxy-aggregate.csv line 29",
+      "family": "aggregate",
+      "retained": "convnextv2-large-1k-224",
+      "excluded": "convnextv2-large-1k-224 (linear probe)"
+    },
+    {
+      "source": "galaxy-aggregate.csv line 33",
+      "family": "aggregate",
+      "retained": "convnextv2-nano-1k-224",
+      "excluded": "convnextv2-nano-1k-224 (linear probe)"
+    },
+    {
+      "source": "galaxy-aggregate.csv line 34",
+      "family": "aggregate",
+      "retained": "convnextv2-nano-22k-224",
+      "excluded": "convnextv2-nano-22k-224 (linear probe)"
+    },
+    {
+      "source": "galaxy-aggregate.csv line 35",
+      "family": "aggregate",
+      "retained": "convnextv2-nano-22k-384",
+      "excluded": "convnextv2-nano-22k-384 (linear probe)"
+    },
+    {
+      "source": "galaxy-aggregate.csv line 36",
+      "family": "aggregate",
+      "retained": "convnextv2-pico-1k-224",
+      "excluded": "convnextv2-pico-1k-224 (linear probe)"
+    },
+    {
+      "source": "galaxy-aggregate.csv line 32",
+      "family": "aggregate",
+      "retained": "convnextv2-tiny-1k-224",
+      "excluded": "convnextv2-tiny-1k-224 (linear probe)"
+    },
+    {
+      "source": "galaxy-aggregate.csv line 30",
+      "family": "aggregate",
+      "retained": "convnextv2-tiny-22k-224",
+      "excluded": "convnextv2-tiny-22k-224 (linear probe)"
+    },
+    {
+      "source": "galaxy-aggregate.csv line 31",
+      "family": "aggregate",
+      "retained": "convnextv2-tiny-22k-384",
+      "excluded": "convnextv2-tiny-22k-384 (linear probe)"
+    },
+    {
+      "source": "galaxy-aggregate.csv line 28",
+      "family": "aggregate",
+      "retained": "dinov2-base",
+      "excluded": "dinov2-base (linear probe)"
+    },
+    {
+      "source": "galaxy-aggregate.csv line 26",
+      "family": "aggregate",
+      "retained": "dinov2-large",
+      "excluded": "dinov2-large (linear probe)"
+    },
+    {
+      "source": "galaxy-aggregate.csv line 27",
+      "family": "aggregate",
+      "retained": "dinov2-small",
+      "excluded": "dinov2-small (linear probe)"
+    },
+    {
+      "source": "galaxy-zoobot.csv line 6",
+      "family": "zoobot",
+      "retained": "EfficientNet B0 (Zoobot)",
+      "excluded": "EfficientNet B0 (Zoobot head only)"
+    },
+    {
+      "source": "galaxy-aggregate.csv line 39",
+      "family": "aggregate",
+      "retained": "efficientnet_b7",
+      "excluded": "efficientnet_b7 (linear probe)"
+    },
+    {
+      "source": "galaxy-zoobot.csv line 3",
+      "family": "zoobot",
+      "retained": "MaxViT Base (Zoobot)",
+      "excluded": "MaxViT Base (Zoobot head only)"
+    },
+    {
+      "source": "galaxy-zoobot.csv line 2",
+      "family": "zoobot",
+      "retained": "MaxViT Small (Zoobot)",
+      "excluded": "MaxViT Small (Zoobot head only)"
+    },
+    {
+      "source": "galaxy-aggregate.csv line 40",
+      "family": "aggregate",
+      "retained": "resnet101",
+      "excluded": "resnet101 (linear probe)"
+    },
+    {
+      "source": "galaxy-aggregate.csv line 17",
+      "family": "aggregate",
+      "retained": "swinv2-base-patch4-window12to16-192to256-22kto1k-ft",
+      "excluded": "swinv2-base-patch4-window12to16-192to256-22kto1k-ft (linear probe)"
+    },
+    {
+      "source": "galaxy-aggregate.csv line 18",
+      "family": "aggregate",
+      "retained": "swinv2-base-patch4-window16-256",
+      "excluded": "swinv2-base-patch4-window16-256 (linear probe)"
+    },
+    {
+      "source": "galaxy-aggregate.csv line 19",
+      "family": "aggregate",
+      "retained": "swinv2-base-patch4-window8-256",
+      "excluded": "swinv2-base-patch4-window8-256 (linear probe)"
+    },
+    {
+      "source": "galaxy-aggregate.csv line 15",
+      "family": "aggregate",
+      "retained": "swinv2-large-patch4-window12-192-22k",
+      "excluded": "swinv2-large-patch4-window12-192-22k (linear probe)"
+    },
+    {
+      "source": "galaxy-aggregate.csv line 16",
+      "family": "aggregate",
+      "retained": "swinv2-large-patch4-window12to16-192to256-22kto1k-ft",
+      "excluded": "swinv2-large-patch4-window12to16-192to256-22kto1k-ft (linear probe)"
+    },
+    {
+      "source": "galaxy-aggregate.csv line 20",
+      "family": "aggregate",
+      "retained": "swinv2-small-patch4-window16-256",
+      "excluded": "swinv2-small-patch4-window16-256 (linear probe)"
+    },
+    {
+      "source": "galaxy-aggregate.csv line 21",
+      "family": "aggregate",
+      "retained": "swinv2-small-patch4-window8-256",
+      "excluded": "swinv2-small-patch4-window8-256 (linear probe)"
+    },
+    {
+      "source": "galaxy-aggregate.csv line 22",
+      "family": "aggregate",
+      "retained": "swinv2-tiny-patch4-window16-256",
+      "excluded": "swinv2-tiny-patch4-window16-256 (linear probe)"
+    },
+    {
+      "source": "galaxy-aggregate.csv line 23",
+      "family": "aggregate",
+      "retained": "swinv2-tiny-patch4-window8-256",
+      "excluded": "swinv2-tiny-patch4-window8-256 (linear probe)"
+    },
+    {
+      "source": "galaxy-aggregate.csv line 41",
+      "family": "aggregate",
+      "retained": "vgg16",
+      "excluded": "vgg16 (linear probe)"
+    },
+    {
+      "source": "galaxy-aggregate.csv line 7",
+      "family": "aggregate",
+      "retained": "vit-base-patch16-224",
+      "excluded": "vit-base-patch16-224 (linear probe)"
+    },
+    {
+      "source": "galaxy-aggregate.csv line 11",
+      "family": "aggregate",
+      "retained": "vit-base-patch16-224-in21k",
+      "excluded": "vit-base-patch16-224-in21k (linear probe)"
+    },
+    {
+      "source": "galaxy-aggregate.csv line 6",
+      "family": "aggregate",
+      "retained": "vit-base-patch16-384",
+      "excluded": "vit-base-patch16-384 (linear probe)"
+    },
+    {
+      "source": "galaxy-aggregate.csv line 10",
+      "family": "aggregate",
+      "retained": "vit-base-patch32-224-in21k",
+      "excluded": "vit-base-patch32-224-in21k (linear probe)"
+    },
+    {
+      "source": "galaxy-aggregate.csv line 5",
+      "family": "aggregate",
+      "retained": "vit-base-patch32-384",
+      "excluded": "vit-base-patch32-384 (linear probe)"
+    },
+    {
+      "source": "galaxy-aggregate.csv line 2",
+      "family": "aggregate",
+      "retained": "vit-huge-patch14-224-in21k",
+      "excluded": "vit-huge-patch14-224-in21k (linear probe)"
+    },
+    {
+      "source": "galaxy-aggregate.csv line 4",
+      "family": "aggregate",
+      "retained": "vit-large-patch16-224",
+      "excluded": "vit-large-patch16-224 (linear probe)"
+    },
+    {
+      "source": "galaxy-aggregate.csv line 9",
+      "family": "aggregate",
+      "retained": "vit-large-patch16-224-in21k",
+      "excluded": "vit-large-patch16-224-in21k (linear probe)"
+    },
+    {
+      "source": "galaxy-aggregate.csv line 8",
+      "family": "aggregate",
+      "retained": "vit-large-patch32-224-in21k",
+      "excluded": "vit-large-patch32-224-in21k (linear probe)"
+    },
+    {
+      "source": "galaxy-aggregate.csv line 3",
+      "family": "aggregate",
+      "retained": "vit-large-patch32-384",
+      "excluded": "vit-large-patch32-384 (linear probe)"
+    }
+  ],
+  "changed_to_excluded": {
+    "w8-galaxy10-decals": 43,
+    "w8-casmi-2016-cat1-resumed": 7,
+    "w6-flusight": 40
+  },
+  "input_sha256": {
+    "benchmarks/specialists/published_specialists.csv": "c55b7d48d86d5e65cf67ab3d01074792b9d8ab0b1cf18f29e7f23e8a70017447",
+    "benchmarks/specialists/benchmark_protocol.csv": "5687e7abeb7f012e2fd9cdf54949316782e1eb34dd8c14203c8f7636f9184cfe",
+    "data/tests.csv": "200a1049d182fd7c956a8987e44151fb978d1330edfa27a960346ae1f7b88661"
+  },
+  "output_sha256": {
+    "benchmarks/specialists/published_specialists.csv": "462f960db1cc091113e37327a98aa35e8b89b60eb7c3f984530d575898526e13",
+    "benchmarks/specialists/benchmark_protocol.csv": "a75f19f05898fc512122608988fd9f700a4e5c24bcbd204b497a164f90ce445e"
+  }
+}

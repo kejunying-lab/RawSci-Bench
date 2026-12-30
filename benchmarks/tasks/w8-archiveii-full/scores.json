@@ -409,6 +409,52 @@
           "value": 0.4713749491561095
         }
       }
+    },
+    "gpt-6.3-astra": {
+      "predictions_sha256": "fce05aea8b0e12632604fa3cae4b2593aed5c7901e8197b5c55ede1a4fd6c967",
+      "record_minus_metadata": {
+        "bootstrap_defined": 0,
+        "interval": null,
+        "units": 0,
+        "value": null
+      },
+      "run_fingerprint": "31a4fe5ad37f0d078abde7790cd712ebacf507c0d9e8dac5a86d0a39f09d3e3f",
+      "state": "completed",
+      "tool_flagged": 0,
+      "track": "direct",
+      "views": {
+        "metadata": {
+          "answered": 0,
+          "bootstrap_defined": 0,
+          "interval": null,
+          "parse_coverage": null,
+          "parsed": 0,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 0.0,
+          "tool_flagged": 0,
+          "units": 0,
+          "unparseable": 0,
+          "value": null
+        },
+        "record": {
+          "answered": 40,
+          "bootstrap_defined": 200,
+          "interval": [
+            0.43097330517335275,
+            0.6699922927836047
+          ],
+          "parse_coverage": 1.0,
+          "parsed": 40,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 0,
+          "value": 0.5437582797977092
+        }
+      }
     }
   },
   "task_id": "w8-archiveii-full",

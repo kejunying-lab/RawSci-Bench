@@ -22,6 +22,21 @@ sys.dont_write_bytecode = True
 
 import eval_paper as paper
 
+metrics = paper.load_module("rawsci_revision_metrics", paper.ANALYSIS_DIR.parent / "revision/metrics.py")
+
+revision = paper.load_module("rawsci_presentation", paper.ANALYSIS_DIR.parent / "revision/presentation.py")
+R2 = paper.SOURCE / "benchmarks/revisions/R2"
+
+
+def upgrade(conv):
+    rb = paper.tool()
+    names = ("card", "prompts", "grading", "checks")
+    converted = revision.convert(rb, R2, *(conv[k] for k in names))
+    conv.update(zip(names, converted))
+    conv["units"] = conv["grading"]["units"]
+    return conv
+
+
 PUBLIC_VIEWS = {"record": "record", "record_removed": "metadata"}
 FROZEN_VIEWS = {value: key for key, value in PUBLIC_VIEWS.items()}
 IDENTITY_FIELDS = ("task_id", "version", "view", "item_id")
@@ -123,7 +138,12 @@ def stage(source, work, verify_sources=False):
                 (copy / ".venv").symlink_to((source / ".venv").resolve(), target_is_directory=True)
             rb.atomic_write(copy / MARKER, rb.json_bytes(manifest))
             # Validate before making the staged conversion visible to score/report.
-            conversion = load(copy, verify_sources)
+            conversion = upgrade(load(copy, verify_sources))
+            if conversion["card"].get("presentation"):
+                for key in ("card", "grading", "checks"):
+                    rb.atomic_write(copy / (key + ".json"), rb.json_bytes(conversion[key]))
+                rb.atomic_write(copy / "prompts.jsonl", rb.jsonl_bytes(conversion["prompts"]))
+                conversion = load(copy, verify_sources)
             try:
                 copy.rename(folder)
                 return {**conversion, "folder": folder}
@@ -132,13 +152,16 @@ def stage(source, work, verify_sources=False):
                     raise
     if rb.load_json(paper.required(owned_child(folder, MARKER))) != manifest:
         raise ValueError(f"{folder}: already contains a different conversion")
-    return load(folder, verify_sources)
+    result = load(folder, verify_sources)
+    if (R2 / "tasks" / task_id).is_dir() and not result["card"].get("presentation"):
+        raise ValueError(f"{folder}: frozen conversion already staged, use a separate work directory")
+    return result
 
 
 def prompt_row(folder, row):
     rb = paper.tool()
     return {
-        "unit": row["item_id"], "view": FROZEN_VIEWS[row["view"]], "prompt": row["prompt"],
+        "unit": revision.external_unit(row), "view": FROZEN_VIEWS[row["view"]], "prompt": row["prompt"],
         "attachments": [str(rb.attachment_path(folder, entry["path"]).resolve())
                         for entry in row.get("attachments", ())],
     }
@@ -148,8 +171,32 @@ def export_prompts(args):
     source = args.conversion_dir.expanduser().resolve()
     destination = output_path(args.out, source)
     with scratch(destination.parent):
-        conv = load(source, args.verify_sources)
-        payload = paper.tool().jsonl_bytes(prompt_row(source, prompt) for prompt in conv["prompts"])
+        conv = upgrade(load(source, args.verify_sources))
+        rb = paper.tool()
+        exported = []
+        for row in conv["prompts"]:
+            request = prompt_row(source, row)
+            if row.get("attachments") and conv["card"].get("presentation"):
+                # Do not expose a class-sorted image name in the export.
+                images = destination.with_name(destination.name + ".images")
+                if not images.exists():
+                    images.mkdir()
+                if images.is_symlink():
+                    raise ValueError("refusing to write through an image directory symlink")
+                paths = []
+                for src, attachment in zip(request["attachments"], row["attachments"], strict=True):
+                    if rb.sha_file(Path(src)) != attachment["sha256"]:
+                        raise ValueError("changed attachment")
+                    image = images / (attachment["sha256"] + Path(src).suffix)
+                    if not image.exists():
+                        with image.open("xb") as out, Path(src).open("rb") as raw:
+                            shutil.copyfileobj(raw, out)
+                    if image.is_symlink() or rb.sha_file(image) != attachment["sha256"]:
+                        raise ValueError("corrupt exported attachment")
+                    paths.append(str(image))
+                request["attachments"] = paths
+            exported.append(request)
+        payload = rb.jsonl_bytes(exported)
         # Publish a complete file and reserve the requested path without clobbering it.
         with tempfile.NamedTemporaryFile(dir=destination.parent) as temporary:
             temporary.write(payload)
@@ -175,13 +222,16 @@ def json_lines(path):
 def import_rows(path, schedule):
     rb = paper.tool()
     answers = {}
+    names = {(view, revision.external_unit(spec)): item for (view, item), spec in schedule.items()}
+    if len(names) != len(schedule):
+        raise ValueError("ambiguous exported units")
     for row in json_lines(path):
         view = row.get("view")
         unit = row.get("unit", row.get("item_id"))
         if not isinstance(unit, str) or not isinstance(view, str):
             raise ValueError(f"{path}: each answer needs a unit and view")
         view = PUBLIC_VIEWS.get(view, view)
-        key = view, unit
+        key = view, names.get((view, unit))
         spec = schedule.get(key)
         if spec is None or key in answers:
             raise ValueError(f"{path}: unexpected or repeated answer {key}")
@@ -212,8 +262,12 @@ def invoke(command, folder, row):
     }
     started = time.monotonic()
     try:
-        result = subprocess.run(command, shell=True, input=request["prompt"].encode(), env=env,
-                                capture_output=True)
+        with tempfile.TemporaryDirectory(prefix="rawsci-input-") as temp:
+            if row.get("attachments") and revision.external_unit(row) != row["item_id"]:
+                files = paper.tool().stage_attachments(folder, row, Path(temp))
+                env["RAWBENCH_ATTACHMENT_PATHS"] = json.dumps([str(f) for f in files])
+            result = subprocess.run(command, shell=True, input=request["prompt"].encode(), env=env,
+                                    capture_output=True)
         if result.returncode != 0:
             return {"error": f"exit status {result.returncode}", "returncode": result.returncode,
                     "stderr": result.stderr.decode(errors="replace")[-4000:]}
@@ -333,7 +387,9 @@ def score_one(folder, run, verify_sources=False):
     card = paper.scoring_card(conv["card"], folder) if eligible else conv["card"]
     conv["card"] = card
     result = rb.score_run(card, units, metadata, eligible, folder)
-    references = paper.bars(card, folder)
+    references = metrics.corrected_bars(card, units, rb, paper.bars(card, folder))
+    if card["id"] == "w8-casmi-2016-cat1-resumed":
+        references = (*references[:3], None)
     answers = {view: paper.accepted(card, units, eligible, view) for view in rb.VIEWS}
     if card["id"] == paper.NOWCAST and complete:
         complete_answers, estimates = paper.nowcast_views(conv, eligible, sorted(complete))
@@ -353,6 +409,28 @@ def score_one(folder, run, verify_sources=False):
         "paired": paired,
         "incomplete_views": [FROZEN_VIEWS[view] for view in metadata["last_views"] if view not in complete],
     }
+    for view, name in (("record", "record"), ("metadata", "record_removed")):
+        if scored[name] is not None:
+            scored[name].update(metrics.sequence_validity(card, units, answers[view]))
+    scored["version"] = card["version"]
+    if card["id"] == "w9-tdc-herg":
+        clean = {i: u for i, u in units.items() if u["source_id"] not in {"herg_0065", "herg_0071"}}
+        rb.require(len(clean) == len(units) - 2, "unexpected hERG conflict set")
+        subset = {k: r for k, r in eligible.items() if k[1] in clean}
+        scored["excluding_conflicts"] = rb.score_run(card, clean, metadata, subset, folder)["views"]
+    if card["id"] == "w6-rxnmapper-v2":
+        diag = paper.load_module("rawsci_diagnostics", paper.ANALYSIS_DIR.parent / "revision/diagnostics.py")
+        observations = {r["item_id"]: rb.parse_observations(card, r)[0][0]
+                        for r in conv["prompts"] if r["view"] == "record"}
+        accepted = {v: rb.scoring_answers(card, units, {i:r for (w,i),r in eligible.items() if w == v})[1]
+                    for v in complete}
+        if accepted:
+            _, details = diag.native(paper.CHECKOUT, folder, card["id"],
+                                     dict(units=units, answers=accepted, observations=observations))
+            scored["strict_mapping"] = {
+                v: {"correct": sum(x[1] for x in d.values()), "units": len(d),
+                    "score": sum(x[1] for x in d.values()) / len(d) if d else None}
+                for v, d in details.items()}
     output = owned_child(run, "score.json")
     rb.atomic_write(output, rb.json_bytes(scored))
     print(f"{card['id']}: {output}")
@@ -390,14 +468,27 @@ def score_runs(args):
 
 def report_row(scored, specialists):
     record, removed, paired = (scored[key] or {} for key in ("record", "record_removed", "paired"))
+    limits = metrics.effective_interval(record.get("lo"), record.get("hi"),
+                                        record.get("exact_lo"), record.get("exact_hi"))
+    standing = paper.standing(record.get("score"), limits, specialists.get(scored["test"], ()),
+                              scored["direction"])
+    if record.get("standing_eligible") is False and standing["n_published"]:
+        standing.update(standing="no valid sequence", n_outranked=0, share=0.0,
+                        share_lo=0.0 if limits[0] is not None else None,
+                        share_hi=0.0 if limits[1] is not None else None)
     return {
         **{key: scored[key] for key in ("model", "test", "title", "metric", "direction", "baseline")},
         **{key: record.get(key) for key in ("score", "lo", "hi", "exact_lo", "exact_hi",
                                            "units", "answered", "parsed", "unparseable", "rejected",
-                                           "skill", "position", "above_floor")},
-        **paper.standing(record.get("score"), (record.get("lo"), record.get("hi")),
-                         specialists.get(scored["test"], ()), scored["direction"]),
-        **{f"removed_{key}": removed.get(key) for key in ("score", "lo", "hi", "exact_lo", "exact_hi", "units")},
+                                           "skill", "position", "above_floor", "valid_units",
+                                           "invalid_units", "standing_eligible")},
+        **standing,
+        "version": scored.get("version"),
+        "strict_mapping_score": scored.get("strict_mapping", {}).get("record", {}).get("score"),
+        "excluding_conflicts_score": scored.get("excluding_conflicts", {}).get("record", {}).get("value"),
+        **{f"removed_{key}": removed.get(key) for key in ("score", "lo", "hi", "exact_lo", "exact_hi",
+                                                         "units", "valid_units", "invalid_units",
+                                                         "standing_eligible")},
         **{f"paired_{key}": paired.get(key) for key in ("diff", "lo", "hi", "units", "verdict")},
         "test_period": ("paper post-training" if scored["test"] in (paper.WATER, paper.CONTACTS) else "standard"),
         "incomplete_views": ",".join(scored["incomplete_views"]),
@@ -409,10 +500,9 @@ def markdown_table(rows):
         return "—" if value is None else f"{value:.6g}"
 
     def interval(row, value, lo, hi, exact_prefix=None):
-        if exact_prefix is not None and row.get(lo) == row.get(hi) and row.get(f"{exact_prefix}exact_lo") is not None:
-            low, high = row[f"{exact_prefix}exact_lo"], row[f"{exact_prefix}exact_hi"]
-        else:
-            low, high = row.get(lo), row.get(hi)
+        exact = () if exact_prefix is None else (row.get(f"{exact_prefix}exact_lo"),
+                                                 row.get(f"{exact_prefix}exact_hi"))
+        low, high = metrics.effective_interval(row.get(lo), row.get(hi), *exact)
         return number(row[value]) + (f" [{number(low)}, {number(high)}]" if low is not None else "")
 
     headers = ("Benchmark", "Test period", "Metric", "Record score [95% CI]", "Trivial baseline",
@@ -446,7 +536,7 @@ def report(args):
         raise ValueError(f"{work}: no scored runs named {args.name}")
     with scratch(work):
         try:
-            specialists = paper.specialist_lists()
+            specialists = revision.references(R2)
         except FileNotFoundError as error:
             print(error, file=sys.stderr)
             specialists = {}

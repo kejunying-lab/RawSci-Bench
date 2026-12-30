@@ -1,0 +1,12 @@
+{
+  "star_context": "Times are in days relative to an arbitrary origin, with the first listed observation as the orbital reference epoch. Radial velocities and uncertainties are in m/s, with a constant velocity offset per instrument.",
+  "star_phase": "(mean longitude in radians at the first listed observation)",
+  "star_rules": "Passing requires the correct planet count, parameter match score >= 0.8, delta BIC per observation > 0, and residual RMS <= 1.5 times the median reported measurement uncertainty.",
+  "iupac": "Evaluation uses case-sensitive exact matching against a single reference name. Alternative names do not count.",
+  "cafa": "Use the 2016-05-31 Gene Ontology Molecular Function snapshot. Terms absent from that branch and the root term GO:0003674 are ignored.",
+  "rna": "Each pair must satisfy 1 <= i < j <= strand length. Any repeated position or out-of-range index scores zero for the entire strand.",
+  "eterna": "Submit predictions for all 79 positions. Evaluation computes the pooled Pearson correlation with measured reactivity across positions retained by the reference mask, with no calibration metric.",
+  "rxn": "When adding atom-map numbers, preserve each original molecule exactly, including hydrogen counts, radicals, formal charges, and stereochemistry.",
+  "length": "Output must be exactly {length} characters long.",
+  "readme": "data/standing.csv contains the frozen study results across eight models. Corrected-protocol results are versioned separately and exclude uncompleted runs."
+}

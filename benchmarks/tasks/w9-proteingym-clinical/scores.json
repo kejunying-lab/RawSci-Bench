@@ -395,6 +395,52 @@
           "value": 0.8434343434343434
         }
       }
+    },
+    "gpt-6.3-astra": {
+      "predictions_sha256": "af8ce7fe3cfab9344fef60121b5de945edbd67f3ff3138d1772d04676cd36d2f",
+      "record_minus_metadata": {
+        "bootstrap_defined": 0,
+        "interval": null,
+        "units": 0,
+        "value": null
+      },
+      "run_fingerprint": "dc4965851c10288c25b629776194955640d70107894a9f993e3d824442eb3e79",
+      "state": "completed",
+      "tool_flagged": 0,
+      "track": "direct",
+      "views": {
+        "metadata": {
+          "answered": 0,
+          "bootstrap_defined": 0,
+          "interval": null,
+          "parse_coverage": null,
+          "parsed": 0,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 0.0,
+          "tool_flagged": 0,
+          "units": 0,
+          "unparseable": 0,
+          "value": null
+        },
+        "record": {
+          "answered": 40,
+          "bootstrap_defined": 2000,
+          "interval": [
+            0.6867167919799498,
+            0.9548900375939849
+          ],
+          "parse_coverage": 1.0,
+          "parsed": 40,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 0,
+          "value": 0.8345959595959596
+        }
+      }
     }
   },
   "task_id": "w9-proteingym-clinical",

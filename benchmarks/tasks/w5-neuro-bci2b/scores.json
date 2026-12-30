@@ -712,6 +712,54 @@
           "value": 0.7111111111111111
         }
       }
+    },
+    "gpt-6.3-astra": {
+      "predictions_sha256": "41ea39c5958752c47e539cba2d48c647d5f7fb24eb5229fe0bea83710db3455e",
+      "record_minus_metadata": {
+        "bootstrap_defined": 0,
+        "interval": null,
+        "units": 0,
+        "value": null
+      },
+      "run_fingerprint": "c6e2f5adb8bf666c50c09897ca33a4ba20de832924dd9f02d2d59c10a126faa8",
+      "state": "completed",
+      "tool_flagged": 0,
+      "track": "direct",
+      "views": {
+        "metadata": {
+          "answered": 0,
+          "bootstrap_defined": 0,
+          "interval": null,
+          "parse_coverage": null,
+          "parsed": 0,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 0.0,
+          "tool_flagged": 0,
+          "units": 0,
+          "unparseable": 0,
+          "value": null
+        },
+        "record": {
+          "answered": 40,
+          "bootstrap_defined": 2000,
+          "groups": 9,
+          "groups_defined": 9,
+          "interval": [
+            0.5611111111111111,
+            0.8518518518518519
+          ],
+          "parse_coverage": 1.0,
+          "parsed": 40,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 0,
+          "value": 0.7185185185185186
+        }
+      }
     }
   },
   "task_id": "w5-neuro-bci2b",

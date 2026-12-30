@@ -395,6 +395,52 @@
           "value": 0.625
         }
       }
+    },
+    "gpt-6.3-astra": {
+      "predictions_sha256": "39ad21dcee11af416642897ebb121c91c2cf9db467c560f1fa464d1d7cd55654",
+      "record_minus_metadata": {
+        "bootstrap_defined": 0,
+        "interval": null,
+        "units": 0,
+        "value": null
+      },
+      "run_fingerprint": "8eec27a09bbb4b8ff0855e13e8c05ddf68e021659803e810166a60bf8b04e62b",
+      "state": "completed",
+      "tool_flagged": 0,
+      "track": "direct",
+      "views": {
+        "metadata": {
+          "answered": 0,
+          "bootstrap_defined": 0,
+          "interval": null,
+          "parse_coverage": null,
+          "parsed": 0,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 0.0,
+          "tool_flagged": 0,
+          "units": 0,
+          "unparseable": 0,
+          "value": null
+        },
+        "record": {
+          "answered": 40,
+          "bootstrap_defined": 2000,
+          "interval": [
+            0.575,
+            0.85
+          ],
+          "parse_coverage": 1.0,
+          "parsed": 40,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 0,
+          "value": 0.725
+        }
+      }
     }
   },
   "task_id": "w8-uci-har",

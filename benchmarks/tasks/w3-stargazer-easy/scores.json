@@ -684,6 +684,52 @@
           "value": 0.1
         }
       }
+    },
+    "gpt-6.3-astra": {
+      "predictions_sha256": "5479345a47f00a7cd24817ea6a6330b57f2037e7fa42e9b96f5291fc2d34f84c",
+      "record_minus_metadata": {
+        "bootstrap_defined": 0,
+        "interval": null,
+        "units": 0,
+        "value": null
+      },
+      "run_fingerprint": "b4777209b8ad156495a872b4621860af7862f5b927708ed2e9099b7bef18ffcb",
+      "state": "completed",
+      "tool_flagged": 0,
+      "track": "direct",
+      "views": {
+        "metadata": {
+          "answered": 0,
+          "bootstrap_defined": 0,
+          "interval": null,
+          "parse_coverage": null,
+          "parsed": 0,
+          "rejected": 0,
+          "sampled": 20,
+          "score_coverage": 0.0,
+          "tool_flagged": 0,
+          "units": 0,
+          "unparseable": 0,
+          "value": null
+        },
+        "record": {
+          "answered": 20,
+          "bootstrap_defined": 200,
+          "interval": [
+            0.05,
+            0.3512500000000003
+          ],
+          "parse_coverage": 1.0,
+          "parsed": 20,
+          "rejected": 0,
+          "sampled": 20,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 20,
+          "unparseable": 0,
+          "value": 0.2
+        }
+      }
     }
   },
   "task_id": "w3-stargazer-easy",

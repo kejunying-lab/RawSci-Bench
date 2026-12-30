@@ -1,0 +1,144 @@
+{
+  "allow_missing_specialist": false,
+  "card_sha256": "14b0f16202c1cdcaa4313546efbbb9fa835e4361cfcbfe2fea1ded676c5d5945",
+  "floor": {
+    "score": 0.0
+  },
+  "gates": {
+    "floor": {
+      "status": "pass"
+    },
+    "floor_declared": {
+      "status": "pass"
+    },
+    "no_identifiers": {
+      "status": "pass"
+    },
+    "no_labelled_target": {
+      "status": "pass"
+    },
+    "no_scoring_columns": {
+      "status": "pass"
+    },
+    "observation_roundtrip": {
+      "status": "pass"
+    },
+    "oracle": {
+      "status": "pass"
+    },
+    "records": {
+      "status": "pass"
+    },
+    "schema": {
+      "status": "pass"
+    },
+    "source_sha256": {
+      "status": "pass"
+    },
+    "specialist_evidence": {
+      "status": "pass"
+    },
+    "target_not_observed": {
+      "status": "pass"
+    },
+    "token_budget": {
+      "status": "pass"
+    }
+  },
+  "grading_sha256": "45fb976cf0bd1ea471d509bd31b118c18678a666093705472392907f908bf447",
+  "max_estimated_tokens": 3974.571,
+  "oracle": {
+    "score": 1.0
+  },
+  "prompts_sha256": "2d95f3154ae5b8117308c5dc05bb0d276f31a0638d4504d44027cef97c9cdea5",
+  "records_sha256": "d48df38b09c500ee99f5120090c0661248742789a254e7c308ed560be213dcc0",
+  "seed": 20261123,
+  "source_files": [
+    {
+      "path": "source/LICENSE",
+      "sha256": "4cbec375de7ad3a9d1bfa561b6de4c43fbd38280916f9a2453b0859dc8ad6969"
+    },
+    {
+      "path": "source/README.md",
+      "sha256": "d42e3a8990c0a3492dbba665024360f97c82007f9153875cfb4a8048f181ddd4"
+    },
+    {
+      "path": "source/embed.yaml",
+      "sha256": "7ded9f625a78d1336688ba7648f773a12fb6aac3a27edfd672c40f5b740dadc9"
+    },
+    {
+      "path": "source/gene_finding.bed",
+      "sha256": "7829d9c65d14f82c77633e133604ddbe803d476a5f6d236ac57afe8a6f689eba"
+    },
+    {
+      "path": "source/gene_finding.hdf5",
+      "sha256": "f0b3e8c46884ae3e94373e46e15083faac7651bab6850e1bf8a2698a073c3620"
+    },
+    {
+      "path": "source/hg38.2bit",
+      "sha256": "1f67aaa17a77b327738fe750ab37430a85dddf73c7d9189385ad1839259acec0"
+    },
+    {
+      "path": "source/paper.html",
+      "sha256": "8e0c09089f10e9148af31586de4c6460d2ad851925ba74b046c2762751d2ca9d"
+    },
+    {
+      "path": "source/sequences.py",
+      "sha256": "1098722ae1f4053c9ac8c8d1704b815f2c4fe416dc561453e78bf6f7bf5f214a"
+    },
+    {
+      "path": "source/sequtils.py",
+      "sha256": "1bd5bceb676a76b35ee0359a9e92eca5ebe701ea5f8f6dd443b48982c8babe9c"
+    },
+    {
+      "path": "source/trainer.py",
+      "sha256": "142e2ad3635db039b49b58b7f266b0545c836faa7b9012d98c78dd94ebb2f329"
+    },
+    {
+      "path": "source/ucsc-README.txt",
+      "sha256": "305a384dcf6b04d73f8c6fe1bdf89eb8ace4bcf0b0726ea8e517de7a49de3528"
+    }
+  ],
+  "units": [
+    "u001",
+    "u002",
+    "u003",
+    "u004",
+    "u005",
+    "u006",
+    "u007",
+    "u008",
+    "u009",
+    "u010",
+    "u011",
+    "u012",
+    "u013",
+    "u014",
+    "u015",
+    "u016",
+    "u017",
+    "u018",
+    "u019",
+    "u020",
+    "u021",
+    "u022",
+    "u023",
+    "u024",
+    "u025",
+    "u026",
+    "u027",
+    "u028",
+    "u029",
+    "u030",
+    "u031",
+    "u032",
+    "u033",
+    "u034",
+    "u035",
+    "u036",
+    "u037",
+    "u038",
+    "u039",
+    "u040"
+  ]
+}

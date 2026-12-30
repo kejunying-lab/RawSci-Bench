@@ -365,6 +365,49 @@
           "value": 0.8404511241446725
         }
       }
+    },
+    "gpt-6.3-astra": {
+      "predictions_sha256": "fe401b8c4daac2853b2fc65a63aa5fbc0536f1a588c395d7fb8c59092db76ca0",
+      "record_minus_metadata": {
+        "bootstrap_defined": 0,
+        "interval": null,
+        "units": 0,
+        "value": null
+      },
+      "run_fingerprint": "364608c2234a187547fef9f04dd977c1d6eff049f6e38e55d92f163fbbdca4e1",
+      "state": "completed",
+      "tool_flagged": 0,
+      "track": "direct",
+      "views": {
+        "metadata": {
+          "answered": 0,
+          "bootstrap_defined": 0,
+          "interval": null,
+          "parse_coverage": null,
+          "parsed": 0,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 0.0,
+          "tool_flagged": 0,
+          "units": 0,
+          "unparseable": 0,
+          "value": null
+        },
+        "record": {
+          "answered": 40,
+          "bootstrap_defined": 0,
+          "interval": null,
+          "parse_coverage": 1.0,
+          "parsed": 40,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 0,
+          "value": 0.8206837732160313
+        }
+      }
     }
   },
   "task_id": "w6-ptb-xl",

@@ -1,0 +1,153 @@
+{
+  "allow_missing_specialist": false,
+  "card_sha256": "5ca5e52929c5dbfcbab457bb02acc6a68f4a4e478d814a3a72aabb1608a5d5b6",
+  "floor": {
+    "score": 0.45670954117872914
+  },
+  "gates": {
+    "floor": {
+      "status": "pass"
+    },
+    "no_identifiers": {
+      "status": "pass"
+    },
+    "no_labelled_target": {
+      "status": "pass"
+    },
+    "no_scoring_columns": {
+      "status": "pass"
+    },
+    "observation_roundtrip": {
+      "status": "pass"
+    },
+    "oracle": {
+      "status": "pass"
+    },
+    "records": {
+      "status": "pass"
+    },
+    "schema": {
+      "status": "pass"
+    },
+    "source_sha256": {
+      "status": "pass"
+    },
+    "specialist_evidence": {
+      "status": "pass"
+    },
+    "target_not_observed": {
+      "status": "pass"
+    },
+    "token_budget": {
+      "status": "pass"
+    }
+  },
+  "grading_sha256": "8d9efc5c6ffbbdc8d67577d4e05785745f03728cb81f4d6da82541019b105c89",
+  "max_estimated_tokens": 362.571,
+  "oracle": {
+    "score": 1.0
+  },
+  "prompts_sha256": "f73c788fd448404934082b7946778a61e3ab8954a36605fe849634cc0d0ae4f9",
+  "records_sha256": "911f8c36d8f16a656db162fe836696fd75863637dd14f5f1dbcafed60c794493",
+  "seed": 20261123,
+  "source_files": [
+    {
+      "path": "source/secondary_structure.tar.gz",
+      "sha256": "683b54b2142ef9576e809a8af7d890448b75175ff0c7da672c58d681816aad1e"
+    },
+    {
+      "path": "source/official-metric.py",
+      "sha256": "29bb373620dde3dd804298e54d77cff481d3886011a3ac36dd7dba8a1aaf767f"
+    },
+    {
+      "path": "source/dataset.py",
+      "sha256": "8a9669c36e82ed6453939975cbca47bd0f6deed352ec5e5291753ff83ac1a987"
+    },
+    {
+      "path": "source/download_data.sh",
+      "sha256": "9a17c24ca24afee865c653267827ef60f06e4c680f2319404b3e67fc85e5a328"
+    },
+    {
+      "path": "source/tape-license.txt",
+      "sha256": "b03177f56a7d17c782dfd8400ca4a29c272f46fd2ed48569d9194682f27e7001"
+    },
+    {
+      "path": "source/original-task.py",
+      "sha256": "c2d51ab7a88330d77f7d568f1f4d0cf2c0534ace02c31dfa8d70da46bff24546"
+    },
+    {
+      "path": "source/original-task-base.py",
+      "sha256": "e9efdff1d8aaae2fccb30cf636deffae4ba86958e4dac2785e4f1da5b84bda36"
+    },
+    {
+      "path": "source/original-vocabs.py",
+      "sha256": "f11ef1bd1400d9c2ed6b1deaafb26dc2a0d5f6002ae63bcc083a4c5fb5d8b266"
+    },
+    {
+      "path": "source/tape-paper.html",
+      "sha256": "1aca028ca971e8cf110b884005ee574e3b4df8e6999fe8b53428d6c41190d073"
+    },
+    {
+      "path": "source/ontoprotein.pdf",
+      "sha256": "336c936ae69341d68c3a6961d5531a6000e7cd26d32e0a32f2a03b8bd82b92c6"
+    },
+    {
+      "path": "source/ontoprotein-dataset.py",
+      "sha256": "518430bf7238598c566c3fb9589f29edb407180c5fd2e57907f7984406b6732c"
+    },
+    {
+      "path": "source/ontoprotein-metrics.py",
+      "sha256": "32f72132dd275b94a169ee8deba48254a13b3103bde28cf8a1a21bac2ec9eb01"
+    },
+    {
+      "path": "source/wwpdb-usage.html",
+      "sha256": "3da2e4b0df0c0945cfe2e3e3928b3adac6a1e98b2a732909b6e1159ae694ef72"
+    },
+    {
+      "path": "source/netsurfp-dataset.html",
+      "sha256": "c7d22ca958bdaf57132f3345b2e6560e9cca41b102df1ab9e3a6832e35629eb4"
+    }
+  ],
+  "units": [
+    "u001",
+    "u002",
+    "u003",
+    "u004",
+    "u005",
+    "u006",
+    "u007",
+    "u008",
+    "u009",
+    "u010",
+    "u011",
+    "u012",
+    "u013",
+    "u014",
+    "u015",
+    "u016",
+    "u017",
+    "u018",
+    "u019",
+    "u020",
+    "u021",
+    "u022",
+    "u023",
+    "u024",
+    "u025",
+    "u026",
+    "u027",
+    "u028",
+    "u029",
+    "u030",
+    "u031",
+    "u032",
+    "u033",
+    "u034",
+    "u035",
+    "u036",
+    "u037",
+    "u038",
+    "u039",
+    "u040"
+  ]
+}

@@ -760,6 +760,54 @@
           "value": 0.09220144180413585
         }
       }
+    },
+    "gpt-6.3-astra": {
+      "predictions_sha256": "77921d9e01187ae414e3fd2f3d98a2436568503fd7b0b4ad40805f2dcf2b46e0",
+      "record_minus_metadata": {
+        "bootstrap_defined": 0,
+        "interval": null,
+        "units": 0,
+        "value": null
+      },
+      "run_fingerprint": "395fe72c7398552dea61d2533ff4cae081f8bf6c6795c21e8e818a1d6d735fc3",
+      "state": "completed",
+      "tool_flagged": 0,
+      "track": "direct",
+      "views": {
+        "metadata": {
+          "answered": 0,
+          "bootstrap_defined": 0,
+          "interval": null,
+          "parse_coverage": null,
+          "parsed": 0,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 0.0,
+          "tool_flagged": 0,
+          "units": 0,
+          "unparseable": 0,
+          "value": null
+        },
+        "record": {
+          "answered": 40,
+          "bootstrap_defined": 2000,
+          "groups": 5,
+          "groups_defined": 5,
+          "interval": [
+            0.05878697348038213,
+            0.13611097694994312
+          ],
+          "parse_coverage": 1.0,
+          "parsed": 40,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 0,
+          "value": 0.09096232966926518
+        }
+      }
     }
   },
   "task_id": "matbench-bulk-modulus",

@@ -79,7 +79,7 @@ MODELS = {
     "claude-opus-5": "claude", "claude-opus-4-8": "claude", "claude-opus-4-7": "claude",
     "claude-opus-4-6": "claude", "claude-opus-4-5": "claude",
     "claude-sonnet-5": "claude", "claude-sonnet-4-6": "claude", "claude-haiku-4-5": "claude",
-    "gpt-6.2-astra": "codex", "gpt-6.2-sol": "codex",
+    "gpt-6.3-astra": "codex", "gpt-6.2-astra": "codex", "gpt-6.2-sol": "codex",
     "gpt-6.1-terra": "codex", "gpt-6-luna": "codex",
     "gpt-6.1-sol": "codex", "gpt-6-sol": "codex", "gpt-5.6-sol": "codex",
     "gemini-4-neon": "agy", "gemini-4-hydrogen": "agy", "gemini-4-carbon": "agy",
@@ -207,7 +207,18 @@ def validate_card(card):
     top_strings = ("id", "title", "version", "domain", "record_type", "question",
                    "unit", "context", "question_text")
     fields(card, "card", (*top_strings, "source", "observations", "target", "metric", "split", "bars"),
-           ("track", "limits", "comparability", "examples"))
+           ("track", "limits", "comparability", "examples", "presentation"))
+    if "presentation" in card:
+        settings = card["presentation"]
+        fields(settings, "presentation", ("blind",), ("length_column", "shuffle_seed"))
+        require(settings["blind"] is True, "presentation must be blind")
+        if "length_column" in settings:
+            column = settings["length_column"]
+            require(any(obs.get("column") == column and obs["kind"] == "text"
+                        for obs in card["observations"]), "length must come from an observed sequence")
+            require("{length}" in card["target"]["instructions"], "missing sequence length marker")
+        if "shuffle_seed" in settings:
+            integer(settings["shuffle_seed"], "presentation.shuffle_seed")
     for key in top_strings:
         string(card[key], f"card.{key}", one_line=True)
     require(re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]*", card["id"]), "card.id must be a safe identifier")
@@ -917,7 +928,17 @@ def attachment_block(card, row):
     return "\n".join(lines) + "\n\n"
 
 
+def presentation_order(card, records):
+    seed = card.get("presentation", {}).get("shuffle_seed")
+    if seed is None:
+        return records
+    domain = card["id"].removesuffix("-k8")
+    return sorted(records, key=lambda r: sha_bytes(json_text([domain, seed, r["id"]]).encode()))
+
+
 def prompt_header(card, unit_id):
+    if card.get("presentation", {}).get("blind"):
+        return f'Unit: {card["unit"]}\nContext: {card["context"]}\n\n'
     return f'Unit {unit_id}: {card["unit"]}\nContext: {card["context"]}\n\n'
 
 
@@ -925,10 +946,13 @@ def candidate_line(candidates):
     return f'Candidates: {json_text(list(candidates))}\n' if candidates else ""
 
 
-def prompt_edges(card, unit_id, candidates=()):
+def prompt_edges(card, unit_id, candidates=(), length=None):
     prefix = prompt_header(card, unit_id)
     options = candidate_line(candidates)
     instruction = answer_instruction(card["target"], card["metric"])
+    if card.get("presentation", {}).get("length_column"):
+        require(type(length) is int and length > 0, "missing sequence length")
+        instruction = instruction.replace("{length}", str(length))
     suffix = f'{options}Question: {card["question_text"]}\n{instruction}\n{final_instruction(card)}'
     return prefix, suffix
 
@@ -971,10 +995,14 @@ def make_bundle(card, selected, manifests):
             entry["scale"] = numeric(record[metric["scale_column"]].strip())
         if "scorer" in metric:
             entry["meta"] = {column: record[column] for column in metric["scorer"].get("columns", ())}
-        prefix, suffix = prompt_edges(card, unit_id, entry.get("candidates", ()))
+        column = card.get("presentation", {}).get("length_column")
+        length = len(record[column]) if column else None
+        prefix, suffix = prompt_edges(card, unit_id, entry.get("candidates", ()), length)
         observations = inline_observations(card, record)
         for view in VIEWS:
             row = {"task_id": card["id"], "version": card["version"], "view": view, "item_id": unit_id}
+            if column:
+                row["sequence_length"] = length
             if manifests:
                 row["attachments"] = manifests[record["id"]] if view == "record" else []
             body = attachment_block(card, row) + suffix
@@ -1060,7 +1088,7 @@ def test_only_prompts(card, prompts, block):
 
 def parse_observations(card, row, candidates=()):
     prompt, unit_id = row["prompt"], row["item_id"]
-    prefix, suffix = prompt_edges(card, unit_id, candidates)
+    prefix, suffix = prompt_edges(card, unit_id, candidates, row.get("sequence_length"))
     suffix = attachment_block(card, row) + suffix
     require(prompt.startswith(prefix) and prompt.endswith(suffix), "unit, context, or question differs")
     body = prompt[len(prefix):len(prompt) - len(suffix)]
@@ -1192,9 +1220,12 @@ def identifier_rules(card, records):
 
 def check_identifiers(card, records, prompts, grading, rules=None):
     patterns, declared = identifier_rules(card, records) if rules is None else rules
-    fields_in_prompt = re.compile(r"^(?:Unit u[0-9]+|Context|Question|split)[ \t]*[:=][ \t]*([^\r\n]*)",
+    fields_in_prompt = re.compile(r"^(?:Unit(?: u[0-9]+)?|Context|Question|split)[ \t]*[:=][ \t]*([^\r\n]*)",
                                   re.I | re.M)
     for row in prompts:
+        if card.get("presentation", {}).get("blind"):
+            require(not re.search(r"(?im)^Unit\s+u\d+\s*:", row["prompt"]),
+                    "model-visible sample number")
         for category, pattern in patterns:
             found = pattern.search(row["prompt"])
             require(not found, f'{row["item_id"]}/{row["view"]}: {category} {found.group()!r}'
@@ -1356,6 +1387,8 @@ def check_roundtrip(card, selected, prompts):
         try:
             candidate_column = card["target"].get("candidates_column")
             candidates = sorted(identifiers(record[candidate_column])) if candidate_column is not None else ()
+            if column := card.get("presentation", {}).get("length_column"):
+                require(row.get("sequence_length") == len(record[column]), "incorrect sequence length")
             parsed = parse_observations(card, row, candidates)
             expected = ([[record[column] for column in observation_columns(obs)] for obs in card["observations"]
                          if obs["kind"] not in ATTACHMENT_KINDS]
@@ -1652,7 +1685,7 @@ def evaluate(folder, *, mode, allow_missing=False, record_failures=True):
         else:
             gate("floor_declared", lambda: check_bar(floor, "bars.floor", metric))
         if records is not None:
-            selected = sample_records(records, card["split"])
+            selected = presentation_order(card, sample_records(records, card["split"]))
             attachments = [obs for obs in card["observations"] if obs["kind"] in ATTACHMENT_KINDS]
             manifests = (gate("attachments", lambda: record_attachments(folder, attachments, records, selected))
                          if attachments else {})
@@ -1788,13 +1821,18 @@ def model_command(alias, *, track="direct", images=False):
     if client == "codex":
         command = [client, "exec", "-m", alias, "-c", 'model_reasoning_effort="medium"',
                    "-c", 'web_search="disabled"', "-c", "features.apps=false",
+                   "-c", "features.plugins=false", "--ignore-user-config",
                    "--ephemeral", "--skip-git-repo-check"]
         if workbench:
             command.extend(["-c", "sandbox_workspace_write.network_access=false",
-                            "-c", 'approval_policy="never"', "--ignore-user-config"])
+                            "-c", 'approval_policy="never"'])
         return [*command, "--sandbox", "workspace-write" if workbench else "read-only", "--json", "-"]
     # The event stream is the only agy output that reports tool calls; its summary JSON does not.
-    require(not images, "agy has no CLI option to attach images on the direct track")
+    if images:
+        # agy print mode takes text only; its ACP server accepts image blocks (agy 1.5.30, 14 December 2026).
+        require(not workbench, "images through agy are supported on the direct track only")
+        return [sys.executable, "-I", str(Path(__file__).resolve().with_name("agy_acp.py")),
+                "--model", f"{alias}-medium"]
     command = [client, "-p", "<prompt>", "--model", f"{alias}-medium", "--output-format", "stream-json"]
     return command + (["--sandbox"] if workbench else [])
 
@@ -1833,6 +1871,10 @@ def client_directory():
 # Claude Code asks a Haiku model for a session title unless non-essential traffic is off. That call adds a second
 # model to modelUsage, which the served-model check would read as another model answering.
 CLAUDE_ENVIRONMENT = {"CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1"}
+# Without this the client saves a transcript of every call in a new folder under ~/.claude/projects (49,514
+# folders by 16 December 2026). It is added when the call starts and recorded beside the environment, outside
+# the command and so outside the run signature, so that runs started before it resume.
+CLAUDE_UNSIGNED_ARGUMENTS = ["--no-session-persistence"]
 
 
 def run_client(command, prompt, cancel, timeout, *, codex=False, claude=False, cwd=None):
@@ -1845,6 +1887,8 @@ def run_client(command, prompt, cancel, timeout, *, codex=False, claude=False, c
         env = {**os.environ, "CODEX_HOME": str(CODEX_LOGIN_HOME)}
     elif claude:
         env = {**os.environ, **CLAUDE_ENVIRONMENT}
+        if "-p" in command:  # the option exists in print mode only; --version takes none
+            command = [*command, *(option for option in CLAUDE_UNSIGNED_ARGUMENTS if option not in command)]
     with subprocess.Popen(command, cwd=cwd, env=env, stdin=subprocess.PIPE,
                           stdout=subprocess.PIPE, stderr=subprocess.PIPE, encoding="utf-8",
                           errors="replace", start_new_session=True) as process:
@@ -1926,7 +1970,7 @@ def decode_client(client, code, stdout, stderr, *, track="direct", file_answer=F
         steps[key] = steps.get(key, False) or forbidden_tool(name)
 
     if client == "codex":
-        messages, errors = [], []
+        messages, errors, reconnects, completed = [], [], [], False
         for event in client_events(stdout, strict=True):
             kind = event.get("type")
             if kind in ("item.started", "item.updated", "item.completed"):
@@ -1938,10 +1982,15 @@ def decode_client(client, code, stdout, stderr, *, track="direct", file_answer=F
                     messages.append(item["text"])
             elif kind == "turn.completed":
                 usage = usage_counts(event.get("usage"))
+                completed = True
+            elif kind == "error" and str(event.get("message", "")).startswith("Reconnecting..."):
+                # codex-cli 0.177 reports each transport retry (such as a 429) as an error event and then
+                # continues the same turn; the retry is a failure only when the turn does not complete.
+                reconnects.append(str(event["message"]))
             elif kind in ("error", "turn.failed"):
                 errors.append(str(event.get("message", event.get("error", ""))))
         response = messages[-1] if messages else None
-        error = "\n".join(errors)
+        error = "\n".join(errors if completed else errors + reconnects)
     elif client == "agy":
         data = {}
         for event in client_events(stdout):
@@ -2078,12 +2127,14 @@ def run_request(alias, command, row, cancel, conversion, track, target):
                     command = [*command[:-1], *image_args]
                 elif client == "claude":
                     prompt = claude_image_prompt(prompt, row["attachments"], paths)
+                elif client == "agy":
+                    command = [*command, *itertools.chain.from_iterable(("--image", str(path)) for path in paths)]
                 result = run_client(command, prompt, cancel, 300, codex=client == "codex", claude=client == "claude",
                                     cwd=working)
             return decode_client(client, *result, alias=alias, client_metadata=answer_fields), answer_fields
         elif client == "claude" and "--input-format" in command:
             prompt = claude_image_prompt(prompt, (), ())
-        if client == "agy":
+        if client == "agy" and command[1] == "-p":
             command = [*command[:2], prompt, *command[3:]]
             prompt = None
         result = run_client(command, prompt, cancel, 900 if workbench else int(os.environ.get("RAWBENCH_DIRECT_TIMEOUT", "300")),
@@ -2233,7 +2284,7 @@ def run_model(folder, alias, views, workers, limit):
     inherited = inherited_context(RUNNER_HOME / "empty")
     require(not inherited, f"working directory would load outside instructions: {', '.join(inherited)}")
     config = {"alias": alias, "client": client, "command": command, "track": track,
-              "prompt_transport": "argument" if client == "agy" else
+              "prompt_transport": "acp" if images and client == "agy" else "argument" if client == "agy" else
               "stream-json" if images and client == "claude" else "stdin",
               "environment": {"CODEX_HOME": str(CODEX_LOGIN_HOME)} if client == "codex" else {},
               "working_directory": str(RUNNER_HOME / "empty"),
@@ -2252,12 +2303,14 @@ def run_model(folder, alias, views, workers, limit):
         signature = sha_bytes(json_text(config).encode())
         if client == "claude":  # recorded, but outside the signature, so that runs started before it resume
             config["client_environment"] = dict(CLAUDE_ENVIRONMENT)
+            config["client_unsigned_arguments"] = list(CLAUDE_UNSIGNED_ARGUMENTS)
         checkpoint = directory / "predictions.jsonl.checkpoint.sqlite3"
         require(checkpoint.is_file() or not (directory / "predictions.jsonl").exists(),
                 f"cannot resume existing predictions without {checkpoint}")
         database, metadata = open_checkpoint(checkpoint, signature, config)
         if "client_environment" in config:  # also recorded on a resume of a run begun before it was kept
             metadata["client_environment"] = config["client_environment"]
+            metadata["client_unsigned_arguments"] = config["client_unsigned_arguments"]
         try:
             done = {index for index, in database.execute("SELECT idx FROM result")}
             pending = [(index, row) for index, row in selected if index not in done]
@@ -2652,6 +2705,24 @@ def rejection_floor(folder, card, units):
     if floor.get("kind") == "chance by definition" and card["metric"]["id"] == "auroc":
         rate, source = training_positive_rate(folder, card)
         return dict.fromkeys(units, rate), f"bars.floor.kind (chance by definition); {source}"
+    base = card["id"].removesuffix("-k8")
+    if base == "chemllmbench-iupac" and card["target"]["type"] == "text_exact":
+        # The task declares its floor as a score and specifies its training
+        # prediction in prose. Read only the frozen training labels.
+        source = next(f for f in card["source"]["files"] if f["path"] == "llm_test.csv")
+        check_sources(folder, {"files": [source]})
+        with (folder / source["path"]).open(encoding="utf-8-sig", newline="") as stream:
+            counts = Counter(r["iupac"] for r in csv.DictReader(stream) if r["label"] == "train")
+        require(sum(counts.values()) == 500 and all(counts), "missing ChemLLMBench training examples")
+        winner = min(counts, key=lambda k: (-counts[k], k))
+        require(floor.get("score") == 0.0 and not any(u["target"] == winner for u in units.values()),
+                "IUPAC training-mode prediction no longer matches the declared zero floor")
+        return dict.fromkeys(units, winner), "llm_test.csv train IUPAC mode with lexical tie-breaking"
+    if base == "genomic-benchmarks-mouse-enhancers":
+        require(card["target"]["labels"].get("0") == "genomic background" and
+                floor.get("kind", "").startswith("Majority class on the official training split"),
+                "unknown mouse enhancer baseline")
+        return dict.fromkeys(units, "0"), "training majority with ties resolved to genomic background"
     raise BenchError(f"{folder}: unsupported floor for rejected predictions: {floor}")
 
 

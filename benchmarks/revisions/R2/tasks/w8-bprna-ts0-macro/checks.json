@@ -1,0 +1,127 @@
+{
+  "allow_missing_specialist": false,
+  "card_sha256": "b2ee249d4059d96d6fb58b98752007d1697d040626752018500b1e274f58e2c1",
+  "floor": {
+    "score": 5.742820521191453e-14
+  },
+  "gates": {
+    "floor": {
+      "status": "pass"
+    },
+    "no_identifiers": {
+      "status": "pass"
+    },
+    "no_labelled_target": {
+      "status": "pass"
+    },
+    "no_scoring_columns": {
+      "status": "pass"
+    },
+    "observation_roundtrip": {
+      "status": "pass"
+    },
+    "oracle": {
+      "status": "pass"
+    },
+    "records": {
+      "status": "pass"
+    },
+    "reproduction": {
+      "status": "pass"
+    },
+    "schema": {
+      "status": "pass"
+    },
+    "source_sha256": {
+      "status": "pass"
+    },
+    "specialist_evidence": {
+      "status": "pass"
+    },
+    "target_not_observed": {
+      "status": "pass"
+    },
+    "token_budget": {
+      "status": "pass"
+    }
+  },
+  "grading_sha256": "40d4942d644c3883c767b1781000ca561da4e546652605d6a21760fce7690f87",
+  "max_estimated_tokens": 319.429,
+  "oracle": {
+    "score": 1.0
+  },
+  "prompts_sha256": "4d211432ac2e31713248f03c1585274f7fa43129667422c597a96cd02816a955",
+  "records_sha256": "268cceb688849f6d1d73e4b95154da4c5cd87a43df417142a7c454c4e68c311b",
+  "seed": 20261123,
+  "source_files": [
+    {
+      "path": "source/BPfold_data.tar.gz",
+      "sha256": "819acdea53c6b093df14cab35bf079c4678325d2d5ea4296b904068d35959403"
+    },
+    {
+      "path": "source/BPfold_test_results.tar.gz",
+      "sha256": "e8a3420e3458f7aad4c86b500f5d56d0e935b7da82b936675fefda64c5e03073"
+    },
+    {
+      "path": "source/mxfold2-data.tar.gz",
+      "sha256": "8332469e74c0b2be2140a883f92166488c308e87b662c39eebe771002e1ef51c"
+    },
+    {
+      "path": "source/mxfold.json",
+      "sha256": "90aa0e895e8b741ec7054802452c8d6e073414eafd76b68ca1ffa4135880a4c9"
+    },
+    {
+      "path": "source/loss_and_metric.py",
+      "sha256": "ec980df2264b1cf2952108d3b8f98481bae1aa79d4a10c4452c3ee6002ecde4e"
+    },
+    {
+      "path": "source/bpfold-code.tar.gz",
+      "sha256": "86b35ff9fd9f7753305006f5ea2688cd4bfcd4ec797ca4f0fd8db226033bc764"
+    }
+  ],
+  "specialist": {
+    "on_sample": 0.5651393242214099
+  },
+  "units": [
+    "u001",
+    "u002",
+    "u003",
+    "u004",
+    "u005",
+    "u006",
+    "u007",
+    "u008",
+    "u009",
+    "u010",
+    "u011",
+    "u012",
+    "u013",
+    "u014",
+    "u015",
+    "u016",
+    "u017",
+    "u018",
+    "u019",
+    "u020",
+    "u021",
+    "u022",
+    "u023",
+    "u024",
+    "u025",
+    "u026",
+    "u027",
+    "u028",
+    "u029",
+    "u030",
+    "u031",
+    "u032",
+    "u033",
+    "u034",
+    "u035",
+    "u036",
+    "u037",
+    "u038",
+    "u039",
+    "u040"
+  ]
+}

@@ -672,6 +672,52 @@
           "value": 2.5236909260272595
         }
       }
+    },
+    "gpt-6.3-astra": {
+      "predictions_sha256": "8c307e0128e9ecb640a8bf6f848966838837abd56d9c94b8b231d41f7f2fd272",
+      "record_minus_metadata": {
+        "bootstrap_defined": 0,
+        "interval": null,
+        "units": 0,
+        "value": null
+      },
+      "run_fingerprint": "7bbe0ffa553129cb5d4fcb25de0f873fa2dbf6949f70648e63ec949a8980f055",
+      "state": "completed",
+      "tool_flagged": 0,
+      "track": "direct",
+      "views": {
+        "metadata": {
+          "answered": 0,
+          "bootstrap_defined": 0,
+          "interval": null,
+          "parse_coverage": null,
+          "parsed": 0,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 0.0,
+          "tool_flagged": 0,
+          "units": 0,
+          "unparseable": 0,
+          "value": null
+        },
+        "record": {
+          "answered": 40,
+          "bootstrap_defined": 2000,
+          "interval": [
+            1.9579087801834394,
+            3.2859245660540775
+          ],
+          "parse_coverage": 1.0,
+          "parsed": 40,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 0,
+          "value": 2.591278386410974
+        }
+      }
     }
   },
   "task_id": "monash-m1-yearly",

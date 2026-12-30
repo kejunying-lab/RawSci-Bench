@@ -17,13 +17,13 @@ Each benchmark has five parts, listed for every benchmark in `benchmarks/protoco
 | Question | The question of the benchmark |
 | Output | One label, number, probability or text, or one structured block such as a list of base pairs |
 | Ground truth | The answer that the source provides for the test unit, used by the scorer alone |
-| Success criterion | The metric used to rank the specialist models of the field, applied also to a trivial baseline that disregards the record |
+| Success criterion | The metric used to rank the specialist models of the field, applied also to a baseline (input-dependent for EternaBench and RXNMapper) |
 
 From the official test split of each benchmark, 40 units are drawn at random (all units when the split is smaller).
 Each unit is presented in a single call, from an empty directory, without tools, code execution, web search or
 examples.
 
-## Suite
+## Frozen suite
 
 The 61 benchmarks cover molecules and materials (19), sequences (18), signals and images (10), health records and
 society (6), cells and omics (4) and earth, space and physical systems (4). `benchmarks/specialists/published_specialists.csv`
@@ -32,28 +32,35 @@ the score. On 57 benchmarks, 1,318 of these scores were obtained on the same tes
 records (`benchmarks/specialists/benchmark_protocol.csv`). The specialist models of the other four were evaluated with
 a different protocol.
 
-## Results of seven models
+## Frozen results of eight models
 
-| Model | Benchmarks | Interval above the trivial baseline | Median normalized score | Every specialist | At least half | At least one | Benchmarks with a list |
+data/standing.csv contains the frozen study results across eight models. Corrected-protocol results are versioned separately and exclude uncompleted runs.
+
+| Model | Benchmarks | Interval above baseline | Median normalized score | Every specialist | At least half | At least one | Benchmarks with a list |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Claude Fable 5.2 | 61 | 47 of 58 | 0.53 | 18 | 21 | 36 | 57 |
-| Claude Opus 5.5 | 61 | 42 of 58 | 0.44 | 12 | 14 | 34 | 57 |
-| GPT-6.2 Astra | 61 | 42 of 58 | 0.41 | 9 | 15 | 29 | 57 |
-| GPT-6.2 Sol | 61 | 41 of 58 | 0.42 | 8 | 15 | 30 | 57 |
-| Gemini 4 Neon | 51 | 40 of 50 | 0.53 | 15 | 19 | 32 | 49 |
-| Gemini 4 Hydrogen | 51 | 37 of 50 | 0.47 | 10 | 16 | 31 | 49 |
-| Gemini 3.8 Flash | 44 | 26 of 43 | 0.31 | 4 | 10 | 21 | 42 |
-| Best of seven | | | | 19 | 24 | 40 | 57 |
+| Claude Fable 5.2 | 61 | 47 of 58 | 0.533 | 18 | 21 | 36 | 57 |
+| Claude Opus 5.5 | 61 | 42 of 58 | 0.442 | 12 | 14 | 34 | 57 |
+| GPT-6.3 Astra | 61 | 43 of 58 | 0.425 | 10 | 15 | 30 | 57 |
+| GPT-6.2 Astra | 61 | 42 of 58 | 0.412 | 9 | 15 | 29 | 57 |
+| GPT-6.2 Sol | 61 | 41 of 58 | 0.422 | 8 | 15 | 30 | 57 |
+| Gemini 4 Neon | 60 | 46 of 57 | 0.557 | 15 | 19 | 34 | 56 |
+| Gemini 4 Hydrogen | 60 | 43 of 57 | 0.489 | 10 | 16 | 33 | 56 |
+| Gemini 3.8 Flash | 44 | 26 of 43 | 0.311 | 4 | 10 | 21 | 42 |
+| Best of eight |  |  |  | 20 | 24 | 40 | 57 |
 
 The specialist columns count the benchmarks on which a model matched or exceeded every published specialist model, at
 least half of them or at least one. The normalized score places the trivial baseline at 0 and the best possible score
-at 1. The Gemini models were tested on the text benchmarks because their client accepts text alone.
+at 1.
 
-The best of the seven models reached the level of at least half of the published specialist models on 24 of 45
+The best of the eight models reached the level of at least half of the published specialist models on 24 of 45
 benchmarks with sequences, chemical strings, peak lists or tables, and on none of the 12 with waveforms or images.
 Most scores were lower when the record was left out of the prompt.
 
 ## Evaluate a new model
+
+| Revision | Inputs | Specialist comparisons |
+|---|---|---|
+| R2 | [14 prompt sets](benchmarks/revisions/R2/preflight.json) | [1,268 scores across 56 benchmarks](benchmarks/revisions/R2/specialists/benchmark_protocol.csv) |
 
 Download the data archive, unzip it and give its folder in `RAWSCI_DATA`. Fifty of the 61 benchmarks can be scored
 directly from the archive; the other 11 are first rebuilt from their sources (see Licenses). The evaluator needs
@@ -77,7 +84,7 @@ python3 rawbench/evaluate.py report --name my-model --work my-runs
 ```
 
 Each unit is asked twice, with the record (`record`) and with the record removed (`record_removed`). For the image
-benchmarks, the paths of the images are passed as a JSON array in `RAWBENCH_ATTACHMENT_PATHS`, and the unit, view and
+benchmarks, the paths of the images are passed as a JSON array in `RAWBENCH_ATTACHMENT_PATHS`, and the opaque unit identifier, view and
 benchmark in `RAWBENCH_UNIT`, `RAWBENCH_VIEW` and `RAWBENCH_TASK`. A call that exits with an error or prints nothing is
 recorded as a failure in `run.json`, and a view is scored only when every unit has an answer. The command should call
 the model without tools, code execution, web search or examples, as in the paper.
@@ -87,11 +94,7 @@ and its 95% interval with the trivial baseline and the normalized score; the pos
 models (every, at least half, at least one or none); the score without the record and the paired difference; and, for
 the two tests of data measured after training (water temperature forecasts and protein contacts), their scores. The
 first two describe the accuracy of the predictions and the last two their dependence on the record. Check that the
-measurement dates of the two tests fall after the training cutoff of the new model. For the seven models above, one
-benchmark (40 calls) cost a median of US$0.37 to US$3.81 at list price.
-
-The test units, answer keys and scorers of a release are not changed, so models released at different times can be
-compared on it. New scores of specialist models enter the next release.
+measurement dates of the two tests fall after the training cutoff of the new model.
 
 ## Repository layout
 

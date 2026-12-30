@@ -154,6 +154,104 @@
         }
       }
     },
+    "gemini-4-hydrogen": {
+      "predictions_sha256": "9adfdf6451193b3d385568447beee5bad718fed0f0d7808c19e32d579fd09d54",
+      "record_minus_metadata": {
+        "bootstrap_defined": 0,
+        "interval": null,
+        "units": 0,
+        "value": null
+      },
+      "run_fingerprint": "27b5e3ad1c26b812241d2b59676e13b5eb0417a61f9b37f30a1fe02ba2109520",
+      "state": "completed",
+      "tool_flagged": 0,
+      "track": "direct",
+      "views": {
+        "metadata": {
+          "answered": 0,
+          "bootstrap_defined": 0,
+          "interval": null,
+          "parse_coverage": null,
+          "parsed": 0,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 0.0,
+          "tool_flagged": 0,
+          "units": 0,
+          "unparseable": 0,
+          "value": null
+        },
+        "record": {
+          "answered": 40,
+          "bootstrap_defined": 2000,
+          "interval": [
+            0.8,
+            0.975
+          ],
+          "parse_coverage": 1.0,
+          "parsed": 40,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 0,
+          "value": 0.9
+        }
+      }
+    },
+    "gemini-4-neon": {
+      "predictions_sha256": "ceeaece1698e6664211d2db151be3f49989a00618df35bb1daf325e836171c1c",
+      "record_minus_metadata": {
+        "bootstrap_defined": 2000,
+        "interval": [
+          0.25,
+          0.6749999999999999
+        ],
+        "units": 40,
+        "value": 0.47500000000000003
+      },
+      "run_fingerprint": "3e0921fa40d1b13cb9003ba920874026c131bd3492e61d1fed8b908ea6d9d007",
+      "state": "completed",
+      "tool_flagged": 0,
+      "track": "direct",
+      "views": {
+        "metadata": {
+          "answered": 40,
+          "bootstrap_defined": 2000,
+          "interval": [
+            0.3,
+            0.6
+          ],
+          "parse_coverage": 1.0,
+          "parsed": 40,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 0,
+          "value": 0.45
+        },
+        "record": {
+          "answered": 40,
+          "bootstrap_defined": 2000,
+          "interval": [
+            0.825,
+            1.0
+          ],
+          "parse_coverage": 1.0,
+          "parsed": 40,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 0,
+          "value": 0.925
+        }
+      }
+    },
     "gpt-6.2-astra": {
       "predictions_sha256": "d4c04f7ae202e738911502c62f36808ac9c116762b9c3ef182dbf9b28a7afdfa",
       "record_minus_metadata": {
@@ -232,6 +330,52 @@
           "units": 40,
           "unparseable": 0,
           "value": 0.45
+        },
+        "record": {
+          "answered": 40,
+          "bootstrap_defined": 2000,
+          "interval": [
+            0.8,
+            0.975
+          ],
+          "parse_coverage": 1.0,
+          "parsed": 40,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 0,
+          "value": 0.9
+        }
+      }
+    },
+    "gpt-6.3-astra": {
+      "predictions_sha256": "3661bdc8a5530907dd27e767cf3ed8d942710f344a50f7dbb92ad49fbfb0f1c1",
+      "record_minus_metadata": {
+        "bootstrap_defined": 0,
+        "interval": null,
+        "units": 0,
+        "value": null
+      },
+      "run_fingerprint": "70fce5fda8130d39cae60c88a5d502e17372b786868cef34428df2072a2e5826",
+      "state": "completed",
+      "tool_flagged": 0,
+      "track": "direct",
+      "views": {
+        "metadata": {
+          "answered": 0,
+          "bootstrap_defined": 0,
+          "interval": null,
+          "parse_coverage": null,
+          "parsed": 0,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 0.0,
+          "tool_flagged": 0,
+          "units": 0,
+          "unparseable": 0,
+          "value": null
         },
         "record": {
           "answered": 40,

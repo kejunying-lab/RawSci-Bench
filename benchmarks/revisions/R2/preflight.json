@@ -1,0 +1,159 @@
+{
+  "errors": {},
+  "verified": [
+    {
+      "card_sha256": "d4c6c616d3aa98dbc664a43baeadbf35ef93859ca3d215288eea13c15dd9e7f3",
+      "grading_sha256": "693aff47141563aa6a9505fc4f9a158f3bfbf3680d37118d7dcce5aeb9312d23",
+      "original_prompts": "a5f67240cd56d56b527f87b9816524fafed91f0f7746c10aeb49e284d0386df4",
+      "prompts": 40,
+      "prompts_sha256": "2c2447b09b2e08b4e6953c0ad4c43d7edb3ec23b1e173e4c50c4ff28061965d1",
+      "records_sha256": "0096b680660ddcae3faf1017b4d9b2212071f62b38bc1e635fc81d76b7830f79",
+      "task": "w3-stargazer-easy",
+      "units": 20,
+      "version": "1.R2.20261224"
+    },
+    {
+      "card_sha256": "cd95112e4ee936d16fa2899e0b06f9ab3c86fb9e2e712c107ac9649b7a0e587f",
+      "grading_sha256": "ed267377fd7c5fba40e22c09274bebc4b8e1d78fe2a1cfb68d76072b82f09475",
+      "original_prompts": "d6028d00c984b2a7214eddaf260aef67a54c500d9b10d8545d62356091519d5c",
+      "prompts": 80,
+      "prompts_sha256": "0f3d846e5d902c93d884ab7f23ec37600e69df2d49763cb807c504dec142abf7",
+      "records_sha256": "ee78d671a23a573366e4ec7fe84e0c9cbe0980698565a7f33cbc4ac18890a2da",
+      "task": "genomic-benchmarks-mouse-enhancers",
+      "units": 40,
+      "version": "2.R2.20261224"
+    },
+    {
+      "card_sha256": "a9f2d977e3ca3f8de053eee2ee4fd88ef0d60f6aea1f8f911261b4fa1dd0f969",
+      "grading_sha256": "49d4c0d175bcc45e8b20abf66c45decf8125fabdb2fe5299dc5eaf3b8bcac86e",
+      "original_prompts": "a26723f1b2a4c98d21a07664d887193aa8d3a97af49bea82a625a0a545d0ecd5",
+      "prompts": 80,
+      "prompts_sha256": "e0b6c7fd738ee943f2a87e2598bc37bb544abcbb959dbeb29aec98c4918c732e",
+      "records_sha256": "48b3226bb7b2d418298f463ee82dca5aa6d03409307c9f0f73b732844ceb8c0c",
+      "task": "w8-geobench-eurosat-rgb",
+      "units": 40,
+      "version": "1.R2.20261224"
+    },
+    {
+      "card_sha256": "14b0f16202c1cdcaa4313546efbbb9fa835e4361cfcbfe2fea1ded676c5d5945",
+      "grading_sha256": "45fb976cf0bd1ea471d509bd31b118c18678a666093705472392907f908bf447",
+      "original_prompts": "4514e1145352d77af639ae1da32a6318217818e8ee6a40a694884158f58469e6",
+      "prompts": 80,
+      "prompts_sha256": "2d95f3154ae5b8117308c5dc05bb0d276f31a0638d4504d44027cef97c9cdea5",
+      "records_sha256": "d48df38b09c500ee99f5120090c0661248742789a254e7c308ed560be213dcc0",
+      "task": "w6-bend",
+      "units": 40,
+      "version": "1.R2.20261224"
+    },
+    {
+      "card_sha256": "5ca5e52929c5dbfcbab457bb02acc6a68f4a4e478d814a3a72aabb1608a5d5b6",
+      "grading_sha256": "8d9efc5c6ffbbdc8d67577d4e05785745f03728cb81f4d6da82541019b105c89",
+      "original_prompts": "5db7b186fc2f64f60e0d1e1498eac090a0f63d3c79c578f5cb8df30862c65954",
+      "prompts": 80,
+      "prompts_sha256": "f73c788fd448404934082b7946778a61e3ab8954a36605fe849634cc0d0ae4f9",
+      "records_sha256": "911f8c36d8f16a656db162fe836696fd75863637dd14f5f1dbcafed60c794493",
+      "task": "w6-tape",
+      "units": 40,
+      "version": "1.R2.20261224"
+    },
+    {
+      "card_sha256": "34e48ac0d98566b3c42192005614e8e34b372ac351928db9c1b6cdd22c8e192e",
+      "grading_sha256": "66623ea82477f1a4e82c99af7be57dda4c4a9b0ac043ec29f57862d46c4c6d15",
+      "original_prompts": "027f68200e3cfccb5ff4a91c8f92b6cfa151697dc233276fc36a38d8cbd44d48",
+      "prompts": 80,
+      "prompts_sha256": "5ad2f8c6e61afd05010a32b114d616a17eb4bb3ce029a5d695187ba14f0d1c19",
+      "records_sha256": "9e1c46630040d8e83b46043e9c6ef47324be875cb4bc233bbac490f6753254ea",
+      "task": "chemllmbench-iupac",
+      "units": 40,
+      "version": "2.R2.20261224"
+    },
+    {
+      "card_sha256": "b1dbf8f12a6e1317f43c923cdf87ec108268f44ce8ca8d4e81b2002039c5023e",
+      "grading_sha256": "9b912e5f574bf8291d7f35c6c49e157400f19774262d074f0e9e8a48b6c6480d",
+      "original_prompts": "822543e0fcd8e2f2b01a3dae0cd3891bfa3490e8024776a7f791cd2ed231b7f3",
+      "prompts": 80,
+      "prompts_sha256": "f2d30333e8f7b20c40e35a918b37f64588517c1138a5e2ccf8e5ea9426d9761d",
+      "records_sha256": "852d5aaa6d6ad161ef79e3af9afaf27e35bf7e911e4ca667d530d2f6e2a0de26",
+      "task": "w8-cafa3-mfo-nk",
+      "units": 40,
+      "version": "1.R2.20261224"
+    },
+    {
+      "card_sha256": "226793302b68526a84740e98247f92833c3d37fa644c7618c93f868b37a0d06c",
+      "grading_sha256": "7b32f084c84c5c4497d8f57396074f12cac110dea12bc8888f802293852f10eb",
+      "original_prompts": "7fd3a93b03338297ed7be9dfd08d348b6925e1f60795466b12808211abe4bc3e",
+      "prompts": 80,
+      "prompts_sha256": "53e89ce375b531b2bcf687394f8d21b229eb81fa2e470d556585ef58222f6e74",
+      "records_sha256": "aab4d8ec4c2414c0d0ea4748ec77e0a73be252eea6dc8c1f1d7523ffb592edbe",
+      "task": "w8-archiveii-full",
+      "units": 40,
+      "version": "1.R2.20261224"
+    },
+    {
+      "card_sha256": "e733d2e31a99134cb475a121656f233e49118aa20f4d9ddf2ea3a598bedffcaa",
+      "grading_sha256": "ac288d9335cf9d23b79071461557d0e0faec6a37a11cb2d90eb74e0155ccd7db",
+      "original_prompts": "c6ddef45ec3f719047bc5a5a986fe3ed9671c38ea10961d50b9340d5f0a7c972",
+      "prompts": 80,
+      "prompts_sha256": "b766bd25a538873256cf62b01354525827f1ca5d6bfe837ce274e9c4815ceb43",
+      "records_sha256": "236066e4563ec7ef31e5a34ebe9e3981590a3fbf7d15c53d11a91bd71d2e69b5",
+      "task": "w8-bprna-new",
+      "units": 40,
+      "version": "1.R2.20261224"
+    },
+    {
+      "card_sha256": "b2ee249d4059d96d6fb58b98752007d1697d040626752018500b1e274f58e2c1",
+      "grading_sha256": "40d4942d644c3883c767b1781000ca561da4e546652605d6a21760fce7690f87",
+      "original_prompts": "9a19eb2f354116090b3e660c0173e793a7ff73c2e65efa55e7ceca2a489555f5",
+      "prompts": 80,
+      "prompts_sha256": "4d211432ac2e31713248f03c1585274f7fa43129667422c597a96cd02816a955",
+      "records_sha256": "268cceb688849f6d1d73e4b95154da4c5cd87a43df417142a7c454c4e68c311b",
+      "task": "w8-bprna-ts0-macro",
+      "units": 40,
+      "version": "1.R2.20261224"
+    },
+    {
+      "card_sha256": "df118030660548e1788f25fde665e62de94f91195f654fe664ca6759df1234c0",
+      "grading_sha256": "adb182cde5c49cef6dd0b5a97bbb588a26a4b5e1b1db9ce1919aaf635c883e3f",
+      "original_prompts": "06feef9a7adaa2906d5b51ed5d6fd3149fce041cbbb7908936287041b56d666a",
+      "prompts": 80,
+      "prompts_sha256": "cff11b2617333521d97d0b3b26e483a66d8a800cd9af3d285289fd211ac89a7f",
+      "records_sha256": "3ccd033b9092e9433e7ced118931e24288231aa99a9f109872f7503330730d32",
+      "task": "w6-eternabench",
+      "units": 40,
+      "version": "1.R2.20261224"
+    },
+    {
+      "card_sha256": "215e582f0e0852b56f78166ecfa50bb0b8abe7e13d0cb677cda250dd6c29e77f",
+      "grading_sha256": "f7b57e0ca35c1eecbade6f92f14ab104b8775752080a6234794e4f967a27be25",
+      "original_prompts": "49f89e6ababe6b56f6600536ec0df2a8c96223d1be8914a5b92d08d0e92cf917",
+      "prompts": 80,
+      "prompts_sha256": "accf7d3170557cf177929bb2084a42245b706d244308ea83624e5020297fdb35",
+      "records_sha256": "66b92a99485e15ada7e590bfbdc33d01880b51fab7c57334e42da657e6a94696",
+      "task": "w6-rxnmapper-v2",
+      "units": 40,
+      "version": "1.R2.20261224"
+    },
+    {
+      "card_sha256": "9f30f16cfafcf292545e0af4e386a76e8279536c8afbbbf2908f3d6fd41f64f9",
+      "grading_sha256": "18e8bc10078b17cbe0b6cf469fdc4bdd755160e380f2af003a447aebd0182872",
+      "original_prompts": "a50a4d3914263c507ad03cffbcc29247cd6c10ec747401e409c9434ecb97efcb",
+      "prompts": 80,
+      "prompts_sha256": "cdcde5a4d358ba1fa9339e78022fa5435ccff57a139b5f8d5533392f23928582",
+      "records_sha256": "ee78d671a23a573366e4ec7fe84e0c9cbe0980698565a7f33cbc4ac18890a2da",
+      "task": "genomic-benchmarks-mouse-enhancers-k8",
+      "units": 40,
+      "version": "2.R2.20261224"
+    },
+    {
+      "card_sha256": "ddc94728031bef2738ab92190736725155819b6f6575629c397b6e390b1f4827",
+      "grading_sha256": "b1b4f3c0bb62e0b4138f79d41ae020b92a533ab5e97f548780514e1ab62c4230",
+      "original_prompts": "c33a673180031e5add90b9a37161b23582e6df2c313668ee63c2b238abffa3f5",
+      "prompts": 80,
+      "prompts_sha256": "0d7054e73e9f132c9ac046b27ebccfec16052a7bdc30ad7d32ed90a4c2f558de",
+      "records_sha256": "9e1c46630040d8e83b46043e9c6ef47324be875cb4bc233bbac490f6753254ea",
+      "task": "chemllmbench-iupac-k8",
+      "units": 40,
+      "version": "2.R2.20261224"
+    }
+  ]
+}

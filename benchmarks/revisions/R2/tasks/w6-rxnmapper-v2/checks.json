@@ -1,0 +1,157 @@
+{
+  "allow_missing_specialist": false,
+  "card_sha256": "215e582f0e0852b56f78166ecfa50bb0b8abe7e13d0cb677cda250dd6c29e77f",
+  "floor": {
+    "score": 0.225
+  },
+  "gates": {
+    "floor": {
+      "status": "pass"
+    },
+    "no_identifiers": {
+      "status": "pass"
+    },
+    "no_labelled_target": {
+      "status": "pass"
+    },
+    "no_scoring_columns": {
+      "status": "pass"
+    },
+    "observation_roundtrip": {
+      "status": "pass"
+    },
+    "oracle": {
+      "status": "pass"
+    },
+    "records": {
+      "status": "pass"
+    },
+    "schema": {
+      "status": "pass"
+    },
+    "source_sha256": {
+      "status": "pass"
+    },
+    "specialist_evidence": {
+      "status": "pass"
+    },
+    "target_not_observed": {
+      "status": "pass"
+    },
+    "token_budget": {
+      "status": "pass"
+    }
+  },
+  "grading_sha256": "f7b57e0ca35c1eecbade6f92f14ab104b8775752080a6234794e4f967a27be25",
+  "max_estimated_tokens": 292.0,
+  "oracle": {
+    "score": 1.0
+  },
+  "prompts_sha256": "accf7d3170557cf177929bb2084a42245b706d244308ea83624e5020297fdb35",
+  "records_sha256": "66b92a99485e15ada7e590bfbdc33d01880b51fab7c57334e42da657e6a94696",
+  "seed": 20261123,
+  "source_files": [
+    {
+      "path": "source/golden.csv",
+      "sha256": "5bfb9d1878cf49ba332f19fceb4db5d4667409d7ad5594437030735f0d3d08db"
+    },
+    {
+      "path": "source/golden-LICENSE",
+      "sha256": "492704db651a67a9486c660fb16bf55e1e1792ef59f09dd737834ce90acf613a"
+    },
+    {
+      "path": "source/atommap-README.md",
+      "sha256": "c0006664cc13dbbd169e037fc333ca4dede3ed3dfe8ef9ce3fc43698fb432c48"
+    },
+    {
+      "path": "source/atommap-LICENSE",
+      "sha256": "851aa9066bbe702326d6e4b6b3b220a57a69eab571600aeb57f769bbce0283ff"
+    },
+    {
+      "path": "source/paper.xml",
+      "sha256": "aa2ce8661aeafc3759d609758e313718345178b6d03926e63ccda60b849a0b5b"
+    },
+    {
+      "path": "source/rxnmapper-README.md",
+      "sha256": "18180ac0bfcc2c0b9ae7832282a98cd749e18bccf6f0d6b6656c1eaf34f00a7e"
+    },
+    {
+      "path": "source/atommap_eval/__init__.py",
+      "sha256": "ef11b3b70c0887af4bfbd83790381d5d0d429dd817f2a9d1bc417e23b056fab5"
+    },
+    {
+      "path": "source/atommap_eval/cli.py",
+      "sha256": "f4c3d94a5680c7a678cf413653dbb400a043b8674c4be60162cc2de46eed770a"
+    },
+    {
+      "path": "source/atommap_eval/data_models.py",
+      "sha256": "c800f02765ffca59df92f9783ec3fea36bf1cfdafa24b124dd10512502f682fb"
+    },
+    {
+      "path": "source/atommap_eval/evaluator.py",
+      "sha256": "f25088500a6a17de5a525b537ecccc985b4d72a93fe41d23ac786c3a9ed52a7a"
+    },
+    {
+      "path": "source/atommap_eval/input_io.py",
+      "sha256": "4a20352e66bb066de0239b5e1d4f5a3fa7aa6636a56c42edf01d6202e40a4deb"
+    },
+    {
+      "path": "source/atommap_eval/pair_evaluation.py",
+      "sha256": "695fabd554e337ff730ca2870479d72f221dc56b8deebcd8548ffa9d6898ccf2"
+    },
+    {
+      "path": "source/atommap_eval/preprocess.py",
+      "sha256": "f2f47ea5aac6ceaa2f4121f0ae457a76d1aa59f406282a368502ff8e0a6670e8"
+    },
+    {
+      "path": "source/atommap_eval/rxn_graph.py",
+      "sha256": "edd8e3e41d9905526b1fd797682112cfc769fdf5e681bf1a47277c00cc4958be"
+    },
+    {
+      "path": "source/atommap_eval/rxnmapper_utils.py",
+      "sha256": "f5394163e19ff6196903dfc2a8779f22e9a5d5699f0164b6421a623e50915b1e"
+    }
+  ],
+  "units": [
+    "u001",
+    "u002",
+    "u003",
+    "u004",
+    "u005",
+    "u006",
+    "u007",
+    "u008",
+    "u009",
+    "u010",
+    "u011",
+    "u012",
+    "u013",
+    "u014",
+    "u015",
+    "u016",
+    "u017",
+    "u018",
+    "u019",
+    "u020",
+    "u021",
+    "u022",
+    "u023",
+    "u024",
+    "u025",
+    "u026",
+    "u027",
+    "u028",
+    "u029",
+    "u030",
+    "u031",
+    "u032",
+    "u033",
+    "u034",
+    "u035",
+    "u036",
+    "u037",
+    "u038",
+    "u039",
+    "u040"
+  ]
+}

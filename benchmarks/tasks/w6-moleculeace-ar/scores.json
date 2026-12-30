@@ -406,6 +406,52 @@
           "value": 1.391572090047363
         }
       }
+    },
+    "gpt-6.3-astra": {
+      "predictions_sha256": "b183201b74589853d9a1b9b3a8cfa95200c79b7e3a569127daf74fd2dcdc22b8",
+      "record_minus_metadata": {
+        "bootstrap_defined": 0,
+        "interval": null,
+        "units": 0,
+        "value": null
+      },
+      "run_fingerprint": "e84bec3aae8dd1f7fedc24cf7df054b67868a80a769c04d7f8ceac7bbaae470c",
+      "state": "completed",
+      "tool_flagged": 0,
+      "track": "direct",
+      "views": {
+        "metadata": {
+          "answered": 0,
+          "bootstrap_defined": 0,
+          "interval": null,
+          "parse_coverage": null,
+          "parsed": 0,
+          "rejected": 0,
+          "sampled": 32,
+          "score_coverage": 0.0,
+          "tool_flagged": 0,
+          "units": 0,
+          "unparseable": 0,
+          "value": null
+        },
+        "record": {
+          "answered": 32,
+          "bootstrap_defined": 200,
+          "interval": [
+            1.0971918660323532,
+            1.6400670911140816
+          ],
+          "parse_coverage": 1.0,
+          "parsed": 32,
+          "rejected": 0,
+          "sampled": 32,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 32,
+          "unparseable": 0,
+          "value": 1.3721831462642018
+        }
+      }
     }
   },
   "task_id": "w6-moleculeace-ar",

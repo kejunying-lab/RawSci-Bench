@@ -671,6 +671,52 @@
           "value": 0.05
         }
       }
+    },
+    "gpt-6.3-astra": {
+      "predictions_sha256": "37b1ff458232ca84cabd4f726fba5826976d4a81ca7a13bf5f527466ee0a7abe",
+      "record_minus_metadata": {
+        "bootstrap_defined": 0,
+        "interval": null,
+        "units": 0,
+        "value": null
+      },
+      "run_fingerprint": "95ff48a97bf073e7ca35509a24004dadabd5a6caf6b7b6cceef2ca27fac948d6",
+      "state": "completed",
+      "tool_flagged": 0,
+      "track": "direct",
+      "views": {
+        "metadata": {
+          "answered": 0,
+          "bootstrap_defined": 0,
+          "interval": null,
+          "parse_coverage": null,
+          "parsed": 0,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 0.0,
+          "tool_flagged": 0,
+          "units": 0,
+          "unparseable": 0,
+          "value": null
+        },
+        "record": {
+          "answered": 40,
+          "bootstrap_defined": 2000,
+          "interval": [
+            0.0,
+            0.125
+          ],
+          "parse_coverage": 1.0,
+          "parsed": 40,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 0,
+          "value": 0.05
+        }
+      }
     }
   },
   "task_id": "w4-tu-next-residue",

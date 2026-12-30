@@ -406,6 +406,52 @@
           "value": 0.5565775450000001
         }
       }
+    },
+    "gpt-6.3-astra": {
+      "predictions_sha256": "1e65afacd4d0f4b9d0ce26eed277e5d936f9fc7c04d56ae7681e11c47f56cce9",
+      "record_minus_metadata": {
+        "bootstrap_defined": 0,
+        "interval": null,
+        "units": 0,
+        "value": null
+      },
+      "run_fingerprint": "54f914e61b7c958fb3ae1ef59617171f9c9b943412f24b22b85fda2649e3e7e2",
+      "state": "completed",
+      "tool_flagged": 0,
+      "track": "direct",
+      "views": {
+        "metadata": {
+          "answered": 0,
+          "bootstrap_defined": 0,
+          "interval": null,
+          "parse_coverage": null,
+          "parsed": 0,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 0.0,
+          "tool_flagged": 0,
+          "units": 0,
+          "unparseable": 0,
+          "value": null
+        },
+        "record": {
+          "answered": 40,
+          "bootstrap_defined": 200,
+          "interval": [
+            0.34429193062500024,
+            0.5378869824375
+          ],
+          "parse_coverage": 1.0,
+          "parsed": 40,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 0,
+          "value": 0.4403509849999999
+        }
+      }
     }
   },
   "task_id": "w6-tdc-caco2",

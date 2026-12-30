@@ -296,6 +296,104 @@
         }
       }
     },
+    "gemini-4-hydrogen": {
+      "predictions_sha256": "252eaedf45a22487bf4ce677c0ba37913850a5e9659fbf90c694df73327a87ca",
+      "record_minus_metadata": {
+        "bootstrap_defined": 0,
+        "interval": null,
+        "units": 0,
+        "value": null
+      },
+      "run_fingerprint": "36f8d9c3153adfaef26b8b8dde5a2e3b9011ecfd16533a85defbe8bd86d75ea3",
+      "state": "completed",
+      "tool_flagged": 0,
+      "track": "direct",
+      "views": {
+        "metadata": {
+          "answered": 0,
+          "bootstrap_defined": 0,
+          "interval": null,
+          "parse_coverage": null,
+          "parsed": 0,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 0.0,
+          "tool_flagged": 0,
+          "units": 0,
+          "unparseable": 0,
+          "value": null
+        },
+        "record": {
+          "answered": 40,
+          "bootstrap_defined": 200,
+          "interval": [
+            0.40341830626130104,
+            0.5887222021818161
+          ],
+          "parse_coverage": 1.0,
+          "parsed": 40,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 0,
+          "value": 0.4942084848880768
+        }
+      }
+    },
+    "gemini-4-neon": {
+      "predictions_sha256": "58b08171172d78602e273fdbbba2ec9ea4b3b29398946b640f62dc5a9df2b9bb",
+      "record_minus_metadata": {
+        "bootstrap_defined": 200,
+        "interval": [
+          0.15307316780090333,
+          0.3591394629329443
+        ],
+        "units": 40,
+        "value": 0.2555541396141052
+      },
+      "run_fingerprint": "1262e5472447d4da4b3ce6e0c8b495758ecd8f9f3e436408aa9e6bf3f30f2033",
+      "state": "completed",
+      "tool_flagged": 0,
+      "track": "direct",
+      "views": {
+        "metadata": {
+          "answered": 40,
+          "bootstrap_defined": 200,
+          "interval": [
+            0.16664938256144524,
+            0.34900182858109474
+          ],
+          "parse_coverage": 1.0,
+          "parsed": 40,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 0,
+          "value": 0.2540983557701111
+        },
+        "record": {
+          "answered": 40,
+          "bootstrap_defined": 200,
+          "interval": [
+            0.43186177536845205,
+            0.5911759346723556
+          ],
+          "parse_coverage": 1.0,
+          "parsed": 40,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 0,
+          "value": 0.5096524953842163
+        }
+      }
+    },
     "gpt-5.6-sol": {
       "predictions_sha256": "bf2c6d14f9366cc41bedf78fb6c17f1c583752895c3400c1c2e378af9577d4d6",
       "record_minus_metadata": {
@@ -523,6 +621,52 @@
           "units": 40,
           "unparseable": 0,
           "value": 0.4601770043373108
+        }
+      }
+    },
+    "gpt-6.3-astra": {
+      "predictions_sha256": "b8f7d2925e5aa1dd5f3a7ac44aef130d4cc439f53e83a194284ee7170f37a266",
+      "record_minus_metadata": {
+        "bootstrap_defined": 0,
+        "interval": null,
+        "units": 0,
+        "value": null
+      },
+      "run_fingerprint": "98be478b8a19eaa2e6cb22bdbfa35a8e2df85ba87402c0ad86edffb51fb0a049",
+      "state": "completed",
+      "tool_flagged": 0,
+      "track": "direct",
+      "views": {
+        "metadata": {
+          "answered": 0,
+          "bootstrap_defined": 0,
+          "interval": null,
+          "parse_coverage": null,
+          "parsed": 0,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 0.0,
+          "tool_flagged": 0,
+          "units": 0,
+          "unparseable": 0,
+          "value": null
+        },
+        "record": {
+          "answered": 40,
+          "bootstrap_defined": 200,
+          "interval": [
+            0.44337916001677513,
+            0.6366183280944824
+          ],
+          "parse_coverage": 1.0,
+          "parsed": 40,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 0,
+          "value": 0.5446428656578064
         }
       }
     }

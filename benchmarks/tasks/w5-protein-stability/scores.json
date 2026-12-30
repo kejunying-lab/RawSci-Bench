@@ -665,6 +665,52 @@
           "value": 0.45504044031872787
         }
       }
+    },
+    "gpt-6.3-astra": {
+      "predictions_sha256": "6e4c735b7f46f44d02d52f3c20d263a25101ee5fb4b03a75605c03d58d072b53",
+      "record_minus_metadata": {
+        "bootstrap_defined": 0,
+        "interval": null,
+        "units": 0,
+        "value": null
+      },
+      "run_fingerprint": "845c03c11983ab549c896f70531f8f27824c368855030682af17fd690805da28",
+      "state": "completed",
+      "tool_flagged": 0,
+      "track": "direct",
+      "views": {
+        "metadata": {
+          "answered": 0,
+          "bootstrap_defined": 0,
+          "interval": null,
+          "parse_coverage": null,
+          "parsed": 0,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 0.0,
+          "tool_flagged": 0,
+          "units": 0,
+          "unparseable": 0,
+          "value": null
+        },
+        "record": {
+          "answered": 40,
+          "bootstrap_defined": 2000,
+          "interval": [
+            0.4006601856078421,
+            0.5098224886482725
+          ],
+          "parse_coverage": 1.0,
+          "parsed": 40,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 0,
+          "value": 0.4569038718257902
+        }
+      }
     }
   },
   "task_id": "w5-protein-stability",

@@ -717,6 +717,52 @@
           "value": 0.55
         }
       }
+    },
+    "gpt-6.3-astra": {
+      "predictions_sha256": "5432d2ebf69e6043a776ea110f450b8444abc72fed2fe604e60b99183a5e1d62",
+      "record_minus_metadata": {
+        "bootstrap_defined": 0,
+        "interval": null,
+        "units": 0,
+        "value": null
+      },
+      "run_fingerprint": "3f383af3fce197cd59789890f9c367f683039f990c444d9d0234ba3cfdf1f91f",
+      "state": "completed",
+      "tool_flagged": 0,
+      "track": "direct",
+      "views": {
+        "metadata": {
+          "answered": 0,
+          "bootstrap_defined": 0,
+          "interval": null,
+          "parse_coverage": null,
+          "parsed": 0,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 0.0,
+          "tool_flagged": 0,
+          "units": 0,
+          "unparseable": 0,
+          "value": null
+        },
+        "record": {
+          "answered": 40,
+          "bootstrap_defined": 2000,
+          "interval": [
+            0.45,
+            0.75
+          ],
+          "parse_coverage": 1.0,
+          "parsed": 40,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 0,
+          "value": 0.6
+        }
+      }
     }
   },
   "task_id": "genomic-benchmarks-mouse-enhancers",

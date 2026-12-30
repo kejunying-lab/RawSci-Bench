@@ -410,6 +410,52 @@
           "value": 0.6029302792843715
         }
       }
+    },
+    "gpt-6.3-astra": {
+      "predictions_sha256": "b61409221b4699f068213d31f4a749d77b9a38b77278916ea9d55012e80d02e1",
+      "record_minus_metadata": {
+        "bootstrap_defined": 0,
+        "interval": null,
+        "units": 0,
+        "value": null
+      },
+      "run_fingerprint": "9bce8c7436e2f18dec465032a232c85bc7b4597b978986194e865d89aa9e57af",
+      "state": "completed",
+      "tool_flagged": 0,
+      "track": "direct",
+      "views": {
+        "metadata": {
+          "answered": 0,
+          "bootstrap_defined": 0,
+          "interval": null,
+          "parse_coverage": null,
+          "parsed": 0,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 0.0,
+          "tool_flagged": 0,
+          "units": 0,
+          "unparseable": 0,
+          "value": null
+        },
+        "record": {
+          "answered": 40,
+          "bootstrap_defined": 200,
+          "interval": [
+            0.6044878704140504,
+            0.703106978588062
+          ],
+          "parse_coverage": 1.0,
+          "parsed": 40,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 0,
+          "value": 0.6544805678372516
+        }
+      }
     }
   },
   "task_id": "w6-eternabench",

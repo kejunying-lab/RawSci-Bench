@@ -407,6 +407,52 @@
           "value": 0.1776965
         }
       }
+    },
+    "gpt-6.3-astra": {
+      "predictions_sha256": "edf6d4b2e5b6f55ccb8d0dae5147c40851aa2235603fcac079f57c97cb03ab3b",
+      "record_minus_metadata": {
+        "bootstrap_defined": 0,
+        "interval": null,
+        "units": 0,
+        "value": null
+      },
+      "run_fingerprint": "04442ccd099954b7d44c367c86020acedf71091f91954d93d5f5b3ae1b7c9e16",
+      "state": "completed",
+      "tool_flagged": 0,
+      "track": "direct",
+      "views": {
+        "metadata": {
+          "answered": 0,
+          "bootstrap_defined": 0,
+          "interval": null,
+          "parse_coverage": null,
+          "parsed": 0,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 0.0,
+          "tool_flagged": 0,
+          "units": 0,
+          "unparseable": 0,
+          "value": null
+        },
+        "record": {
+          "answered": 40,
+          "bootstrap_defined": 200,
+          "interval": [
+            0.10151141250000001,
+            0.172591775
+          ],
+          "parse_coverage": 1.0,
+          "parsed": 40,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 0,
+          "value": 0.1373725
+        }
+      }
     }
   },
   "task_id": "w8-jarvis-dft",

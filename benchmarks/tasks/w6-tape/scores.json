@@ -406,6 +406,52 @@
           "value": 0.281723939335765
         }
       }
+    },
+    "gpt-6.3-astra": {
+      "predictions_sha256": "7182d734df4950eef1343258eff8f4e510a77c6fdcc65fabf5dd638463e87734",
+      "record_minus_metadata": {
+        "bootstrap_defined": 0,
+        "interval": null,
+        "units": 0,
+        "value": null
+      },
+      "run_fingerprint": "a1d2cfe18093150d1708f366e92e199d841c9ebdad3a51fa70a972ee36338485",
+      "state": "completed",
+      "tool_flagged": 0,
+      "track": "direct",
+      "views": {
+        "metadata": {
+          "answered": 0,
+          "bootstrap_defined": 0,
+          "interval": null,
+          "parse_coverage": null,
+          "parsed": 0,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 0.0,
+          "tool_flagged": 0,
+          "units": 0,
+          "unparseable": 0,
+          "value": null
+        },
+        "record": {
+          "answered": 40,
+          "bootstrap_defined": 200,
+          "interval": [
+            0.19021047163988183,
+            0.4193837714821837
+          ],
+          "parse_coverage": 1.0,
+          "parsed": 40,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 0,
+          "value": 0.299673641773853
+        }
+      }
     }
   },
   "task_id": "w6-tape",

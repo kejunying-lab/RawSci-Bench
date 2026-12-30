@@ -62,7 +62,13 @@ def best_rows(st: pd.DataFrame) -> pd.DataFrame:
     st["_good"] = [r["score"] if t.loc[r["test"], "direction"] == "higher" else -r["score"] for _, r in st.iterrows()]
     st["_rank"] = st["model"].map(order).fillna(99)
     st = st.sort_values(["test", "_good", "_rank"], ascending=[True, False, True])
-    return st.groupby("test", as_index=False).first().drop(columns=["_good", "_rank"])
+    # GroupBy.first skips nulls column by column, potentially borrowing another model's CI.
+    return st.drop_duplicates("test", ignore_index=True).drop(columns=["_good", "_rank"])
+
+
+def interval_counts(rows):
+    complete = rows.loc[rows["n_published"] > 0].dropna(subset=["share_lo", "share_hi"])
+    return len(complete), [int((complete[key] >= .5).sum()) for key in ("share_lo", "share_hi")]
 
 
 def check_suite():
@@ -158,7 +164,7 @@ def main() -> None:
     N["above_baseline"] = {}
     for m in rc.FRONTIER:
         sm = s[s["model"] == m]
-        defined = sm["above_floor"].notna() & sm["lo"].notna()
+        defined = sm["above_floor"].notna() & sm["lo"].notna() & sm["hi"].notna()
         above = sm.loc[defined, "above_floor"].astype(str).str.lower().eq("true").sum()
         N["above_baseline"][m] = {"above": int(above), "with_interval": int(defined.sum()),
                                   "median_skill": round(float(sm["skill"].median()), 3) if sm["skill"].notna().any() else None}
@@ -172,9 +178,9 @@ def main() -> None:
     N["median_skill_common"] = {}
     N["above_baseline_common"] = {}
     common_scores = s[s["test"].isin(common)]
-    baseline_ok = common_scores["above_floor"].notna() & common_scores["lo"].notna()
-    interval_counts = common_scores[baseline_ok].groupby("test").size()
-    common_defined = set(interval_counts[interval_counts == len(rc.FRONTIER)].index)
+    baseline_ok = common_scores["above_floor"].notna() & common_scores["lo"].notna() & common_scores["hi"].notna()
+    by_test = common_scores[baseline_ok].groupby("test").size()
+    common_defined = set(by_test[by_test == len(rc.FRONTIER)].index)
     for model in rc.FRONTIER:
         sub = common_scores[common_scores["model"] == model]
         skill = sub["skill"].median() if sub["skill"].notna().any() else None
@@ -227,7 +233,9 @@ def main() -> None:
             f"{column}/{label}": standing_summary(group)
             for column in ("channel_class", "regime") for label, group in subset.groupby(column)
         }
-        N[f"standing_{scope}_interval_ends"] = [int((subset[column] >= .5).sum()) for column in ("share_lo", "share_hi")]
+        count, ends = interval_counts(subset)
+        N[f"standing_{scope}_interval_ends"] = ends
+        N[f"standing_{scope}_with_interval"] = count
     for key, v in N["standing"].items():
         name = rc.MODEL_LABEL.get(key, "Best of eight")
         say("Specialists", f"{name}: outranks every published specialist on {frac(v['outranks_all'], v['benchmarks_with_list'])}, "
@@ -267,10 +275,14 @@ def main() -> None:
 
     # sensitivity: also count the published rows excluded for a difference of input, split or protocol
     raw = rc._published()
-    extra = raw[(~raw["included"]) & raw["score"].notna()
+    raw = raw[raw["test"].isin(t["test"])]
+    other = set(rc.protocol().query("protocol == 'different protocol'")["test"])
+    included = raw["included"] & raw["score"].notna() & ~raw["test"].isin(other)
+    assert int(included.sum()) == len(pub)
+    N["published"]["excluded_rows"] = int((~included).sum())
+    extra = raw[(~included) & raw["score"].notna()
                 & ~raw["kind"].astype(str).str.contains("trivial|general-purpose", case=False)
-                & ~raw["exclusion_reason"].astype(str).str.contains(r"rule 5|[Dd]uplicate")
-                & raw["test"].isin(t["test"])]
+                & ~raw["exclusion_reason"].astype(str).str.contains(r"rule 5|duplicate", case=False)]
     tt = rc.table("tests.csv").set_index("test")
     rows = []
     for _, r in best.iterrows():
@@ -281,6 +293,8 @@ def main() -> None:
         if len(allv) == 0:
             continue
         k = int((r["score"] >= allv).sum()) if d == "higher" else int((r["score"] <= allv).sum())
+        if str(r.get("standing_eligible")).lower() == "false":
+            k = 0
         rows.append({"test": r["test"], "n_outranked": k, "n_published": len(allv), "share": k / len(allv)})
     sens = pd.DataFrame(rows)
     N["standing_sensitivity_all_rows"] = {"excluded_rows_added": int(len(extra)), **standing_summary(sens)}
@@ -289,9 +303,11 @@ def main() -> None:
         f"protocol also counted: best of eight outranks all on {frac(v['outranks_all'], v['benchmarks_with_list'])}, at least half on "
         f"{v['outranks_half_or_more']}, at least one on {v['outranks_at_least_one']}, none on {v['outranks_none']}; median share {v['median_share']}.")
     # the interval ends of the best model's share
-    lo_half = int((best["share_lo"] >= 0.5).sum()); hi_half = int((best["share_hi"] >= 0.5).sum())
-    N["standing"]["best_of_seven"]["half_or_more_at_interval_ends"] = [lo_half, hi_half]
-    say("Specialists", f"Best of eight, at least half of the published specialists at the unfavourable and favourable ends of its 95% interval: {lo_half} and {hi_half} benchmarks.")
+    count, ends = interval_counts(best)
+    N["standing"]["best_of_seven"]["half_or_more_at_interval_ends"] = ends
+    N["standing"]["best_of_seven"]["with_interval"] = count
+    say("Specialists", f"At the unfavourable and favourable ends of its 95% interval, the best of eight "
+        f"matches at least half of the specialists on {ends[0]} and {ends[1]} of {count} benchmarks with a list and interval.")
 
     # protocol of the specialist evaluations
     try:
@@ -378,7 +394,7 @@ def main() -> None:
     sr = rc.scores("record", [REF])
     sr = sr[sr["test"].isin(t["test"])]
     if len(sr):
-        defined = sr["above_floor"].notna() & sr["lo"].notna()
+        defined = sr["above_floor"].notna() & sr["lo"].notna() & sr["hi"].notna()
         above = int(sr.loc[defined, "above_floor"].astype(str).str.lower().eq("true").sum())
         st_ref = rc.standing([REF])
         both = sorted(set(sr["test"]) & set(s.loc[s["model"] == "claude-opus-5-5", "test"]))

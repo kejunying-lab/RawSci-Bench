@@ -406,6 +406,52 @@
           "value": 0.16666666666666666
         }
       }
+    },
+    "gpt-6.3-astra": {
+      "predictions_sha256": "4f4738b16da50371db41c1883b854099c4adcbe0d7bdd8e55ef1c2432fce45e1",
+      "record_minus_metadata": {
+        "bootstrap_defined": 0,
+        "interval": null,
+        "units": 0,
+        "value": null
+      },
+      "run_fingerprint": "4c63cec042998f57d3ee47f91c5d7bc3e9f65328645bc4c8203e8847d591a9cb",
+      "state": "completed",
+      "tool_flagged": 0,
+      "track": "direct",
+      "views": {
+        "metadata": {
+          "answered": 0,
+          "bootstrap_defined": 0,
+          "interval": null,
+          "parse_coverage": null,
+          "parsed": 0,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 0.0,
+          "tool_flagged": 0,
+          "units": 0,
+          "unparseable": 0,
+          "value": null
+        },
+        "record": {
+          "answered": 40,
+          "bootstrap_defined": 200,
+          "interval": [
+            0.0,
+            0.5
+          ],
+          "parse_coverage": 1.0,
+          "parsed": 40,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 0,
+          "value": 0.16666666666666666
+        }
+      }
     }
   },
   "task_id": "w8-physionet-2012-mortality",

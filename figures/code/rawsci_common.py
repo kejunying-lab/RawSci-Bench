@@ -28,7 +28,10 @@ from pathlib import Path
 
 import pandas as pd
 
-sys.path.insert(0, str(Path(os.environ.get("RAWSCI_FIGURE_UTILS", Path(__file__).resolve().parents[2] / "scripts/vendor"))))
+_utils = Path(os.environ.get("RAWSCI_FIGURE_UTILS", Path(__file__).resolve().parents[2] / "scripts/vendor"))
+sys.path.insert(0, str(_utils))
+sys.path.insert(0, str(_utils.parent))
+from revision.metrics import effective_interval  # noqa: E402
 from nature_figure_utils import RUST, BLUE, GOLD, SAGE, PLUM, GRAY, INK  # noqa: E402
 
 CODE = Path(__file__).resolve().parent
@@ -302,9 +305,10 @@ def protocol() -> pd.DataFrame:
     return pd.read_csv(PROTOCOL)
 
 
-def outranked(test: str, value, direction: str | None = None):
+def outranked(test: str, value, direction: str | None = None, *, pub=None):
     """(number of published specialists that `value` equals or betters, number published) for a benchmark."""
-    pub = published()
+    if pub is None:
+        pub = published()
     sc = pub.loc[pub["test"] == test, "score"].to_numpy(float)
     if len(sc) == 0 or value is None or pd.isna(value):
         return (float("nan"), 0)
@@ -318,17 +322,24 @@ def standing(models=None) -> pd.DataFrame:
     """One row per model and benchmark: record score, the number of published specialists it equals or
     betters (`n_outranked`), the number published (`n_published`) and their ratio (`share`).
     The interval columns `share_lo` and `share_hi` apply the same count to the ends of the score's
-    95% bootstrap interval (unfavourable end first)."""
+    95% interval (unfavourable end first), using exact limits for collapsed proportions."""
     t = table("tests.csv").set_index("test")
     s = scores("record", models if models is not None else FRONTIER)
     s = s[s["test"].isin(t.index)].copy()
+    pub = published()
     rows = []
     for _, r in s.iterrows():
         d = t.loc[r["test"], "direction"]
-        n, m = outranked(r["test"], r["score"], d)
-        lo_end, hi_end = (r["lo"], r["hi"]) if d == "higher" else (r["hi"], r["lo"])
-        a = outranked(r["test"], lo_end, d)[0] if pd.notna(lo_end) else float("nan")
-        b = outranked(r["test"], hi_end, d)[0] if pd.notna(hi_end) else float("nan")
+        n, m = outranked(r["test"], r["score"], d, pub=pub)
+        limits = effective_interval(r["lo"], r["hi"], r.get("exact_lo"), r.get("exact_hi"))
+        lo_end, hi_end = limits if d == "higher" else limits[::-1]
+        a = outranked(r["test"], lo_end, d, pub=pub)[0] if pd.notna(lo_end) else float("nan")
+        b = outranked(r["test"], hi_end, d, pub=pub)[0] if pd.notna(hi_end) else float("nan")
+        if m and str(r.get("standing_eligible")).lower() == "false":
+            # Missing or malformed sequences keep their native score but earn no tie credit.
+            n = 0
+            if lo_end is not None:
+                a = b = 0
         rows.append((n, m, n / m if m else float("nan"), a / m if m else float("nan"), b / m if m else float("nan")))
     s[["n_outranked", "n_published", "share", "share_lo", "share_hi"]] = rows
     s["channel_class"] = s["test"].map(channel_class)
@@ -384,7 +395,11 @@ def levels(models=None, strict: bool = False) -> pd.DataFrame:
         row = t.loc[r["test"]]
         e = sp.loc[r["test"], "entry_score"] if r["test"] in sp.index else None
         m = sp.loc[r["test"], "median_score"] if r["test"] in sp.index else None
-        out.append(outcome_level(row, r["score"], r["lo"], r["hi"], e, m, strict=strict))
+        lo, hi = effective_interval(r["lo"], r["hi"], r.get("exact_lo"), r.get("exact_hi"))
+        if str(r.get("standing_eligible")).lower() == "false":
+            out.append("below_entry")
+        else:
+            out.append(outcome_level(row, r["score"], lo, hi, e, m, strict=strict))
     s["level"] = out
     s["has_list"] = s["test"].isin(sp.index)
     return s
@@ -402,7 +417,7 @@ def best_of(models=None) -> pd.DataFrame:
     s["_rank"] = s["model"].map({m: i for i, m in enumerate(order)}).fillna(99)
     s["_good"] = [r["score"] if t.loc[r["test"], "direction"] == "higher" else -r["score"] for _, r in s.iterrows()]
     s = s.sort_values(["test", "_good", "_rank"], ascending=[True, False, True])
-    return s.groupby("test", as_index=False).first().drop(columns=["_rank", "_good"])
+    return s.drop_duplicates("test", ignore_index=True).drop(columns=["_rank", "_good"])
 
 
 def self_check() -> None:

@@ -151,6 +151,92 @@
         }
       }
     },
+    "gemini-4-hydrogen": {
+      "predictions_sha256": "c15440a0711659987540617c71d9f51b70077214619aa9ec892dea6627bb544d",
+      "record_minus_metadata": {
+        "bootstrap_defined": 0,
+        "interval": null,
+        "units": 0,
+        "value": null
+      },
+      "run_fingerprint": "cbb563a6c806b91d38ef40fbc00f296350353ce1ce4795e7f3047239c7df06f1",
+      "state": "completed",
+      "tool_flagged": 0,
+      "track": "direct",
+      "views": {
+        "metadata": {
+          "answered": 0,
+          "bootstrap_defined": 0,
+          "interval": null,
+          "parse_coverage": null,
+          "parsed": 0,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 0.0,
+          "tool_flagged": 0,
+          "units": 0,
+          "unparseable": 0,
+          "value": null
+        },
+        "record": {
+          "answered": 40,
+          "bootstrap_defined": 0,
+          "interval": null,
+          "parse_coverage": 1.0,
+          "parsed": 40,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 0,
+          "value": 0.7869047619047619
+        }
+      }
+    },
+    "gemini-4-neon": {
+      "predictions_sha256": "147b124c67f043a68c6090f90c37e09c7c5e02e4b9fb585f64d5b7e5886c207d",
+      "record_minus_metadata": {
+        "bootstrap_defined": 0,
+        "interval": null,
+        "units": 40,
+        "value": 0.5857142857142856
+      },
+      "run_fingerprint": "6174bb28fae1e4fbaec784108d96586bb9966d73a6ee718c643a9c0d47234a1f",
+      "state": "completed",
+      "tool_flagged": 0,
+      "track": "direct",
+      "views": {
+        "metadata": {
+          "answered": 40,
+          "bootstrap_defined": 0,
+          "interval": null,
+          "parse_coverage": 1.0,
+          "parsed": 40,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 0,
+          "value": 0.14285714285714285
+        },
+        "record": {
+          "answered": 40,
+          "bootstrap_defined": 0,
+          "interval": null,
+          "parse_coverage": 1.0,
+          "parsed": 40,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 0,
+          "value": 0.7285714285714285
+        }
+      }
+    },
     "gpt-6.2-astra": {
       "predictions_sha256": "984935e2a4b306c3814769c88434fa543b5c33b9b2332eec81f924338561a778",
       "record_minus_metadata": {
@@ -234,6 +320,49 @@
           "units": 40,
           "unparseable": 0,
           "value": 0.4857142857142857
+        }
+      }
+    },
+    "gpt-6.3-astra": {
+      "predictions_sha256": "7dd07aecda19a6e4e9877d6684c7f9621593047aae35cabcf627a48fa4bf97c4",
+      "record_minus_metadata": {
+        "bootstrap_defined": 0,
+        "interval": null,
+        "units": 0,
+        "value": null
+      },
+      "run_fingerprint": "fca3e143d2ce0fd75d2b45988e4d7f04c179b377cff9f67f090b5f68649d1275",
+      "state": "completed",
+      "tool_flagged": 0,
+      "track": "direct",
+      "views": {
+        "metadata": {
+          "answered": 0,
+          "bootstrap_defined": 0,
+          "interval": null,
+          "parse_coverage": null,
+          "parsed": 0,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 0.0,
+          "tool_flagged": 0,
+          "units": 0,
+          "unparseable": 0,
+          "value": null
+        },
+        "record": {
+          "answered": 40,
+          "bootstrap_defined": 0,
+          "interval": null,
+          "parse_coverage": 1.0,
+          "parsed": 40,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 0,
+          "value": 0.4440476190476191
         }
       }
     }

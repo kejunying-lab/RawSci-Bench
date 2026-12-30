@@ -671,6 +671,52 @@
           "value": 0.825
         }
       }
+    },
+    "gpt-6.3-astra": {
+      "predictions_sha256": "5d372ddcb8c7e8c30e80bc2fd224b39c9835c2d2092a1e0d9593c50c43aabbc8",
+      "record_minus_metadata": {
+        "bootstrap_defined": 0,
+        "interval": null,
+        "units": 0,
+        "value": null
+      },
+      "run_fingerprint": "1a0a80cd66bc6e8f91248d362be7dc265996069825c4480f65707f682d6bcf22",
+      "state": "completed",
+      "tool_flagged": 0,
+      "track": "direct",
+      "views": {
+        "metadata": {
+          "answered": 0,
+          "bootstrap_defined": 0,
+          "interval": null,
+          "parse_coverage": null,
+          "parsed": 0,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 0.0,
+          "tool_flagged": 0,
+          "units": 0,
+          "unparseable": 0,
+          "value": null
+        },
+        "record": {
+          "answered": 40,
+          "bootstrap_defined": 2000,
+          "interval": [
+            0.75,
+            0.975
+          ],
+          "parse_coverage": 1.0,
+          "parsed": 40,
+          "rejected": 0,
+          "sampled": 40,
+          "score_coverage": 1.0,
+          "tool_flagged": 0,
+          "units": 40,
+          "unparseable": 0,
+          "value": 0.875
+        }
+      }
     }
   },
   "task_id": "w5-protein-proteinshake",
