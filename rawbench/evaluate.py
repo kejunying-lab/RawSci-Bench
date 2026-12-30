@@ -343,6 +343,14 @@ def collect(args):
         started = paper.tool().utcnow()
         schedule = {(row["view"], row["item_id"]): row for row in conv["prompts"]}
         if args.action == "run":
+            if paper.CHECKOUT_ONLY:
+                # Fail before issuing model calls if this task needs files
+                # that are only available in the data archive or a rebuild.
+                paper.scoring_card(conv["card"], conv["folder"])
+                if conv["card"]["id"] in (paper.NOWCAST, paper.CONTACTS):
+                    paper.required(conv["folder"] / "records.csv")
+                if conv["card"]["id"] == paper.NOWCAST:
+                    paper.required(conv["folder"] / "source/kit-national.csv")
             schedule = {key: row for key, row in schedule.items() if key[0] in args.views}
             provenance = {"command": args.command, "working_directory": str(Path.cwd()),
                           "workers": args.workers}
@@ -599,11 +607,15 @@ def main(argv=None):
     if sys.version_info < (3, 10):
         parser.exit(1, "rawbench-eval: Python 3.10 or newer is required by the frozen tool\n")
     try:
-        paper.require_data()
+        if not paper.CHECKOUT_ONLY:
+            paper.require_data()
         if args.action == "report" and args.verify_sources:
             raise ValueError("--verify-sources applies to prompts, run, import, and score")
         return int(args.handler(args) or 0)
     except (OSError, ValueError, KeyError, subprocess.SubprocessError) as error:
+        if paper.CHECKOUT_ONLY and "required data file not found" in str(error):
+            parser.exit(1, f"rawbench-eval: {error}\nUse the extracted archive conversion directory and set "
+                           "RAWSCI_DATA to its archive root. Rebuild restricted tasks first (REBUILD.tsv).\n")
         parser.exit(1, f"rawbench-eval: {error}\n")
 
 

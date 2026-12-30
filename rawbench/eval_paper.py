@@ -15,6 +15,11 @@ DEFAULT_DATA = HERE.parents[1] if IN_ARCHIVE else CHECKOUT / "data_archive"
 DATA = Path(os.environ.get("RAWSCI_DATA", DEFAULT_DATA)).expanduser().resolve()
 CODE = DATA / "code"
 FROZEN = DATA / "experiment/exp1"
+# Honor an explicit archive even when the path is wrong. A checkout without
+# one uses the bundled analysis code and reference tables for local tasks.
+CHECKOUT_ONLY = not IN_ARCHIVE and "RAWSCI_DATA" not in os.environ and not FROZEN.is_dir()
+REFERENCE_DIR = CHECKOUT / "benchmarks" if CHECKOUT_ONLY else FROZEN
+EXPERIMENT_SCRIPTS = CHECKOUT / "scripts" if CHECKOUT_ONLY else CODE / "experiment"
 SOURCE = DATA if IN_ARCHIVE else CHECKOUT
 ANALYSIS_DIR = (CODE if IN_ARCHIVE else CHECKOUT / "scripts") / "analysis"
 TOOL_DIR = CODE / "tool" if IN_ARCHIVE else HERE
@@ -27,7 +32,7 @@ def module_paths(*directories):
     # The existing modules read these locations at import time.
     paths = {
         "RAWSCI_ROOT": SOURCE,
-        "RAWSCI_EXPERIMENT": FROZEN,
+        "RAWSCI_EXPERIMENT": REFERENCE_DIR,
         "RAWSCI_TOOL": TOOL_DIR,
         "RAWSCI_FIGURE_UTILS": FIGURE_UTILS,
         "RAWBENCH_WORK": FROZEN.parent,
@@ -183,13 +188,13 @@ def scoring_card(card, folder):
 
 @cache
 def analysis():
-    required(FROZEN / "specialists_strongest.json")
-    return load_module("u1_paper_analyze", CODE / "experiment/analyze.py")
+    required(REFERENCE_DIR / "specialists_strongest.json")
+    return load_module("u1_paper_analyze", EXPERIMENT_SCRIPTS / "analyze.py")
 
 
 @cache
 def pairs():
-    cp = load_module("u1_paper_pairs", CODE / "experiment/compare_pairs.py")
+    cp = load_module("u1_paper_pairs", EXPERIMENT_SCRIPTS / "compare_pairs.py")
     cp.rb = tool()
     return cp
 
@@ -226,7 +231,7 @@ def difference(conv, record, removed):
 def nowcast_views(conv, rows, views):
     for name in ("records.csv", "source/kit-national.csv"):
         required(conv["folder"] / name)
-    path = CODE / "workers/round_2026-12-03/w3/score_nowcast.py"
+    path = (EXPERIMENT_SCRIPTS if CHECKOUT_ONLY else CODE) / "workers/round_2026-12-03/w3/score_nowcast.py"
     module = load_module("u1_paper_nowcast", path, path.parent, TOOL_DIR)
     rb = module.rb = tool()
     card = conv["card"]
@@ -244,7 +249,7 @@ def nowcast_views(conv, rows, views):
 
 @cache
 def prospective_module(name):
-    folder = CODE / "experiment"
+    folder = EXPERIMENT_SCRIPTS
     module = load_module(f"u1_paper_{name}", folder / f"{name}.py", folder)
     module.rb = tool()
     return module
