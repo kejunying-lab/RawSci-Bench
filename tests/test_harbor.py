@@ -110,6 +110,19 @@ class HarborTasks(unittest.TestCase):
             self.assertTrue(all("Do not use tools" in p["prompt"] for p in prompts))
             self.assertTrue(all(not re.match(r"u\d+$", p["unit"]) for p in prompts))
 
+    def test_scoring_dependencies_are_in_the_verifier_only(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp) / "out"
+            name = "w3-bh-hte-ood"
+            cli("harbor_tasks.py", "build", "--task", name, "--out", out)
+            tests = out / name / "tests"
+            self.assertIn("COPY . /tests/", (tests / "Dockerfile").read_text())
+            self.assertTrue((tests / "test.sh").is_file())
+            self.assertTrue((tests / "conversion/scorer.py").is_file())
+            self.assertTrue((tests / "requirements.txt").is_file())
+            self.assertEqual(set(digest(out / name / "environment")),
+                             {Path("Dockerfile"), Path("inputs/records.jsonl")})
+
     def test_restricted_task_requires_rebuild(self):
         with tempfile.TemporaryDirectory() as tmp:
             out = Path(tmp) / "tasks"

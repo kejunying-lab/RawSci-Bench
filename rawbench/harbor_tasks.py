@@ -149,7 +149,9 @@ def package_scorer(conv, tests):
     (tests / "requirements.txt").write_text("\n".join(pins) + "\n")
     (tests / "Dockerfile").write_text(
         f"FROM {BASE}\nWORKDIR /app\nCOPY requirements.txt /tmp/\n"
-        "RUN pip install --no-cache-dir -r /tmp/requirements.txt\n")
+        "RUN pip install --no-cache-dir -r /tmp/requirements.txt\n"
+        # With its own Dockerfile, Harbor expects the tests to be baked in.
+        "COPY . /tests/\n")
     return '\n[verifier.environment]\nnetwork_mode = "no-network"\ncpus = 1\nmemory_mb = 4096\n'
 
 
