@@ -1,0 +1,191 @@
+{
+  "baseline": 0.55,
+  "best": 1.0,
+  "card": {
+    "id": "w5-protein-proteinshake",
+    "metric": {
+      "direction": "higher",
+      "id": "accuracy"
+    },
+    "target": {
+      "column": "ec_class",
+      "labels": {
+        "1": "oxidoreductase",
+        "2": "transferase",
+        "3": "hydrolase",
+        "4": "lyase",
+        "5": "isomerase",
+        "6": "ligase",
+        "7": "translocase"
+      },
+      "type": "label"
+    },
+    "version": "1"
+  },
+  "ids": {
+    "06d62c9d5a4d4f00957a": "u008",
+    "0c0aa662122e891d4b58": "u009",
+    "0dfe3e760ddec6586f10": "u038",
+    "116eac105d2c56b4fb9b": "u017",
+    "168e8093c56a26a6b96d": "u001",
+    "1b00d76d328f4f815fc6": "u037",
+    "1ca50c95e21fe72e8b48": "u028",
+    "225ec8b322b644c3d7ed": "u016",
+    "23dbb69eb23a0b587792": "u023",
+    "24911d53cf3eeeac10bd": "u024",
+    "2594b554226c575aa2b2": "u022",
+    "25c4ee2a861f921364ea": "u003",
+    "2e9394e3a90c3df4f08a": "u006",
+    "342b915c433113bd30cc": "u005",
+    "35d9ec485b4a49eae2a1": "u014",
+    "3f43db2a2eed694d7bd8": "u020",
+    "465c7658fd6b98a77193": "u030",
+    "4b62326bbfcddf672167": "u010",
+    "50192ecda06283ba60f3": "u018",
+    "51e28431e21ef3405ae2": "u007",
+    "62b1fbba080ccb6f4f0d": "u027",
+    "670b352d062cb827bd37": "u040",
+    "7005866afb712b324d7a": "u034",
+    "7322d418332976829f0d": "u029",
+    "79c8efaa83b117f9954a": "u025",
+    "83c75acb449f4132f108": "u035",
+    "84bab9695297272caa7f": "u032",
+    "8c1eadce538cc85133e7": "u004",
+    "95bdd80e4ababd7b1e48": "u012",
+    "ace431bfa5f6ea628a9f": "u039",
+    "af301d01d0e3a4ca0cf8": "u033",
+    "b25af64f0040981b69c5": "u021",
+    "c112aed68b75c836d739": "u031",
+    "cc4caecd5236fa0644ea": "u013",
+    "d2302e21bfe7de2574ac": "u026",
+    "dd44081f241237df86ac": "u019",
+    "e44ab3b67bb70ee23879": "u036",
+    "f084693fea74b46fe444": "u011",
+    "f144203578d38ff69213": "u015",
+    "f6a5d24835659e0b350e": "u002"
+  },
+  "simulated_source": false,
+  "units": {
+    "u001": {
+      "target": "3"
+    },
+    "u002": {
+      "target": "3"
+    },
+    "u003": {
+      "target": "3"
+    },
+    "u004": {
+      "target": "1"
+    },
+    "u005": {
+      "target": "1"
+    },
+    "u006": {
+      "target": "3"
+    },
+    "u007": {
+      "target": "3"
+    },
+    "u008": {
+      "target": "1"
+    },
+    "u009": {
+      "target": "3"
+    },
+    "u010": {
+      "target": "2"
+    },
+    "u011": {
+      "target": "3"
+    },
+    "u012": {
+      "target": "3"
+    },
+    "u013": {
+      "target": "2"
+    },
+    "u014": {
+      "target": "3"
+    },
+    "u015": {
+      "target": "3"
+    },
+    "u016": {
+      "target": "2"
+    },
+    "u017": {
+      "target": "3"
+    },
+    "u018": {
+      "target": "3"
+    },
+    "u019": {
+      "target": "4"
+    },
+    "u020": {
+      "target": "1"
+    },
+    "u021": {
+      "target": "2"
+    },
+    "u022": {
+      "target": "3"
+    },
+    "u023": {
+      "target": "3"
+    },
+    "u024": {
+      "target": "4"
+    },
+    "u025": {
+      "target": "3"
+    },
+    "u026": {
+      "target": "2"
+    },
+    "u027": {
+      "target": "3"
+    },
+    "u028": {
+      "target": "3"
+    },
+    "u029": {
+      "target": "3"
+    },
+    "u030": {
+      "target": "2"
+    },
+    "u031": {
+      "target": "3"
+    },
+    "u032": {
+      "target": "2"
+    },
+    "u033": {
+      "target": "3"
+    },
+    "u034": {
+      "target": "3"
+    },
+    "u035": {
+      "target": "2"
+    },
+    "u036": {
+      "target": "2"
+    },
+    "u037": {
+      "target": "3"
+    },
+    "u038": {
+      "target": "4"
+    },
+    "u039": {
+      "target": "2"
+    },
+    "u040": {
+      "target": "2"
+    }
+  },
+  "view": "record"
+}

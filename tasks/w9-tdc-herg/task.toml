@@ -1,0 +1,30 @@
+schema_version = "1.4"
+
+[task]
+name = "rawsci-bench/w9-tdc-herg"
+version = "2.0.0"
+description = "Cardiac hERG channel blockade"
+
+[metadata]
+view = "record"
+units = 40
+simulated_source = false
+source = "TDC ADMET hERG Blockers"
+source_url = "https://tdcommons.ai/benchmark/admet_group/14herg/"
+data_url = "https://dataverse.harvard.edu/api/access/datafile/4426004"
+data_license = "Official TDC ADMET benchmark archive CC0 1.0 in Harvard Dataverse; PyTDC code MIT."
+license_url = "https://creativecommons.org/publicdomain/zero/1.0/"
+adaptation = "RawSci-Bench R2 Harbor prompts and sampled records"
+redistributable = "yes"
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 900

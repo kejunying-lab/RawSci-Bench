@@ -1,0 +1,123 @@
+"""Offline regression tests using only the checked-in benchmark records."""
+
+import csv
+import hashlib
+import json
+import os
+from pathlib import Path
+import re
+import subprocess
+import sys
+import tempfile
+import unittest
+
+ROOT = Path(__file__).resolve().parents[1]
+TASKS = ROOT / "tasks"
+MOUSE = "genomic-benchmarks-mouse-enhancers"
+ENV = {k: v for k, v in os.environ.items() if k != "RAWSCI_DATA"}
+
+
+def cli(script, *args, check=True):
+    return subprocess.run([sys.executable, "-B", ROOT / "rawbench" / script, *args],
+                          cwd=ROOT, capture_output=True, env=ENV, text=True, check=check)
+
+
+def digest(directory):
+    return {p.relative_to(directory): (hashlib.sha256(p.read_bytes()).hexdigest(), bool(p.stat().st_mode & 0o111))
+            for p in directory.rglob("*") if p.is_file() and "__pycache__" not in p.parts}
+
+
+def grade(task, path):
+    process = subprocess.run(
+        [sys.executable, "-B", "-c",
+         "import verify,json,sys; from pathlib import Path; print(json.dumps(verify.grade(Path(sys.argv[1]))))",
+         path], cwd=task / "tests", text=True, capture_output=True, check=True)
+    return json.loads(process.stdout)
+
+
+class HarborTasks(unittest.TestCase):
+    def test_checkout(self):
+        rows = list(csv.DictReader(cli("harbor_tasks.py", "list").stdout.splitlines(), delimiter="\t"))
+        self.assertEqual(len(rows), 61)
+        ready = [r for r in rows if r["status"] == "ready"]
+        self.assertEqual(len(ready), 19)
+        self.assertTrue(all(r["redistributable"] == "yes" for r in ready))
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp) / "registry"
+            cli("harbor_tasks.py", "build", "--out", out)
+            self.assertEqual(digest(out), digest(TASKS))
+            for row in ready:
+                task = out / row["benchmark"]
+                with self.subTest(task=task.name):
+                    self.assertEqual(set(digest(task / "environment")),
+                                     {Path("Dockerfile"), Path("inputs/records.jsonl")})
+                    lines = (task / "environment/inputs/records.jsonl").read_text().splitlines()
+                    records = [json.loads(line) for line in lines]
+                    self.assertEqual(len({r["unit"] for r in records}), 40)
+                    for r in records:
+                        self.assertEqual(set(r), {"unit", "prompt", "attachments"})
+                        self.assertEqual(r["attachments"], [])
+                        self.assertRegex(r["unit"], "^[a-f0-9]{20}$")
+                        self.assertNotRegex(r["prompt"], r"^Unit u\d+:|Do not use tools, code or the internet")
+                    score = grade(task, task / "solution/answers.jsonl")
+                    self.assertEqual((score["status"], score["reward"]), ("scored", 1))
+                    self.assertEqual(grade(task, task / "missing")["reward"], 0)
+
+    def test_invalid_and_partial_submissions(self):
+        task = TASKS / MOUSE
+        lines = (task / "solution/answers.jsonl").read_text().splitlines()
+        first = json.loads(lines[0])
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "answers.jsonl"
+            for bad in ("", "[]", "{", lines[1], '{"unit":"unknown","answer":"bad"}',
+                        '{"unit":"bad",' + lines[0][1:], json.dumps(dict(first, extra=0)),
+                        json.dumps(dict(first, answer="")), json.dumps(dict(first, answer="ANSWER: ???"))):
+                path.write_text("\n".join([bad, *lines[1:]]))
+                score = grade(task, path)
+                self.assertEqual((score["status"], score["reward"]), ("invalid_submission", 0))
+            labels = {json.loads(line)["answer"] for line in lines}
+            other, = labels - {first["answer"]}
+            lines[0] = json.dumps(dict(first, answer=other))
+            path.write_text("\n".join(reversed(lines)))
+            score = grade(task, path)
+            self.assertAlmostEqual(score["score"], 39 / 40)
+            self.assertAlmostEqual(score["reward"], 0.95)
+
+    def test_lower_is_better(self):
+        task = TASKS / "w9-tdc-lipophilicity"
+        rows = [json.loads(s) for s in (task / "solution/answers.jsonl").read_text().splitlines()]
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "answers.jsonl"
+            for row in rows:
+                row["answer"] = f"ANSWER: {float(row['answer'].split()[-1]) + 0.25}"
+            path.write_text("\n".join(map(json.dumps, rows)))
+            score = grade(task, path)
+            self.assertAlmostEqual(score["score"], 0.25)
+            self.assertAlmostEqual(score["reward"], 1 - 0.25 / score["baseline"])
+
+    def test_removed_view_and_direct_export(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp) / "generated"
+            cli("harbor_tasks.py", "build", "--task", MOUSE, "--view", "record_removed", "--out", out)
+            task = out / (MOUSE + "-record-removed")
+            self.assertEqual(grade(task, task / "solution/answers.jsonl")["reward"], 1)
+            self.assertNotRegex((task / "environment/inputs/records.jsonl").read_text(), "[ACGT]{40}")
+            self.assertNotEqual(cli("harbor_tasks.py", "build", "--out", out, check=False).returncode, 0)
+            path = Path(tmp) / "prompts.jsonl"
+            cli("evaluate.py", "prompts", ROOT / "benchmarks/tasks" / MOUSE, "--out", path)
+            prompts = [json.loads(line) for line in path.read_text().splitlines()]
+            self.assertEqual(len({(p["unit"], p["view"]) for p in prompts}), 80)
+            self.assertTrue(all("Do not use tools" in p["prompt"] for p in prompts))
+            self.assertTrue(all(not re.match(r"u\d+$", p["unit"]) for p in prompts))
+
+    def test_restricted_task_requires_rebuild(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp) / "tasks"
+            run = cli("harbor_tasks.py", "build", "--task", "w6-tape", "--out", out, check=False)
+            self.assertNotEqual(run.returncode, 0)
+            self.assertIn("REBUILD.tsv", run.stderr)
+            self.assertFalse(out.exists())
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -1,0 +1,93 @@
+{
+  "verified_utc": "2026-12-29T18:57:34.949+00:00",
+  "counts": {
+    "attempted_slots": 5700,
+    "refused": 8,
+    "retired": 300,
+    "scored_slots": 5560,
+    "stored": 5690,
+    "tool_flagged": 0
+  },
+  "outputs": [
+    {
+      "path": "common_standing.csv",
+      "sha256": "80131ffacc82c391f563a22903f9020678b6b86c23763ae362bb9a1f1a1825a0",
+      "timestamp_utc": "2026-12-29T18:51:53.699554+00:00"
+    },
+    {
+      "path": "common_summary.json",
+      "sha256": "44f6eaa42f4b89ae46bb27d818df91171173d508ba5632487306be9e633808f4",
+      "timestamp_utc": "2026-12-29T18:51:53.700593+00:00"
+    },
+    {
+      "path": "diagnostic_scores.csv",
+      "sha256": "6ce262d3b1ab188923adcb773b6fe8d1bb503086a8ec1ee56063295daaf35c0f",
+      "timestamp_utc": "2026-12-29T18:51:48.271690+00:00"
+    },
+    {
+      "path": "herg_excluding_conflicts.csv",
+      "sha256": "053eaca9b0d4dfd7b36b38c09de13343284b96ccfc24af987d8856cf3244196f",
+      "timestamp_utc": "2026-12-29T18:51:48.981379+00:00"
+    },
+    {
+      "path": "missing_responses.csv",
+      "sha256": "cd64e60ff0be3e6feb1666703863a2ebbf2714e49e79b0584ba0d4119aa9560e",
+      "timestamp_utc": "2026-12-29T18:51:48.591730+00:00"
+    },
+    {
+      "path": "new_scores.csv",
+      "sha256": "059ab9bac9a07b7d96baf44e71e877cb9121b923ef97beaa3b1ba7e8340717ef",
+      "timestamp_utc": "2026-12-29T18:51:53.691748+00:00"
+    },
+    {
+      "path": "paired_specialist.csv",
+      "sha256": "6868577dd7d02651843d09b2501b6c24356e7daa0c887fc9be0d1ecdb305c4e9",
+      "timestamp_utc": "2026-12-29T18:51:54.369032+00:00"
+    },
+    {
+      "path": "pairs_strict.csv",
+      "sha256": "574972e6938a7bce6765ea953c22dee406c88374f08ea0f04f048c09344586ce",
+      "timestamp_utc": "2026-12-29T18:51:54.368359+00:00"
+    },
+    {
+      "path": "progress.csv",
+      "sha256": "41065e44722dc592914feaf0659b0bf99bfa84c1284749d3afbba6e4adf8027c",
+      "timestamp_utc": "2026-12-29T18:51:48.592489+00:00"
+    },
+    {
+      "path": "progress.json",
+      "sha256": "3cb5f31e71af9808616c22269f67962c0177d878838c44bcdfed7ce4062805b0",
+      "timestamp_utc": "2026-12-29T18:51:48.593189+00:00"
+    },
+    {
+      "path": "record_control_summary.json",
+      "sha256": "8a0228de09d64a21c3dd88eb898e61b8bd866f232c8310ed48eeda47a92b5eac",
+      "timestamp_utc": "2026-12-29T18:51:54.369370+00:00"
+    },
+    {
+      "path": "scores.csv",
+      "sha256": "9a046be91512512311a2afe425eecc84cef2bcce9ec8cb79cb079bbaa140dcc9",
+      "timestamp_utc": "2026-12-29T18:51:53.703998+00:00"
+    },
+    {
+      "path": "standing.csv",
+      "sha256": "bfe478d0e72cc9e97efa1fbd76a8698e526a49a74e2ab9bbdfb1b668bb579f13",
+      "timestamp_utc": "2026-12-29T18:51:53.696595+00:00"
+    },
+    {
+      "path": "summary.json",
+      "sha256": "af9e9bf3d77580d20bb09590fb232767ed76dfd6a7e7b3dab2d5492f2af14b97",
+      "timestamp_utc": "2026-12-29T18:51:53.700194+00:00"
+    },
+    {
+      "path": "tests.csv",
+      "sha256": "70846f4fc3faa826a9f1ae0f67995f620b984a73d0dbb2cb5ef85ff3327208e3",
+      "timestamp_utc": "2026-12-29T18:51:48.670270+00:00"
+    },
+    {
+      "path": "undefined_estimates.csv",
+      "sha256": "591c8b714002d898275d854e0f5d47babbc9768a384833acf83769c5a25ad28a",
+      "timestamp_utc": "2026-12-29T18:51:53.690423+00:00"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+schema_version = "1.4"
+
+[task]
+name = "rawsci-bench/monash-m1-yearly"
+version = "2.0.0"
+description = "Six-year forecasts for annual time series"
+
+[metadata]
+view = "record"
+units = 40
+simulated_source = false
+source = "Monash Time Series Forecasting Archive M1 Yearly"
+source_url = "https://arxiv.org/html/2105.06643"
+data_url = "https://zenodo.org/records/4656193/files/m1_yearly_dataset.zip"
+data_license = "CC BY 4.0"
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+adaptation = "RawSci-Bench R2 Harbor prompts and sampled records"
+redistributable = "yes"
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 900

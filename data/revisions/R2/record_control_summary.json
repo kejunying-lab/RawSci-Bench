@@ -1,0 +1,16 @@
+{
+  "exclude_zero_valid_sequences": {
+    "pairs": 162,
+    "verdicts": {
+      "better": 119,
+      "no difference": 43
+    }
+  },
+  "native": {
+    "pairs": 165,
+    "verdicts": {
+      "better": 120,
+      "no difference": 45
+    }
+  }
+}

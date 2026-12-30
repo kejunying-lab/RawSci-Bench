@@ -7,6 +7,115 @@ the specialist models evaluated on the same test data.
 
 [Explorer](https://kejunying-lab.github.io/RawSci-Bench/) · [Data and model answers](https://github.com/kejunying-lab/RawSci-Bench/releases/tag/v2026.12)
 
+## Quick start
+
+You need Git, [uv](https://docs.astral.sh/uv/getting-started/installation/) and a running Docker with Compose v2
+(`docker compose version`). No model or API key is needed for the first two runs.
+
+```sh
+git clone https://github.com/kejunying-lab/RawSci-Bench.git
+cd RawSci-Bench
+uv tool install --python 3.12 harbor==0.29.0
+
+harbor run -p tasks/genomic-benchmarks-mouse-enhancers --agent oracle   # expected reward: 1
+harbor run -p tasks/genomic-benchmarks-mouse-enhancers --agent nop      # expected reward: 0
+```
+
+The oracle agent submits the reference answers and the nop agent submits nothing. Both runs test the installation and
+the scorer. Neither measures a model.
+
+The repository includes 19 [Harbor](https://github.com/harbor-framework/harbor) tasks in `tasks/`. Each task folder is
+independent and needs no separate data download. The following command checks all 19 tasks one at a time.
+
+```sh
+harbor run -p tasks --agent oracle -n 1
+```
+
+To run a model, set its identifier and your API key on the host. This makes paid API calls, billed to your account.
+
+```sh
+export OPENAI_API_KEY="your-api-key"
+MODEL="your-model-id"
+harbor run -p tasks/genomic-benchmarks-mouse-enhancers --agent terminus-2 --model "openai/$MODEL"
+```
+
+### Build more tasks
+
+The tasks run from local folders with `-p`, as those of
+[Terminal-Bench-Science](https://github.com/harbor-framework/terminal-bench-science) do. They are not in a Harbor registry. Each task holds all sampled units of one benchmark in one view, either `record` or `record_removed`, in which the
+record is left out of the prompt.
+
+The builder needs Python 3.10 or later. `list` shows the status of all 61 benchmarks, and `build` without `--task`
+builds those marked `ready`.
+
+```sh
+python3 rawbench/harbor_tasks.py list
+python3 rawbench/harbor_tasks.py build --out build/rawsci
+```
+
+| Status | Clone only | With data archive | Meaning |
+|---|---:|---:|---|
+| `ready` | 19 | 28 | All inputs are present and the scorer uses only the Python standard library |
+| `opt-in (--task, pip)` | 7 | 21 | Built only when named with `--task`. The separate Docker verifier installs extra pip packages at build time |
+| `needs archive` | 23 | 0 | Files are missing from the clone |
+| `rebuild locally (REBUILD.tsv)` | 11 | 11 | Must be rebuilt from the source under its upstream terms |
+| `evaluate.py (R 4.5.3)` | 1 | 1 | FluSight, scored directly with `rawbench/evaluate.py` and R |
+
+Not all opt-in verifier images have been tested, so run the oracle agent on an opt-in task before using it. The
+opt-in tasks include Stargazer, whose source data are simulated. For the 11 local rebuilds, `REBUILD.tsv` in the data
+archive lists the source files. Keep the rebuilt task folders private.
+
+To use the archive, download it, check its SHA-256 and set `RAWSCI_DATA` to the unzipped folder. This example builds a
+task that needs the archive, in the view without the record.
+
+```sh
+curl -fLO https://github.com/kejunying-lab/RawSci-Bench/releases/download/v2026.12/rawsci-bench-data-2026-12-14.zip
+echo "70c31c0ebaa608114c58627b11278f2774bab14845b15d7c5bc1517582225f12  rawsci-bench-data-2026-12-14.zip" | shasum -a 256 -c
+unzip rawsci-bench-data-2026-12-14.zip
+export RAWSCI_DATA="$PWD/rawsci-bench-2026-12"
+
+python3 rawbench/harbor_tasks.py build --task w8-geobench-eurosat-rgb --view record_removed \
+  --out build/eurosat-record-removed
+harbor run -p build/eurosat-record-removed --agent oracle
+```
+
+Use `--view record` for the view with the record, and a new `--out` folder for each build.
+
+Harbor writes each trial under `jobs/`. In the trial folder, `verifier/score.json` holds the score and
+`verifier/reward.txt` the reward, which is `(score - baseline) / (best - baseline)` clipped to between 0 and 1.
+Invalid or incomplete submissions receive 0.
+
+### Run without tools
+
+A Harbor agent works in a container, can use its tools and answers all units of a task in one session. The published
+results come from a different protocol, with a single prompt per unit and no tools, so the two sets of scores should
+not be compared directly. To follow the original protocol, export the prompts and send each one in its own call.
+
+```sh
+python3 rawbench/evaluate.py prompts benchmarks/tasks/genomic-benchmarks-mouse-enhancers --out prompts.jsonl
+```
+
+[Evaluate a new model](#evaluate-a-new-model) explains how to import and score the answers.
+
+## R2 results
+
+R2 repeats the tool-free evaluation where prompts or scoring were corrected. Of 5,700 requested responses, 5,690 were
+obtained and 10 remain unresolved. A further 300 requests to a retired model are excluded from these counts. That
+model's earlier results are kept only for tasks that did not change. The new responses complete 147 combinations of
+model, benchmark and view. Together with the unchanged results, they give 458 available model-benchmark rows. The
+common subset compares the seven active models on the benchmarks that all seven completed. R2 includes Stargazer,
+whose source data are simulated.
+
+| File | Contents |
+|---|---|
+| [`summary.json`](data/revisions/R2/summary.json) | Summary of all available results |
+| [`standing.csv`](data/revisions/R2/standing.csv) | The 458 model-benchmark rows, with each model's position among the specialist models |
+| [`common_summary.json`](data/revisions/R2/common_summary.json) | Summary of the common subset of seven models |
+| [`missing_responses.csv`](data/revisions/R2/missing_responses.csv) | The 10 unresolved responses |
+| [`new_scores.csv`](data/revisions/R2/new_scores.csv) | Scores of the 147 new combinations |
+
+The tables of the frozen study in `data/` are unchanged.
+
 ## Protocol
 
 Each benchmark has five parts, listed for every benchmark in `benchmarks/protocol.csv`.

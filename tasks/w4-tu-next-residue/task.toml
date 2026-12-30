@@ -1,0 +1,30 @@
+schema_version = "1.4"
+
+[task]
+name = "rawsci-bench/w4-tu-next-residue"
+version = "2.0.0"
+description = "Tu and Chen next amino acid prediction"
+
+[metadata]
+view = "record"
+units = 40
+simulated_source = false
+source = "Tu and Chen confirmation protein test"
+source_url = "https://xinmingtu.cn/blog/2026/claude-opus-5-5-protein-sequences/"
+data_url = "https://raw.githubusercontent.com/XinmingTu/LLM-bioseq-probe/1c0eb30ec4aacc672386ec5e8a0d7e9f17e8e649/data/confirm_sequences.tsv"
+data_license = "MIT (repository); blog copyright Xinming Tu"
+license_url = "https://github.com/XinmingTu/LLM-bioseq-probe/blob/1c0eb30ec4aacc672386ec5e8a0d7e9f17e8e649/LICENSE"
+adaptation = "RawSci-Bench R2 Harbor prompts and sampled records"
+redistributable = "yes"
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 900

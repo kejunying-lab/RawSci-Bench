@@ -1,0 +1,44 @@
+{
+  "any": 37,
+  "by_channel": {
+    "dense": {
+      "half": 0,
+      "total": 12
+    },
+    "sparse": {
+      "half": 22,
+      "total": 40
+    }
+  },
+  "every": 19,
+  "excluded_tests": [
+    "w6-bend",
+    "w6-rxnmapper-v2",
+    "w6-tape",
+    "w8-cafa3-mfo-nk"
+  ],
+  "half": 22,
+  "intervals": 49,
+  "lists": 52,
+  "lower_half": 12,
+  "matches": 444,
+  "missing_responses": 10,
+  "models": [
+    "claude-fable-5-2",
+    "claude-opus-5-5",
+    "gemini-4-hydrogen",
+    "gemini-4-neon",
+    "gpt-6.2-astra",
+    "gpt-6.2-sol",
+    "gpt-6.3-astra"
+  ],
+  "retired_responses": 300,
+  "rows": 399,
+  "scope": "common active models",
+  "simulated_tests": [
+    "w3-stargazer-easy"
+  ],
+  "tasks": 57,
+  "total": 1092,
+  "upper_half": 37
+}

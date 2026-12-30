@@ -1,0 +1,190 @@
+{
+  "baseline": 0.175,
+  "best": 1.0,
+  "card": {
+    "id": "w8-uci-har",
+    "metric": {
+      "direction": "higher",
+      "id": "accuracy"
+    },
+    "target": {
+      "column": "class",
+      "labels": {
+        "1": "walking",
+        "2": "walking upstairs",
+        "3": "walking downstairs",
+        "4": "sitting",
+        "5": "standing",
+        "6": "lying down"
+      },
+      "type": "label"
+    },
+    "version": "1"
+  },
+  "ids": {
+    "04c42147191fb0583bac": "u024",
+    "0571f44eae471d149fbc": "u027",
+    "0e237323005a0d55cf03": "u032",
+    "12c8d5b43818aff63063": "u038",
+    "1cff8b167a81e04b7c8f": "u022",
+    "270d8c192806acd0ee8a": "u008",
+    "341ecb945cbd4a809451": "u001",
+    "417b8413284144840b21": "u013",
+    "467b437cc9247f162617": "u018",
+    "4946f1d4014442466554": "u019",
+    "53c468cfe3f24c6cad5b": "u015",
+    "58b790b2185ed10d556c": "u020",
+    "6071943c36b662d1656f": "u011",
+    "78abdb24b598d506ade3": "u039",
+    "7b2c21449a732ced97ae": "u033",
+    "7ef387c1bfef43fccfca": "u040",
+    "8434a369c457345642df": "u028",
+    "846f7abcd1f4a12cb722": "u031",
+    "85bcddfa5b1e7f116b56": "u002",
+    "8bfd34bd9e236935d9f5": "u014",
+    "9045ba4a25410bc5dc34": "u012",
+    "9391995e968df68fe3eb": "u029",
+    "a8868d1d0834e753e5f9": "u026",
+    "af55d2ca08b6c910c8c8": "u025",
+    "b4bc9a374d3d4eb700e5": "u030",
+    "b94f65c6ebbdfa1ff614": "u016",
+    "bb3c067ddfaf51132366": "u009",
+    "bf075cae202a484f8056": "u023",
+    "c344caf38fd70806fb22": "u034",
+    "c83b22c24f61f1ecb7c1": "u003",
+    "caa0d7a4dc9f76913bde": "u037",
+    "d8302ab4dc925450351a": "u006",
+    "d84ba73b111ed7630a52": "u021",
+    "dc9ea91253a5f6eec3da": "u010",
+    "ea191d6e94e431ff8b85": "u005",
+    "f0da0e00b8175a70965a": "u017",
+    "f1b3b5dd85b740031862": "u004",
+    "f68b4ccdb05a30a48890": "u007",
+    "f70135c808b90b3cbbfb": "u036",
+    "fa4248c14a43b80776d7": "u035"
+  },
+  "simulated_source": false,
+  "units": {
+    "u001": {
+      "target": "1"
+    },
+    "u002": {
+      "target": "2"
+    },
+    "u003": {
+      "target": "4"
+    },
+    "u004": {
+      "target": "3"
+    },
+    "u005": {
+      "target": "2"
+    },
+    "u006": {
+      "target": "4"
+    },
+    "u007": {
+      "target": "6"
+    },
+    "u008": {
+      "target": "3"
+    },
+    "u009": {
+      "target": "1"
+    },
+    "u010": {
+      "target": "6"
+    },
+    "u011": {
+      "target": "4"
+    },
+    "u012": {
+      "target": "1"
+    },
+    "u013": {
+      "target": "3"
+    },
+    "u014": {
+      "target": "2"
+    },
+    "u015": {
+      "target": "4"
+    },
+    "u016": {
+      "target": "6"
+    },
+    "u017": {
+      "target": "1"
+    },
+    "u018": {
+      "target": "6"
+    },
+    "u019": {
+      "target": "3"
+    },
+    "u020": {
+      "target": "2"
+    },
+    "u021": {
+      "target": "6"
+    },
+    "u022": {
+      "target": "1"
+    },
+    "u023": {
+      "target": "5"
+    },
+    "u024": {
+      "target": "5"
+    },
+    "u025": {
+      "target": "4"
+    },
+    "u026": {
+      "target": "1"
+    },
+    "u027": {
+      "target": "2"
+    },
+    "u028": {
+      "target": "5"
+    },
+    "u029": {
+      "target": "5"
+    },
+    "u030": {
+      "target": "5"
+    },
+    "u031": {
+      "target": "4"
+    },
+    "u032": {
+      "target": "3"
+    },
+    "u033": {
+      "target": "3"
+    },
+    "u034": {
+      "target": "5"
+    },
+    "u035": {
+      "target": "4"
+    },
+    "u036": {
+      "target": "1"
+    },
+    "u037": {
+      "target": "2"
+    },
+    "u038": {
+      "target": "6"
+    },
+    "u039": {
+      "target": "6"
+    },
+    "u040": {
+      "target": "5"
+    }
+  },
+  "view": "record"
+}

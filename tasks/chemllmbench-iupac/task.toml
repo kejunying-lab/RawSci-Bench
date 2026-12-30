@@ -1,0 +1,30 @@
+schema_version = "1.4"
+
+[task]
+name = "rawsci-bench/chemllmbench-iupac"
+version = "2.0.0"
+description = "ChemLLMBench molecular naming"
+
+[metadata]
+view = "record"
+units = 40
+simulated_source = false
+source = "ChemLLMBench and NCBI PubChem"
+source_url = "https://arxiv.org/html/2305.18365"
+data_url = "https://raw.githubusercontent.com/ChemFoundationModels/ChemLLMBench/main/data/name_prediction/llm_test.csv"
+data_license = "Public domain for NCBI-computed compound fields under NCBI data-use policy"
+license_url = "https://www.ncbi.nlm.nih.gov/home/about/policies/"
+adaptation = "RawSci-Bench R2 Harbor prompts and sampled records"
+redistributable = "yes"
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 900

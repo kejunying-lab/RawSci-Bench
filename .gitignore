@@ -4,3 +4,12 @@ __pycache__/
 .venv/
 *.egg-info/
 .env
+
+/build/
+/jobs/
+/my-runs/
+/data_archive/
+/rawsci-bench-20*/
+/rawsci-bench-data-*.zip
+/prompts.jsonl*
+/answers.jsonl

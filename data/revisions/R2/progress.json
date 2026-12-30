@@ -1,0 +1,12 @@
+{
+  "completed_calls": 5690,
+  "jobs": {
+    "completed": 112,
+    "incomplete": 4,
+    "retired": 8
+  },
+  "missing_calls": 10,
+  "requested_calls": 5700,
+  "retired_calls": 300,
+  "updated": "2026-12-29T18:51:48.592+00:00"
+}

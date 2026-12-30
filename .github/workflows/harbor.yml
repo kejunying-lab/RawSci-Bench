@@ -1,0 +1,39 @@
+name: Harbor smoke tests
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -B -m unittest discover -s tests -v
+      - run: python -m pip install harbor==0.29.0
+      - name: Check both controls in Docker
+        run: |
+          for agent in oracle nop; do
+            harbor run -p tasks/genomic-benchmarks-mouse-enhancers --agent "$agent" --job-name "$agent"
+          done
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          for agent, reward in (("oracle", 1), ("nop", 0)):
+              job = Path("jobs") / agent
+              stats = json.loads((job / "result.json").read_text())["stats"]
+              assert stats["n_completed_trials"] == 1 and stats["n_errored_trials"] == 0, stats
+              result, = job.glob("*/verifier/score.json")
+              assert json.loads(result.read_text())["reward"] == reward
+              assert float(result.with_name("reward.txt").read_text()) == reward
+          PY

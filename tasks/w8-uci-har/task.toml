@@ -1,0 +1,30 @@
+schema_version = "1.4"
+
+[task]
+name = "rawsci-bench/w8-uci-har"
+version = "2.0.0"
+description = "Human activity from smartphone inertial signals"
+
+[metadata]
+view = "record"
+units = 40
+simulated_source = false
+source = "UCI Human Activity Recognition Using Smartphones"
+source_url = "https://archive.ics.uci.edu/dataset/240/human+activity+recognition+using+smartphones"
+data_url = "https://archive.ics.uci.edu/static/public/240/human+activity+recognition+using+smartphones.zip"
+data_license = "Creative Commons Attribution 4.0 International (CC BY 4.0)"
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+adaptation = "RawSci-Bench R2 Harbor prompts and sampled records"
+redistributable = "yes"
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 900

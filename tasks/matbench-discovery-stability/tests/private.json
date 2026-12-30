@@ -1,0 +1,187 @@
+{
+  "baseline": 0.185,
+  "best": 1.0,
+  "card": {
+    "id": "matbench-discovery-stability",
+    "metric": {
+      "direction": "higher",
+      "id": "f1",
+      "positive": "1"
+    },
+    "target": {
+      "column": "stability",
+      "labels": {
+        "0": "above the reference convex hull",
+        "1": "on or below the reference convex hull"
+      },
+      "type": "label"
+    },
+    "version": "2"
+  },
+  "ids": {
+    "0378a713b3a96fbc7df3": "u020",
+    "0b39427387a795bffe2f": "u010",
+    "10bc30fff59a91bae159": "u028",
+    "126cb4783ead949f272d": "u031",
+    "16dd82632354f43b4c1f": "u001",
+    "1ae922402920e288c24d": "u024",
+    "1fa298ad72204f6b6f38": "u003",
+    "3db58c7dc7555256d6ce": "u033",
+    "3ee0ace8e41871baabbd": "u040",
+    "403095f9bacaf8bccda9": "u022",
+    "45ddba98f2ee73ea8447": "u030",
+    "50101d4593ed8edc4e21": "u026",
+    "502c6899aa849ba7c04b": "u008",
+    "534ec5e0498bde96b2ce": "u037",
+    "57df991b015e664d776b": "u019",
+    "583f077450830b650c69": "u025",
+    "59fb05f95867bdb6a956": "u004",
+    "5c5a60c1fd35ec9759c3": "u029",
+    "63d7784c75bf4eb032bd": "u027",
+    "68f705222ef0ad0d184c": "u005",
+    "6e22d80f74f3f4dc3e17": "u007",
+    "70ccf41c2b5874027ac9": "u023",
+    "7366b7ff9427170d3ce2": "u009",
+    "742f741e4496264d050b": "u016",
+    "78afeccba041b2bacdfa": "u012",
+    "7d5f8709888b129c49fe": "u006",
+    "8150f26865208358470c": "u018",
+    "8164392c6294626eaaf3": "u002",
+    "81e57bcad756964de6e8": "u039",
+    "a4981f4865f863978ed3": "u017",
+    "bd62e69c969dc4f563c2": "u036",
+    "c7641d3e8cf42af4691f": "u032",
+    "ca9345cee8c65ab28931": "u034",
+    "d68d40f47a3108d0147d": "u038",
+    "dcf7cd130ecd47d90227": "u011",
+    "e804d96ab0946d311ed0": "u013",
+    "f02fc3d06f02294ba6c7": "u021",
+    "f176bcbdb29559e227f4": "u035",
+    "f887c4e5fdabbdbf612b": "u014",
+    "f91353ad179be004f8c5": "u015"
+  },
+  "simulated_source": false,
+  "units": {
+    "u001": {
+      "target": "0"
+    },
+    "u002": {
+      "target": "0"
+    },
+    "u003": {
+      "target": "0"
+    },
+    "u004": {
+      "target": "0"
+    },
+    "u005": {
+      "target": "0"
+    },
+    "u006": {
+      "target": "0"
+    },
+    "u007": {
+      "target": "0"
+    },
+    "u008": {
+      "target": "1"
+    },
+    "u009": {
+      "target": "0"
+    },
+    "u010": {
+      "target": "0"
+    },
+    "u011": {
+      "target": "0"
+    },
+    "u012": {
+      "target": "0"
+    },
+    "u013": {
+      "target": "0"
+    },
+    "u014": {
+      "target": "1"
+    },
+    "u015": {
+      "target": "0"
+    },
+    "u016": {
+      "target": "0"
+    },
+    "u017": {
+      "target": "1"
+    },
+    "u018": {
+      "target": "1"
+    },
+    "u019": {
+      "target": "0"
+    },
+    "u020": {
+      "target": "0"
+    },
+    "u021": {
+      "target": "0"
+    },
+    "u022": {
+      "target": "0"
+    },
+    "u023": {
+      "target": "0"
+    },
+    "u024": {
+      "target": "0"
+    },
+    "u025": {
+      "target": "0"
+    },
+    "u026": {
+      "target": "1"
+    },
+    "u027": {
+      "target": "0"
+    },
+    "u028": {
+      "target": "0"
+    },
+    "u029": {
+      "target": "0"
+    },
+    "u030": {
+      "target": "0"
+    },
+    "u031": {
+      "target": "0"
+    },
+    "u032": {
+      "target": "0"
+    },
+    "u033": {
+      "target": "0"
+    },
+    "u034": {
+      "target": "0"
+    },
+    "u035": {
+      "target": "0"
+    },
+    "u036": {
+      "target": "1"
+    },
+    "u037": {
+      "target": "0"
+    },
+    "u038": {
+      "target": "0"
+    },
+    "u039": {
+      "target": "0"
+    },
+    "u040": {
+      "target": "0"
+    }
+  },
+  "view": "record"
+}

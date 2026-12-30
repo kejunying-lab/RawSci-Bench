@@ -1,0 +1,136 @@
+test,specialist,published_full_split,specialist_on_sample,model,model_on_sample,model_minus_spec_better_pos,lo,hi,units,verdict
+w8-proteingym-substitutions,VenusREM,0.4813266554570711,0.4813,claude-opus-5-5,0.3102,-0.1014,-0.1857,-0.0281,32,worse
+w8-proteingym-substitutions,VenusREM,0.4813266554570711,0.4813,claude-fable-5-2,0.3423,-0.1198,-0.1996,-0.0458,39,worse
+w8-proteingym-substitutions,VenusREM,0.4813266554570711,0.4813,gpt-6.2-sol,0.3795,-0.1018,-0.1619,-0.0432,40,worse
+w8-proteingym-substitutions,VenusREM,0.4813266554570711,0.4813,gpt-6.2-astra,0.3684,-0.1129,-0.1806,-0.0483,40,worse
+w8-proteingym-substitutions,VenusREM,0.4813266554570711,0.4813,gemini-4-neon,0.4085,-0.0728,-0.1425,-0.0051,40,worse
+w8-proteingym-substitutions,VenusREM,0.4813266554570711,0.4813,gemini-4-hydrogen,0.3788,-0.1025,-0.1791,-0.0259,40,worse
+w8-proteingym-substitutions,VenusREM,0.4813266554570711,0.4813,gemini-3.8-flash,0.2848,-0.1924,-0.2693,-0.1145,39,worse
+w8-proteingym-substitutions,VenusREM,0.4813266554570711,0.4813,gpt-6.3-astra,0.4207,-0.0606,-0.1244,0.0013,40,no difference
+w9-proteingym-clinical,PoET (200M),0.92,0.899,claude-opus-5-5,0.8359,-0.0631,-0.1881,0.0251,40,no difference
+w9-proteingym-clinical,PoET (200M),0.92,0.899,claude-fable-5-2,0.9381,0.0391,-0.0366,0.1292,40,no difference
+w9-proteingym-clinical,PoET (200M),0.92,0.899,gpt-6.2-sol,0.8434,-0.0556,-0.1429,0.0125,40,no difference
+w9-proteingym-clinical,PoET (200M),0.92,0.899,gpt-6.2-astra,0.8333,-0.0657,-0.1801,0.0208,40,no difference
+w9-proteingym-clinical,PoET (200M),0.92,0.899,gemini-4-neon,0.8889,-0.0101,-0.0824,0.0541,40,no difference
+w9-proteingym-clinical,PoET (200M),0.92,0.899,gemini-4-hydrogen,0.8131,-0.0859,-0.2187,0.0063,40,no difference
+w9-proteingym-clinical,PoET (200M),0.92,0.899,gemini-3.8-flash,0.8321,-0.0669,-0.1719,0.0126,40,no difference
+w9-proteingym-clinical,PoET (200M),0.92,0.899,gpt-6.3-astra,0.8346,-0.0644,-0.1675,0.0163,40,no difference
+w5-protein-stability,ESMtherm 35M,0.587218045112782,0.5872,claude-opus-5-5,0.4486,-0.1387,-0.2349,-0.0283,40,worse
+w5-protein-stability,ESMtherm 35M,0.587218045112782,0.5872,claude-fable-5-2,0.4782,-0.1091,-0.2,0.0,40,no difference
+w5-protein-stability,ESMtherm 35M,0.587218045112782,0.5872,gpt-6.2-sol,0.455,-0.1322,-0.2299,-0.0256,40,worse
+w5-protein-stability,ESMtherm 35M,0.587218045112782,0.5872,gpt-6.2-astra,0.4064,-0.1808,-0.2862,-0.0683,40,worse
+w5-protein-stability,ESMtherm 35M,0.587218045112782,0.5872,gemini-4-neon,0.5047,-0.0825,-0.1739,0.0211,40,no difference
+w5-protein-stability,ESMtherm 35M,0.587218045112782,0.5872,gemini-4-hydrogen,0.49,-0.0973,-0.1937,0.006,40,no difference
+w5-protein-stability,ESMtherm 35M,0.587218045112782,0.5872,gemini-3.8-flash,0.3703,-0.2169,-0.3315,-0.1069,40,worse
+w5-protein-stability,ESMtherm 35M,0.587218045112782,0.5872,gpt-6.3-astra,0.4569,-0.1303,-0.2271,-0.023,40,worse
+w4-tu-next-residue,ProGen3-3B,0.437,0.525,claude-opus-5-5,0.175,-0.35,-0.5,-0.2,40,worse
+w4-tu-next-residue,ProGen3-3B,0.437,0.525,claude-fable-5-2,0.3,-0.225,-0.4,-0.075,40,worse
+w4-tu-next-residue,ProGen3-3B,0.437,0.525,gpt-6.2-sol,0.05,-0.475,-0.625,-0.325,40,worse
+w4-tu-next-residue,ProGen3-3B,0.437,0.525,gpt-6.2-astra,0.05,-0.475,-0.625,-0.325,40,worse
+w4-tu-next-residue,ProGen3-3B,0.437,0.525,gemini-4-neon,0.075,-0.45,-0.6,-0.3,40,worse
+w4-tu-next-residue,ProGen3-3B,0.437,0.525,gemini-4-hydrogen,0.1,-0.425,-0.6,-0.25,40,worse
+w4-tu-next-residue,ProGen3-3B,0.437,0.525,gemini-3.8-flash,0.1,-0.425,-0.6,-0.25,40,worse
+w4-tu-next-residue,ProGen3-3B,0.437,0.525,gpt-6.3-astra,0.05,-0.475,-0.625,-0.325,40,worse
+w8-deepstarr-dev,DeepSTARR,0.68,0.5876,claude-opus-5-5,0.1612,-0.4263,-0.7449,-0.0762,40,worse
+w8-deepstarr-dev,DeepSTARR,0.68,0.5876,claude-fable-5-2,0.3438,-0.2438,-0.5874,0.1142,40,no difference
+w8-deepstarr-dev,DeepSTARR,0.68,0.5876,gpt-6.2-sol,0.0394,-0.5481,-0.9513,-0.0765,40,worse
+w8-deepstarr-dev,DeepSTARR,0.68,0.5876,gpt-6.2-astra,0.0953,-0.4923,-0.869,-0.0241,40,worse
+w8-deepstarr-dev,DeepSTARR,0.68,0.5876,gemini-4-neon,0.3432,-0.2444,-0.5086,0.0361,40,no difference
+w8-deepstarr-dev,DeepSTARR,0.68,0.5876,gemini-4-hydrogen,0.2991,-0.2885,-0.6472,0.0182,40,no difference
+w8-deepstarr-dev,DeepSTARR,0.68,0.5876,gemini-3.8-flash,0.1958,-0.3917,-0.8875,0.0704,40,no difference
+w8-deepstarr-dev,DeepSTARR,0.68,0.5876,gpt-6.3-astra,0.1926,-0.395,-0.7951,0.1524,40,no difference
+w8-jarvis-dft,kgcnn_coGN,0.0271,0.0228,claude-opus-5-5,0.2105,-0.1877,-0.2527,-0.1264,40,worse
+w8-jarvis-dft,kgcnn_coGN,0.0271,0.0228,claude-fable-5-2,0.1548,-0.132,-0.1739,-0.089,40,worse
+w8-jarvis-dft,kgcnn_coGN,0.0271,0.0228,gpt-6.2-sol,0.1777,-0.1549,-0.2202,-0.1003,40,worse
+w8-jarvis-dft,kgcnn_coGN,0.0271,0.0228,gpt-6.2-astra,0.1729,-0.1502,-0.2134,-0.1056,40,worse
+w8-jarvis-dft,kgcnn_coGN,0.0271,0.0228,gemini-4-neon,0.1426,-0.1199,-0.1535,-0.0837,40,worse
+w8-jarvis-dft,kgcnn_coGN,0.0271,0.0228,gemini-4-hydrogen,0.1501,-0.1273,-0.1722,-0.0837,40,worse
+w8-jarvis-dft,kgcnn_coGN,0.0271,0.0228,gemini-3.8-flash,0.2128,-0.19,-0.26,-0.1311,40,worse
+w8-jarvis-dft,kgcnn_coGN,0.0271,0.0228,gpt-6.3-astra,0.1374,-0.1146,-0.1486,-0.0757,40,worse
+matbench-bulk-modulus,coNGN,0.0491,0.046,claude-opus-5-5,0.0917,-0.0457,-0.0629,-0.0299,40,worse
+matbench-bulk-modulus,coNGN,0.0491,0.046,claude-fable-5-2,0.0724,-0.0264,-0.0343,-0.0191,40,worse
+matbench-bulk-modulus,coNGN,0.0491,0.046,gpt-6.2-sol,0.0922,-0.0462,-0.0795,-0.0182,40,worse
+matbench-bulk-modulus,coNGN,0.0491,0.046,gpt-6.2-astra,0.0994,-0.0534,-0.0733,-0.0384,40,worse
+matbench-bulk-modulus,coNGN,0.0491,0.046,gemini-4-neon,0.0704,-0.0244,-0.0294,-0.02,40,worse
+matbench-bulk-modulus,coNGN,0.0491,0.046,gemini-4-hydrogen,0.09,-0.0439,-0.0605,-0.0293,40,worse
+matbench-bulk-modulus,coNGN,0.0491,0.046,gemini-3.8-flash,0.1156,-0.0696,-0.1146,-0.0246,40,worse
+matbench-bulk-modulus,coNGN,0.0491,0.046,gpt-6.3-astra,0.091,-0.0449,-0.0767,-0.017,40,worse
+w6-nmrarena,NMRPeak,0.543,0.5,claude-opus-5-5,0.6,0.1,-0.075,0.275,40,no difference
+w6-nmrarena,NMRPeak,0.543,0.5,claude-fable-5-2,0.85,0.35,0.1994,0.4756,40,better
+w6-nmrarena,NMRPeak,0.543,0.5,gpt-6.2-sol,0.425,-0.075,-0.275,0.1,40,no difference
+w6-nmrarena,NMRPeak,0.543,0.5,gpt-6.2-astra,0.525,0.025,-0.175,0.175,40,no difference
+w6-nmrarena,NMRPeak,0.543,0.5,gemini-4-neon,0.75,0.25,0.05,0.375,40,better
+w6-nmrarena,NMRPeak,0.543,0.5,gemini-4-hydrogen,0.5,0.0,-0.175,0.175,40,no difference
+w6-nmrarena,NMRPeak,0.543,0.5,gemini-3.8-flash,0.275,-0.225,-0.4,-0.05,40,worse
+w6-nmrarena,NMRPeak,0.543,0.5,gpt-6.3-astra,0.525,0.025,-0.1756,0.2,40,no difference
+w9-medmnist-blood,"ResNet-50 (28x28), run 1",0.957,1.0,claude-opus-5-5,0.45,-0.55,-0.7,-0.4,40,worse
+w9-medmnist-blood,"ResNet-50 (28x28), run 1",0.957,1.0,claude-fable-5-2,0.425,-0.575,-0.725,-0.425,40,worse
+w9-medmnist-blood,"ResNet-50 (28x28), run 1",0.957,1.0,gpt-6.2-sol,0.375,-0.625,-0.775,-0.475,40,worse
+w9-medmnist-blood,"ResNet-50 (28x28), run 1",0.957,1.0,gpt-6.2-astra,0.275,-0.725,-0.85,-0.575,40,worse
+w9-medmnist-blood,"ResNet-50 (28x28), run 1",0.957,1.0,gemini-4-neon,0.4,-0.6,-0.75,-0.45,40,worse
+w9-medmnist-blood,"ResNet-50 (28x28), run 1",0.957,1.0,gemini-4-hydrogen,0.375,-0.625,-0.775,-0.475,40,worse
+w9-medmnist-blood,"ResNet-50 (28x28), run 1",0.957,1.0,gpt-6.3-astra,0.3,-0.7,-0.85,-0.55,40,worse
+w9-medmnist-organa,"ResNet-50 (28x28), run 1",0.934,0.925,claude-opus-5-5,0.2,-0.725,-0.85,-0.575,40,worse
+w9-medmnist-organa,"ResNet-50 (28x28), run 1",0.934,0.925,claude-fable-5-2,0.1,-0.825,-0.95,-0.675,40,worse
+w9-medmnist-organa,"ResNet-50 (28x28), run 1",0.934,0.925,gpt-6.2-sol,0.375,-0.55,-0.7,-0.375,40,worse
+w9-medmnist-organa,"ResNet-50 (28x28), run 1",0.934,0.925,gpt-6.2-astra,0.375,-0.55,-0.725,-0.375,40,worse
+w9-medmnist-organa,"ResNet-50 (28x28), run 1",0.934,0.925,gemini-4-neon,0.3,-0.625,-0.775,-0.45,40,worse
+w9-medmnist-organa,"ResNet-50 (28x28), run 1",0.934,0.925,gemini-4-hydrogen,0.275,-0.65,-0.8,-0.475,40,worse
+w9-medmnist-organa,"ResNet-50 (28x28), run 1",0.934,0.925,gpt-6.3-astra,0.425,-0.5,-0.675,-0.325,40,worse
+w9-medmnist-pneumonia,"ResNet-50 (28x28), run 1",0.949,0.9893,claude-opus-5-5,0.628,-0.3613,-0.5693,-0.1689,40,worse
+w9-medmnist-pneumonia,"ResNet-50 (28x28), run 1",0.949,0.9893,claude-fable-5-2,0.6387,-0.3507,-0.528,-0.1815,40,worse
+w9-medmnist-pneumonia,"ResNet-50 (28x28), run 1",0.949,0.9893,gpt-6.2-sol,0.8067,-0.1827,-0.3613,-0.0429,40,worse
+w9-medmnist-pneumonia,"ResNet-50 (28x28), run 1",0.949,0.9893,gpt-6.2-astra,0.7307,-0.2587,-0.4258,-0.1101,40,worse
+w9-medmnist-pneumonia,"ResNet-50 (28x28), run 1",0.949,0.9893,gemini-4-neon,0.8773,-0.112,-0.2404,-0.0197,40,worse
+w9-medmnist-pneumonia,"ResNet-50 (28x28), run 1",0.949,0.9893,gemini-4-hydrogen,0.8107,-0.1787,-0.317,-0.0626,40,worse
+w9-medmnist-pneumonia,"ResNet-50 (28x28), run 1",0.949,0.9893,gpt-6.3-astra,0.6813,-0.308,-0.486,-0.1373,40,worse
+w6-flusight,Google_SAI-FluEns,0.56,0.5552,claude-opus-5-5,0.6885,-0.1334,-0.2388,-0.0095,40,worse
+w6-flusight,Google_SAI-FluEns,0.56,0.5552,claude-fable-5-2,0.5263,0.0289,-0.088,0.1292,40,no difference
+w6-flusight,Google_SAI-FluEns,0.56,0.5552,gpt-6.2-sol,0.649,-0.0938,-0.2602,0.0454,40,no difference
+w6-flusight,Google_SAI-FluEns,0.56,0.5552,gpt-6.2-astra,0.6822,-0.127,-0.2451,-0.0162,40,worse
+w6-flusight,Google_SAI-FluEns,0.56,0.5552,gemini-4-neon,0.5694,-0.0142,-0.1034,0.0756,40,no difference
+w6-flusight,Google_SAI-FluEns,0.56,0.5552,gemini-4-hydrogen,0.6723,-0.1171,-0.2201,-0.02,40,worse
+w6-flusight,Google_SAI-FluEns,0.56,0.5552,gemini-3.8-flash,0.7252,-0.17,-0.263,-0.0774,40,worse
+w6-flusight,Google_SAI-FluEns,0.56,0.5552,gpt-6.3-astra,0.5526,0.0026,-0.0968,0.0945,40,no difference
+w8-galaxy10-decals,Zoobot-pretrained ConvNeXt Base with full fine-tuning and seed 42,0.8968432919954904,0.925,claude-opus-5-5,0.525,-0.4,-0.55,-0.25,40,worse
+w8-galaxy10-decals,Zoobot-pretrained ConvNeXt Base with full fine-tuning and seed 42,0.8968432919954904,0.925,claude-fable-5-2,0.65,-0.275,-0.425,-0.125,40,worse
+w8-galaxy10-decals,Zoobot-pretrained ConvNeXt Base with full fine-tuning and seed 42,0.8968432919954904,0.925,gpt-6.2-sol,0.65,-0.275,-0.425,-0.15,40,worse
+w8-galaxy10-decals,Zoobot-pretrained ConvNeXt Base with full fine-tuning and seed 42,0.8968432919954904,0.925,gpt-6.2-astra,0.5,-0.425,-0.575,-0.275,40,worse
+w8-galaxy10-decals,Zoobot-pretrained ConvNeXt Base with full fine-tuning and seed 42,0.8968432919954904,0.925,gemini-4-neon,0.65,-0.275,-0.425,-0.15,40,worse
+w8-galaxy10-decals,Zoobot-pretrained ConvNeXt Base with full fine-tuning and seed 42,0.8968432919954904,0.925,gemini-4-hydrogen,0.625,-0.3,-0.45,-0.175,40,worse
+w8-galaxy10-decals,Zoobot-pretrained ConvNeXt Base with full fine-tuning and seed 42,0.8968432919954904,0.925,gpt-6.3-astra,0.55,-0.375,-0.525,-0.25,40,worse
+g4-german-covid-nowcast-revisions,KIT,256.1101674082833,338.63732142857145,claude-fable-5-2,254.44642857142858,84.19089285714286,22.858745535714288,162.19618303571423,40,better
+g4-german-covid-nowcast-revisions,KIT,256.1101674082833,338.63732142857145,claude-opus-5-5,383.1832142857143,-44.545892857142846,-104.79801785714285,22.909223214285714,40,no difference
+g4-german-covid-nowcast-revisions,KIT,256.1101674082833,338.63732142857145,gpt-6.2-astra,180.16285714285715,158.4744642857143,107.30196875,224.89525446428564,40,better
+g4-german-covid-nowcast-revisions,KIT,256.1101674082833,338.63732142857145,gpt-6.2-sol,296.20482142857145,42.4325,-9.214607142857146,100.52583928571427,40,no difference
+g4-german-covid-nowcast-revisions,KIT,256.1101674082833,338.63732142857145,gemini-4-neon,174.1092857142857,164.52803571428572,102.70927678571428,240.97857589285715,40,better
+g4-german-covid-nowcast-revisions,KIT,256.1101674082833,338.63732142857145,gemini-4-hydrogen,219.96017857142857,118.67714285714287,60.210758928571416,191.41365178571428,40,better
+g4-german-covid-nowcast-revisions,KIT,256.1101674082833,338.63732142857145,gpt-6.3-astra,174.9975,163.63982142857145,101.51429910714286,244.69933928571422,40,better
+w8-archiveii-full,BPfold,0.82,0.8121,claude-opus-5-5,0.5429,-0.2692,-0.3402,-0.21,40,worse
+w8-archiveii-full,BPfold,0.82,0.8121,claude-fable-5-2,0.6106,-0.2015,-0.2609,-0.1385,40,worse
+w8-archiveii-full,BPfold,0.82,0.8121,gpt-6.2-sol,0.4372,-0.3749,-0.4537,-0.3018,40,worse
+w8-archiveii-full,BPfold,0.82,0.8121,gpt-6.2-astra,0.3936,-0.4185,-0.4847,-0.3471,40,worse
+w8-archiveii-full,BPfold,0.82,0.8121,gemini-4-neon,0.6807,-0.1314,-0.186,-0.0746,40,worse
+w8-archiveii-full,BPfold,0.82,0.8121,gemini-4-hydrogen,0.5477,-0.2644,-0.3133,-0.1941,40,worse
+w8-archiveii-full,BPfold,0.82,0.8121,gpt-6.3-astra,0.554,-0.2582,-0.3161,-0.1869,40,worse
+w6-eternabench,EternaFold B,0.7359480554271001,0.7093,claude-opus-5-5,0.6463,-0.063,-0.1292,-0.0199,40,worse
+w6-eternabench,EternaFold B,0.7359480554271001,0.7093,claude-fable-5-2,0.6669,-0.0424,-0.0682,-0.0171,40,worse
+w6-eternabench,EternaFold B,0.7359480554271001,0.7093,gpt-6.2-sol,0.6107,-0.0986,-0.1513,-0.0513,40,worse
+w6-eternabench,EternaFold B,0.7359480554271001,0.7093,gpt-6.2-astra,0.6479,-0.0614,-0.1013,-0.0286,40,worse
+w6-eternabench,EternaFold B,0.7359480554271001,0.7093,gemini-4-neon,0.6438,-0.0655,-0.0945,-0.0431,40,worse
+w6-eternabench,EternaFold B,0.7359480554271001,0.7093,gemini-4-hydrogen,0.5445,-0.1648,-0.221,-0.11,40,worse
+w6-eternabench,EternaFold B,0.7359480554271001,0.7093,gpt-6.3-astra,0.6445,-0.0648,-0.0947,-0.0391,40,worse
+w8-bprna-new,BPfold,0.647,0.6836,claude-opus-5-5,0.5497,-0.1339,-0.2186,-0.0685,40,worse
+w8-bprna-new,BPfold,0.647,0.6836,claude-fable-5-2,0.5378,-0.1459,-0.2226,-0.0742,40,worse
+w8-bprna-new,BPfold,0.647,0.6836,gpt-6.2-sol,0.4271,-0.2565,-0.3287,-0.1775,40,worse
+w8-bprna-new,BPfold,0.647,0.6836,gpt-6.2-astra,0.3551,-0.3285,-0.4018,-0.2553,40,worse
+w8-bprna-new,BPfold,0.647,0.6836,gemini-4-neon,0.5619,-0.1217,-0.199,-0.0572,40,worse
+w8-bprna-new,BPfold,0.647,0.6836,gemini-4-hydrogen,0.5849,-0.0988,-0.1618,-0.0356,40,worse
+w8-bprna-new,BPfold,0.647,0.6836,gpt-6.3-astra,0.5156,-0.168,-0.2466,-0.092,40,worse
+w8-bprna-ts0-macro,BPfold,0.658,0.5651,claude-opus-5-5,0.4139,-0.1513,-0.2049,-0.0993,40,worse
+w8-bprna-ts0-macro,BPfold,0.658,0.5651,claude-fable-5-2,0.4196,-0.1455,-0.2287,-0.0721,40,worse
+w8-bprna-ts0-macro,BPfold,0.658,0.5651,gpt-6.2-sol,0.3006,-0.2645,-0.3327,-0.1837,40,worse
+w8-bprna-ts0-macro,BPfold,0.658,0.5651,gpt-6.2-astra,0.3088,-0.2563,-0.3333,-0.18,40,worse
+w8-bprna-ts0-macro,BPfold,0.658,0.5651,gemini-4-neon,0.464,-0.1011,-0.161,-0.039,40,worse
+w8-bprna-ts0-macro,BPfold,0.658,0.5651,gemini-4-hydrogen,0.4077,-0.1574,-0.2211,-0.0904,40,worse
+w8-bprna-ts0-macro,BPfold,0.658,0.5651,gpt-6.3-astra,0.361,-0.2042,-0.2847,-0.1409,40,worse

@@ -1,0 +1,12 @@
+test,model,view,protocol,score,lo,hi,exact_lo,exact_hi,units,answered,parsed,parse_coverage,unparseable,rejected,tool_flagged,position,skill,above_floor
+w9-tdc-herg,claude-fable-5-2,record,archived_excluding_conflicts,0.5,0.5,0.5,,,38,0,0,,0,38,0,0.0,0.0,False
+w9-tdc-herg,claude-opus-5-5,record,archived_excluding_conflicts,0.55,0.46296296296296297,0.6666666666666666,,,38,3,3,1.0,0,35,0,0.13157894736842116,0.10000000000000009,False
+w9-tdc-herg,claude-opus-5-5,metadata,archived_excluding_conflicts,0.5,0.5,0.5,,,38,0,0,,0,38,0,0.0,0.0,False
+w9-tdc-herg,gemini-3.8-flash,record,archived_excluding_conflicts,0.8625,0.6522878787878787,0.9899111305361304,,,38,38,38,1.0,0,0,0,0.9539473684210528,0.7250000000000001,True
+w9-tdc-herg,gemini-4-hydrogen,record,archived_excluding_conflicts,0.875,0.6877334770114942,0.9979166666666667,,,38,38,38,1.0,0,0,0,0.9868421052631579,0.75,True
+w9-tdc-herg,gemini-4-neon,record,archived_excluding_conflicts,0.8803571428571428,0.6755803571428572,1.0,,,38,38,38,1.0,0,0,0,1.00093984962406,0.7607142857142857,True
+w9-tdc-herg,gemini-4-neon,metadata,archived_excluding_conflicts,0.37142857142857144,0.17638621794871798,0.5703239182692307,,,38,38,38,1.0,0,0,0,-0.3383458646616541,-0.2571428571428571,False
+w9-tdc-herg,gpt-6.2-astra,record,archived_excluding_conflicts,0.8607142857142858,0.6818617206548241,0.9818262987012986,,,38,38,38,1.0,0,0,0,0.949248120300752,0.7214285714285715,True
+w9-tdc-herg,gpt-6.2-sol,record,archived_excluding_conflicts,0.8607142857142858,0.6800017959770115,0.984616858237548,,,38,38,38,1.0,0,0,0,0.949248120300752,0.7214285714285715,True
+w9-tdc-herg,gpt-6.2-sol,metadata,archived_excluding_conflicts,0.5,0.5,0.5,,,38,38,38,1.0,0,0,0,0.0,0.0,False
+w9-tdc-herg,gpt-6.3-astra,record,archived_excluding_conflicts,0.8821428571428571,0.6986829501915708,0.9939393939393939,,,38,38,38,1.0,0,0,0,1.0056390977443608,0.7642857142857142,True

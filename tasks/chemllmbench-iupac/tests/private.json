@@ -1,0 +1,183 @@
+{
+  "baseline": 0.0,
+  "best": 1.0,
+  "card": {
+    "id": "chemllmbench-iupac",
+    "metric": {
+      "direction": "higher",
+      "id": "accuracy"
+    },
+    "target": {
+      "column": "iupac_name",
+      "normalize": "none",
+      "type": "text_exact"
+    },
+    "version": "2.R2.20261224"
+  },
+  "ids": {
+    "1bd860e77e2dc63c6737": "u003",
+    "239404eb544e3e47bd8c": "u008",
+    "293188481eceb2f31bc8": "u029",
+    "2a776200b26563dac643": "u013",
+    "3177349e9d2a80391a81": "u004",
+    "3b2a3c95a019600233aa": "u039",
+    "3cda01b77f0df14a1a42": "u015",
+    "3d1b90c32c0366577b92": "u018",
+    "3d4ff162d770125915e6": "u030",
+    "545f412cefda848c9f97": "u007",
+    "57d94ba818bbc49605a0": "u016",
+    "5c913572d3e4dc7d96bd": "u040",
+    "627bcd60847053f68451": "u002",
+    "6f3b39514f32a0c7789a": "u019",
+    "72a63b1840981f06ac28": "u026",
+    "7bd271d05c420c3e2725": "u001",
+    "9ec4a52512251953bf14": "u012",
+    "a1cc50e06d38d13704f0": "u034",
+    "b02b6c8c14540ff35328": "u035",
+    "b751fc6c1f41070d810d": "u010",
+    "bf1d9641118824774fe1": "u006",
+    "c054a29a4016524efb50": "u022",
+    "c0ace1feefd0565556ac": "u025",
+    "c60ad6e5dd33252e08ae": "u021",
+    "ca19f80118f691129a68": "u037",
+    "d122aeb889dd6c2598a6": "u014",
+    "d53209371f3825e24a1a": "u024",
+    "d838d4469572dcab17ec": "u023",
+    "da8df6b645607a29efcc": "u009",
+    "db07e43246b8a7b8da5f": "u038",
+    "db9a179ed83871448720": "u032",
+    "dc66a08b45846ab2a3cb": "u033",
+    "e265bed2852eb622fe2b": "u017",
+    "ed37aaaa3096d73dde73": "u020",
+    "f318fe2a86220785a0fe": "u011",
+    "f3739aa1931b7a3fbdff": "u027",
+    "f940453f257561460572": "u005",
+    "f9a8a7fef3dbbb523522": "u031",
+    "fa0799d4a7da42c9665a": "u036",
+    "fd51dc91280c3f900329": "u028"
+  },
+  "simulated_source": false,
+  "units": {
+    "u001": {
+      "target": "(4-bromo-5-methylthiophen-2-yl)-(2-methylpyrazol-3-yl)methanol"
+    },
+    "u002": {
+      "target": "4-[(cyclopropylamino)methyl]-N-[(2,2-dimethylcyclopropyl)methyl]thiophene-2-sulfonamide"
+    },
+    "u003": {
+      "target": "3-[2-(3-methyl-1,2,4-oxadiazol-5-yl)ethyl]-1H-imidazol-2-one"
+    },
+    "u004": {
+      "target": "N,N-diethyl-5-pyrrolidin-1-ylpyrazine-2-carboxamide"
+    },
+    "u005": {
+      "target": "3-[[[N-ethyl-N'-[(3-methylphenyl)methyl]carbamimidoyl]amino]methyl]-N-methylbenzamide"
+    },
+    "u006": {
+      "target": "1-(1-methoxycyclohexyl)-N-propyloctan-1-amine"
+    },
+    "u007": {
+      "target": "N-[(1,1-dioxothiolan-3-yl)methyl]-3-imidazol-1-yl-4-methyl-N'-(2-methylprop-2-enyl)piperidine-1-carboximidamide"
+    },
+    "u008": {
+      "target": "(2R)-N-[[4-[(2S,4S,5R,6S)-4-[(4-acetamidophenyl)sulfanylmethyl]-6-[4-(hydroxymethyl)phenyl]-5-methyl-1,3-dioxan-2-yl]phenyl]methyl]-2-[(4-methylphenyl)sulfonylamino]-3-phenylpropanamide"
+    },
+    "u009": {
+      "target": "N-[(Z)-2-methylpropylideneamino]furan-3-carboxamide"
+    },
+    "u010": {
+      "target": "potassium;2-anilino-4-(2-hydroxyethylamino)-5-nitrobenzenesulfonate"
+    },
+    "u011": {
+      "target": "N-[5-cyclopropyl-2-(4-oxo-3,5,6,7-tetrahydrocyclopenta[d]pyrimidin-2-yl)pyrazol-3-yl]-2-(3-methylphenyl)acetamide"
+    },
+    "u012": {
+      "target": "5-prop-2-ynoxy-2-benzofuran-1,3-dione"
+    },
+    "u013": {
+      "target": "2-[4-[[3-[(2,4-difluorophenyl)methoxy]phenyl]methyl]piperazin-1-yl]pyridine-3-carboxylic acid"
+    },
+    "u014": {
+      "target": "N-(1-cyanocyclopropyl)-2-[5-[[6-[3-(difluoromethoxy)phenyl]-7-fluoro-1,3-benzothiazol-2-yl]methyl]-1,3,4-oxadiazol-2-yl]acetamide"
+    },
+    "u015": {
+      "target": "(2R)-2-[1,6-bis(4-chlorophenyl)-3-methylnaphthalen-2-yl]-2-[(2-methylpropan-2-yl)oxy]acetic acid"
+    },
+    "u016": {
+      "target": "1-azido-3-[4-[(2,5-dimethylphenyl)methoxy]phenyl]-3-methylpyrrolidin-2-one"
+    },
+    "u017": {
+      "target": "N-(3,3-dimethylhex-5-enyl)-3-[3-(oxolan-2-yl)pyrrolidin-1-yl]sulfonylpyridin-4-amine"
+    },
+    "u018": {
+      "target": "(Z)-but-2-enedioic acid;1-[2-(3,5-dichlorophenoxy)ethyl]-3-[2-(methylamino)ethyl]-1-propan-2-ylurea"
+    },
+    "u019": {
+      "target": "4-N-(6-methyl-1,3-benzothiazol-2-yl)-5-nitro-6-N-[4-(trifluoromethoxy)phenyl]pyrimidine-4,6-diamine"
+    },
+    "u020": {
+      "target": "9,10-bis(4-ethoxyphenyl)phenanthrene-9,10-diol"
+    },
+    "u021": {
+      "target": "1-carboxyethylazanide;cobalt(3+)"
+    },
+    "u022": {
+      "target": "ethyl 2-acetyl-3-aminobut-2-enoate"
+    },
+    "u023": {
+      "target": "(2R)-2-(1-cyclopropyl-5-phenylimidazol-2-yl)sulfanyl-N-(2-methylpropylcarbamoyl)propanamide"
+    },
+    "u024": {
+      "target": "[(2S)-1-[[(1R)-1-(2,5-dimethoxyphenyl)ethyl]amino]-1-oxopropan-2-yl] 2-chloropyridine-3-carboxylate"
+    },
+    "u025": {
+      "target": "N-cyclopropyl-2-[4-[4-(methylamino)-3-nitrobenzoyl]piperazin-1-ium-1-yl]acetamide"
+    },
+    "u026": {
+      "target": "methyl-[2-(2-methylsulfanylanilino)-2-oxoethyl]-[(2S)-1-oxo-1-[2-propoxy-5-(trifluoromethyl)anilino]propan-2-yl]azanium"
+    },
+    "u027": {
+      "target": "(3R,4S,4aR,5S,8aR)-3-hydroxy-4-(hydroxymethyl)-3,4a,8,8-tetramethyl-5-[(2R,3R,4S,5S,6R)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy-2,4,5,6,7,8a-hexahydronaphthalen-1-one"
+    },
+    "u028": {
+      "target": "[(2R)-4-(4-bromophenyl)sulfonyl-2,3-dihydro-1,4-benzoxazin-2-yl]-piperidin-1-ylmethanone"
+    },
+    "u029": {
+      "target": "3-[[2-(4-ethoxyphenyl)sulfanylacetyl]amino]-3-(4-methoxyphenyl)propanoic acid"
+    },
+    "u030": {
+      "target": "N-benzyl-5-[[tert-butyl-[(4-methylphenyl)methyl]amino]methyl]furan-2-carboxamide"
+    },
+    "u031": {
+      "target": "5-cyano-N-(2-cyanoethyl)-2-hydroxybenzamide"
+    },
+    "u032": {
+      "target": "1-(2-acetyl-5-ethyl-6-methyl-3-prop-2-enoxyphenyl)ethanone"
+    },
+    "u033": {
+      "target": "3-[(5Z)-5-[(3-bromophenyl)methylidene]-4-oxo-2-sulfanylidene-1,3-thiazolidin-3-yl]-N-(2,3-dichlorophenyl)propanamide"
+    },
+    "u034": {
+      "target": "5-(2,3-dihydro-1H-indol-5-yl)-3-(ethylsulfanylmethyl)-1,2,4-oxadiazole"
+    },
+    "u035": {
+      "target": "3-cyclopentyl-2-[(2-methylpropan-2-yl)oxycarbonylamino]but-2-enoic acid"
+    },
+    "u036": {
+      "target": "N-[3-[2-[3-(dimethylamino)propyl]-5-methoxyanilino]quinoxalin-2-yl]-1-methylimidazole-4-sulfonamide;hydrochloride"
+    },
+    "u037": {
+      "target": "4-(hydroxymethyl)-1,3,8-triazatricyclo[8.4.0.02,7]tetradeca-2(7),3,5-trien-9-one"
+    },
+    "u038": {
+      "target": "N-[4-[3-[[2-amino-3-(1H-imidazol-5-yl)propanoyl]amino]phenyl]-6-(4-chloro-6-oxocyclohexa-2,4-dien-1-ylidene)-3-cyanopiperidin-2-yl]furan-2-carboxamide"
+    },
+    "u039": {
+      "target": "(1R)-1-[(4-fluorophenoxy)methyl]-1,2,3,4-tetrahydroisoquinolin-7-amine"
+    },
+    "u040": {
+      "target": "methyl (2R)-2-[2-(4-bromophenyl)imidazol-1-yl]propanoate"
+    }
+  },
+  "view": "record"
+}

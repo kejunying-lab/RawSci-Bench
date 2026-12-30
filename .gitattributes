@@ -1,0 +1,2 @@
+tasks/** linguist-generated=true text eol=lf
+data/revisions/R2/*.csv -text whitespace=cr-at-eol

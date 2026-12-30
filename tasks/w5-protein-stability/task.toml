@@ -1,0 +1,30 @@
+schema_version = "1.4"
+
+[task]
+name = "rawsci-bench/w5-protein-stability"
+version = "2.0.0"
+description = "Protein unfolding free energy from sequence"
+
+[metadata]
+view = "record"
+units = 40
+simulated_source = false
+source = "Tsuboyama Mega-scale v1 and Chu et al. ESMtherm S2 Spreadsheet"
+source_url = "https://doi.org/10.1371/journal.pcbi.1012248"
+data_url = "https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1012248.s006&type=supplementary"
+data_license = "Creative Commons Attribution 4.0 International"
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+adaptation = "RawSci-Bench R2 Harbor prompts and sampled records"
+redistributable = "yes"
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 900

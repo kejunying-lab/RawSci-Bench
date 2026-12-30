@@ -1,0 +1,30 @@
+schema_version = "1.4"
+
+[task]
+name = "rawsci-bench/matbench-bulk-modulus"
+version = "2.0.0"
+description = "Matbench crystal bulk modulus"
+
+[metadata]
+view = "record"
+units = 40
+simulated_source = false
+source = "Matbench v0.1"
+source_url = "https://doi.org/10.1038/s41524-020-00406-3"
+data_url = "https://ml.materialsproject.org/projects/matbench_log_kvrh.json.gz"
+data_license = "CC BY 4.0 (Materials Project elastic properties data)"
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+adaptation = "RawSci-Bench R2 Harbor prompts and sampled records"
+redistributable = "yes"
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 900

@@ -1,0 +1,240 @@
+{
+  "baseline": 0.425,
+  "best": 1.0,
+  "card": {
+    "id": "w6-neuro-sleep-edf20",
+    "metric": {
+      "best": 1.0,
+      "direction": "higher",
+      "id": "native",
+      "missing": 0.0,
+      "name": "Epoch accuracy",
+      "scorer": {
+        "aggregation": "mean",
+        "argv": [
+          "python3",
+          "-B",
+          "scorer.py"
+        ]
+      }
+    },
+    "target": {
+      "column": "stage",
+      "labels": {
+        "N1": "N1",
+        "N2": "N2",
+        "N3": "N3",
+        "REM": "REM",
+        "W": "Wake"
+      },
+      "type": "label"
+    },
+    "version": "1"
+  },
+  "ids": {
+    "0287da00cf14bf01772f": "u005",
+    "03f50b0f58bae8f5c38f": "u007",
+    "0607510c956a99b96a39": "u035",
+    "0b76315dcb29ccfa7218": "u002",
+    "0de922871b3f844ab328": "u004",
+    "0f546f3b56d5ee18f93e": "u010",
+    "1429dd8c810dd77865f7": "u011",
+    "15956c716c085ce1b093": "u036",
+    "1647d44358c99a25f743": "u026",
+    "1ec3026de1555c6d4a30": "u018",
+    "238e3ac90de18964ffdb": "u030",
+    "28ab824ef058699e9272": "u008",
+    "3a9e4fedc8eae7f0321c": "u014",
+    "3cdae17aa3dfbb13f89e": "u003",
+    "48b29dea92fc191e5768": "u023",
+    "4afaaa09af0f9d482fd6": "u024",
+    "4cc93cd350bd64447525": "u040",
+    "53a08b089be257b786af": "u027",
+    "5fcab171b975f3a1f27a": "u015",
+    "61a77aed9689fd06942d": "u020",
+    "63aea62f1cc9c013c255": "u021",
+    "6fb818a6452685848121": "u029",
+    "7833c53fdcd70daa944f": "u001",
+    "7d10182809457dab1513": "u013",
+    "881353ce8aa573009e1f": "u012",
+    "8b3efdd2c0da991dffbe": "u016",
+    "903cd15bb06a5c91bcf9": "u031",
+    "997565fe33b00009c380": "u037",
+    "9ae5b5a89ed6619d56f9": "u033",
+    "a51d91dbe893feb99f56": "u025",
+    "b27bbaeb252b114f5da0": "u028",
+    "d4aff54c067cc89f92eb": "u038",
+    "da305a395f7d605c07d6": "u006",
+    "dff540762e6568916f9e": "u019",
+    "e24758311adaaaa049df": "u039",
+    "e34cc8fee6f3580d08f0": "u032",
+    "e756fcdbdcb6e87b3d37": "u009",
+    "e9b1ddc9276833e7f6d0": "u034",
+    "f1717e31230bf1b4b878": "u017",
+    "fbba7bfc9d97eabb7aa9": "u022"
+  },
+  "simulated_source": false,
+  "units": {
+    "u001": {
+      "meta": {},
+      "target": "REM"
+    },
+    "u002": {
+      "meta": {},
+      "target": "W"
+    },
+    "u003": {
+      "meta": {},
+      "target": "N2"
+    },
+    "u004": {
+      "meta": {},
+      "target": "N2"
+    },
+    "u005": {
+      "meta": {},
+      "target": "N2"
+    },
+    "u006": {
+      "meta": {},
+      "target": "N2"
+    },
+    "u007": {
+      "meta": {},
+      "target": "N2"
+    },
+    "u008": {
+      "meta": {},
+      "target": "W"
+    },
+    "u009": {
+      "meta": {},
+      "target": "N2"
+    },
+    "u010": {
+      "meta": {},
+      "target": "W"
+    },
+    "u011": {
+      "meta": {},
+      "target": "W"
+    },
+    "u012": {
+      "meta": {},
+      "target": "N2"
+    },
+    "u013": {
+      "meta": {},
+      "target": "W"
+    },
+    "u014": {
+      "meta": {},
+      "target": "N2"
+    },
+    "u015": {
+      "meta": {},
+      "target": "N3"
+    },
+    "u016": {
+      "meta": {},
+      "target": "N1"
+    },
+    "u017": {
+      "meta": {},
+      "target": "N2"
+    },
+    "u018": {
+      "meta": {},
+      "target": "N1"
+    },
+    "u019": {
+      "meta": {},
+      "target": "N2"
+    },
+    "u020": {
+      "meta": {},
+      "target": "N2"
+    },
+    "u021": {
+      "meta": {},
+      "target": "REM"
+    },
+    "u022": {
+      "meta": {},
+      "target": "N3"
+    },
+    "u023": {
+      "meta": {},
+      "target": "N2"
+    },
+    "u024": {
+      "meta": {},
+      "target": "REM"
+    },
+    "u025": {
+      "meta": {},
+      "target": "N2"
+    },
+    "u026": {
+      "meta": {},
+      "target": "REM"
+    },
+    "u027": {
+      "meta": {},
+      "target": "N2"
+    },
+    "u028": {
+      "meta": {},
+      "target": "N3"
+    },
+    "u029": {
+      "meta": {},
+      "target": "N1"
+    },
+    "u030": {
+      "meta": {},
+      "target": "REM"
+    },
+    "u031": {
+      "meta": {},
+      "target": "REM"
+    },
+    "u032": {
+      "meta": {},
+      "target": "W"
+    },
+    "u033": {
+      "meta": {},
+      "target": "W"
+    },
+    "u034": {
+      "meta": {},
+      "target": "N3"
+    },
+    "u035": {
+      "meta": {},
+      "target": "N2"
+    },
+    "u036": {
+      "meta": {},
+      "target": "W"
+    },
+    "u037": {
+      "meta": {},
+      "target": "N2"
+    },
+    "u038": {
+      "meta": {},
+      "target": "N2"
+    },
+    "u039": {
+      "meta": {},
+      "target": "REM"
+    },
+    "u040": {
+      "meta": {},
+      "target": "N3"
+    }
+  },
+  "view": "record"
+}

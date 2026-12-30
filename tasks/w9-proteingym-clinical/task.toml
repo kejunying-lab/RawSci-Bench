@@ -1,0 +1,30 @@
+schema_version = "1.4"
+
+[task]
+name = "rawsci-bench/w9-proteingym-clinical"
+version = "2.0.0"
+description = "Clinical variant pathogenicity from sequence"
+
+[metadata]
+view = "record"
+units = 40
+simulated_source = false
+source = "ProteinGym v1.3 Clinical Substitutions"
+source_url = "https://zenodo.org/records/15293562"
+data_url = "https://zenodo.org/records/15293562/files/zero_shot_clinical_substitutions_scores.zip"
+data_license = "MIT (ProteinGym v1.3 dataset release)"
+license_url = "https://zenodo.org/records/15293562/files/zero_shot_clinical_substitutions_scores.zip"
+adaptation = "RawSci-Bench R2 Harbor prompts and sampled records"
+redistributable = "yes"
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 900

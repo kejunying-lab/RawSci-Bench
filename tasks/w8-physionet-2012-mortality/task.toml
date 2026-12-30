@@ -1,0 +1,30 @@
+schema_version = "1.4"
+
+[task]
+name = "rawsci-bench/w8-physionet-2012-mortality"
+version = "2.0.0"
+description = "In-hospital mortality from the first 48 hours of ICU observations"
+
+[metadata]
+view = "record"
+units = 40
+simulated_source = false
+source = "PhysioNet/CinC Challenge 2012 Event 1"
+source_url = "https://physionet.org/content/challenge-2012/1.0.0/"
+data_url = "https://physionet.org/files/challenge-2012/1.0.0/set-c.tar.gz"
+data_license = "Open Data Commons Attribution License v1.0"
+license_url = "https://opendatacommons.org/licenses/by/1-0/"
+adaptation = "RawSci-Bench R2 Harbor prompts and sampled records"
+redistributable = "yes"
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 900

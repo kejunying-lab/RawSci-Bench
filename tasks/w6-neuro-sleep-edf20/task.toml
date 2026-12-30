@@ -1,0 +1,30 @@
+schema_version = "1.4"
+
+[task]
+name = "rawsci-bench/w6-neuro-sleep-edf20"
+version = "2.0.0"
+description = "Sleep staging from EEG"
+
+[metadata]
+view = "record"
+units = 40
+simulated_source = false
+source = "PhysioNet Sleep-EDF Database Expanded 1.0.0"
+source_url = "https://physionet.org/content/sleep-edfx/1.0.0/"
+data_url = "https://physionet.org/content/sleep-edfx/1.0.0/sleep-cassette/"
+data_license = "Open Data Commons Attribution License v1.0. Section 4.2(b) requires redistributors to \u201cInclude a copy of this License or its Uniform Resource Identifier (URI)\u201d. https://physionet.org/content/sleep-edfx/view-license/1.0.0/"
+license_url = "https://opendatacommons.org/licenses/by/1-0/"
+adaptation = "RawSci-Bench R2 Harbor prompts and sampled records"
+redistributable = "yes"
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 900

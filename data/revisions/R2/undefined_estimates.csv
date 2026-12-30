@@ -1,0 +1,5 @@
+test,model,view,reason,simulated_source
+w6-tape,claude-opus-5-5,record,incomplete condition,False
+w8-cafa3-mfo-nk,claude-opus-5-5,record,incomplete condition,False
+w6-rxnmapper-v2,claude-opus-5-5,record,incomplete condition,False
+w3-stargazer-easy,claude-opus-5,record,incomplete condition,True

@@ -1,0 +1,30 @@
+schema_version = "1.4"
+
+[task]
+name = "rawsci-bench/care-enzyme-class"
+version = "2.0.0"
+description = "CARE enzyme classification"
+
+[metadata]
+view = "record"
+units = 40
+simulated_source = false
+source = "CARE"
+source_url = "https://arxiv.org/html/2406.15669"
+data_url = "https://raw.githubusercontent.com/jsunn-y/CARE/main/splits/task1/30_protein_test.csv"
+data_license = "CC BY 4.0 (CARE data release 14004425)"
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+adaptation = "RawSci-Bench R2 Harbor prompts and sampled records"
+redistributable = "yes"
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 900

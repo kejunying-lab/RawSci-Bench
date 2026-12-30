@@ -1,0 +1,30 @@
+schema_version = "1.4"
+
+[task]
+name = "rawsci-bench/w5-protein-proteinshake"
+version = "2.0.0"
+description = "ProteinShake enzyme class from structure"
+
+[metadata]
+view = "record"
+units = 40
+simulated_source = false
+source = "ProteinShake v1 EnzymeCommissionDataset"
+source_url = "https://zenodo.org/records/15259912"
+data_url = "https://zenodo.org/records/15259912/files/EnzymeCommissionDataset.residue.avro.gz?download=1"
+data_license = "Creative Commons Attribution 4.0 International"
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+adaptation = "RawSci-Bench R2 Harbor prompts and sampled records"
+redistributable = "yes"
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 900

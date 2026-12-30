@@ -1,0 +1,30 @@
+schema_version = "1.4"
+
+[task]
+name = "rawsci-bench/w8-bernett-human-ppi"
+version = "2.0.0"
+description = "Human protein interaction from sequences"
+
+[metadata]
+view = "record"
+units = 40
+simulated_source = false
+source = "Bernett Gold Standard human PPI v3"
+source_url = "https://pmc.ncbi.nlm.nih.gov/articles/PMC10939362/"
+data_url = "https://doi.org/10.6084/m9.figshare.21591618.v3"
+data_license = "The Figshare v3 release lists \u201cCC BY 4.0\u201d. Retain Bernett et al. attribution, the licence link and identification of the adaptation."
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+adaptation = "RawSci-Bench R2 Harbor prompts and sampled records"
+redistributable = "yes"
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 900

@@ -1,0 +1,237 @@
+{
+  "baseline": 0.0,
+  "best": 1.0,
+  "card": {
+    "id": "w8-physionet-2012-mortality",
+    "metric": {
+      "best": 1.0,
+      "direction": "higher",
+      "id": "native",
+      "missing": 0.0,
+      "name": "Event 1 minimum of sensitivity and positive predictive value",
+      "scorer": {
+        "aggregation": "pooled",
+        "argv": [
+          "python3",
+          "-B",
+          "scorer.py"
+        ]
+      }
+    },
+    "target": {
+      "column": "in_hospital_death",
+      "labels": {
+        "0": "survived",
+        "1": "died"
+      },
+      "type": "label"
+    },
+    "version": "1"
+  },
+  "ids": {
+    "096ac9acd49d552fd304": "u001",
+    "157b6785713cabb2a56d": "u030",
+    "1a241722ca55acccae0e": "u002",
+    "1b85819c0d890d48b5e7": "u016",
+    "1c0b640bd230b99ce7ec": "u029",
+    "2220ae795c4ec7ad794d": "u018",
+    "2cbc5988e0cc2f8f1930": "u022",
+    "322d7c3bf8c5e98e7825": "u023",
+    "3c06cae20f1db54a3879": "u025",
+    "3f73b1f7242979c18cd9": "u039",
+    "45853517d692f474bbdb": "u038",
+    "47fdd2209b6561f16c6c": "u010",
+    "4bd7356f197623676291": "u028",
+    "4db0980d3664924c0486": "u004",
+    "514adc4e0209f46dcf86": "u040",
+    "57d9e2a8ade4194cf64e": "u013",
+    "5b88189ff08ab70a82b1": "u008",
+    "6964e24fcfa7adfa1be1": "u019",
+    "6a400bf1302e16af7647": "u020",
+    "79ba20906a5b8959d426": "u011",
+    "7db1e514fd5272f8416d": "u033",
+    "7effa1c1e5bec6460fa8": "u035",
+    "864d75494af877145d0c": "u015",
+    "9c870b146cc9aa466212": "u034",
+    "9d232d25fb21582c2b7f": "u021",
+    "a22e998a3d37b05e28c4": "u026",
+    "a52d562a0af05cd75360": "u017",
+    "a7178adcf16cda60d22d": "u009",
+    "a87a4b40d373ddfed789": "u006",
+    "ac25626bf2c0713f7c00": "u031",
+    "b098b9c321325b6edcd6": "u003",
+    "c432cedd235498eedd6d": "u005",
+    "d39d26de4cf34db0768b": "u027",
+    "dc36897d1dd55a5a31b2": "u036",
+    "e1849386044efe5a1ede": "u037",
+    "e1eff3ed11259e6bf20a": "u014",
+    "f2dca10ba11070d504a0": "u007",
+    "f621eef95a622629a000": "u024",
+    "f87f85f5aa5b4aa24030": "u032",
+    "fc4302aa1ff87fbaeef2": "u012"
+  },
+  "simulated_source": false,
+  "units": {
+    "u001": {
+      "meta": {},
+      "target": "0"
+    },
+    "u002": {
+      "meta": {},
+      "target": "0"
+    },
+    "u003": {
+      "meta": {},
+      "target": "0"
+    },
+    "u004": {
+      "meta": {},
+      "target": "0"
+    },
+    "u005": {
+      "meta": {},
+      "target": "0"
+    },
+    "u006": {
+      "meta": {},
+      "target": "0"
+    },
+    "u007": {
+      "meta": {},
+      "target": "0"
+    },
+    "u008": {
+      "meta": {},
+      "target": "0"
+    },
+    "u009": {
+      "meta": {},
+      "target": "1"
+    },
+    "u010": {
+      "meta": {},
+      "target": "0"
+    },
+    "u011": {
+      "meta": {},
+      "target": "0"
+    },
+    "u012": {
+      "meta": {},
+      "target": "1"
+    },
+    "u013": {
+      "meta": {},
+      "target": "0"
+    },
+    "u014": {
+      "meta": {},
+      "target": "1"
+    },
+    "u015": {
+      "meta": {},
+      "target": "0"
+    },
+    "u016": {
+      "meta": {},
+      "target": "0"
+    },
+    "u017": {
+      "meta": {},
+      "target": "0"
+    },
+    "u018": {
+      "meta": {},
+      "target": "0"
+    },
+    "u019": {
+      "meta": {},
+      "target": "0"
+    },
+    "u020": {
+      "meta": {},
+      "target": "0"
+    },
+    "u021": {
+      "meta": {},
+      "target": "0"
+    },
+    "u022": {
+      "meta": {},
+      "target": "0"
+    },
+    "u023": {
+      "meta": {},
+      "target": "0"
+    },
+    "u024": {
+      "meta": {},
+      "target": "0"
+    },
+    "u025": {
+      "meta": {},
+      "target": "1"
+    },
+    "u026": {
+      "meta": {},
+      "target": "0"
+    },
+    "u027": {
+      "meta": {},
+      "target": "0"
+    },
+    "u028": {
+      "meta": {},
+      "target": "0"
+    },
+    "u029": {
+      "meta": {},
+      "target": "0"
+    },
+    "u030": {
+      "meta": {},
+      "target": "0"
+    },
+    "u031": {
+      "meta": {},
+      "target": "0"
+    },
+    "u032": {
+      "meta": {},
+      "target": "0"
+    },
+    "u033": {
+      "meta": {},
+      "target": "0"
+    },
+    "u034": {
+      "meta": {},
+      "target": "0"
+    },
+    "u035": {
+      "meta": {},
+      "target": "0"
+    },
+    "u036": {
+      "meta": {},
+      "target": "1"
+    },
+    "u037": {
+      "meta": {},
+      "target": "0"
+    },
+    "u038": {
+      "meta": {},
+      "target": "1"
+    },
+    "u039": {
+      "meta": {},
+      "target": "0"
+    },
+    "u040": {
+      "meta": {},
+      "target": "0"
+    }
+  },
+  "view": "record"
+}
