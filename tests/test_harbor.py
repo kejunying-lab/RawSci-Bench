@@ -64,7 +64,7 @@ class HarborTasks(unittest.TestCase):
                     self.assertEqual((score["status"], score["reward"]), ("scored", 1))
                     self.assertEqual(grade(task, task / "missing")["reward"], 0)
 
-    def test_hub_manifest(self):
+    def test_hub_manifest_2_1_0(self):
         try:
             from harbor.models.dataset.manifest import DatasetManifest
             from harbor.publisher.packager import Packager
@@ -73,7 +73,7 @@ class HarborTasks(unittest.TestCase):
                 raise
             self.skipTest("Harbor is optional for checkout-only tests")
 
-        manifest = DatasetManifest.from_toml_file(ROOT / "hub/dataset.toml")
+        manifest = DatasetManifest.from_toml_file(ROOT / "hub/2.1.0/dataset.toml")
         self.assertEqual(manifest.dataset.name, "rawsci-bench/rawsci-bench")
         self.assertEqual(manifest.dataset.version, "2.1.0")
         self.assertEqual(len(manifest.tasks), 50)
@@ -95,6 +95,52 @@ class HarborTasks(unittest.TestCase):
                         copy = task / "tests" / filename
                         self.assertIn(copy, files)
                         self.assertEqual(original.read_bytes(), copy.read_bytes())
+
+    def test_unified_hub_manifest(self):
+        try:
+            from harbor.models.dataset.manifest import DatasetManifest
+            from harbor.models.task.task import Task
+        except ModuleNotFoundError as e:
+            if e.name != "harbor":
+                raise
+            self.skipTest("Harbor is optional for checkout-only tests")
+        hub = ROOT / "hub"
+        manifest = DatasetManifest.from_toml_file(hub / "dataset.toml")
+        self.assertEqual(manifest.dataset.name, "rawsci-bench/rawsci-bench")
+        self.assertEqual(manifest.dataset.version, "2.2.0")
+        public = DatasetManifest.from_toml_file(hub / "2.1.0/dataset.toml")
+        private = DatasetManifest.from_toml_file(hub / "byod/dataset.toml")
+        refs = public.tasks + private.tasks
+        self.assertEqual(len({r.name for r in refs}), 61)
+        self.assertCountEqual([(r.name, r.digest) for r in manifest.tasks],
+                              [(r.name, r.digest) for r in refs])
+        with (ROOT / "data/tests.csv").open() as f:
+            self.assertCountEqual([r.short_name for r in manifest.tasks],
+                                  [r["test"] for r in csv.DictReader(f)])
+        units = 0
+        for ref in manifest.tasks:
+            root = hub / "byod" if ref in private.tasks else TASKS
+            config = Task(root / ref.short_name).config
+            units += config.metadata["units"]
+            self.assertEqual(config.metadata["simulated_source"], ref.short_name == "w3-stargazer-easy")
+        self.assertEqual(units, 2390)
+
+    def test_oracle_preflight(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            args = ["byod.py", "oracle", "--local", tmp]
+            for flags, message in [
+                ([], "required"),
+                (["--all", "--task", "w6-tape"], "not allowed"),
+                (["--all", "-n", "0"], "Concurrency must be positive"),
+                (["--all"], "w8-isic2018-task3"),
+                (["--task", "w6-tape"], "Missing prepared tasks"),
+                (["--task", MOUSE], "Unknown BYOD task"),
+            ]:
+                with self.subTest(flags=flags):
+                    run = cli(*args, *flags, check=False)
+                    self.assertNotEqual(run.returncode, 0)
+                    self.assertIn(message, run.stderr)
+            self.assertFalse(list(Path(tmp).iterdir()))
 
     def test_public_set(self):
         rows = list(csv.DictReader(cli("harbor_tasks.py", "list").stdout.splitlines(), delimiter="\t"))

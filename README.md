@@ -7,7 +7,7 @@ the specialist models evaluated on the same test data.
 
 [Harbor Hub](https://hub.harborframework.com/datasets/rawsci-bench/rawsci-bench) · [Explorer](https://kejunying-lab.github.io/RawSci-Bench/) · [Data and model answers](https://github.com/kejunying-lab/RawSci-Bench/releases/tag/v2026.12)
 
-Another 11 tasks run with source data that you supply, from the [bring-your-own-data dataset on Harbor Hub](https://hub.harborframework.com/datasets/rawsci-bench/rawsci-bench-byod) ([instructions](#rebuild-the-other-11-tasks-privately)).
+All 61 tasks are in one Harbor dataset, [`rawsci-bench/rawsci-bench@2.2.0`](https://hub.harborframework.com/datasets/rawsci-bench/rawsci-bench), with 2,390 units in total. Fifty tasks include their inputs and run as downloaded. The other 11 run after you [prepare their source data](#rebuild-the-other-11-tasks-privately) on your computer.
 
 ## Quick start
 
@@ -17,36 +17,54 @@ You need [uv](https://docs.astral.sh/uv/getting-started/installation/) and a run
 ```sh
 uv tool install --python 3.12 harbor==0.29.0
 
-harbor run -d rawsci-bench/rawsci-bench@2.1.0 -i '*genomic-benchmarks-mouse-enhancers' --agent oracle   # expected reward: 1
-harbor run -d rawsci-bench/rawsci-bench@2.1.0 -i '*genomic-benchmarks-mouse-enhancers' --agent nop      # expected reward: 0
+harbor run -d rawsci-bench/rawsci-bench@2.2.0 -i '*genomic-benchmarks-mouse-enhancers' --agent oracle   # expected reward: 1
+harbor run -d rawsci-bench/rawsci-bench@2.2.0 -i '*genomic-benchmarks-mouse-enhancers' --agent nop      # expected reward: 0
 ```
 
 The oracle agent submits the reference answers and the nop agent submits nothing. Both runs test the installation and
 the scorer. Neither measures a model.
 
-[RawSci-Bench 2.1.0](hub/dataset.toml) includes 50 [Harbor](https://github.com/harbor-framework/harbor) tasks with
-1,972 units in total. The following command checks all 50 tasks one at a time. It builds a set of Docker images for each
-task, which can take substantial disk space and time.
+[RawSci-Bench 2.2.0](hub/dataset.toml) includes 61 [Harbor](https://github.com/harbor-framework/harbor) tasks.
+
+| Tasks | Number | Units | Before the first run |
+|---|---:|---:|---|
+| Inputs included | 50 | 1,972 | Nothing to prepare |
+| Bring your own data | 11 | 418 | [Prepare each task](#rebuild-the-other-11-tasks-privately) from its source files |
+| Total | 61 | 2,390 | |
+
+The two groups differ only in preparation. To check the 50 tasks that include their inputs, run version 2.1.0, which
+contains only those tasks. This command checks them one at a time. It builds a set of Docker images for each task, which
+can take substantial disk space and time.
 
 ```sh
 harbor run -d rawsci-bench/rawsci-bench@2.1.0 --agent oracle -n 1
 ```
 
-Building the images needs internet access. The agent and the verifier then run offline. The original release of 19 tasks
-remains available as `rawsci-bench/rawsci-bench@2.0.0` and is listed in
-[`hub/2.0.0/dataset.toml`](hub/2.0.0/dataset.toml).
+The 11 other tasks have [their own oracle command](#rebuild-the-other-11-tasks-privately), because their reference
+answers exist only on your computer after preparation.
+
+Building the images needs internet access. The agent and the verifier then run offline. Earlier versions remain
+available. Version 2.1.0 has 50 tasks ([`hub/2.1.0/dataset.toml`](hub/2.1.0/dataset.toml)) and version 2.0.0 has the
+original 19 ([`hub/2.0.0/dataset.toml`](hub/2.0.0/dataset.toml)).
 
 To run a model, set its identifier and your API key on the host. This makes paid API calls, billed to your account.
 
 ```sh
 export OPENAI_API_KEY="your-api-key"
 MODEL="your-model-id"
-harbor run -d rawsci-bench/rawsci-bench@2.1.0 -i '*genomic-benchmarks-mouse-enhancers' --agent terminus-2 --model "openai/$MODEL"
+harbor run -d rawsci-bench/rawsci-bench@2.2.0 -i '*genomic-benchmarks-mouse-enhancers' --agent terminus-2 --model "openai/$MODEL"
+```
+
+After you have prepared the 11 bring-your-own-data tasks, this command runs the model on all 61 tasks. The model run
+does not need the reference answers.
+
+```sh
+harbor run -d rawsci-bench/rawsci-bench@2.2.0 --agent terminus-2 --model "openai/$MODEL" -n 1
 ```
 
 ### Run or rebuild tasks from the repository
 
-The same 50 Harbor tasks are in `tasks/`. Each task folder is independent and needs no separate data download.
+The 50 Harbor tasks that include their inputs are also in `tasks/`. Each task folder is independent and needs no separate data download.
 The tasks run from local folders with `-p`, as those of
 [Terminal-Bench-Science](https://github.com/harbor-framework/terminal-bench-science) do.
 They use the `record` view, which includes the raw record. Forty-eight tasks have 40 units, Stargazer
@@ -57,6 +75,12 @@ Eight tasks include images, and their containers provide Pillow for reading them
 git clone https://github.com/kejunying-lab/RawSci-Bench.git
 cd RawSci-Bench
 harbor run -p tasks/genomic-benchmarks-mouse-enhancers --agent oracle
+```
+
+To check all 50 from the checkout, run the whole folder.
+
+```sh
+harbor run -p tasks --agent oracle -n 1
 ```
 
 The builder regenerates tasks from the converted benchmarks, in the `record` view or in `record_removed`, in which the
@@ -109,26 +133,41 @@ Invalid or incomplete submissions receive 0.
 
 ### Rebuild the other 11 tasks privately
 
-The other 11 benchmarks are not redistributed here. The source terms of five do not allow it, and those of six are
-unclear. [`LICENCES.tsv`](benchmarks/LICENCES.tsv) gives the reason for each. Their 11 tasks, with 418 units in total,
-are in a separate Harbor dataset,
-[`rawsci-bench/rawsci-bench-byod@2.1.0`](https://hub.harborframework.com/datasets/rawsci-bench/rawsci-bench-byod),
-which contains no input records or answer keys. You supply the source files and prepare each task on your computer.
+The source data of the other 11 benchmarks are not redistributed here. The source terms of five do not allow it, and
+those of six are unclear. [`LICENCES.tsv`](benchmarks/LICENCES.tsv) gives the reason for each. Their 11 tasks, with 418
+units in total, are part of `rawsci-bench/rawsci-bench@2.2.0`. Their Hub packages contain no input records or answer
+keys. You supply the source files and prepare each task once on your computer.
+
+| Task | Benchmark | Units |
+|---|---|---:|
+| `g3-w2-hint-phase-i` | Phase I trial outcome | 40 |
+| `w5-neuro-bci2b` | 3-channel EEG | 40 |
+| `w6-gue` | Core promoters | 40 |
+| `w6-rxnmapper-v2` | Reaction atom mapping | 40 |
+| `w6-scgpt-hpancreas-allgenes` | Pancreas cell types | 40 |
+| `w6-tape` | Protein secondary structure | 40 |
+| `w8-bci-iv-2a` | 22-channel EEG | 40 |
+| `w8-casmi-2016-cat1-resumed` | Metabolite from MS/MS | 18 |
+| `w8-isic2018-task3` | Dermoscopy | 40 |
+| `w8-scgpt-ms` | Brain cell types | 40 |
+| `w8-scgpt-myeloid` | Myeloid cell types | 40 |
 
 You need a local Docker engine with Compose v2, `harbor==0.29.0`, a clone of this repository and `RAWSCI_DATA` set as
-above. This example prepares TAPE, and no other task has to be prepared with it. The first command prints the file
-paths, source URLs, SHA-256 values and dependency versions.
+above. This example prepares TAPE. The last command prints the file paths, source URLs, SHA-256 values and dependency
+versions.
 
 ```sh
-task=w6-tape
+PRIVATE="$HOME/rawsci-private"
 SOURCES="$HOME/rawsci-sources"
-out="$HOME/private-tape"
+task=w6-tape
+out="$PRIVATE/$task"
 
 python3 rawbench/byod.py sources --task "$task"
 ```
 
 Check the upstream terms, install the listed dependencies in the active Python environment and place each file at
-`$SOURCES/$task/<path>`. After checking the terms, you can also fetch the files from their original sources with
+`$SOURCES/$task/<path>`. The Python and package versions differ between benchmarks, so install the versions listed for
+each task before preparing it. After checking the terms, you can also fetch the files from their original sources with
 `download`. It does not accept any agreement for you, and some sources, such as Google Drive files and archives, may
 need manual steps.
 
@@ -146,9 +185,20 @@ After `prepare`, other agents run the task from the Hub. The second run makes pa
 `MODEL` set as in the [quick start](#quick-start).
 
 ```sh
-harbor run -d rawsci-bench/rawsci-bench-byod@2.1.0 -i '*w6-tape' --agent nop   # expected reward: 0
-harbor run -d rawsci-bench/rawsci-bench-byod@2.1.0 -i '*w6-tape' --agent terminus-2 --model "openai/$MODEL"
+harbor run -d rawsci-bench/rawsci-bench@2.2.0 -i '*w6-tape' --agent nop   # expected reward: 0
+harbor run -d rawsci-bench/rawsci-bench@2.2.0 -i '*w6-tape' --agent terminus-2 --model "openai/$MODEL"
 ```
+
+To prepare another task, change `task`, set `out="$PRIVATE/$task"` again and repeat the steps. You need to prepare only
+the tasks you want to run. Once all 11 are prepared under `$PRIVATE`, this command checks them in one job, with up to
+three tasks at a time. It reads the answer keys from `$PRIVATE` and passes them locally to the oracle agent alone.
+
+```sh
+python3 rawbench/byod.py oracle --all --local "$PRIVATE" -n 3
+```
+
+The [quick start](#quick-start) gives the command that runs a model on all 61 tasks. The earlier
+`rawsci-bench/rawsci-bench-byod` dataset is kept so that existing commands continue to work. New runs do not need it.
 
 [`BYOD.tsv`](benchmarks/BYOD.tsv) lists the files needed to rebuild and grade each task. For CASMI, the MassIVE index
 page changes over time, so the check covers the names and sizes of the relevant MGF files.

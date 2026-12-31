@@ -17,14 +17,14 @@ import byod_download as sources
 import rebuild_local as local
 
 ROOT = Path(__file__).resolve().parents[1]
-VERSION = "2.1.0"
-DATASET = f"rawsci-bench/rawsci-bench-byod@{VERSION}"
+IMAGE_VERSION = "2.1.0"
+DATASET = "rawsci-bench/rawsci-bench@2.2.0"
 INDEX = ROOT / "benchmarks/BYOD.tsv"
 INDEX_SHA256 = "cf264a408c87ecec4ac2bd185a8bdfda9862251e681910a03575711cdc79c6ef"
 
 
 def images(task):
-    return [f"localhost/rawsci-bench/{task}-{kind}:{VERSION}" for kind in ("agent", "verifier")]
+    return [f"localhost/rawsci-bench/{task}-{kind}:{IMAGE_VERSION}" for kind in ("agent", "verifier")]
 
 
 def oracle_var(task):
@@ -72,36 +72,63 @@ def build_images(task, out, docker):
     print(f"Built {agent} and {verifier} locally. Keep both images and {out} private.")
 
 
-def oracle(task, folder):
-    # Pass the key only to Harbor's oracle solution process. Model runs never need it.
+def check_oracle(job, expected):
+    stats = json.loads((job / "result.json").read_text())["stats"]
+    if stats["n_errored_trials"] or stats["n_completed_trials"] != len(expected):
+        raise ValueError(f"Oracle run failed. Inspect {job}")
+    scored = set()
+    for score_file in job.glob("*/verifier/score.json"):
+        score = json.loads(score_file.read_text())
+        task = score["task"]
+        if (task not in expected or task in scored or score["status"] != "scored"
+                or score["reward"] != 1):
+            raise ValueError(f"Unexpected oracle score in {score_file}")
+        scored.add(task)
+    if scored != expected:
+        raise ValueError(f"Missing oracle scores in {job}: {sorted(expected - scored)}")
+    print(f"{len(scored)} task(s) with reference reward 1. Results in {job}")
+
+
+def oracle(task, folder, private, concurrency):
+    if concurrency < 1:
+        raise ValueError("Concurrency must be positive")
+    if folder.is_relative_to(ROOT):
+        raise ValueError("Keep your private task directory outside this checkout")
+    if task is None:
+        with (ROOT / "data/tests.csv").open(encoding="utf-8") as f:
+            expected = {row["test"] for row in csv.DictReader(f)}
+        # Each prepare invocation writes its task under --out <folder>/<name>.
+        roots = {name: folder / name for name in sorted(private)}
+        selection = []
+    else:
+        expected = {task}
+        roots = {task: folder}
+        selection = ["-i", f"rawsci-bench/{task}"]
+
+    answers = {name: root / name / "solution/answers.jsonl" for name, root in roots.items()}
+    missing = [name for name, path in answers.items() if not path.is_file()]
+    if missing:
+        raise ValueError(f"Missing prepared tasks under {folder}: {', '.join(missing)}")
     docker = docker_local()
-    subprocess.run([*docker, "image", "inspect", *images(task)], stdout=subprocess.DEVNULL, check=True)
-    answers = folder / task / "solution/answers.jsonl"
-    payload = base64.b64encode(answers.read_bytes()).decode("ascii")
-    if not payload or len(payload) > 90000:
-        raise ValueError(f"Invalid reference file: {answers}")
+    required = [image for name in roots for image in images(name)]
+    subprocess.run([*docker, "image", "inspect", *required], stdout=subprocess.DEVNULL, check=True)
     jobs = folder / "jobs"
-    name = "oracle-" + uuid.uuid4().hex[:12]
-    # Never export keys in a shell profile or persist them in the public package.
-    # Only this one task and its solution process request this one variable.
+    job_name = "oracle-" + uuid.uuid4().hex[:12]
     env = {k: os.environ[k] for k in ("HOME", "PATH", "TMPDIR", "DOCKER_CONFIG") if k in os.environ}
     env["DOCKER_HOST"] = docker[-1]
+    # Only a task's solution.env requests its key. Keep the temporary file private.
     with tempfile.TemporaryDirectory(dir=folder) as tmp:
         env_file = Path(tmp) / "answers.env"
         with env_file.open("x", encoding="ascii") as output:
-            output.write(f"{oracle_var(task)}={payload}\n")
-        subprocess.run(["harbor", "run", "-d", DATASET, "-i", f"rawsci-bench/{task}",
-                        "--agent", "oracle", "-n", "1", "--jobs-dir", jobs,
-                        "--job-name", name, "--env-file", env_file], check=True, env=env, cwd=tmp)
-    job = jobs / name
-    result = json.loads((job / "result.json").read_text())
-    if result["stats"]["n_errored_trials"] or result["stats"]["n_completed_trials"] != 1:
-        raise ValueError(f"Oracle run failed. Inspect {job}")
-    score_file, = job.glob("*/verifier/score.json")
-    score = json.loads(score_file.read_text())
-    if score["task"] != task or score["status"] != "scored" or score["reward"] != 1:
-        raise ValueError(f"Unexpected oracle score in {score_file}")
-    print(f"{task}: reference reward 1")
+            for name, path in answers.items():
+                payload = base64.b64encode(path.read_bytes()).decode("ascii")
+                if not payload or len(payload) > 90000:
+                    raise ValueError(f"Invalid reference file: {path}")
+                output.write(f"{oracle_var(name)}={payload}\n")
+        subprocess.run(["harbor", "run", "-d", DATASET, *selection, "--agent", "oracle",
+                        "-n", str(concurrency), "--jobs-dir", jobs, "--job-name", job_name,
+                        "--env-file", env_file], check=True, env=env, cwd=tmp)
+    check_oracle(jobs / job_name, expected)
 
 
 def main():
@@ -109,26 +136,33 @@ def main():
     sub = parser.add_subparsers(dest="command", required=True)
     for name in ("sources", "download", "prepare", "oracle"):
         command = sub.add_parser(name)
-        command.add_argument("--task", required=True)
+        if name == "oracle":
+            selection = command.add_mutually_exclusive_group(required=True)
+            selection.add_argument("--task", help="Run one prepared task")
+            selection.add_argument("--all", action="store_true", help="Run all 61 tasks")
+            command.add_argument("-n", type=int, default=1, help="Concurrent trials (default: 1)")
+            command.add_argument("--local", type=Path, required=True,
+                                 help="One task's --out, or its parent directory with --all")
+        else:
+            command.add_argument("--task", required=True)
         if name in ("prepare", "download"):
             command.add_argument("--sources", type=Path, required=True)
         if name == "prepare":
             command.add_argument("--out", type=Path, required=True)
-        if name == "oracle":
-            command.add_argument("--local", type=Path, required=True)
     args = parser.parse_args()
     os.umask(0o077)
     try:
         task = args.task
-        items = [r for r in local.table(INDEX, INDEX_SHA256) if r["benchmark"] == task]
-        if not items:
+        rows = local.table(INDEX, INDEX_SHA256)
+        items = [r for r in rows if r["benchmark"] == task]
+        if task is not None and not items:
             raise ValueError(f"Unknown BYOD task {task}. See benchmarks/BYOD.tsv")
         if args.command == "sources":
             with (ROOT / "benchmarks/REBUILD.tsv").open(encoding="utf-8") as f:
                 row, = [r for r in csv.DictReader(f, delimiter="\t") if r["benchmark"] == task]
             print(json.dumps(dict(task=task, dependencies=json.loads(row["dependencies"]), inputs=items), indent=2))
         elif args.command == "oracle":
-            oracle(task, args.local.expanduser().resolve())
+            oracle(task, args.local.expanduser().resolve(), {r["benchmark"] for r in rows}, args.n)
         else:
             source_dir = args.sources.expanduser().resolve()
             if source_dir.is_relative_to(ROOT):

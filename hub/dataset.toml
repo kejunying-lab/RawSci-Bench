@@ -1,7 +1,7 @@
 [dataset]
 name = "rawsci-bench/rawsci-bench"
-version = "2.1.0"
-description = "Fifty RawSci-Bench tasks that test language models and agents on raw scientific records, with 1,972 units and separate grading."
+version = "2.2.0"
+description = "61 tasks that test language models and agents on raw scientific records. 50 include their inputs and 11 need source data that you prepare locally."
 keywords = []
 [[dataset.authors]]
 name = "Hanna Liu"
@@ -61,6 +61,10 @@ name = "rawsci-bench/chemllmbench-iupac"
 digest = "sha256:c81984bcee80c4b67f12c121da34bf5c1ef45bd0278d118e5f4fe8f08f9f74f9"
 
 [[tasks]]
+name = "rawsci-bench/g3-w2-hint-phase-i"
+digest = "sha256:4137e8ce46bffcecafabb5a79ee7c6a1da76d42ac7083ab86b72a03017511752"
+
+[[tasks]]
 name = "rawsci-bench/g4-german-covid-nowcast-revisions"
 digest = "sha256:6e0009714524095c452b18b518410c4d913556971fede61a4aea259dc75cad08"
 
@@ -109,6 +113,10 @@ name = "rawsci-bench/w4-tu-next-residue"
 digest = "sha256:8931a671ec9871de81ec277b5a057232c22c3aca7d666b7ed629e25c8e7891e4"
 
 [[tasks]]
+name = "rawsci-bench/w5-neuro-bci2b"
+digest = "sha256:a484adb29913f9e4667312c9b804bb6360d65199a6222f43e62ecbfefe2ae2b6"
+
+[[tasks]]
 name = "rawsci-bench/w5-protein-proteinshake"
 digest = "sha256:f85ac1accaea7f4772e45ebbe4d6595b17541487010f1ca814b451f384197e1b"
 
@@ -133,6 +141,10 @@ name = "rawsci-bench/w6-flusight"
 digest = "sha256:0a1a07a64464764a1d08c010ddfb89813c0de1011ac1dad8571e2218909e2de4"
 
 [[tasks]]
+name = "rawsci-bench/w6-gue"
+digest = "sha256:7ceb6b31d97a3adf8fbbc3e918aca4a122607578e8f0cc55ae80675b63a31ed5"
+
+[[tasks]]
 name = "rawsci-bench/w6-moleculeace-ar"
 digest = "sha256:d646dab3612eaa6fcf15f515246b6fbf89aa8cbde9c2d991bee416c28919a965"
 
@@ -153,6 +165,18 @@ name = "rawsci-bench/w6-ptb-xl"
 digest = "sha256:7f9dadfe34a5826a882d19cbd6fe6eca8b1498b3c4348c284cb7f07b1a081af8"
 
 [[tasks]]
+name = "rawsci-bench/w6-rxnmapper-v2"
+digest = "sha256:f5d23efa05a384a8b146c6233c7d23819978e417f20bb2a7578d100ead5b9b3a"
+
+[[tasks]]
+name = "rawsci-bench/w6-scgpt-hpancreas-allgenes"
+digest = "sha256:826981ee39983dad8d8611f9a009083936ac3e3baf09f02d89ae0b22a2cf929f"
+
+[[tasks]]
+name = "rawsci-bench/w6-tape"
+digest = "sha256:54e0087b46430bbee46ff31f8a4bba43ade611f16f6263695486d2d1d2a5c84c"
+
+[[tasks]]
 name = "rawsci-bench/w6-tdc-caco2"
 digest = "sha256:0c901c1bda9d40c7bbc4fe19df00ba3164b9df75484a4235fb4e522cfc5b91cd"
 
@@ -163,6 +187,10 @@ digest = "sha256:41c0eeac0928b9b50b1697b5047175ab6b57455b54701525b1a9b37babd7802
 [[tasks]]
 name = "rawsci-bench/w8-archiveii-full"
 digest = "sha256:8fdb409ed31e480b5103e87c842c55fd27b1a28c6e4de7faa51e595d988df322"
+
+[[tasks]]
+name = "rawsci-bench/w8-bci-iv-2a"
+digest = "sha256:31e86f32e1fa6212247b3a8a45c33e504df6218ef169cc754698161c27008dec"
 
 [[tasks]]
 name = "rawsci-bench/w8-bernett-human-ppi"
@@ -181,6 +209,10 @@ name = "rawsci-bench/w8-cafa3-mfo-nk"
 digest = "sha256:d721b14eb6ca1f46e711e5b5d3df45316f906969b8855314d4ae3ff95df57043"
 
 [[tasks]]
+name = "rawsci-bench/w8-casmi-2016-cat1-resumed"
+digest = "sha256:4a725fe3e40dd275942eac0d71f4dcdc22f4900ce65678485859640bb6abd310"
+
+[[tasks]]
 name = "rawsci-bench/w8-deepstarr-dev"
 digest = "sha256:ec1ede6e6d1eba6d3cd962a5851b1554c479a8efe6b31243f7ab4917db547b25"
 
@@ -197,6 +229,10 @@ name = "rawsci-bench/w8-geobench-eurosat-rgb"
 digest = "sha256:2175b890dd91f44091a65d05c5133c762ad6c803069a1d2a414d93c19192802b"
 
 [[tasks]]
+name = "rawsci-bench/w8-isic2018-task3"
+digest = "sha256:06aea281345c56e16b7b14bf480bdef56ce04986e15224dfe815e735f98c8184"
+
+[[tasks]]
 name = "rawsci-bench/w8-jarvis-dft"
 digest = "sha256:18a073604d8651aa082d43afe00afd6f8582db9ca6f9b78bfa4ad3dd686a0834"
 
@@ -211,6 +247,14 @@ digest = "sha256:5e981fadec2fecf65f766c8c9bdff9eee4741a253e033e72702cfa2a2d28c9f
 [[tasks]]
 name = "rawsci-bench/w8-proteingym-substitutions"
 digest = "sha256:0e1816b9868d30870a27d6252f075a559c35543bccbf973b30d3e1c15147ae60"
+
+[[tasks]]
+name = "rawsci-bench/w8-scgpt-ms"
+digest = "sha256:14c19d63e2bd7d8bfb825f14e3847d090226f3765a1e4fb7cca08f1195df1b70"
+
+[[tasks]]
+name = "rawsci-bench/w8-scgpt-myeloid"
+digest = "sha256:338f1b2adb23f2ea86e1c34c70dafa286991a26e871f74ccbc1c83c3e583346b"
 
 [[tasks]]
 name = "rawsci-bench/w8-uci-har"
