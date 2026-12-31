@@ -1,0 +1,316 @@
+{
+  "baseline": 1.292054794520548,
+  "best": 0.0,
+  "card": {
+    "id": "w6-trialbench",
+    "metric": {
+      "best": 0.0,
+      "direction": "lower",
+      "id": "native",
+      "missing": 0.0,
+      "name": "Mean absolute error in years",
+      "scorer": {
+        "aggregation": "pooled",
+        "argv": [
+          ".venv/bin/python",
+          "-B",
+          "scorer.py"
+        ],
+        "columns": [
+          "training_median_years"
+        ]
+      }
+    },
+    "target": {
+      "column": "duration_years",
+      "type": "number"
+    },
+    "version": "1"
+  },
+  "ids": {
+    "01477e2e7f8177036bbf": "u014",
+    "05036457bd0d12a99c23": "u006",
+    "076479121dd4b3f80790": "u039",
+    "12aa12695c2559acf31b": "u031",
+    "139abdcf54ed61be5498": "u024",
+    "165412330665db9c813d": "u011",
+    "19abe2994b3370cb175b": "u032",
+    "203e291993aca85916bd": "u027",
+    "2cd50ca31233be6747df": "u033",
+    "3588ecfd36c8a245535a": "u018",
+    "40e729c5904f28cfe879": "u007",
+    "41d38733c64bafa02f9e": "u013",
+    "45ad81bca4668e5678ea": "u028",
+    "60fad529b522084c6630": "u017",
+    "69339ad07045ee687a59": "u003",
+    "7607001362c34d6326e5": "u040",
+    "79f8aa1a6e8e84841ca2": "u001",
+    "8f51e5c041928ba19eee": "u002",
+    "96605a19e71391605ed4": "u016",
+    "a0189481c42593491d6f": "u026",
+    "a2b6335fde34affd778c": "u034",
+    "a399d64800f9209c3669": "u012",
+    "a943f11644e2e56a47c4": "u036",
+    "ac5bcee604c51217c072": "u010",
+    "b5dcd9ef72c3c4e5a191": "u019",
+    "baaf3eef63fffd85f810": "u009",
+    "bb39860e1a49606e012e": "u038",
+    "bb6aa66a8b6ad3cf2574": "u037",
+    "bc492b65e0c9c97058d0": "u030",
+    "c288fe3788907752901d": "u008",
+    "cd3a932f496df5e3fc22": "u023",
+    "d3d48be386609943f5a0": "u025",
+    "d6301b4782a0539a5fd6": "u035",
+    "d66e104fe70c23994478": "u015",
+    "d9f7faed7dd0e04005dc": "u022",
+    "daa55e814d090e0dad77": "u004",
+    "e7ff0df45799b71cddf1": "u005",
+    "ecd80d1c5fd87c78c5c0": "u021",
+    "fb1f3513bf7c88996c75": "u020",
+    "fd611391391493b00513": "u029"
+  },
+  "simulated_source": false,
+  "units": {
+    "u001": {
+      "meta": {
+        "training_median_years": "0.8164383561643835"
+      },
+      "target": "4.843835616438357"
+    },
+    "u002": {
+      "meta": {
+        "training_median_years": "0.8164383561643835"
+      },
+      "target": "4.413698630136986"
+    },
+    "u003": {
+      "meta": {
+        "training_median_years": "0.8164383561643835"
+      },
+      "target": "5.476712328767123"
+    },
+    "u004": {
+      "meta": {
+        "training_median_years": "0.8164383561643835"
+      },
+      "target": "5.131506849315068"
+    },
+    "u005": {
+      "meta": {
+        "training_median_years": "0.8164383561643835"
+      },
+      "target": "4.553424657534245"
+    },
+    "u006": {
+      "meta": {
+        "training_median_years": "0.8164383561643835"
+      },
+      "target": "3.0931506849315067"
+    },
+    "u007": {
+      "meta": {
+        "training_median_years": "0.8164383561643835"
+      },
+      "target": "3.4712328767123286"
+    },
+    "u008": {
+      "meta": {
+        "training_median_years": "0.8164383561643835"
+      },
+      "target": "2.972602739726028"
+    },
+    "u009": {
+      "meta": {
+        "training_median_years": "0.8164383561643835"
+      },
+      "target": "4.446575342465755"
+    },
+    "u010": {
+      "meta": {
+        "training_median_years": "0.8164383561643835"
+      },
+      "target": "3.1479452054794512"
+    },
+    "u011": {
+      "meta": {
+        "training_median_years": "0.8164383561643835"
+      },
+      "target": "2.558904109589041"
+    },
+    "u012": {
+      "meta": {
+        "training_median_years": "0.8164383561643835"
+      },
+      "target": "3.1232876712328768"
+    },
+    "u013": {
+      "meta": {
+        "training_median_years": "0.8164383561643835"
+      },
+      "target": "1.556164383561644"
+    },
+    "u014": {
+      "meta": {
+        "training_median_years": "0.8164383561643835"
+      },
+      "target": "1.6739726027397257"
+    },
+    "u015": {
+      "meta": {
+        "training_median_years": "0.8164383561643835"
+      },
+      "target": "2.1342465753424658"
+    },
+    "u016": {
+      "meta": {
+        "training_median_years": "0.8164383561643835"
+      },
+      "target": "1.92054794520548"
+    },
+    "u017": {
+      "meta": {
+        "training_median_years": "0.8164383561643835"
+      },
+      "target": "0.8164383561643835"
+    },
+    "u018": {
+      "meta": {
+        "training_median_years": "0.8164383561643835"
+      },
+      "target": "0.8328767123287671"
+    },
+    "u019": {
+      "meta": {
+        "training_median_years": "0.8164383561643835"
+      },
+      "target": "0.4986301369863014"
+    },
+    "u020": {
+      "meta": {
+        "training_median_years": "0.8164383561643835"
+      },
+      "target": "0.547945205479452"
+    },
+    "u021": {
+      "meta": {
+        "training_median_years": "0.8164383561643835"
+      },
+      "target": "1.4164383561643836"
+    },
+    "u022": {
+      "meta": {
+        "training_median_years": "0.8164383561643835"
+      },
+      "target": "0.6657534246575343"
+    },
+    "u023": {
+      "meta": {
+        "training_median_years": "0.8164383561643835"
+      },
+      "target": "1.2684931506849315"
+    },
+    "u024": {
+      "meta": {
+        "training_median_years": "0.8164383561643835"
+      },
+      "target": "1.0438356164383562"
+    },
+    "u025": {
+      "meta": {
+        "training_median_years": "0.8164383561643835"
+      },
+      "target": "0.0273972602739726"
+    },
+    "u026": {
+      "meta": {
+        "training_median_years": "0.8164383561643835"
+      },
+      "target": "0.6328767123287671"
+    },
+    "u027": {
+      "meta": {
+        "training_median_years": "0.8164383561643835"
+      },
+      "target": "0.3095890410958904"
+    },
+    "u028": {
+      "meta": {
+        "training_median_years": "0.8164383561643835"
+      },
+      "target": "0.9726027397260274"
+    },
+    "u029": {
+      "meta": {
+        "training_median_years": "0.8164383561643835"
+      },
+      "target": "0.1068493150684931"
+    },
+    "u030": {
+      "meta": {
+        "training_median_years": "0.8164383561643835"
+      },
+      "target": "0.5643835616438356"
+    },
+    "u031": {
+      "meta": {
+        "training_median_years": "0.8164383561643835"
+      },
+      "target": "0.4164383561643836"
+    },
+    "u032": {
+      "meta": {
+        "training_median_years": "0.8164383561643835"
+      },
+      "target": "1.1123287671232878"
+    },
+    "u033": {
+      "meta": {
+        "training_median_years": "0.8164383561643835"
+      },
+      "target": "0.2301369863013698"
+    },
+    "u034": {
+      "meta": {
+        "training_median_years": "0.8164383561643835"
+      },
+      "target": "0.1616438356164383"
+    },
+    "u035": {
+      "meta": {
+        "training_median_years": "0.8164383561643835"
+      },
+      "target": "0.210958904109589"
+    },
+    "u036": {
+      "meta": {
+        "training_median_years": "0.8164383561643835"
+      },
+      "target": "0.0958904109589041"
+    },
+    "u037": {
+      "meta": {
+        "training_median_years": "0.8164383561643835"
+      },
+      "target": "0.4931506849315068"
+    },
+    "u038": {
+      "meta": {
+        "training_median_years": "0.8164383561643835"
+      },
+      "target": "0.2136986301369863"
+    },
+    "u039": {
+      "meta": {
+        "training_median_years": "0.8164383561643835"
+      },
+      "target": "0.1095890410958904"
+    },
+    "u040": {
+      "meta": {
+        "training_median_years": "0.8164383561643835"
+      },
+      "target": "0.1150684931506849"
+    }
+  },
+  "view": "record"
+}

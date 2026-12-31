@@ -1,0 +1,35 @@
+schema_version = "1.4"
+
+[task]
+name = "rawsci-bench/w8-cafa3-mfo-nk"
+version = "2.1.0"
+description = "Protein molecular function from sequence"
+
+[metadata]
+view = "record"
+units = 40
+simulated_source = false
+source = "CAFA3 final Molecular Function No Knowledge benchmark"
+source_url = "https://doi.org/10.1186/s13059-019-1835-8"
+data_url = "https://figshare.com/articles/dataset/Supplementary_data/8135393/3"
+data_license = "Figshare v3 lists \u201cCC BY 4.0\u201d; archive README says \u201cThe data are provided under the CC-0 licence.\u201d The official assessment code is GNU GPL v3. Use CC BY 4.0 attribution for redistributed prompts."
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+adaptation = "RawSci-Bench R2 Harbor prompts and sampled records"
+redistributable = "yes"
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 900
+
+[verifier.environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 4096

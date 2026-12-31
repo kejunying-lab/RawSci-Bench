@@ -1,0 +1,356 @@
+{
+  "total_fold10": 2198,
+  "eligible_fold10": 2158,
+  "eligible_training": 17084,
+  "fold10_positive_counts": {
+    "NORM": 963,
+    "MI": 550,
+    "STTC": 521,
+    "CD": 496,
+    "HYP": 262
+  },
+  "train_positive_counts": {
+    "NORM": 7596,
+    "MI": 4379,
+    "STTC": 4186,
+    "CD": 3907,
+    "HYP": 2119
+  },
+  "sample_positive_counts": {
+    "NORM": 18,
+    "MI": 10,
+    "STTC": 9,
+    "CD": 9,
+    "HYP": 4
+  },
+  "sample_patients": 40,
+  "500_hz_witness": {
+    "ecg_id": "ecg-00758",
+    "signal_chars": 228543
+  },
+  "used_hz": 100,
+  "sample_signal_chars": [
+    45550,
+    41547,
+    45242,
+    45181,
+    44844,
+    44057,
+    45203,
+    42436,
+    49136,
+    45818,
+    47691,
+    46276,
+    47500,
+    45472,
+    43265,
+    42218,
+    46259,
+    45003,
+    46484,
+    44260,
+    44779,
+    44902,
+    42741,
+    48430,
+    43584,
+    47023,
+    45013,
+    45289,
+    49445,
+    44308,
+    41465,
+    45531,
+    44714,
+    42178,
+    45465,
+    46131,
+    42907,
+    44907,
+    44459,
+    40529
+  ],
+  "selected": [
+    {
+      "id": "ecg-00758",
+      "label_pattern": "10000",
+      "patient_id": 419,
+      "filename_lr": "records100/00000/00758_lr",
+      "filename_hr": "records500/00000/00758_hr"
+    },
+    {
+      "id": "ecg-00805",
+      "label_pattern": "10000",
+      "patient_id": 14400,
+      "filename_lr": "records100/00000/00805_lr",
+      "filename_hr": "records500/00000/00805_hr"
+    },
+    {
+      "id": "ecg-00892",
+      "label_pattern": "10000",
+      "patient_id": 6569,
+      "filename_lr": "records100/00000/00892_lr",
+      "filename_hr": "records500/00000/00892_hr"
+    },
+    {
+      "id": "ecg-01016",
+      "label_pattern": "10000",
+      "patient_id": 5676,
+      "filename_lr": "records100/01000/01016_lr",
+      "filename_hr": "records500/01000/01016_hr"
+    },
+    {
+      "id": "ecg-01775",
+      "label_pattern": "10000",
+      "patient_id": 4148,
+      "filename_lr": "records100/01000/01775_lr",
+      "filename_hr": "records500/01000/01775_hr"
+    },
+    {
+      "id": "ecg-02606",
+      "label_pattern": "01010",
+      "patient_id": 13485,
+      "filename_lr": "records100/02000/02606_lr",
+      "filename_hr": "records500/02000/02606_hr"
+    },
+    {
+      "id": "ecg-04362",
+      "label_pattern": "01000",
+      "patient_id": 5313,
+      "filename_lr": "records100/04000/04362_lr",
+      "filename_hr": "records500/04000/04362_hr"
+    },
+    {
+      "id": "ecg-04755",
+      "label_pattern": "01100",
+      "patient_id": 13893,
+      "filename_lr": "records100/04000/04755_lr",
+      "filename_hr": "records500/04000/04755_hr"
+    },
+    {
+      "id": "ecg-04820",
+      "label_pattern": "10000",
+      "patient_id": 10499,
+      "filename_lr": "records100/04000/04820_lr",
+      "filename_hr": "records500/04000/04820_hr"
+    },
+    {
+      "id": "ecg-05067",
+      "label_pattern": "10000",
+      "patient_id": 16979,
+      "filename_lr": "records100/05000/05067_lr",
+      "filename_hr": "records500/05000/05067_hr"
+    },
+    {
+      "id": "ecg-05911",
+      "label_pattern": "00001",
+      "patient_id": 15294,
+      "filename_lr": "records100/05000/05911_lr",
+      "filename_hr": "records500/05000/05911_hr"
+    },
+    {
+      "id": "ecg-05973",
+      "label_pattern": "10000",
+      "patient_id": 10414,
+      "filename_lr": "records100/05000/05973_lr",
+      "filename_hr": "records500/05000/05973_hr"
+    },
+    {
+      "id": "ecg-06200",
+      "label_pattern": "10000",
+      "patient_id": 11258,
+      "filename_lr": "records100/06000/06200_lr",
+      "filename_hr": "records500/06000/06200_hr"
+    },
+    {
+      "id": "ecg-06353",
+      "label_pattern": "01101",
+      "patient_id": 308,
+      "filename_lr": "records100/06000/06353_lr",
+      "filename_hr": "records500/06000/06353_hr"
+    },
+    {
+      "id": "ecg-07374",
+      "label_pattern": "00100",
+      "patient_id": 19940,
+      "filename_lr": "records100/07000/07374_lr",
+      "filename_hr": "records500/07000/07374_hr"
+    },
+    {
+      "id": "ecg-08195",
+      "label_pattern": "01000",
+      "patient_id": 21683,
+      "filename_lr": "records100/08000/08195_lr",
+      "filename_hr": "records500/08000/08195_hr"
+    },
+    {
+      "id": "ecg-09744",
+      "label_pattern": "10000",
+      "patient_id": 6532,
+      "filename_lr": "records100/09000/09744_lr",
+      "filename_hr": "records500/09000/09744_hr"
+    },
+    {
+      "id": "ecg-09850",
+      "label_pattern": "10000",
+      "patient_id": 14941,
+      "filename_lr": "records100/09000/09850_lr",
+      "filename_hr": "records500/09000/09850_hr"
+    },
+    {
+      "id": "ecg-11020",
+      "label_pattern": "00011",
+      "patient_id": 3855,
+      "filename_lr": "records100/11000/11020_lr",
+      "filename_hr": "records500/11000/11020_hr"
+    },
+    {
+      "id": "ecg-12126",
+      "label_pattern": "00100",
+      "patient_id": 4515,
+      "filename_lr": "records100/12000/12126_lr",
+      "filename_hr": "records500/12000/12126_hr"
+    },
+    {
+      "id": "ecg-13819",
+      "label_pattern": "01000",
+      "patient_id": 21338,
+      "filename_lr": "records100/13000/13819_lr",
+      "filename_hr": "records500/13000/13819_hr"
+    },
+    {
+      "id": "ecg-14166",
+      "label_pattern": "00110",
+      "patient_id": 19511,
+      "filename_lr": "records100/14000/14166_lr",
+      "filename_hr": "records500/14000/14166_hr"
+    },
+    {
+      "id": "ecg-14217",
+      "label_pattern": "00100",
+      "patient_id": 12500,
+      "filename_lr": "records100/14000/14217_lr",
+      "filename_hr": "records500/14000/14217_hr"
+    },
+    {
+      "id": "ecg-14409",
+      "label_pattern": "10000",
+      "patient_id": 10835,
+      "filename_lr": "records100/14000/14409_lr",
+      "filename_hr": "records500/14000/14409_hr"
+    },
+    {
+      "id": "ecg-14775",
+      "label_pattern": "10000",
+      "patient_id": 11660,
+      "filename_lr": "records100/14000/14775_lr",
+      "filename_hr": "records500/14000/14775_hr"
+    },
+    {
+      "id": "ecg-15689",
+      "label_pattern": "10010",
+      "patient_id": 3779,
+      "filename_lr": "records100/15000/15689_lr",
+      "filename_hr": "records500/15000/15689_hr"
+    },
+    {
+      "id": "ecg-16168",
+      "label_pattern": "01010",
+      "patient_id": 11815,
+      "filename_lr": "records100/16000/16168_lr",
+      "filename_hr": "records500/16000/16168_hr"
+    },
+    {
+      "id": "ecg-16261",
+      "label_pattern": "10000",
+      "patient_id": 4442,
+      "filename_lr": "records100/16000/16261_lr",
+      "filename_hr": "records500/16000/16261_hr"
+    },
+    {
+      "id": "ecg-17202",
+      "label_pattern": "00010",
+      "patient_id": 17083,
+      "filename_lr": "records100/17000/17202_lr",
+      "filename_hr": "records500/17000/17202_hr"
+    },
+    {
+      "id": "ecg-17290",
+      "label_pattern": "10000",
+      "patient_id": 16522,
+      "filename_lr": "records100/17000/17290_lr",
+      "filename_hr": "records500/17000/17290_hr"
+    },
+    {
+      "id": "ecg-17401",
+      "label_pattern": "01010",
+      "patient_id": 18530,
+      "filename_lr": "records100/17000/17401_lr",
+      "filename_hr": "records500/17000/17401_hr"
+    },
+    {
+      "id": "ecg-17617",
+      "label_pattern": "00010",
+      "patient_id": 3703,
+      "filename_lr": "records100/17000/17617_lr",
+      "filename_hr": "records500/17000/17617_hr"
+    },
+    {
+      "id": "ecg-17744",
+      "label_pattern": "01000",
+      "patient_id": 1471,
+      "filename_lr": "records100/17000/17744_lr",
+      "filename_hr": "records500/17000/17744_hr"
+    },
+    {
+      "id": "ecg-18162",
+      "label_pattern": "00101",
+      "patient_id": 18477,
+      "filename_lr": "records100/18000/18162_lr",
+      "filename_hr": "records500/18000/18162_hr"
+    },
+    {
+      "id": "ecg-18501",
+      "label_pattern": "10000",
+      "patient_id": 15991,
+      "filename_lr": "records100/18000/18501_lr",
+      "filename_hr": "records500/18000/18501_hr"
+    },
+    {
+      "id": "ecg-19217",
+      "label_pattern": "10000",
+      "patient_id": 18359,
+      "filename_lr": "records100/19000/19217_lr",
+      "filename_hr": "records500/19000/19217_hr"
+    },
+    {
+      "id": "ecg-19547",
+      "label_pattern": "00100",
+      "patient_id": 11785,
+      "filename_lr": "records100/19000/19547_lr",
+      "filename_hr": "records500/19000/19547_hr"
+    },
+    {
+      "id": "ecg-19695",
+      "label_pattern": "00010",
+      "patient_id": 14363,
+      "filename_lr": "records100/19000/19695_lr",
+      "filename_hr": "records500/19000/19695_hr"
+    },
+    {
+      "id": "ecg-19914",
+      "label_pattern": "00100",
+      "patient_id": 9938,
+      "filename_lr": "records100/19000/19914_lr",
+      "filename_hr": "records500/19000/19914_hr"
+    },
+    {
+      "id": "ecg-20288",
+      "label_pattern": "01000",
+      "patient_id": 10264,
+      "filename_lr": "records100/20000/20288_lr",
+      "filename_hr": "records500/20000/20288_hr"
+    }
+  ]
+}

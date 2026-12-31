@@ -1,0 +1,35 @@
+schema_version = "1.4"
+
+[task]
+name = "rawsci-bench/w6-trialbench"
+version = "2.1.0"
+description = "Phase I clinical trial duration"
+
+[metadata]
+view = "record"
+units = 40
+simulated_source = false
+source = "TrialBench trial duration forecasting"
+source_url = "https://zenodo.org/records/15455785"
+data_url = "https://zenodo.org/records/15455785/files/trial-duration-forecasting.zip?download=1"
+data_license = "Zenodo release licence cc-by-4.0. Creative Commons Attribution 4.0 permits you to \u2018Share \u2014 copy and redistribute the material in any medium or format\u2019 under its attribution terms."
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+adaptation = "RawSci-Bench R2 Harbor prompts and sampled records"
+redistributable = "yes"
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 900
+
+[verifier.environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 4096

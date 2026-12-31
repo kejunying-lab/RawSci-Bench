@@ -1,7 +1,7 @@
 [dataset]
 name = "rawsci-bench/rawsci-bench"
-version = "2.0.0"
-description = "Nineteen RawSci-Bench tasks that test language models and agents on raw scientific records, with 40 units per task and separate grading."
+version = "2.1.0"
+description = "Fifty RawSci-Bench tasks that test language models and agents on raw scientific records, with 1,972 units and separate grading."
 keywords = []
 [[dataset.authors]]
 name = "Hanna Liu"
@@ -81,6 +81,30 @@ name = "rawsci-bench/monash-m1-yearly"
 digest = "sha256:e5ddd8b3cbcad088f7f81a5a5cec032b7c1a2c84952fac35b27bdd0db25439ff"
 
 [[tasks]]
+name = "rawsci-bench/w10-brain-tumor-mri"
+digest = "sha256:8708cd80ef62b28acb2f152b2f515c5804eedc1d0aed3eb8afb7733bf165cd32"
+
+[[tasks]]
+name = "rawsci-bench/w3-bh-hte-ood"
+digest = "sha256:f0930644a58ec8cb58aa608b4badfd685642f90ed29c1e6a6a45d1e9aed08893"
+
+[[tasks]]
+name = "rawsci-bench/w3-geo-bench-bigearthnet"
+digest = "sha256:0ee9d50f6b339b17339ef54c1028a21f3a0b20a2096b390513268dbde9d2a97c"
+
+[[tasks]]
+name = "rawsci-bench/w3-massspecgym"
+digest = "sha256:c44cff1a204c753dc4e82abf4727c4e193e82c244af65359d6724fd6f8fa5f60"
+
+[[tasks]]
+name = "rawsci-bench/w3-pathmnist"
+digest = "sha256:da2ef4cdea82898eab96d3cca066d4cfc9bc7af020adeba363f74b7565024a9d"
+
+[[tasks]]
+name = "rawsci-bench/w3-stargazer-easy"
+digest = "sha256:619efef49b918f5d04b4a3c9c65e6b3ac224cac7f4f1cca1655e194403305d0d"
+
+[[tasks]]
 name = "rawsci-bench/w4-tu-next-residue"
 digest = "sha256:8931a671ec9871de81ec277b5a057232c22c3aca7d666b7ed629e25c8e7891e4"
 
@@ -93,12 +117,92 @@ name = "rawsci-bench/w5-protein-stability"
 digest = "sha256:75658b06eafdd1c51fff071e0df3af86a09f7d9043bd764bb1c12dbacd697c9a"
 
 [[tasks]]
+name = "rawsci-bench/w6-bend"
+digest = "sha256:c6e796e6086ecd6a11e74fae78690618af8220b9be6f288b1d982453b8a3866c"
+
+[[tasks]]
+name = "rawsci-bench/w6-completerxn"
+digest = "sha256:16b09fd5f2f7a183ae4d8924550c7dd1ec72fcdcb41691038b44c7b0ed021e7a"
+
+[[tasks]]
+name = "rawsci-bench/w6-eternabench"
+digest = "sha256:c6ddf9bf07ed935ab5099b61e43aa5c19a9efe9c05ed48eeec7308c2506e05ed"
+
+[[tasks]]
+name = "rawsci-bench/w6-flusight"
+digest = "sha256:0a1a07a64464764a1d08c010ddfb89813c0de1011ac1dad8571e2218909e2de4"
+
+[[tasks]]
+name = "rawsci-bench/w6-moleculeace-ar"
+digest = "sha256:d646dab3612eaa6fcf15f515246b6fbf89aa8cbde9c2d991bee416c28919a965"
+
+[[tasks]]
 name = "rawsci-bench/w6-neuro-sleep-edf20"
 digest = "sha256:cf722af2a723b94df182ef9dec58cfa2ff94135df185d4c2bb8ef171cce8915e"
 
 [[tasks]]
+name = "rawsci-bench/w6-nmrarena"
+digest = "sha256:5613f90f1c88be2091460ca1d691b611a05e7b8282128c78d9acf42bb9b6ef1d"
+
+[[tasks]]
+name = "rawsci-bench/w6-peer"
+digest = "sha256:385f22a2c09e49f1ab5bd1e39be66263bc060b3027594d8e5f958ca0f5a0f9a5"
+
+[[tasks]]
+name = "rawsci-bench/w6-ptb-xl"
+digest = "sha256:7f9dadfe34a5826a882d19cbd6fe6eca8b1498b3c4348c284cb7f07b1a081af8"
+
+[[tasks]]
+name = "rawsci-bench/w6-tdc-caco2"
+digest = "sha256:0c901c1bda9d40c7bbc4fe19df00ba3164b9df75484a4235fb4e522cfc5b91cd"
+
+[[tasks]]
+name = "rawsci-bench/w6-trialbench"
+digest = "sha256:41c0eeac0928b9b50b1697b5047175ab6b57455b54701525b1a9b37babd7802a"
+
+[[tasks]]
+name = "rawsci-bench/w8-archiveii-full"
+digest = "sha256:8fdb409ed31e480b5103e87c842c55fd27b1a28c6e4de7faa51e595d988df322"
+
+[[tasks]]
 name = "rawsci-bench/w8-bernett-human-ppi"
 digest = "sha256:a6d02c159c01a7e8766edcf4f46f5fcae3035f761cdfd27e2175d34bae48dabb"
+
+[[tasks]]
+name = "rawsci-bench/w8-bprna-new"
+digest = "sha256:c647362f7d3e9b5c9a36083b014b0399cc093174d43c16fea6154df785cacf9a"
+
+[[tasks]]
+name = "rawsci-bench/w8-bprna-ts0-macro"
+digest = "sha256:96652fcbbaa2ba949e94d3b9195676d368218977c8306e788b7639390fcc43e0"
+
+[[tasks]]
+name = "rawsci-bench/w8-cafa3-mfo-nk"
+digest = "sha256:d721b14eb6ca1f46e711e5b5d3df45316f906969b8855314d4ae3ff95df57043"
+
+[[tasks]]
+name = "rawsci-bench/w8-deepstarr-dev"
+digest = "sha256:ec1ede6e6d1eba6d3cd962a5851b1554c479a8efe6b31243f7ab4917db547b25"
+
+[[tasks]]
+name = "rawsci-bench/w8-flip-meltome-mixed"
+digest = "sha256:6b11590d22e41a31cf79b13ab8a7dedcc8e28c299e91e72aae6ec4896bc621ea"
+
+[[tasks]]
+name = "rawsci-bench/w8-galaxy10-decals"
+digest = "sha256:09b6fd18f5734f84ce066813adfdacfc8a7a9ea9d73dd552c5c125b806cb79a6"
+
+[[tasks]]
+name = "rawsci-bench/w8-geobench-eurosat-rgb"
+digest = "sha256:2175b890dd91f44091a65d05c5133c762ad6c803069a1d2a414d93c19192802b"
+
+[[tasks]]
+name = "rawsci-bench/w8-jarvis-dft"
+digest = "sha256:18a073604d8651aa082d43afe00afd6f8582db9ca6f9b78bfa4ad3dd686a0834"
+
+[[tasks]]
+name = "rawsci-bench/w8-nine-species-yeast"
+digest = "sha256:0acead7c3f05715dabf421d3c8110cb76742c7253c73aeb79b4b812dfadfda37"
 
 [[tasks]]
 name = "rawsci-bench/w8-physionet-2012-mortality"
@@ -111,6 +215,26 @@ digest = "sha256:0e1816b9868d30870a27d6252f075a559c35543bccbf973b30d3e1c15147ae6
 [[tasks]]
 name = "rawsci-bench/w8-uci-har"
 digest = "sha256:bd58db34d32521272ec30395ff0c249112e35a5e4e5dbeabb1fad0f2ced1cb12"
+
+[[tasks]]
+name = "rawsci-bench/w8-uspto-50k"
+digest = "sha256:2544a657ed18e333b0cdf36973dfd834511db2b322e3ad998a50eb1d7dec2f76"
+
+[[tasks]]
+name = "rawsci-bench/w8-uspto-mit"
+digest = "sha256:ad2ebca75c3edadfa8dfd16d4eaf245d1e1839161e9b636cd76604845e9680a7"
+
+[[tasks]]
+name = "rawsci-bench/w9-medmnist-blood"
+digest = "sha256:cda9a9e953b5875811b4d0eb69e6d5cb7aa9b1c7756dc1f8556707792c58d1f8"
+
+[[tasks]]
+name = "rawsci-bench/w9-medmnist-organa"
+digest = "sha256:81e34278219e6476beba91aa947084fc3541f86046df50d1eced7cd30cc3ea33"
+
+[[tasks]]
+name = "rawsci-bench/w9-medmnist-pneumonia"
+digest = "sha256:ff3af846f50109180bc9e64c6854a82fad263d34d7f4e55a1d31d6eb3a6f169f"
 
 [[tasks]]
 name = "rawsci-bench/w9-proteingym-clinical"

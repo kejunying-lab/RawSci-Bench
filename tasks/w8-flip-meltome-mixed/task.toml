@@ -1,0 +1,36 @@
+schema_version = "1.4"
+
+[task]
+name = "rawsci-bench/w8-flip-meltome-mixed"
+version = "2.1.0"
+description = "Protein melting temperature from sequence"
+
+[metadata]
+view = "record"
+units = 40
+simulated_source = false
+source = "FLIP Meltome thermostability Mixed split"
+source_url = "https://openreview.net/pdf?id=p2dMLEwL8tF"
+data_url = "https://raw.githubusercontent.com/J-SNACKKB/FLIP/62cace8735f5610e2743cf06ce0f944b37fffaa6/splits/meltome/splits.zip"
+data_license = "The FLIP Meltome README states that its modified data \u201cfalls under\u201d AFL-3.0. Meltome creators request acknowledgment. See the original source notices for wording."
+license_url = "https://raw.githubusercontent.com/J-SNACKKB/FLIP/62cace8735f5610e2743cf06ce0f944b37fffaa6/splits/meltome/splits.zip"
+attribution = "Jarzab et al. (2020), Meltome atlas, https://doi.org/10.1038/s41592-020-0801-4"
+adaptation = "RawSci-Bench R2 Harbor prompts and sampled records"
+redistributable = "yes"
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 900
+
+[verifier.environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 4096

@@ -15,57 +15,69 @@ You need [uv](https://docs.astral.sh/uv/getting-started/installation/) and a run
 ```sh
 uv tool install --python 3.12 harbor==0.29.0
 
-harbor run -d rawsci-bench/rawsci-bench@2.0.0 -i '*genomic-benchmarks-mouse-enhancers' --agent oracle   # expected reward: 1
-harbor run -d rawsci-bench/rawsci-bench@2.0.0 -i '*genomic-benchmarks-mouse-enhancers' --agent nop      # expected reward: 0
+harbor run -d rawsci-bench/rawsci-bench@2.1.0 -i '*genomic-benchmarks-mouse-enhancers' --agent oracle   # expected reward: 1
+harbor run -d rawsci-bench/rawsci-bench@2.1.0 -i '*genomic-benchmarks-mouse-enhancers' --agent nop      # expected reward: 0
 ```
 
 The oracle agent submits the reference answers and the nop agent submits nothing. Both runs test the installation and
 the scorer. Neither measures a model.
 
-[RawSci-Bench 2.0.0](hub/dataset.toml) includes 19 [Harbor](https://github.com/harbor-framework/harbor) tasks. The following command checks all 19 tasks one at a time.
+[RawSci-Bench 2.1.0](hub/dataset.toml) includes 50 [Harbor](https://github.com/harbor-framework/harbor) tasks with
+1,972 units in total. The following command checks all 50 tasks one at a time. It builds a set of Docker images for each
+task, which can take substantial disk space and time.
 
 ```sh
-harbor run -d rawsci-bench/rawsci-bench@2.0.0 --agent oracle -n 1
+harbor run -d rawsci-bench/rawsci-bench@2.1.0 --agent oracle -n 1
 ```
+
+Building the images needs internet access. The agent and the verifier then run offline. The original release of 19 tasks
+remains available as `rawsci-bench/rawsci-bench@2.0.0` and is listed in
+[`hub/2.0.0/dataset.toml`](hub/2.0.0/dataset.toml).
 
 To run a model, set its identifier and your API key on the host. This makes paid API calls, billed to your account.
 
 ```sh
 export OPENAI_API_KEY="your-api-key"
 MODEL="your-model-id"
-harbor run -d rawsci-bench/rawsci-bench@2.0.0 -i '*genomic-benchmarks-mouse-enhancers' --agent terminus-2 --model "openai/$MODEL"
+harbor run -d rawsci-bench/rawsci-bench@2.1.0 -i '*genomic-benchmarks-mouse-enhancers' --agent terminus-2 --model "openai/$MODEL"
 ```
 
-### Build more tasks
+### Run or rebuild tasks from the repository
 
-The repository includes 19 Harbor tasks in `tasks/`. Each task folder is independent and needs no separate data download.
+The same 50 Harbor tasks are in `tasks/`. Each task folder is independent and needs no separate data download.
 The tasks run from local folders with `-p`, as those of
 [Terminal-Bench-Science](https://github.com/harbor-framework/terminal-bench-science) do.
-Each task holds all sampled units of one benchmark in one view, either `record` or `record_removed`, in which the
-record is left out of the prompt.
-
-The builder needs Git and Python 3.10 or later. `list` shows the status of all 61 benchmarks, and `build` without `--task`
-builds those marked `ready`.
+They use the `record` view, which includes the raw record. Forty-eight tasks have 40 units, Stargazer
+(`w3-stargazer-easy`) has 20 and MoleculeACE (`w6-moleculeace-ar`) has 32. The source data of Stargazer are simulated.
+Eight tasks include images, and their containers provide Pillow for reading them.
 
 ```sh
 git clone https://github.com/kejunying-lab/RawSci-Bench.git
 cd RawSci-Bench
 harbor run -p tasks/genomic-benchmarks-mouse-enhancers --agent oracle
+```
+
+The builder regenerates tasks from the converted benchmarks, in the `record` view or in `record_removed`, in which the
+record is left out of the prompt. It needs Python 3.10 or later. `list` shows the status of all 61 benchmarks, and
+`build` without `--task` builds those marked `ready`.
+
+```sh
 python3 rawbench/harbor_tasks.py list
 python3 rawbench/harbor_tasks.py build --out build/rawsci
 ```
 
+The statuses below apply only to regenerating tasks. All 50 tasks in `tasks/` can be run as provided.
+
 | Status | Clone only | With data archive | Meaning |
 |---|---:|---:|---|
-| `ready` | 19 | 28 | All inputs are present and the scorer uses only the Python standard library |
-| `opt-in (--task, pip)` | 7 | 21 | Built only when named with `--task`. The separate Docker verifier installs extra pip packages at build time |
+| `ready` | 20 | 29 | All inputs are present and the scorer uses only the Python standard library |
+| `opt-in (--task, pip)` | 7 | 21 | Built only when named with `--task` or with `--public`. The separate Docker verifier installs extra pip packages at build time |
 | `needs archive` | 23 | 0 | Files are missing from the clone |
 | `rebuild locally (REBUILD.tsv)` | 11 | 11 | Must be rebuilt from the source under its upstream terms |
-| `evaluate.py (R 4.5.3)` | 1 | 1 | FluSight, scored directly with `rawbench/evaluate.py` and R |
 
-Not all opt-in verifier images have been tested, so run the oracle agent on an opt-in task before using it. The
-opt-in tasks include Stargazer, whose source data are simulated. For the 11 local rebuilds, `REBUILD.tsv` in the data
-archive lists the source files. Keep the rebuilt task folders private.
+The FluSight task scores answers with a Python port of the weighted interval score, computed on the complete frozen
+panel of peer models. On 42 test cases, its scores differed from those of the R scorer by at most 5.33e-15. Direct
+evaluation with `rawbench/evaluate.py` uses the original R scorer.
 
 To use the archive, download it, check its SHA-256 and set `RAWSCI_DATA` to the unzipped folder. This example builds a
 task that needs the archive, in the view without the record.
@@ -83,9 +95,36 @@ harbor run -p build/eurosat-record-removed --agent oracle
 
 Use `--view record` for the view with the record, and a new `--out` folder for each build.
 
+With `RAWSCI_DATA` set, `--public` regenerates all 50 public tasks. The command fails if any of them cannot be built.
+
+```sh
+python3 rawbench/harbor_tasks.py build --public --out build/public
+```
+
 Harbor writes each trial under `jobs/`. In the trial folder, `verifier/score.json` holds the score and
 `verifier/reward.txt` the reward, which is `(score - baseline) / (best - baseline)` clipped to between 0 and 1.
 Invalid or incomplete submissions receive 0.
+
+### Rebuild the other 11 tasks privately
+
+The other 11 benchmarks are not redistributed here. The source terms of five do not allow it, and those of six are
+unclear. [`LICENCES.tsv`](benchmarks/LICENCES.tsv) gives the reason for each, and
+[`REBUILD.tsv`](benchmarks/REBUILD.tsv), the same file as in the data archive, lists the source files with their URLs
+and SHA-256, and the Python and package versions.
+
+Check the upstream terms, install the listed dependencies in the active Python environment and place each source file at
+`$SOURCES/<benchmark>/<path>`, with `<path>` as given in the `inputs` column. Some URLs point to archives from which the
+listed file must be extracted. With `RAWSCI_DATA` set as above, the first command checks the source files of all 11
+benchmarks. The others rebuild one task and test it with the oracle agent.
+
+```sh
+export SOURCES="/path/to/sources"
+python3 rawbench/rebuild_local.py --sources "$SOURCES"
+python3 rawbench/rebuild_local.py --sources "$SOURCES" --task w6-tape --out "$HOME/private-tape"
+harbor run -p "$HOME/private-tape" --agent oracle
+```
+
+Keep the source files and the rebuilt tasks private and outside the repository.
 
 ### Run without tools
 
@@ -234,7 +273,7 @@ records kept outside the archive (cost accounting, first-attempt usage), and are
 
 The code is released under the MIT License. Each converted benchmark keeps the license of its source, given in the
 `License` column of `benchmarks/protocol.csv` and in `LICENCES.tsv` of the data archive. Sources whose terms do not
-allow redistribution of derived files (11 benchmarks) are provided as the card, the scorer and a script that rebuilds
+allow redistribution of derived files or are unclear (11 benchmarks) are provided as the card, the scorer and a script that rebuilds
 the conversion from the source; `REBUILD.tsv` of the data archive lists the source files with their URLs and SHA-256,
 the command and the package versions. Each rebuild reproduces the records of the paper byte for byte.
 

@@ -1,0 +1,35 @@
+schema_version = "1.4"
+
+[task]
+name = "rawsci-bench/w8-uspto-50k"
+version = "2.1.0"
+description = "Patent reaction precursors"
+
+[metadata]
+view = "record"
+units = 40
+simulated_source = false
+source = "USPTO-50K"
+source_url = "https://arxiv.org/html/2110.09681"
+data_url = "https://drive.google.com/uc?id=1l7jSqYfIr0sL5Ad6TUxsythqVFjFudIx"
+data_license = "MIT. The tagged scorer and source distribution include permission to use, copy and distribute, with the copyright and permission notice."
+license_url = "https://drive.google.com/uc?id=1l7jSqYfIr0sL5Ad6TUxsythqVFjFudIx"
+adaptation = "RawSci-Bench R2 Harbor prompts and sampled records"
+redistributable = "yes"
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 900
+
+[verifier.environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 4096

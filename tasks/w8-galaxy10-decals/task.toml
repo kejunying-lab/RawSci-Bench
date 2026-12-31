@@ -1,0 +1,30 @@
+schema_version = "1.4"
+
+[task]
+name = "rawsci-bench/w8-galaxy10-decals"
+version = "2.1.0"
+description = "Galaxy morphology from optical imagery"
+
+[metadata]
+view = "record"
+units = 40
+simulated_source = false
+source = "Galaxy10 DECaLS held-out split used by Le Lain and Lef\u00e8vre"
+source_url = "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6911300"
+data_url = "https://huggingface.co/datasets/matthieulel/galaxy10_decals/resolve/main/data/test-00000-of-00001-cef82967b9d8e57e.parquet"
+data_license = "Creative Commons Attribution 4.0 for the images and labels from Galaxy10 DECaLS on Zenodo and for the public prediction archive."
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+adaptation = "RawSci-Bench R2 Harbor prompts and sampled records"
+redistributable = "yes"
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 900

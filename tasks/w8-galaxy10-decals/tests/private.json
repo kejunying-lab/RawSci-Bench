@@ -1,0 +1,194 @@
+{
+  "baseline": 0.15,
+  "best": 1.0,
+  "card": {
+    "id": "w8-galaxy10-decals",
+    "metric": {
+      "direction": "higher",
+      "id": "accuracy"
+    },
+    "target": {
+      "column": "label",
+      "labels": {
+        "0": "Disturbed",
+        "1": "Merging",
+        "2": "Round Smooth",
+        "3": "Intermediate Round Smooth",
+        "4": "Cigar-Shaped Smooth",
+        "5": "Barred Spiral",
+        "6": "Unbarred Tight Spiral",
+        "7": "Unbarred Loose Spiral",
+        "8": "Edge-on Without Bulge",
+        "9": "Edge-on With Bulge"
+      },
+      "type": "label"
+    },
+    "version": "1"
+  },
+  "ids": {
+    "005c5012763adf66da9d": "u009",
+    "0f7c9f708dd7b7748a9a": "u021",
+    "130a6a3681e8ea2e275c": "u001",
+    "1e0e1d62e3a81ef8acc6": "u025",
+    "1ec75227233e7bf1ea46": "u026",
+    "2169b90af69cf239a439": "u019",
+    "27260a2b40568f5fbf54": "u035",
+    "27569521ef356395f6d7": "u003",
+    "2bc4e4e67cd860c002c3": "u005",
+    "388d90faa30c98959c2f": "u007",
+    "3f75ca551379f874e0e1": "u004",
+    "41dfac6af20072212086": "u030",
+    "502c2645139b951cc919": "u020",
+    "51cb49b421bfce0695fd": "u014",
+    "568780448887dd3d09b7": "u012",
+    "5b6d052e2f947a76803f": "u038",
+    "60f02c983cb7a3ec8159": "u039",
+    "69eeca9486ed1d747119": "u002",
+    "7c3c0cd8e36565a62598": "u037",
+    "801c5a0b96ee7bbf0ecd": "u027",
+    "820cec4f7b150b9bcced": "u034",
+    "8274ab5c68cbab3a1bca": "u015",
+    "884f04e8c9b178f21e32": "u008",
+    "88c516005123b08f775d": "u010",
+    "89394f8634a47decc1a1": "u024",
+    "90c504e619e621c38ae5": "u018",
+    "a51adbf7d43d13e0e106": "u036",
+    "a8525371e97b9eb57454": "u023",
+    "ab7cf2fff0a121c11032": "u028",
+    "aef1de31307023655b4a": "u040",
+    "ba52c66a5adb701f4dff": "u033",
+    "bd194bd69d91d99585c3": "u017",
+    "cb7b22d79b690fd9a6d4": "u016",
+    "cbdcb076e68d5b9c8ae5": "u032",
+    "d422c354d67e4623e6ea": "u022",
+    "d9a5f9ae04c3b5c7a413": "u006",
+    "de43ebb1ee4f54859284": "u029",
+    "dec49ff8f426beff4e52": "u013",
+    "f21358e2133976c6d94e": "u011",
+    "f6e4bc4f301c44a28735": "u031"
+  },
+  "simulated_source": false,
+  "units": {
+    "u001": {
+      "target": "5"
+    },
+    "u002": {
+      "target": "0"
+    },
+    "u003": {
+      "target": "3"
+    },
+    "u004": {
+      "target": "4"
+    },
+    "u005": {
+      "target": "3"
+    },
+    "u006": {
+      "target": "9"
+    },
+    "u007": {
+      "target": "5"
+    },
+    "u008": {
+      "target": "2"
+    },
+    "u009": {
+      "target": "5"
+    },
+    "u010": {
+      "target": "7"
+    },
+    "u011": {
+      "target": "1"
+    },
+    "u012": {
+      "target": "2"
+    },
+    "u013": {
+      "target": "3"
+    },
+    "u014": {
+      "target": "1"
+    },
+    "u015": {
+      "target": "5"
+    },
+    "u016": {
+      "target": "8"
+    },
+    "u017": {
+      "target": "6"
+    },
+    "u018": {
+      "target": "6"
+    },
+    "u019": {
+      "target": "8"
+    },
+    "u020": {
+      "target": "0"
+    },
+    "u021": {
+      "target": "8"
+    },
+    "u022": {
+      "target": "7"
+    },
+    "u023": {
+      "target": "2"
+    },
+    "u024": {
+      "target": "7"
+    },
+    "u025": {
+      "target": "2"
+    },
+    "u026": {
+      "target": "1"
+    },
+    "u027": {
+      "target": "5"
+    },
+    "u028": {
+      "target": "9"
+    },
+    "u029": {
+      "target": "2"
+    },
+    "u030": {
+      "target": "9"
+    },
+    "u031": {
+      "target": "7"
+    },
+    "u032": {
+      "target": "7"
+    },
+    "u033": {
+      "target": "6"
+    },
+    "u034": {
+      "target": "1"
+    },
+    "u035": {
+      "target": "8"
+    },
+    "u036": {
+      "target": "2"
+    },
+    "u037": {
+      "target": "6"
+    },
+    "u038": {
+      "target": "9"
+    },
+    "u039": {
+      "target": "3"
+    },
+    "u040": {
+      "target": "7"
+    }
+  },
+  "view": "record"
+}

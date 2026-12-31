@@ -1,0 +1,35 @@
+schema_version = "1.4"
+
+[task]
+name = "rawsci-bench/w8-jarvis-dft"
+version = "2.1.0"
+description = "Formation energy from crystal structure"
+
+[metadata]
+view = "record"
+units = 40
+simulated_source = false
+source = "NIST JARVIS-DFT 3D formation energy"
+source_url = "https://pages.nist.gov/jarvis_leaderboard/AI/SinglePropertyPrediction/dft_3d_formation_energy_peratom/"
+data_url = "https://ndownloader.figshare.com/files/29204826"
+data_license = "CC BY 4.0 for the JARVIS-DFT structure file, Figshare 6815699 v9."
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+adaptation = "RawSci-Bench R2 Harbor prompts and sampled records"
+redistributable = "yes"
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 900
+
+[verifier.environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 4096

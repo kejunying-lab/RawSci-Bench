@@ -1,0 +1,30 @@
+schema_version = "1.4"
+
+[task]
+name = "rawsci-bench/w6-flusight"
+version = "2.1.0"
+description = "Probabilistic forecasts of weekly influenza admissions"
+
+[metadata]
+view = "record"
+units = 40
+simulated_source = false
+source = "CDC FluSight 2025\u20132026 hospital admissions evaluation"
+source_url = "https://www.cdc.gov/flu-forecasting/evaluation/2025-2026-report.html"
+data_url = "https://github.com/cdcepi/FluSight-forecast-hub/tree/v1.2.0"
+data_license = "NHSN observations: \"Public Domain U.S. Government\". Hub code: \"MIT License\". Google_SAI-FluEns and FluSight-baseline predictions: \"CC-BY-4.0\"."
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+adaptation = "RawSci-Bench R2 Harbor prompts and sampled records"
+redistributable = "yes"
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 900

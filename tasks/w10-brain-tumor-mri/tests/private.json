@@ -1,0 +1,187 @@
+{
+  "baseline": 0.4654,
+  "best": 1.0,
+  "card": {
+    "id": "w10-brain-tumor-mri",
+    "metric": {
+      "direction": "higher",
+      "id": "accuracy"
+    },
+    "target": {
+      "column": "label",
+      "labels": {
+        "glioma": "glioma",
+        "meningioma": "meningioma",
+        "pituitary tumor": "pituitary tumor"
+      },
+      "type": "label"
+    },
+    "version": "1"
+  },
+  "ids": {
+    "0312385807d486b9ebef": "u017",
+    "16ff33106168e8b14fd4": "u025",
+    "1825421221cfca18b4ad": "u004",
+    "18b39728685113f0777d": "u005",
+    "1fb6bd428d5680092f8d": "u023",
+    "30dc65f6c42d4a405a4a": "u006",
+    "35372acee42bf3468b49": "u020",
+    "36b00f25beb3d69002ba": "u002",
+    "4124e3a56a5cf40966d8": "u021",
+    "6f2df67d6339cbb2415a": "u019",
+    "70f5080e1ef0b1cf20d5": "u036",
+    "71ad5dbf008ed7d4686c": "u024",
+    "8caaca5bdb0dcf854f87": "u011",
+    "8fbead13d670bfee1fc1": "u038",
+    "90e72db19157c463ab02": "u012",
+    "991407c9fa32667cd00e": "u029",
+    "a3843163d9b4073cd848": "u009",
+    "a3f2f9361361d5354d0a": "u037",
+    "a543c97b079657ad8ec9": "u022",
+    "ab774dc8de1535e7e472": "u010",
+    "adbea1d49c056adf9d6a": "u016",
+    "b723925fc8dfec1c1a89": "u008",
+    "bd381fef0fe990e3588c": "u001",
+    "be93098843d13a7661cf": "u034",
+    "c0b0b3e6a4463f9236a8": "u007",
+    "c2841d29616b426cf796": "u003",
+    "c324a4f539314807be6e": "u013",
+    "c767b2e97508211809f9": "u039",
+    "d5a17f3b655b821189fc": "u035",
+    "db6b1182783c8cd83e88": "u040",
+    "dd4def009ae70c3565fb": "u014",
+    "e1c3e174745b655f7998": "u030",
+    "e8fc806bd3f15e482466": "u031",
+    "ecf44e28eebc2286fd76": "u032",
+    "f0adf4f93b0e464ea57e": "u027",
+    "f28b39a97c4262b32d03": "u026",
+    "f509e89dfb2e82839387": "u033",
+    "f55abb8243f7b54a4b33": "u018",
+    "f5cff82155fe2d1f0746": "u015",
+    "f7a7a5d6c8afa3431d88": "u028"
+  },
+  "simulated_source": false,
+  "units": {
+    "u001": {
+      "target": "pituitary tumor"
+    },
+    "u002": {
+      "target": "glioma"
+    },
+    "u003": {
+      "target": "glioma"
+    },
+    "u004": {
+      "target": "glioma"
+    },
+    "u005": {
+      "target": "glioma"
+    },
+    "u006": {
+      "target": "meningioma"
+    },
+    "u007": {
+      "target": "glioma"
+    },
+    "u008": {
+      "target": "pituitary tumor"
+    },
+    "u009": {
+      "target": "glioma"
+    },
+    "u010": {
+      "target": "glioma"
+    },
+    "u011": {
+      "target": "glioma"
+    },
+    "u012": {
+      "target": "glioma"
+    },
+    "u013": {
+      "target": "pituitary tumor"
+    },
+    "u014": {
+      "target": "meningioma"
+    },
+    "u015": {
+      "target": "pituitary tumor"
+    },
+    "u016": {
+      "target": "pituitary tumor"
+    },
+    "u017": {
+      "target": "pituitary tumor"
+    },
+    "u018": {
+      "target": "glioma"
+    },
+    "u019": {
+      "target": "glioma"
+    },
+    "u020": {
+      "target": "meningioma"
+    },
+    "u021": {
+      "target": "pituitary tumor"
+    },
+    "u022": {
+      "target": "glioma"
+    },
+    "u023": {
+      "target": "pituitary tumor"
+    },
+    "u024": {
+      "target": "glioma"
+    },
+    "u025": {
+      "target": "pituitary tumor"
+    },
+    "u026": {
+      "target": "meningioma"
+    },
+    "u027": {
+      "target": "pituitary tumor"
+    },
+    "u028": {
+      "target": "pituitary tumor"
+    },
+    "u029": {
+      "target": "glioma"
+    },
+    "u030": {
+      "target": "pituitary tumor"
+    },
+    "u031": {
+      "target": "glioma"
+    },
+    "u032": {
+      "target": "glioma"
+    },
+    "u033": {
+      "target": "glioma"
+    },
+    "u034": {
+      "target": "pituitary tumor"
+    },
+    "u035": {
+      "target": "meningioma"
+    },
+    "u036": {
+      "target": "meningioma"
+    },
+    "u037": {
+      "target": "meningioma"
+    },
+    "u038": {
+      "target": "meningioma"
+    },
+    "u039": {
+      "target": "glioma"
+    },
+    "u040": {
+      "target": "pituitary tumor"
+    }
+  },
+  "view": "record"
+}

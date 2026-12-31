@@ -1,0 +1,35 @@
+schema_version = "1.4"
+
+[task]
+name = "rawsci-bench/w3-pathmnist"
+version = "2.1.0"
+description = "PathMNIST tissue classification"
+
+[metadata]
+view = "record"
+units = 40
+simulated_source = false
+source = "MedMNIST v2 PathMNIST"
+source_url = "https://arxiv.org/html/2110.14795"
+data_url = "https://zenodo.org/records/10519652/files/pathmnist.npz?download=1"
+data_license = "CC BY 4.0"
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+adaptation = "RawSci-Bench R2 Harbor prompts and sampled records"
+redistributable = "yes"
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 900
+
+[verifier.environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 4096

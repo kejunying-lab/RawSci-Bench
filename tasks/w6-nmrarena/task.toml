@@ -1,0 +1,35 @@
+schema_version = "1.4"
+
+[task]
+name = "rawsci-bench/w6-nmrarena"
+version = "2.1.0"
+description = "Structure elucidation from paired NMR spectra"
+
+[metadata]
+view = "record"
+units = 40
+simulated_source = false
+source = "NMRArena"
+source_url = "https://github.com/odanchem/NMRArena"
+data_url = "https://raw.githubusercontent.com/odanchem/NMRArena/a7d0327f3b4e0445cf8d5ec91288a8472b9f7cf3/dataset/dataset_selected_clean_105.json"
+data_license = "\u201cMIT License\u201d and \u201cCopyright (c) 2026 OdanChem\u201d in the dataset repository."
+license_url = "https://raw.githubusercontent.com/odanchem/NMRArena/a7d0327f3b4e0445cf8d5ec91288a8472b9f7cf3/dataset/dataset_selected_clean_105.json"
+adaptation = "RawSci-Bench R2 Harbor prompts and sampled records"
+redistributable = "yes"
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 900
+
+[verifier.environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 4096

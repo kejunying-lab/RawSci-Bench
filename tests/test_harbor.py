@@ -40,15 +40,16 @@ class HarborTasks(unittest.TestCase):
         rows = list(csv.DictReader(cli("harbor_tasks.py", "list").stdout.splitlines(), delimiter="\t"))
         self.assertEqual(len(rows), 61)
         ready = [r for r in rows if r["status"] == "ready"]
-        self.assertEqual(len(ready), 19)
+        self.assertEqual(len(ready), 20)
         self.assertTrue(all(r["redistributable"] == "yes" for r in ready))
         with tempfile.TemporaryDirectory() as tmp:
             out = Path(tmp) / "registry"
             cli("harbor_tasks.py", "build", "--out", out)
-            self.assertEqual(digest(out), digest(TASKS))
+            self.assertEqual({t.name for t in out.iterdir()}, {r["benchmark"] for r in ready})
             for row in ready:
                 task = out / row["benchmark"]
                 with self.subTest(task=task.name):
+                    self.assertEqual(digest(task), digest(TASKS / task.name))
                     self.assertEqual(set(digest(task / "environment")),
                                      {Path("Dockerfile"), Path("inputs/records.jsonl")})
                     lines = (task / "environment/inputs/records.jsonl").read_text().splitlines()
@@ -74,7 +75,12 @@ class HarborTasks(unittest.TestCase):
 
         manifest = DatasetManifest.from_toml_file(ROOT / "hub/dataset.toml")
         self.assertEqual(manifest.dataset.name, "rawsci-bench/rawsci-bench")
-        self.assertEqual(len(manifest.tasks), 19)
+        self.assertEqual(manifest.dataset.version, "2.1.0")
+        self.assertEqual(len(manifest.tasks), 50)
+        original = DatasetManifest.from_toml_file(ROOT / "hub/2.0.0/dataset.toml")
+        self.assertEqual(len(original.tasks), 19)
+        self.assertLessEqual({(t.name, t.digest) for t in original.tasks},
+                             {(t.name, t.digest) for t in manifest.tasks})
         self.assertEqual({ref.short_name for ref in manifest.tasks},
                          {path.parent.name for path in TASKS.glob("*/task.toml")})
         for ref in manifest.tasks:
@@ -89,6 +95,71 @@ class HarborTasks(unittest.TestCase):
                         copy = task / "tests" / filename
                         self.assertIn(copy, files)
                         self.assertEqual(original.read_bytes(), copy.read_bytes())
+
+    def test_public_set(self):
+        rows = list(csv.DictReader(cli("harbor_tasks.py", "list").stdout.splitlines(), delimiter="\t"))
+        public = {r["benchmark"] for r in rows if r["redistributable"] == "yes"}
+        with (ROOT / "benchmarks/REBUILD.tsv").open() as src:
+            recipes = list(csv.DictReader(src, delimiter="\t"))
+        self.assertEqual(len(public), 50)
+        self.assertEqual({r["benchmark"] for r in recipes}, {r["benchmark"] for r in rows} - public)
+        self.assertEqual(sum(len(json.loads(r["inputs"])) for r in recipes), 119)
+        self.assertEqual(public, {d.name for d in TASKS.iterdir() if d.is_dir()})
+        counts = {"w6-moleculeace-ar": 32, "w3-stargazer-easy": 20}
+        images = 0
+        for name in sorted(public):
+            with self.subTest(task=name):
+                task = TASKS / name
+                inputs = task / "environment/inputs"
+                records = [json.loads(line) for line in (inputs / "records.jsonl").read_text().splitlines()]
+                answers = [json.loads(line) for line in (task / "solution/answers.jsonl").read_text().splitlines()]
+                keys = json.loads((task / "tests/private.json").read_text())
+                self.assertEqual(keys["simulated_source"], name == "w3-stargazer-easy")
+                self.assertEqual(len(records), counts.get(name, 40))
+                self.assertEqual(len(answers), len(records))
+                self.assertEqual(len(keys["ids"]), len(records))
+                self.assertEqual({r["unit"] for r in records}, set(keys["ids"]))
+                self.assertEqual({r["unit"] for r in answers}, set(keys["ids"]))
+                attachments = {p for r in records for p in r["attachments"]}
+                if attachments:
+                    images += 1
+                    self.assertIn("Pillow==", (task / "environment/Dockerfile").read_text())
+                for r in records:
+                    self.assertRegex(r["unit"], "^[a-f0-9]{20}$")
+                    self.assertNotRegex(r["prompt"], r"^Unit u\d+:")
+                self.assertEqual({p.name for p in inputs.iterdir()},
+                                 {"records.jsonl"} | {Path(a).name for a in attachments})
+                for a in attachments:
+                    self.assertEqual(Path(a).parent, Path("/app/inputs"))
+                    self.assertEqual(hashlib.sha256((inputs / Path(a).name).read_bytes()).hexdigest(),
+                                     Path(a).stem)
+        self.assertEqual(images, 8)
+
+    def test_public_build_requires_all_inputs(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp) / "tasks"
+            run = cli("harbor_tasks.py", "build", "--public", "--out", out, check=False)
+            self.assertNotEqual(run.returncode, 0)
+            self.assertIn("needs archive", run.stderr)
+            self.assertFalse(out.exists())
+            run = cli("harbor_tasks.py", "build", "--public", "--task", "w6-tape", "--out", out, check=False)
+            self.assertNotEqual(run.returncode, 0)
+            self.assertFalse(out.exists())
+            self.assertIn("RAWSCI_DATA", cli("rebuild_local.py", "--task", "w6-tape", check=False).stderr)
+
+    def test_flusight_baseline(self):
+        task = TASKS / "w6-flusight"
+        spec = json.loads((task / "tests/private.json").read_text())
+        rows = []
+        for token, uid in spec["ids"].items():
+            quantiles = spec["units"][uid]["meta"]["baseline_quantiles"]
+            rows.append(json.dumps({"unit": token, "answer": f"ANSWER:\n{quantiles}\nEND"}))
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "answers.jsonl"
+            path.write_text("\n".join(rows))
+            result = grade(task, path)
+            self.assertEqual(result["score"], 1)
+            self.assertEqual(result["reward"], 0)
 
     def test_invalid_and_partial_submissions(self):
         task = TASKS / MOUSE

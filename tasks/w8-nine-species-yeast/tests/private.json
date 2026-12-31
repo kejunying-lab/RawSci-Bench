@@ -1,0 +1,234 @@
+{
+  "baseline": 0.0,
+  "best": 1.0,
+  "card": {
+    "id": "w8-nine-species-yeast",
+    "metric": {
+      "best": 1.0,
+      "direction": "higher",
+      "id": "native",
+      "missing": 0.0,
+      "name": "Peptide recall at full coverage",
+      "scorer": {
+        "aggregation": "mean",
+        "argv": [
+          ".venv/bin/python",
+          "-B",
+          "scorer.py"
+        ]
+      }
+    },
+    "target": {
+      "column": "peptide",
+      "normalize": "none",
+      "type": "text_exact"
+    },
+    "version": "1"
+  },
+  "ids": {
+    "00b7e3e57d658f1c3199": "u027",
+    "02dfe8f0c5c0979bb89d": "u028",
+    "03ffcf6f17da0db2fe89": "u036",
+    "0a8cc89acd5918281f9a": "u007",
+    "17800cd98024d0d96f06": "u001",
+    "1a11199e784583ff9f80": "u038",
+    "1a94b6a6118054cfde3a": "u034",
+    "1ec9b9fa794cd959e738": "u040",
+    "1ed58f4f6a69fe44f4c3": "u026",
+    "1fcaf260d3e34173366c": "u008",
+    "33c9645574d982d5d05f": "u018",
+    "37c68c445d7c3a29c6b7": "u010",
+    "4199e6df702d55172aa1": "u021",
+    "539a89b9e5dc391a4168": "u023",
+    "5983aac4d04c13dfbdef": "u002",
+    "6802c4e9e04717208b12": "u014",
+    "7237ad152a343c21e468": "u020",
+    "76bfa571b717d54c5e1e": "u031",
+    "831fdf2292b421c4c74a": "u029",
+    "83b102f6aa1d871f5ad9": "u030",
+    "9246efb6d44328a06cfe": "u006",
+    "94b4e5d930b8dad4f03d": "u035",
+    "97c6f8c3f818563f5219": "u033",
+    "981438c8904e6162ca9b": "u009",
+    "9a3cf48381a95c2e0243": "u015",
+    "9d724d40defd6a12757d": "u039",
+    "9d8c121a159d8cf3800d": "u024",
+    "b1e0d2d79110c01eb50d": "u017",
+    "b202037a1886a06b2bf6": "u016",
+    "b788c846f1524405e721": "u025",
+    "bd5f58b2bed538458406": "u005",
+    "bd886f41e61594f71066": "u032",
+    "c091114b4bbc2f2c3872": "u012",
+    "c7697dfd18eb99a5d128": "u003",
+    "ca5eb9bd0819b1ea997f": "u013",
+    "d0ce159d6d0696817776": "u004",
+    "d2729caa28e2cfc43cb7": "u037",
+    "da591defabb98c01929c": "u011",
+    "e1240da511f3c2180060": "u019",
+    "e89f8117063aa6fe3aac": "u022"
+  },
+  "simulated_source": false,
+  "units": {
+    "u001": {
+      "meta": {},
+      "target": "IGEEVHENSQNQIISK"
+    },
+    "u002": {
+      "meta": {},
+      "target": "KVDDEIIVAR"
+    },
+    "u003": {
+      "meta": {},
+      "target": "MDDPTVNWSK"
+    },
+    "u004": {
+      "meta": {},
+      "target": "ISFEIGKADK"
+    },
+    "u005": {
+      "meta": {},
+      "target": "VKQPVVEIDGDEMTR"
+    },
+    "u006": {
+      "meta": {},
+      "target": "YNWIC(+57.02)DPVHK"
+    },
+    "u007": {
+      "meta": {},
+      "target": "AQIPAGSNGIMIDYSHGNSNKDFR"
+    },
+    "u008": {
+      "meta": {},
+      "target": "SASKETAPVIDTIAAGYGK"
+    },
+    "u009": {
+      "meta": {},
+      "target": "VPQFSFPR"
+    },
+    "u010": {
+      "meta": {},
+      "target": "AYPTQDIVFNIQR"
+    },
+    "u011": {
+      "meta": {},
+      "target": "GQC(+57.02)IATIIGHNDWVSQVR"
+    },
+    "u012": {
+      "meta": {},
+      "target": "SIGGEVFIDFTK"
+    },
+    "u013": {
+      "meta": {},
+      "target": "SVMNDVDVSSQISREEIEEIVKPIIER"
+    },
+    "u014": {
+      "meta": {},
+      "target": "TIQTQFYTQPTTIPAIIHIIQNGSDDSIK"
+    },
+    "u015": {
+      "meta": {},
+      "target": "APSTFENR"
+    },
+    "u016": {
+      "meta": {},
+      "target": "TIGIGQNDNSIER"
+    },
+    "u017": {
+      "meta": {},
+      "target": "IIVQISK"
+    },
+    "u018": {
+      "meta": {},
+      "target": "TIQFVIQEK"
+    },
+    "u019": {
+      "meta": {},
+      "target": "IDKSQVDEIVIVGGSTR"
+    },
+    "u020": {
+      "meta": {},
+      "target": "IISDFFDGKQIEK"
+    },
+    "u021": {
+      "meta": {},
+      "target": "TIDTFIKIDGNPDEIIK"
+    },
+    "u022": {
+      "meta": {},
+      "target": "VVITAPSSTAPM(+15.99)FVMGVNEEKYTSDIK"
+    },
+    "u023": {
+      "meta": {},
+      "target": "INVINGGSHAGGAIAIQEFMIAPTGAK"
+    },
+    "u024": {
+      "meta": {},
+      "target": "NWGAETDEISMIMEHFSQQ"
+    },
+    "u025": {
+      "meta": {},
+      "target": "AEKGKDNAEGQGESIADQAR"
+    },
+    "u026": {
+      "meta": {},
+      "target": "ITYKNQ(+.98)GDYNPQTGR"
+    },
+    "u027": {
+      "meta": {},
+      "target": "FVQC(+57.02)PEGEIQKR"
+    },
+    "u028": {
+      "meta": {},
+      "target": "NVSGQDVAAAIEANAK"
+    },
+    "u029": {
+      "meta": {},
+      "target": "EAADVIINVPR"
+    },
+    "u030": {
+      "meta": {},
+      "target": "SNPYVQNIC(+57.02)VYADENK"
+    },
+    "u031": {
+      "meta": {},
+      "target": "TSSGNEMPPQDAEGWFYKR"
+    },
+    "u032": {
+      "meta": {},
+      "target": "GVPFNGPNPQQMNPMGGM(+15.99)PK"
+    },
+    "u033": {
+      "meta": {},
+      "target": "VIITGAPAAFSPTC(+57.02)TVS"
+    },
+    "u034": {
+      "meta": {},
+      "target": "VPTVDVSVVDITVK"
+    },
+    "u035": {
+      "meta": {},
+      "target": "RGAPAIC(+57.02)IITAAAR"
+    },
+    "u036": {
+      "meta": {},
+      "target": "AVGIDIGTTYSC(+57.02)VAHFSNDRVDIIANDQGNR"
+    },
+    "u037": {
+      "meta": {},
+      "target": "SNYNFEKPFIW"
+    },
+    "u038": {
+      "meta": {},
+      "target": "EIQSIIGKDVTFINDC(+57.02)VGPEVEAAVK"
+    },
+    "u039": {
+      "meta": {},
+      "target": "VAAQDFINAYASFIQR"
+    },
+    "u040": {
+      "meta": {},
+      "target": "SIGFEIAVGDGVYWSGR"
+    }
+  },
+  "view": "record"
+}

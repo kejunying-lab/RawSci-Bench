@@ -1,0 +1,237 @@
+{
+  "baseline": 0.5,
+  "best": 1.0,
+  "card": {
+    "id": "w6-ptb-xl",
+    "metric": {
+      "best": 1.0,
+      "direction": "higher",
+      "id": "native",
+      "missing": 0.0,
+      "name": "Macro AUROC",
+      "scorer": {
+        "aggregation": "pooled",
+        "argv": [
+          ".venv/bin/python",
+          "-B",
+          "scorer.py"
+        ],
+        "bootstrap": 0
+      }
+    },
+    "target": {
+      "column": "target",
+      "format": "json",
+      "instructions": "Return a JSON array of five numbers from 0 to 1, one confidence for each category in this order: normal ECG, myocardial infarction, ST/T-wave changes, conduction disturbance, hypertrophy. More than one category may be present. Scores are independent.",
+      "max_chars": 500,
+      "type": "structured"
+    },
+    "version": "1"
+  },
+  "ids": {
+    "0a756bd35e61f03323ad": "u030",
+    "0bd4106b09ca0000656d": "u003",
+    "0c2ea686e35bf449be89": "u019",
+    "0ddbba1153f972f49067": "u006",
+    "0f54829177af522a362e": "u010",
+    "1803b2bee53433250b15": "u040",
+    "1c31fb4bde89766967d2": "u021",
+    "229c4bb72386e236efba": "u033",
+    "2d4196d79dc8055d611a": "u035",
+    "3b0a6e5013e048b20a8b": "u023",
+    "3b0e5bd5478dee0839c1": "u007",
+    "40f406b904c2147edd21": "u016",
+    "432d4e014480971d7fef": "u029",
+    "43ab5b44a7691c9908b2": "u031",
+    "4ecb415e5e233d84fd2e": "u011",
+    "5b94118624380e6b32b0": "u027",
+    "5bb0cb3fd45480df0813": "u038",
+    "6bcb0e6cba4e32401f95": "u002",
+    "7a5e60ff234bb81ace00": "u025",
+    "7ea1a17085041362286d": "u017",
+    "8df6b0ec929c809ef851": "u036",
+    "998d32cdbb81b81ede3a": "u008",
+    "9bd7bcdb73241f31394a": "u022",
+    "9f9e1a0c6bf03aaad297": "u026",
+    "a211885f124b60738285": "u009",
+    "a3297e2c3d7cebc335bd": "u004",
+    "ab604b0be90ed374b7c8": "u012",
+    "ca343be13b9f48d5636d": "u014",
+    "cdf8bf7f9d7ef852a67e": "u001",
+    "d2f3309944b8f82de8fb": "u028",
+    "d8f2c2c57937317a1011": "u018",
+    "dc5a19cf01624498559b": "u024",
+    "e1f70f1528d55f666fef": "u013",
+    "e260bd177df0b8ddeb7e": "u037",
+    "e6ac7398ce485a0c2071": "u034",
+    "ed6f32d265e377450118": "u005",
+    "efcfedee67a08f8e3faf": "u032",
+    "f526be2a728742be9622": "u020",
+    "f8327b04eed4e6b4ae92": "u015",
+    "fdd279cd0c546f6d3e08": "u039"
+  },
+  "simulated_source": false,
+  "units": {
+    "u001": {
+      "meta": {},
+      "target": "[1, 0, 0, 0, 0]"
+    },
+    "u002": {
+      "meta": {},
+      "target": "[1, 0, 0, 0, 0]"
+    },
+    "u003": {
+      "meta": {},
+      "target": "[1, 0, 0, 0, 0]"
+    },
+    "u004": {
+      "meta": {},
+      "target": "[1, 0, 0, 0, 0]"
+    },
+    "u005": {
+      "meta": {},
+      "target": "[1, 0, 0, 0, 0]"
+    },
+    "u006": {
+      "meta": {},
+      "target": "[0, 1, 0, 1, 0]"
+    },
+    "u007": {
+      "meta": {},
+      "target": "[0, 1, 0, 0, 0]"
+    },
+    "u008": {
+      "meta": {},
+      "target": "[0, 1, 1, 0, 0]"
+    },
+    "u009": {
+      "meta": {},
+      "target": "[1, 0, 0, 0, 0]"
+    },
+    "u010": {
+      "meta": {},
+      "target": "[1, 0, 0, 0, 0]"
+    },
+    "u011": {
+      "meta": {},
+      "target": "[0, 0, 0, 0, 1]"
+    },
+    "u012": {
+      "meta": {},
+      "target": "[1, 0, 0, 0, 0]"
+    },
+    "u013": {
+      "meta": {},
+      "target": "[1, 0, 0, 0, 0]"
+    },
+    "u014": {
+      "meta": {},
+      "target": "[0, 1, 1, 0, 1]"
+    },
+    "u015": {
+      "meta": {},
+      "target": "[0, 0, 1, 0, 0]"
+    },
+    "u016": {
+      "meta": {},
+      "target": "[0, 1, 0, 0, 0]"
+    },
+    "u017": {
+      "meta": {},
+      "target": "[1, 0, 0, 0, 0]"
+    },
+    "u018": {
+      "meta": {},
+      "target": "[1, 0, 0, 0, 0]"
+    },
+    "u019": {
+      "meta": {},
+      "target": "[0, 0, 0, 1, 1]"
+    },
+    "u020": {
+      "meta": {},
+      "target": "[0, 0, 1, 0, 0]"
+    },
+    "u021": {
+      "meta": {},
+      "target": "[0, 1, 0, 0, 0]"
+    },
+    "u022": {
+      "meta": {},
+      "target": "[0, 0, 1, 1, 0]"
+    },
+    "u023": {
+      "meta": {},
+      "target": "[0, 0, 1, 0, 0]"
+    },
+    "u024": {
+      "meta": {},
+      "target": "[1, 0, 0, 0, 0]"
+    },
+    "u025": {
+      "meta": {},
+      "target": "[1, 0, 0, 0, 0]"
+    },
+    "u026": {
+      "meta": {},
+      "target": "[1, 0, 0, 1, 0]"
+    },
+    "u027": {
+      "meta": {},
+      "target": "[0, 1, 0, 1, 0]"
+    },
+    "u028": {
+      "meta": {},
+      "target": "[1, 0, 0, 0, 0]"
+    },
+    "u029": {
+      "meta": {},
+      "target": "[0, 0, 0, 1, 0]"
+    },
+    "u030": {
+      "meta": {},
+      "target": "[1, 0, 0, 0, 0]"
+    },
+    "u031": {
+      "meta": {},
+      "target": "[0, 1, 0, 1, 0]"
+    },
+    "u032": {
+      "meta": {},
+      "target": "[0, 0, 0, 1, 0]"
+    },
+    "u033": {
+      "meta": {},
+      "target": "[0, 1, 0, 0, 0]"
+    },
+    "u034": {
+      "meta": {},
+      "target": "[0, 0, 1, 0, 1]"
+    },
+    "u035": {
+      "meta": {},
+      "target": "[1, 0, 0, 0, 0]"
+    },
+    "u036": {
+      "meta": {},
+      "target": "[1, 0, 0, 0, 0]"
+    },
+    "u037": {
+      "meta": {},
+      "target": "[0, 0, 1, 0, 0]"
+    },
+    "u038": {
+      "meta": {},
+      "target": "[0, 0, 0, 1, 0]"
+    },
+    "u039": {
+      "meta": {},
+      "target": "[0, 0, 1, 0, 0]"
+    },
+    "u040": {
+      "meta": {},
+      "target": "[0, 1, 0, 0, 0]"
+    }
+  },
+  "view": "record"
+}

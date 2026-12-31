@@ -1,0 +1,234 @@
+{
+  "baseline": 0.0,
+  "best": 1,
+  "card": {
+    "id": "w3-geo-bench-bigearthnet",
+    "metric": {
+      "best": 1,
+      "direction": "higher",
+      "id": "native",
+      "missing": 0,
+      "name": "Global micro-averaged multilabel F1",
+      "scorer": {
+        "aggregation": "pooled",
+        "argv": [
+          ".venv/bin/python",
+          "scorer.py"
+        ]
+      }
+    },
+    "target": {
+      "column": "classes",
+      "format": "json",
+      "instructions": "Return a JSON array of the numbers of all classes that apply. Include each class at most once.\n1. Agro-forestry areas\n2. Airports\n3. Annual crops associated with permanent crops\n4. Bare rock\n5. Beaches, dunes, sands\n6. Broad-leaved forest\n7. Burnt areas\n8. Coastal lagoons\n9. Complex cultivation patterns\n10. Coniferous forest\n11. Construction sites\n12. Continuous urban fabric\n13. Discontinuous urban fabric\n14. Dump sites\n15. Estuaries\n16. Fruit trees and berry plantations\n17. Green urban areas\n18. Industrial or commercial units\n19. Inland marshes\n20. Intertidal flats\n21. Land principally occupied by agriculture, with significant areas of natural vegetation\n22. Mineral extraction sites\n23. Mixed forest\n24. Moors and heathland\n25. Natural grassland\n26. Non-irrigated arable land\n27. Olive groves\n28. Pastures\n29. Peatbogs\n30. Permanently irrigated land\n31. Port areas\n32. Rice fields\n33. Road and rail networks and associated land\n34. Salines\n35. Salt marshes\n36. Sclerophyllous vegetation\n37. Sea and ocean\n38. Sparsely vegetated areas\n39. Sport and leisure facilities\n40. Transitional woodland/shrub\n41. Vineyards\n42. Water bodies\n43. Water courses",
+      "type": "structured"
+    },
+    "version": "1"
+  },
+  "ids": {
+    "0ae04743c05fd42bfc7f": "u012",
+    "0d8042668c9728432a58": "u015",
+    "0da9ffedd8e4d80e60cb": "u029",
+    "112e495a0bb386085abc": "u018",
+    "19e52d1714361e5602b5": "u013",
+    "21034a5f5db360db4bee": "u031",
+    "283c84428f5573403a9d": "u037",
+    "2e20cf0d0b954fcd1b06": "u020",
+    "37a35f55d7b6f1bd2dda": "u009",
+    "42b44c62c207981545d1": "u032",
+    "48d3201a6b95d72c75f1": "u005",
+    "497d30b6ce289411179f": "u040",
+    "4eddea41a541d2982315": "u025",
+    "5718865d0219bab31b68": "u024",
+    "603df270ee2e25628894": "u001",
+    "61f2b8e65b0f9b50d3ec": "u002",
+    "66d485bbf4e38d341f81": "u008",
+    "698379965aaa8bf429a7": "u021",
+    "77196337ebb75eee8c50": "u036",
+    "787711fffdaca6058210": "u038",
+    "78d9950261dea7828449": "u028",
+    "852ab1fa9a5a1feda8b2": "u004",
+    "8650183f56c1ab278694": "u026",
+    "91009c1996d6d3986cc5": "u016",
+    "9532683f55d287d9543e": "u022",
+    "9e8eef3ffe35595e7b31": "u019",
+    "a01c44dfbeaaa4a5f8d5": "u003",
+    "a22879b286d2e667c2ac": "u034",
+    "a6f23da554ace9d21eb2": "u030",
+    "a830fbe876ddbf400ce3": "u011",
+    "b6934b285b3548edb017": "u014",
+    "c005361a23e8a721ba2c": "u017",
+    "cad93df4f8a03413ef7a": "u027",
+    "d543b0e91e164b5e2ec8": "u006",
+    "dcab9ed5ced8f6eb15a0": "u035",
+    "e08e7500ce1b98f93c1f": "u010",
+    "e985579facf6712f2f4e": "u007",
+    "f1c400941f0ddeccf671": "u039",
+    "f6aa9ff9bd191c6b4995": "u033",
+    "f7d61b397f230fde5e91": "u023"
+  },
+  "simulated_source": false,
+  "units": {
+    "u001": {
+      "meta": {},
+      "target": "[26, 28]"
+    },
+    "u002": {
+      "meta": {},
+      "target": "[5, 24, 26, 37]"
+    },
+    "u003": {
+      "meta": {},
+      "target": "[8]"
+    },
+    "u004": {
+      "meta": {},
+      "target": "[2, 9, 11, 26, 28]"
+    },
+    "u005": {
+      "meta": {},
+      "target": "[10, 22, 23, 26]"
+    },
+    "u006": {
+      "meta": {},
+      "target": "[31, 37]"
+    },
+    "u007": {
+      "meta": {},
+      "target": "[10, 23, 40, 42]"
+    },
+    "u008": {
+      "meta": {},
+      "target": "[10, 23, 42]"
+    },
+    "u009": {
+      "meta": {},
+      "target": "[26]"
+    },
+    "u010": {
+      "meta": {},
+      "target": "[13, 14, 18, 24]"
+    },
+    "u011": {
+      "meta": {},
+      "target": "[4, 23, 37]"
+    },
+    "u012": {
+      "meta": {},
+      "target": "[37]"
+    },
+    "u013": {
+      "meta": {},
+      "target": "[4, 37]"
+    },
+    "u014": {
+      "meta": {},
+      "target": "[4, 6, 37]"
+    },
+    "u015": {
+      "meta": {},
+      "target": "[6, 25, 40]"
+    },
+    "u016": {
+      "meta": {},
+      "target": "[6, 9, 21]"
+    },
+    "u017": {
+      "meta": {},
+      "target": "[20, 37]"
+    },
+    "u018": {
+      "meta": {},
+      "target": "[13, 18, 26]"
+    },
+    "u019": {
+      "meta": {},
+      "target": "[6, 9, 21, 40]"
+    },
+    "u020": {
+      "meta": {},
+      "target": "[9, 13, 21, 26]"
+    },
+    "u021": {
+      "meta": {},
+      "target": "[29, 38]"
+    },
+    "u022": {
+      "meta": {},
+      "target": "[12]"
+    },
+    "u023": {
+      "meta": {},
+      "target": "[10, 40]"
+    },
+    "u024": {
+      "meta": {},
+      "target": "[10, 29, 40]"
+    },
+    "u025": {
+      "meta": {},
+      "target": "[10, 23]"
+    },
+    "u026": {
+      "meta": {},
+      "target": "[10, 23, 29, 40]"
+    },
+    "u027": {
+      "meta": {},
+      "target": "[10, 23, 26]"
+    },
+    "u028": {
+      "meta": {},
+      "target": "[6, 21, 40]"
+    },
+    "u029": {
+      "meta": {},
+      "target": "[5, 15, 34, 35]"
+    },
+    "u030": {
+      "meta": {},
+      "target": "[15]"
+    },
+    "u031": {
+      "meta": {},
+      "target": "[3, 12, 13, 18, 26, 31, 35]"
+    },
+    "u032": {
+      "meta": {},
+      "target": "[1, 26, 40]"
+    },
+    "u033": {
+      "meta": {},
+      "target": "[6, 21, 36, 40]"
+    },
+    "u034": {
+      "meta": {},
+      "target": "[9, 16]"
+    },
+    "u035": {
+      "meta": {},
+      "target": "[2, 8, 34, 35]"
+    },
+    "u036": {
+      "meta": {},
+      "target": "[8, 12, 18, 34, 35]"
+    },
+    "u037": {
+      "meta": {},
+      "target": "[10, 23, 40]"
+    },
+    "u038": {
+      "meta": {},
+      "target": "[10, 29]"
+    },
+    "u039": {
+      "meta": {},
+      "target": "[10, 23, 26, 40]"
+    },
+    "u040": {
+      "meta": {},
+      "target": "[3, 7, 21, 23, 27, 36, 40]"
+    }
+  },
+  "view": "record"
+}

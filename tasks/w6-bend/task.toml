@@ -1,0 +1,35 @@
+schema_version = "1.4"
+
+[task]
+name = "rawsci-bench/w6-bend"
+version = "2.1.0"
+description = "Human gene finding"
+
+[metadata]
+view = "record"
+units = 40
+simulated_source = false
+source = "BEND gene finding from GENCODE release 44"
+source_url = "https://arxiv.org/html/2311.12570v2"
+data_url = "https://sid.erda.dk/share_redirect/aNQa0Oz2lY/data/gene_finding/gene_finding.bed"
+data_license = "This work is licensed under the Creative Commons Attribution 4.0 International License."
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+adaptation = "RawSci-Bench R2 Harbor prompts and sampled records"
+redistributable = "yes"
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 900
+
+[verifier.environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 4096

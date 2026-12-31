@@ -1,0 +1,233 @@
+{
+  "baseline": 0.5,
+  "best": 1.0,
+  "card": {
+    "id": "w3-bh-hte-ood",
+    "metric": {
+      "best": 1.0,
+      "direction": "higher",
+      "id": "native",
+      "missing": 0.0,
+      "name": "ROC AUC",
+      "scorer": {
+        "aggregation": "pooled",
+        "argv": [
+          ".venv/bin/python",
+          "-B",
+          "scorer.py"
+        ]
+      }
+    },
+    "target": {
+      "column": "success_key",
+      "type": "probability"
+    },
+    "version": "1"
+  },
+  "ids": {
+    "0165abfb8614c1c1b48d": "u034",
+    "0372db4e4d3805d8a86d": "u033",
+    "0bcf88d34b44640ae602": "u024",
+    "0c047668be9395c3d25d": "u040",
+    "1238eb42d6acc0c05f14": "u029",
+    "180a17d4956976e2d3e1": "u016",
+    "216bab154d4f14753e2b": "u008",
+    "234bcdcd3134966e5a07": "u028",
+    "28fb3adb581fb8c8c467": "u039",
+    "3501a0a9dc7f4c75e88a": "u017",
+    "368bfcb204adf71f5bb9": "u004",
+    "372c11300e445fb02b84": "u027",
+    "3902631839c41cddd032": "u006",
+    "4734bc4943621ab80dc7": "u031",
+    "4ef3b4f6c04076759ce8": "u036",
+    "4f76055b2664de0afd85": "u003",
+    "509336577ab1b9d2ad32": "u019",
+    "5551360e640b581d0edb": "u026",
+    "64a778a0708acdcec7e8": "u021",
+    "6506350c69819b26bf65": "u023",
+    "722a23f9f53295150cb6": "u022",
+    "772fff2b6af4b2be08ef": "u001",
+    "7bad5d66d28a9bc77541": "u025",
+    "7c39b86801ec784cccbe": "u035",
+    "95f871321c33bf481671": "u010",
+    "9d7093ffd0266efdbec2": "u032",
+    "a2c21a4fc3803fabd0d1": "u009",
+    "a4cd2b20f3372b1f5359": "u007",
+    "b0863f7676dec773d2b7": "u020",
+    "b56aa1a3b49e6705826c": "u013",
+    "b857fbcae86cee2478b5": "u014",
+    "c272dcf8260374497dc6": "u037",
+    "c99f224527cef2508e6f": "u018",
+    "cb90e1ee1855b883a60d": "u011",
+    "d922fbbe9218b09a9302": "u002",
+    "dc608cd7e052499a7736": "u015",
+    "e6bb37c84e71170e8359": "u012",
+    "f88b68df7e2e4aef4c99": "u030",
+    "f9f8f28382cf26310739": "u005",
+    "fa111dd46413860fcdbf": "u038"
+  },
+  "simulated_source": false,
+  "units": {
+    "u001": {
+      "meta": {},
+      "target": "1"
+    },
+    "u002": {
+      "meta": {},
+      "target": "1"
+    },
+    "u003": {
+      "meta": {},
+      "target": "1"
+    },
+    "u004": {
+      "meta": {},
+      "target": "0"
+    },
+    "u005": {
+      "meta": {},
+      "target": "1"
+    },
+    "u006": {
+      "meta": {},
+      "target": "1"
+    },
+    "u007": {
+      "meta": {},
+      "target": "0"
+    },
+    "u008": {
+      "meta": {},
+      "target": "0"
+    },
+    "u009": {
+      "meta": {},
+      "target": "0"
+    },
+    "u010": {
+      "meta": {},
+      "target": "0"
+    },
+    "u011": {
+      "meta": {},
+      "target": "0"
+    },
+    "u012": {
+      "meta": {},
+      "target": "0"
+    },
+    "u013": {
+      "meta": {},
+      "target": "0"
+    },
+    "u014": {
+      "meta": {},
+      "target": "0"
+    },
+    "u015": {
+      "meta": {},
+      "target": "0"
+    },
+    "u016": {
+      "meta": {},
+      "target": "0"
+    },
+    "u017": {
+      "meta": {},
+      "target": "0"
+    },
+    "u018": {
+      "meta": {},
+      "target": "0"
+    },
+    "u019": {
+      "meta": {},
+      "target": "1"
+    },
+    "u020": {
+      "meta": {},
+      "target": "1"
+    },
+    "u021": {
+      "meta": {},
+      "target": "0"
+    },
+    "u022": {
+      "meta": {},
+      "target": "0"
+    },
+    "u023": {
+      "meta": {},
+      "target": "0"
+    },
+    "u024": {
+      "meta": {},
+      "target": "1"
+    },
+    "u025": {
+      "meta": {},
+      "target": "0"
+    },
+    "u026": {
+      "meta": {},
+      "target": "1"
+    },
+    "u027": {
+      "meta": {},
+      "target": "0"
+    },
+    "u028": {
+      "meta": {},
+      "target": "0"
+    },
+    "u029": {
+      "meta": {},
+      "target": "1"
+    },
+    "u030": {
+      "meta": {},
+      "target": "0"
+    },
+    "u031": {
+      "meta": {},
+      "target": "1"
+    },
+    "u032": {
+      "meta": {},
+      "target": "1"
+    },
+    "u033": {
+      "meta": {},
+      "target": "1"
+    },
+    "u034": {
+      "meta": {},
+      "target": "1"
+    },
+    "u035": {
+      "meta": {},
+      "target": "1"
+    },
+    "u036": {
+      "meta": {},
+      "target": "1"
+    },
+    "u037": {
+      "meta": {},
+      "target": "0"
+    },
+    "u038": {
+      "meta": {},
+      "target": "0"
+    },
+    "u039": {
+      "meta": {},
+      "target": "0"
+    },
+    "u040": {
+      "meta": {},
+      "target": "0"
+    }
+  },
+  "view": "record"
+}

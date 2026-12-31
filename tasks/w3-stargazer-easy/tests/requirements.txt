@@ -1,0 +1,3 @@
+numpy==2.4.5
+rebound==4.6.0
+scipy==1.17.1

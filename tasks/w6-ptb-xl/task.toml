@@ -1,0 +1,35 @@
+schema_version = "1.4"
+
+[task]
+name = "rawsci-bench/w6-ptb-xl"
+version = "2.1.0"
+description = "ECG diagnostic superclass classification"
+
+[metadata]
+view = "record"
+units = 40
+simulated_source = false
+source = "Wagner et al. PTB-XL v1.0.3 on PhysioNet"
+source_url = "https://physionet.org/content/ptb-xl/1.0.3/"
+data_url = "https://physionet.org/files/ptb-xl/1.0.3/"
+data_license = "Creative Commons Attribution 4.0 International Public License (CC BY 4.0)"
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+adaptation = "RawSci-Bench R2 Harbor prompts and sampled records"
+redistributable = "yes"
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 900
+
+[verifier.environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 4096

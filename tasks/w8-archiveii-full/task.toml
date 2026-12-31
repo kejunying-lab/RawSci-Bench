@@ -1,0 +1,30 @@
+schema_version = "1.4"
+
+[task]
+name = "rawsci-bench/w8-archiveii-full"
+version = "2.1.0"
+description = "ArchiveII full RNA secondary structure"
+
+[metadata]
+view = "record"
+units = 40
+simulated_source = false
+source = "BPfold archiveII published test set"
+source_url = "https://doi.org/10.1038/s41467-025-60048-1"
+data_url = "https://github.com/heqin-zhu/BPfold/releases/download/v0.2/BPfold_data.tar.gz"
+data_license = "MXfold2 deposited data: CC BY 4.0, \u201cShare \u2014 copy and redistribute the material in any medium or format\u201d (https://zenodo.org/api/records/4430150; https://creativecommons.org/licenses/by/4.0/). BPfold scorer code: MIT (https://github.com/heqin-zhu/BPfold/blob/v0.2.4/LICENSE)."
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+adaptation = "RawSci-Bench R2 Harbor prompts and sampled records"
+redistributable = "yes"
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 900

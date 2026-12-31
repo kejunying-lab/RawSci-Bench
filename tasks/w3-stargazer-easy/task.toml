@@ -1,0 +1,35 @@
+schema_version = "1.4"
+
+[task]
+name = "rawsci-bench/w3-stargazer-easy"
+version = "2.1.0"
+description = "Stargazer Easy radial velocity inference"
+
+[metadata]
+view = "record"
+units = 20
+simulated_source = true
+source = "Stargazer"
+source_url = "https://arxiv.org/html/2604.15664"
+data_url = "https://huggingface.co/datasets/liuxinge/Stargazer/resolve/main/data/default/train.jsonl"
+data_license = "CC BY 4.0 data and MIT evaluator code"
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+adaptation = "RawSci-Bench R2 Harbor prompts and sampled records"
+redistributable = "yes"
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 900
+
+[verifier.environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 4096

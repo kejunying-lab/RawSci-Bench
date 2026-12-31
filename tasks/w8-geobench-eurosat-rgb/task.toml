@@ -1,0 +1,30 @@
+schema_version = "1.4"
+
+[task]
+name = "rawsci-bench/w8-geobench-eurosat-rgb"
+version = "2.1.0"
+description = "Land cover from Sentinel-2 RGB imagery"
+
+[metadata]
+view = "record"
+units = 40
+simulated_source = false
+source = "GEO-Bench v1.0 m-EuroSAT"
+source_url = "https://arxiv.org/html/2306.03831"
+data_url = "https://huggingface.co/datasets/recursix/geo-bench-1.0/resolve/4ca80cf53d04bf36cb7c16fb07e9d8caa1b800d5/classification_v1.0/m-eurosat.zip"
+data_license = "The images in this dataset are licensed under a CC-BY-4.0 license. The labels are licensed under a MIT license."
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+adaptation = "RawSci-Bench R2 Harbor prompts and sampled records"
+redistributable = "yes"
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 900

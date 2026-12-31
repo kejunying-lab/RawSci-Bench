@@ -20,6 +20,9 @@ ROOT = HERE.parent
 BENCHMARKS = ROOT / "benchmarks"
 BASE = "python:3.12-slim-bookworm@sha256:632b142d1919e68b62ff253ce73cec78dc0ea7ae7809f096f50e36311ac3d0b2"
 rb = ev.paper.tool()
+# The initial immutable packages are also members of the expanded dataset.
+ORIGINAL = set(re.findall(r'^name = "rawsci-bench/([^"]+)"$',
+                          (ROOT / "hub/2.0.0/dataset.toml").read_text(), re.MULTILINE)) - {"rawsci-bench"}
 
 
 def catalogue():
@@ -38,15 +41,19 @@ def folder_for(task):
 def scorer_files(task, card):
     if "scorer" not in card["metric"]:
         return []
-    extra = ev.paper.SCORER_INPUTS.get(task, ())
+    if task == "w6-flusight":
+        return ["scorer.py"]  # Use the complete-panel Python scorer only inside Harbor.
+    # These upstream metrics are supplied only by a private rebuild.
+    extra = {
+        "w6-tape": ("source/official-metric.py",),
+        "w8-isic2018-task3": ("source/isic_challenge_scoring/metrics.py",),
+    }.get(task, ev.paper.SCORER_INPUTS.get(task, ()))
     if task == "w6-rxnmapper-v2":
         extra = [r["path"] for r in card["source"]["files"] if r["path"].startswith("source/atommap_eval/")]
     return ["scorer.py", *extra]
 
 
 def availability(task, license_info):
-    if task == "w6-flusight":
-        return "evaluate.py (R 4.5.3)"
     folder = folder_for(task)
     if not (folder / "prompts.jsonl").is_file() and license_info["redistributable"] != "yes":
         return "rebuild locally (REBUILD.tsv)"
@@ -60,7 +67,8 @@ def availability(task, license_info):
         for entry in json.loads(line).get("attachments", ()):
             if not (folder / "attachments" / entry["path"]).is_file():
                 return "needs archive"
-    if (folder / "scorer_requirements.txt").is_file() or task == "w8-casmi-2016-cat1-resumed":
+    if task != "w6-flusight" and ((folder / "scorer_requirements.txt").is_file()
+                                  or task == "w8-casmi-2016-cat1-resumed"):
         return "opt-in (--task, pip)"
     return "ready"
 
@@ -131,24 +139,50 @@ def package_scorer(conv, tests):
         (tests / "conversion").mkdir()
         if card["id"] == "w8-jarvis-dft":
             (tests / "conversion/card.json").write_bytes(rb.json_bytes({"bars": card["bars"]}))
+    if card["id"] == "w6-flusight":
+        shutil.copyfile(HERE / "harbor/flusight.py", tests / "conversion/scorer.py")
+        return ""
     for name in native:
         if Path(name).is_absolute() or ".." in Path(name).parts:
             raise ValueError(f"invalid scorer input: {name}")
         dest = tests / "conversion" / name
         dest.parent.mkdir(exist_ok=True, parents=True)
-        shutil.copyfile(folder / name, dest)
+        source = folder / name
+        if card["id"] == "w3-stargazer-easy" and name == "source/benchmark.jsonl":
+            wanted = {u["meta"]["source_task"] for u in conv["units"].values()}
+            selected = [line for line in source.read_bytes().splitlines() if json.loads(line)["task_id"] in wanted]
+            if len(selected) != len(wanted) or {json.loads(line)["task_id"] for line in selected} != wanted:
+                raise ValueError("incomplete Stargazer source")
+            dest.write_bytes(b"\n".join(selected) + b"\n")
+        elif card["id"] == "w6-nmrarena" and name == "source/data_analysis.ipynb":
+            notebook = rb.load_json(source)
+            for cell in notebook["cells"]:
+                if "outputs" in cell:
+                    cell.update(outputs=[], execution_count=None)
+            dest.write_bytes(rb.json_bytes(notebook))
+        else:
+            shutil.copyfile(source, dest)
     req = folder / "scorer_requirements.txt"
     if req.is_file():
         pins = [line.strip() for line in req.read_text().splitlines() if line.strip() and not line.startswith("#")]
     elif card["id"] == "w8-casmi-2016-cat1-resumed":
-        pins = ["rdkit==2025.9.5"]
+        pins = ["rdkit==2026.9.2"]
     else:
         return ""
     if not all(re.fullmatch(r"[\w.-]+==[\w.+-]+", pin) for pin in pins):
         raise ValueError(f"expected pinned requirements in {req}")
     (tests / "requirements.txt").write_text("\n".join(pins) + "\n")
+    setup = ""
+    if card["id"] == "w3-stargazer-easy":
+        # REBOUND ships as source on some Linux architectures.
+        setup = ("RUN apt-get update && apt-get install -y --no-install-recommends gcc libc6-dev "
+                 "&& apt-get clean && rm -rf /var/lib/apt/lists/*\n")
+    if "torch==2.10.0" in pins:
+        # PyPI's x86_64 wheel would pull in CUDA on CPU-only machines.
+        setup += ('RUN if [ "$(uname -m)" = x86_64 ]; then pip install --no-cache-dir --no-deps '
+                  '--index-url https://download.pytorch.org/whl/cpu torch==2.10.0+cpu; fi\n')
     (tests / "Dockerfile").write_text(
-        f"FROM {BASE}\nWORKDIR /app\nCOPY requirements.txt /tmp/\n"
+        f"FROM {BASE}\nWORKDIR /app\nCOPY requirements.txt /tmp/\n{setup}"
         "RUN pip install --no-cache-dir -r /tmp/requirements.txt\n"
         # With its own Dockerfile, Harbor expects the tests to be baked in.
         "COPY . /tests/\n")
@@ -193,7 +227,13 @@ def build(task, license_info, view, out):
     (oracle / "answers.jsonl").write_bytes(rb.jsonl_bytes(solution(card, units, ids)))
     script(oracle / "solve.sh", 'mkdir -p /logs/artifacts\ncp "$(dirname "$0")/answers.jsonl" /logs/artifacts/answers.jsonl')
     script(tests / "test.sh", 'exec python3 -B /tests/verify.py')
-    shutil.copyfile(HERE / "harbor/instruction.md", dest / "instruction.md")
+    instructions = "instruction-simulated.md" if simulated else "instruction.md"
+    shutil.copyfile(HERE / "harbor" / instructions, dest / "instruction.md")
+    notices = HERE / "harbor/notices" / task
+    if notices.is_dir():
+        shutil.copytree(notices, tests / "notices")
+    image_tools = ("RUN pip install --no-cache-dir Pillow==13.0.0\n"
+                   if any(p.name != "records.jsonl" for p in inputs.iterdir()) else "")
     shutil.copyfile(ROOT / "LICENSE", dest / "LICENSE")
     # Terminus needs a terminal before the first model call, while network
     # access is already disabled. Install all runtime tools at image build.
@@ -201,7 +241,7 @@ def build(task, license_info, view, out):
         f"FROM {BASE}\n"
         "RUN apt-get update && apt-get install -y --no-install-recommends tmux asciinema "
         "&& apt-get clean && rm -rf /var/lib/apt/lists/*\n"
-        "WORKDIR /app\nCOPY inputs/ /app/inputs/\n")
+        f"{image_tools}WORKDIR /app\nCOPY inputs/ /app/inputs/\n")
     notice = {"w4-tu-next-residue": "tu", "w8-proteingym-substitutions": "proteingym",
               "w9-proteingym-clinical": "proteingym"}.get(task)
     if notice:
@@ -212,11 +252,22 @@ def build(task, license_info, view, out):
         if (dest / filename).is_file():
             shutil.copyfile(dest / filename, tests / filename)
     verifier = package_scorer(conv, tests)
+    url = license_url(license_info["card_license"]) or license_info["evidence_url"]
+    if task not in ORIGINAL:
+        label = license_info["card_license"].lower().replace("-", " ")
+        if "cc by 4.0" in label or "creative commons attribution 4.0" in label:
+            url = "https://creativecommons.org/licenses/by/4.0/"
+        if task == "w6-moleculeace-ar":
+            url = "https://creativecommons.org/licenses/by-sa/3.0/"
+    attribution = ""
+    if task == "w8-flip-meltome-mixed":
+        attribution = 'attribution = "Jarzab et al. (2020), Meltome atlas, https://doi.org/10.1038/s41592-020-0801-4"\n'
+    version = "2.0.0" if task in ORIGINAL else "2.1.0"
     (dest / "task.toml").write_text(f'''schema_version = "1.4"
 
 [task]
 name = "rawsci-bench/{slug}"
-version = "2.0.0"
+version = "{version}"
 description = {json.dumps(card["title"])}
 
 [metadata]
@@ -227,8 +278,8 @@ source = {json.dumps(card["source"]["name"])}
 source_url = {json.dumps(card["source"]["url"])}
 data_url = {json.dumps(card["source"].get("data_url", ""))}
 data_license = {json.dumps(license_info["card_license"])}
-license_url = {json.dumps(license_url(license_info["card_license"]) or license_info["evidence_url"])}
-adaptation = "RawSci-Bench R2 Harbor prompts and sampled records"
+license_url = {json.dumps(url)}
+{attribution}adaptation = "RawSci-Bench R2 Harbor prompts and sampled records"
 redistributable = {json.dumps(license_info["redistributable"])}
 
 [agent]
@@ -250,7 +301,9 @@ def main():
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("list")
     make = commands.add_parser("build")
-    make.add_argument("--task", action="append", help="one benchmark ID, repeatable (default: all ready)")
+    select = make.add_mutually_exclusive_group()
+    select.add_argument("--task", action="append", help="benchmark ID, repeatable (default: ready public tasks)")
+    select.add_argument("--public", action="store_true", help="all redistributable tasks, including pip verifiers")
     make.add_argument("--view", choices=ev.PUBLIC_VIEWS, default="record")
     make.add_argument("--out", required=True, type=Path)
     args = parser.parse_args()
@@ -269,7 +322,8 @@ def main():
                 print(f"{t}\t{states[t]}\t{tasks[t]['redistributable']}")
             return
         if not args.task:
-            selected = [t for t in selected if states[t] == "ready"]
+            selected = [t for t in selected if tasks[t]["redistributable"] == "yes"
+                        and (args.public or states[t] == "ready")]
         if not selected:
             raise ValueError("no tasks ready; check RAWSCI_DATA and run list")
         for t in selected:

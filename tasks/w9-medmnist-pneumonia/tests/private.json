@@ -1,0 +1,182 @@
+{
+  "baseline": 0.5,
+  "best": 1.0,
+  "card": {
+    "id": "w9-medmnist-pneumonia",
+    "metric": {
+      "direction": "higher",
+      "id": "auroc"
+    },
+    "target": {
+      "column": "label",
+      "type": "probability"
+    },
+    "version": "1"
+  },
+  "ids": {
+    "07d05ecdbd537ee866e9": "u007",
+    "0bf45fa71634122d5212": "u001",
+    "0dde2d2cee34dca57b4a": "u033",
+    "11c13e43ecb86a27cdf7": "u006",
+    "124431c55e289c24eea3": "u010",
+    "151e563d7eb552f8d8c5": "u008",
+    "22e568dc10700bb131d0": "u032",
+    "23806d358ed943b5ebd1": "u034",
+    "2e641bddf2a6f9097a14": "u003",
+    "36ba0093ecd7032d7844": "u025",
+    "4abdafba0240d189d4ca": "u040",
+    "4d51c5a6d0590157dccd": "u023",
+    "4ea6853d12fce79c6412": "u036",
+    "5433c21afd3bd7e9bf8c": "u027",
+    "5773ae38e307e8c8ce5d": "u002",
+    "5b813c4ec7bed7dc35bc": "u005",
+    "5ea8ac991cf3da542544": "u018",
+    "620e134aac2412e66183": "u026",
+    "645085a532692061c07a": "u030",
+    "712f1f209adac6e2dc2d": "u016",
+    "78beab2161d73d21c2ce": "u009",
+    "7b25af77484b5ebc5d28": "u013",
+    "82a00d695b6c6a57c13c": "u029",
+    "82fa0e1aa5d272ae44cd": "u028",
+    "8e41a762b43ce4ff5775": "u014",
+    "928f28d2d56e70e32e9b": "u037",
+    "981ea64bcc8299318774": "u019",
+    "b3797f59cbde9b7bf399": "u015",
+    "b6dd326015c2e7bd19a5": "u012",
+    "b78b8a40804f72dbbfce": "u021",
+    "b8ce04fe6d88b02fad77": "u035",
+    "c0e18151e73c9b67f624": "u017",
+    "d1e750d5880766227d7c": "u011",
+    "d65d05728663aad4dc13": "u024",
+    "e66be229438ea844f288": "u039",
+    "e6d1c49bf77043a46b0f": "u022",
+    "e92e1e6c1e0a096f838f": "u038",
+    "ec082f65f27ca8d5445f": "u020",
+    "f0e8f4b1c5934d93e492": "u004",
+    "f23766f53437a0ff7bac": "u031"
+  },
+  "simulated_source": false,
+  "units": {
+    "u001": {
+      "target": "1"
+    },
+    "u002": {
+      "target": "1"
+    },
+    "u003": {
+      "target": "1"
+    },
+    "u004": {
+      "target": "1"
+    },
+    "u005": {
+      "target": "0"
+    },
+    "u006": {
+      "target": "0"
+    },
+    "u007": {
+      "target": "1"
+    },
+    "u008": {
+      "target": "0"
+    },
+    "u009": {
+      "target": "1"
+    },
+    "u010": {
+      "target": "0"
+    },
+    "u011": {
+      "target": "0"
+    },
+    "u012": {
+      "target": "1"
+    },
+    "u013": {
+      "target": "0"
+    },
+    "u014": {
+      "target": "0"
+    },
+    "u015": {
+      "target": "1"
+    },
+    "u016": {
+      "target": "1"
+    },
+    "u017": {
+      "target": "1"
+    },
+    "u018": {
+      "target": "1"
+    },
+    "u019": {
+      "target": "0"
+    },
+    "u020": {
+      "target": "1"
+    },
+    "u021": {
+      "target": "1"
+    },
+    "u022": {
+      "target": "0"
+    },
+    "u023": {
+      "target": "1"
+    },
+    "u024": {
+      "target": "0"
+    },
+    "u025": {
+      "target": "1"
+    },
+    "u026": {
+      "target": "0"
+    },
+    "u027": {
+      "target": "0"
+    },
+    "u028": {
+      "target": "1"
+    },
+    "u029": {
+      "target": "0"
+    },
+    "u030": {
+      "target": "0"
+    },
+    "u031": {
+      "target": "1"
+    },
+    "u032": {
+      "target": "1"
+    },
+    "u033": {
+      "target": "1"
+    },
+    "u034": {
+      "target": "0"
+    },
+    "u035": {
+      "target": "1"
+    },
+    "u036": {
+      "target": "1"
+    },
+    "u037": {
+      "target": "1"
+    },
+    "u038": {
+      "target": "1"
+    },
+    "u039": {
+      "target": "1"
+    },
+    "u040": {
+      "target": "1"
+    }
+  },
+  "view": "record"
+}

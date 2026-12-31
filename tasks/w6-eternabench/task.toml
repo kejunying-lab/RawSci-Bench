@@ -1,0 +1,35 @@
+schema_version = "1.4"
+
+[task]
+name = "rawsci-bench/w6-eternabench"
+version = "2.1.0"
+description = "RNA chemical mapping from sequence"
+
+[metadata]
+view = "record"
+units = 40
+simulated_source = false
+source = "EternaBench Cloud Lab chemical mapping Round 1"
+source_url = "https://www.nature.com/articles/s41592-022-01605-0"
+data_url = "https://raw.githubusercontent.com/eternagame/EternaBench/master/data/EternaBench_ChemMapping_Example_PunpVectors_Round1.json.zip"
+data_license = "RMDB: \u201cDatabase content licensed CC0\u201d. EternaBench repository source code is MIT."
+license_url = "https://creativecommons.org/publicdomain/zero/1.0/"
+adaptation = "RawSci-Bench R2 Harbor prompts and sampled records"
+redistributable = "yes"
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 900
+
+[verifier.environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 4096

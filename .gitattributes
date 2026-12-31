@@ -1,2 +1,8 @@
-tasks/** linguist-generated=true text eol=lf
+tasks/** linguist-generated=true -text
+rawbench/harbor/notices/** -text
+benchmarks/REBUILD.tsv -text
 data/revisions/R2/*.csv -text whitespace=cr-at-eol
+# Keep upstream scorer sources and notices byte-for-byte.
+rawbench/harbor/notices/** -whitespace
+tasks/*/tests/notices/** -whitespace
+tasks/*/tests/conversion/source/** -whitespace

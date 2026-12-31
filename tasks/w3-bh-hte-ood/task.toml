@@ -1,0 +1,35 @@
+schema_version = "1.4"
+
+[task]
+name = "rawsci-bench/w3-bh-hte-ood"
+version = "2.1.0"
+description = "Buchwald\u2013Hartwig reaction success"
+
+[metadata]
+view = "record"
+units = 40
+simulated_source = false
+source = "Buchwald\u2013Hartwig HTE OOD benchmark"
+source_url = "https://pmc.ncbi.nlm.nih.gov/articles/PMC13593570/"
+data_url = "https://raw.githubusercontent.com/schwallergroup/bh-hte-ood/main/data/BH_HTE_Curated_Dataset_v20260219.csv"
+data_license = "Apache-2.0 (repository CSV and code)"
+license_url = "https://raw.githubusercontent.com/schwallergroup/bh-hte-ood/main/data/BH_HTE_Curated_Dataset_v20260219.csv"
+adaptation = "RawSci-Bench R2 Harbor prompts and sampled records"
+redistributable = "yes"
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 900
+
+[verifier.environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 4096

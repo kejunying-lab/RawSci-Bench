@@ -1,0 +1,35 @@
+schema_version = "1.4"
+
+[task]
+name = "rawsci-bench/w6-moleculeace-ar"
+version = "2.1.0"
+description = "Androgen receptor inhibitor potency"
+
+[metadata]
+view = "record"
+units = 32
+simulated_source = false
+source = "MoleculeACE androgen receptor"
+source_url = "https://pmc.ncbi.nlm.nih.gov/articles/PMC9749029/"
+data_url = "https://raw.githubusercontent.com/molML/MoleculeACE/7e6de0bd2968c56589c580f2a397f01c531ede26/MoleculeACE/Data/benchmark_data/CHEMBL1871_Ki.csv"
+data_license = "Underlying ChEMBL v29 data \u201cCC Attribution-ShareAlike 3.0 Unported license\u201d. MoleculeACE scorer under the repository MIT licence."
+license_url = "https://creativecommons.org/licenses/by-sa/3.0/"
+adaptation = "RawSci-Bench R2 Harbor prompts and sampled records"
+redistributable = "yes"
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 900
+
+[verifier.environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 4096

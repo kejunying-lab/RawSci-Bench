@@ -1,0 +1,35 @@
+schema_version = "1.4"
+
+[task]
+name = "rawsci-bench/w8-nine-species-yeast"
+version = "2.1.0"
+description = "Yeast peptide sequencing from tandem spectra"
+
+[metadata]
+view = "record"
+units = 40
+simulated_source = false
+source = "Nine-species yeast holdout from the InstaNovo benchmark release"
+source_url = "https://huggingface.co/datasets/InstaDeepAI/ms_ninespecies_benchmark"
+data_url = "https://huggingface.co/datasets/InstaDeepAI/ms_ninespecies_benchmark/resolve/95d03bc005e512bd20c6abb3f8650e327272973a/data/test-00000-of-00001.parquet"
+data_license = "EMBL-EBI terms: \u201cplaces no additional restrictions on the use or redistribution of the data\u201d (https://www.ebi.ac.uk/about/terms-of-use), subject to original owner terms. Source MassIVE data: CC0 1.0 Universal (https://massive.ucsd.edu/ProteoSAFe/dataset.jsp?accession=MSV000081382)."
+license_url = "https://creativecommons.org/publicdomain/zero/1.0/"
+adaptation = "RawSci-Bench R2 Harbor prompts and sampled records"
+redistributable = "yes"
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 900
+
+[verifier.environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 4096

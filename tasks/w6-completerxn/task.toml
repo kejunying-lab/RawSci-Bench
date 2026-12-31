@@ -1,0 +1,35 @@
+schema_version = "1.4"
+
+[task]
+name = "rawsci-bench/w6-completerxn"
+version = "2.1.0"
+description = "Completion of atom-imbalanced reactions"
+
+[metadata]
+view = "record"
+units = 40
+simulated_source = false
+source = "CompleteRXN"
+source_url = "https://arxiv.org/html/2605.00222"
+data_url = "https://huggingface.co/datasets/Intelligent-molecular-systems/completeRXN-benchmark/resolve/main/benchmark_final.csv"
+data_license = "\u201cThis dataset is released under the MIT License, like the code repository.\u201d The USPTO extraction is CC0 and FlowER is MIT."
+license_url = "https://creativecommons.org/publicdomain/zero/1.0/"
+adaptation = "RawSci-Bench R2 Harbor prompts and sampled records"
+redistributable = "yes"
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 900
+
+[verifier.environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 4096

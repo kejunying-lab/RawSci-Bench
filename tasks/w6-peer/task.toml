@@ -1,0 +1,35 @@
+schema_version = "1.4"
+
+[task]
+name = "rawsci-bench/w6-peer"
+version = "2.1.0"
+description = "Green fluorescent protein fluorescence"
+
+[metadata]
+view = "record"
+units = 40
+simulated_source = false
+source = "PEER fluorescence prediction"
+source_url = "https://arxiv.org/html/2206.02096"
+data_url = "https://s3.amazonaws.com/songlabdata/proteindata/data_pytorch/fluorescence.tar.gz"
+data_license = "Sarkisyan et al. source data: \u201cCC BY 4.0\u201d (Figshare record 3102154). TorchDrug scorer: \u201cApache License Version 2.0\u201d."
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+adaptation = "RawSci-Bench R2 Harbor prompts and sampled records"
+redistributable = "yes"
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 900
+
+[verifier.environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 4096

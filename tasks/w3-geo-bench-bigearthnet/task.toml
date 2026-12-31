@@ -1,0 +1,35 @@
+schema_version = "1.4"
+
+[task]
+name = "rawsci-bench/w3-geo-bench-bigearthnet"
+version = "2.1.0"
+description = "GEO-Bench land cover classification"
+
+[metadata]
+view = "record"
+units = 40
+simulated_source = false
+source = "GEO-Bench m-BigEarthNet"
+source_url = "https://arxiv.org/html/2306.03831"
+data_url = "https://huggingface.co/datasets/recursix/geo-bench-1.0/resolve/main/classification_v1.0/m-bigearthnet.zip"
+data_license = "CDLA-Permissive-1.0"
+license_url = "https://cdla.dev/permissive-1-0/"
+adaptation = "RawSci-Bench R2 Harbor prompts and sampled records"
+redistributable = "yes"
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 900
+
+[verifier.environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 4096

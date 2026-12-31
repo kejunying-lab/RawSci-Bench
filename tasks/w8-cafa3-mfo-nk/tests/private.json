@@ -1,0 +1,237 @@
+{
+  "baseline": 0.18747115231221384,
+  "best": 1.0,
+  "card": {
+    "id": "w8-cafa3-mfo-nk",
+    "metric": {
+      "best": 1.0,
+      "best_tolerance": 1e-09,
+      "direction": "higher",
+      "id": "native",
+      "missing": 0.0,
+      "name": "CAFA3 protein-centric molecular-function F-max",
+      "scorer": {
+        "aggregation": "pooled",
+        "argv": [
+          ".venv/bin/python",
+          "-B",
+          "scorer.py"
+        ]
+      }
+    },
+    "target": {
+      "column": "go_confidences",
+      "format": "json",
+      "instructions": "Return a JSON object mapping each predicted molecular-function GO identifier (GO followed by a colon and seven digits) to a confidence between 0.01 and 1.00 with up to two decimal places. Return an empty object if you have no prediction.",
+      "max_chars": 20000,
+      "type": "structured"
+    },
+    "version": "1.R2.20261224"
+  },
+  "ids": {
+    "01b3588e7bfaefa62343": "u037",
+    "038d252117d5c7f32471": "u022",
+    "0f8ff256fbb1fca29242": "u013",
+    "0fc2dec0ecd39f62a6fa": "u027",
+    "15e327f918eb5fe9175e": "u004",
+    "197b7d6340a24eda8aaa": "u030",
+    "1c0a68f9f13f9590d546": "u028",
+    "213e396d7fea629d9b19": "u005",
+    "2829cb04c0f2b46c0df0": "u023",
+    "3039decc03b545144d22": "u008",
+    "321de8cdbc58972bdce8": "u001",
+    "327736f7b6af2a70b943": "u020",
+    "3930712de924aad265cb": "u038",
+    "3c6d8a6f255762974758": "u024",
+    "415febd49a76799bb291": "u011",
+    "4b4410c2fc2ff3afa652": "u039",
+    "4c28f6149503747347fe": "u029",
+    "52e814e8510483c9cf4b": "u035",
+    "5f20ad9cea5b1bfef211": "u002",
+    "5f78389116a1023d54aa": "u026",
+    "5ff83bc4435e6fd19e18": "u014",
+    "62eb434e400deae8f224": "u017",
+    "7a881945807abfbf49db": "u021",
+    "7a95bbd9ca76d6659147": "u015",
+    "7f88ebdad7a5bbeae692": "u040",
+    "866d8e65a08f9062d617": "u010",
+    "98e13846ea4713b26689": "u034",
+    "993ba2767bf1033a71f4": "u036",
+    "a09bb1de965715b3f28b": "u031",
+    "a813248a22aa5737bce5": "u033",
+    "baf5230a90b9797f40d2": "u012",
+    "bc1c0777e37927858eb8": "u016",
+    "bdebe5f2d888208842ba": "u018",
+    "c6736bc28f56dc01c475": "u003",
+    "d1ad218da9366e89d802": "u006",
+    "d556c7ffe826ca734259": "u007",
+    "df32e5e86cf243c150f3": "u025",
+    "e5398bc6c4ed88f72499": "u009",
+    "f6f291ab02c4af14c922": "u019",
+    "fab044ea116afc180b93": "u032"
+  },
+  "simulated_source": false,
+  "units": {
+    "u001": {
+      "meta": {},
+      "target": "{\"GO:0005539\": 1, \"GO:0030145\": 1, \"GO:0035248\": 1, \"GO:0047237\": 1}"
+    },
+    "u002": {
+      "meta": {},
+      "target": "{\"GO:0042802\": 1}"
+    },
+    "u003": {
+      "meta": {},
+      "target": "{\"GO:0004222\": 1}"
+    },
+    "u004": {
+      "meta": {},
+      "target": "{\"GO:0017171\": 1}"
+    },
+    "u005": {
+      "meta": {},
+      "target": "{\"GO:0004822\": 1}"
+    },
+    "u006": {
+      "meta": {},
+      "target": "{\"GO:0000987\": 1}"
+    },
+    "u007": {
+      "meta": {},
+      "target": "{\"GO:0000978\": 1, \"GO:0001078\": 1}"
+    },
+    "u008": {
+      "meta": {},
+      "target": "{\"GO:0005515\": 1, \"GO:0032403\": 1, \"GO:0051020\": 1}"
+    },
+    "u009": {
+      "meta": {},
+      "target": "{\"GO:0000149\": 1, \"GO:0019905\": 1}"
+    },
+    "u010": {
+      "meta": {},
+      "target": "{\"GO:0004123\": 1}"
+    },
+    "u011": {
+      "meta": {},
+      "target": "{\"GO:0042802\": 1}"
+    },
+    "u012": {
+      "meta": {},
+      "target": "{\"GO:0003678\": 1, \"GO:0008408\": 1}"
+    },
+    "u013": {
+      "meta": {},
+      "target": "{\"GO:0051213\": 1}"
+    },
+    "u014": {
+      "meta": {},
+      "target": "{\"GO:0005515\": 1, \"GO:0061630\": 1}"
+    },
+    "u015": {
+      "meta": {},
+      "target": "{\"GO:0008143\": 1}"
+    },
+    "u016": {
+      "meta": {},
+      "target": "{\"GO:0019904\": 1}"
+    },
+    "u017": {
+      "meta": {},
+      "target": "{\"GO:0008865\": 1}"
+    },
+    "u018": {
+      "meta": {},
+      "target": "{\"GO:1990538\": 1}"
+    },
+    "u019": {
+      "meta": {},
+      "target": "{\"GO:0005096\": 1, \"GO:0005547\": 1}"
+    },
+    "u020": {
+      "meta": {},
+      "target": "{\"GO:0004521\": 1}"
+    },
+    "u021": {
+      "meta": {},
+      "target": "{\"GO:0036002\": 1, \"GO:1990247\": 1}"
+    },
+    "u022": {
+      "meta": {},
+      "target": "{\"GO:0005385\": 1}"
+    },
+    "u023": {
+      "meta": {},
+      "target": "{\"GO:0050660\": 1, \"GO:0051539\": 1}"
+    },
+    "u024": {
+      "meta": {},
+      "target": "{\"GO:0003682\": 1}"
+    },
+    "u025": {
+      "meta": {},
+      "target": "{\"GO:0042802\": 1}"
+    },
+    "u026": {
+      "meta": {},
+      "target": "{\"GO:0005515\": 1, \"GO:0034237\": 1}"
+    },
+    "u027": {
+      "meta": {},
+      "target": "{\"GO:0005515\": 1, \"GO:0042803\": 1, \"GO:0046982\": 1}"
+    },
+    "u028": {
+      "meta": {},
+      "target": "{\"GO:0005515\": 1, \"GO:0042803\": 1, \"GO:0046982\": 1}"
+    },
+    "u029": {
+      "meta": {},
+      "target": "{\"GO:0004653\": 1}"
+    },
+    "u030": {
+      "meta": {},
+      "target": "{\"GO:0000977\": 1, \"GO:0001227\": 1, \"GO:0008270\": 1, \"GO:0019904\": 1}"
+    },
+    "u031": {
+      "meta": {},
+      "target": "{\"GO:0003677\": 1}"
+    },
+    "u032": {
+      "meta": {},
+      "target": "{\"GO:0019828\": 1, \"GO:0019966\": 1, \"GO:0089720\": 1}"
+    },
+    "u033": {
+      "meta": {},
+      "target": "{\"GO:0016787\": 1, \"GO:0042577\": 1}"
+    },
+    "u034": {
+      "meta": {},
+      "target": "{\"GO:0004535\": 1}"
+    },
+    "u035": {
+      "meta": {},
+      "target": "{\"GO:0051015\": 1}"
+    },
+    "u036": {
+      "meta": {},
+      "target": "{\"GO:0004756\": 1}"
+    },
+    "u037": {
+      "meta": {},
+      "target": "{\"GO:0031835\": 1, \"GO:0031837\": 1, \"GO:0048018\": 1}"
+    },
+    "u038": {
+      "meta": {},
+      "target": "{\"GO:0015631\": 1}"
+    },
+    "u039": {
+      "meta": {},
+      "target": "{\"GO:0042803\": 1, \"GO:0046982\": 1}"
+    },
+    "u040": {
+      "meta": {},
+      "target": "{\"GO:0000976\": 1, \"GO:0001216\": 1}"
+    }
+  },
+  "view": "record"
+}

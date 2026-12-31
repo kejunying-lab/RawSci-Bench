@@ -1,0 +1,195 @@
+{
+  "baseline": 0.175,
+  "best": 1.0,
+  "card": {
+    "id": "w9-medmnist-organa",
+    "metric": {
+      "direction": "higher",
+      "id": "accuracy"
+    },
+    "target": {
+      "column": "label",
+      "labels": {
+        "0": "bladder",
+        "1": "femur-left",
+        "10": "spleen",
+        "2": "femur-right",
+        "3": "heart",
+        "4": "kidney-left",
+        "5": "kidney-right",
+        "6": "liver",
+        "7": "lung-left",
+        "8": "lung-right",
+        "9": "pancreas"
+      },
+      "type": "label"
+    },
+    "version": "1"
+  },
+  "ids": {
+    "0bf51f1fc2ce67a2cb83": "u016",
+    "0e2c1dccc1c1b41a0fd0": "u031",
+    "2416594e664a376cd7ba": "u035",
+    "24b05b3d8e862190d6c4": "u030",
+    "344b6617ab5c0827e47c": "u019",
+    "36f3c50b209c7f29feb7": "u014",
+    "42548420f055b516933c": "u020",
+    "486b4303f6cbe9e19661": "u005",
+    "532502afd9aa40ab4ed2": "u013",
+    "552a3403f84d0bc5d381": "u001",
+    "5971756c793fee702a4e": "u002",
+    "5d38c3ee1176c8948b22": "u010",
+    "630422781b32bcf54700": "u004",
+    "63ba45249fbf29f476fe": "u029",
+    "6511a6aed72bc4a3c927": "u024",
+    "715033f2b4f566823735": "u012",
+    "751befe137caafd68337": "u017",
+    "8ae5737f8a5f80245669": "u040",
+    "8b253e154f440a7414b4": "u039",
+    "8d56fcb3ddf7123b3a2e": "u006",
+    "924435363a45ad52b9a6": "u003",
+    "9a19d13ab6fca8077444": "u009",
+    "9b306a5f86cdf90dbd5b": "u036",
+    "9e9ec03561ca684084b0": "u026",
+    "9f875bbd23d33618d1ab": "u038",
+    "a0c47134a021998a2be3": "u033",
+    "a8e5c995adc566256967": "u015",
+    "aacb2742c563025cea3c": "u037",
+    "acd4086230a9cb8ff979": "u034",
+    "b7a854054ac267f154e6": "u007",
+    "bc1622d37c4d87333fc6": "u018",
+    "be7b241b3eb2c79d86b0": "u023",
+    "ce8d57e6cc479a4e0219": "u022",
+    "cf2da27a6c23e1664f7a": "u008",
+    "cf8d63ee4c9fdd3a18b0": "u027",
+    "d0538b3bd56f63865225": "u021",
+    "e53a2ebd2f763863b588": "u025",
+    "f0cdf1d243435cf66398": "u028",
+    "f897df3c52cccdcd1c6e": "u032",
+    "fe11083155f024cd3a0e": "u011"
+  },
+  "simulated_source": false,
+  "units": {
+    "u001": {
+      "target": "4"
+    },
+    "u002": {
+      "target": "0"
+    },
+    "u003": {
+      "target": "9"
+    },
+    "u004": {
+      "target": "3"
+    },
+    "u005": {
+      "target": "7"
+    },
+    "u006": {
+      "target": "4"
+    },
+    "u007": {
+      "target": "5"
+    },
+    "u008": {
+      "target": "6"
+    },
+    "u009": {
+      "target": "5"
+    },
+    "u010": {
+      "target": "4"
+    },
+    "u011": {
+      "target": "7"
+    },
+    "u012": {
+      "target": "6"
+    },
+    "u013": {
+      "target": "10"
+    },
+    "u014": {
+      "target": "9"
+    },
+    "u015": {
+      "target": "5"
+    },
+    "u016": {
+      "target": "6"
+    },
+    "u017": {
+      "target": "6"
+    },
+    "u018": {
+      "target": "4"
+    },
+    "u019": {
+      "target": "8"
+    },
+    "u020": {
+      "target": "4"
+    },
+    "u021": {
+      "target": "2"
+    },
+    "u022": {
+      "target": "0"
+    },
+    "u023": {
+      "target": "5"
+    },
+    "u024": {
+      "target": "8"
+    },
+    "u025": {
+      "target": "8"
+    },
+    "u026": {
+      "target": "7"
+    },
+    "u027": {
+      "target": "3"
+    },
+    "u028": {
+      "target": "9"
+    },
+    "u029": {
+      "target": "10"
+    },
+    "u030": {
+      "target": "1"
+    },
+    "u031": {
+      "target": "8"
+    },
+    "u032": {
+      "target": "10"
+    },
+    "u033": {
+      "target": "6"
+    },
+    "u034": {
+      "target": "10"
+    },
+    "u035": {
+      "target": "7"
+    },
+    "u036": {
+      "target": "9"
+    },
+    "u037": {
+      "target": "6"
+    },
+    "u038": {
+      "target": "6"
+    },
+    "u039": {
+      "target": "2"
+    },
+    "u040": {
+      "target": "1"
+    }
+  },
+  "view": "record"
+}

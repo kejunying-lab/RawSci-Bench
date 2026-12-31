@@ -1,0 +1,192 @@
+{
+  "baseline": 0.2,
+  "best": 1.0,
+  "card": {
+    "id": "w9-medmnist-blood",
+    "metric": {
+      "direction": "higher",
+      "id": "accuracy"
+    },
+    "target": {
+      "column": "label",
+      "labels": {
+        "0": "basophil",
+        "1": "eosinophil",
+        "2": "erythroblast",
+        "3": "immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",
+        "4": "lymphocyte",
+        "5": "monocyte",
+        "6": "neutrophil",
+        "7": "platelet"
+      },
+      "type": "label"
+    },
+    "version": "1"
+  },
+  "ids": {
+    "0c1e3fc0f5398d270979": "u036",
+    "0e313b67bc40183ae4e1": "u032",
+    "1422d555fea2a71de8e4": "u006",
+    "183cc2d3d7e445347714": "u010",
+    "1c0ce075472a4889da25": "u002",
+    "1c7100deb20dfb8f1f5e": "u018",
+    "222f48633f48aef0f712": "u022",
+    "227da22a63b0eaa1b6dc": "u003",
+    "24e3ab254265a0304e2d": "u035",
+    "2645ac64882381582209": "u040",
+    "283af4f7019ae0bd599f": "u013",
+    "35ca00b89c15b2ffd683": "u026",
+    "3e53bf9df599ae963900": "u009",
+    "42dcff9f055c4f1d8d95": "u021",
+    "534aca7d3e3a59ba9f0d": "u034",
+    "5943db1bdca042ec378a": "u028",
+    "5d82cdce0afc63730af0": "u016",
+    "68e974ec76a64b3e388f": "u037",
+    "6cc7fc5bdc5abd0c5448": "u011",
+    "6cd6b4e5f4432e9ee909": "u023",
+    "7a0368c57ee0cee13f06": "u012",
+    "7a3801af8e2b2ed58e21": "u025",
+    "7e13e3bd55ef81022c5b": "u038",
+    "8c8c5ffca8ecdf4b46e5": "u030",
+    "8d216dde7c9c7b2e4de6": "u001",
+    "9412e6f8907294aaf3fd": "u004",
+    "995050bbc8740c0c52ce": "u017",
+    "9e8f5a6740d003800794": "u005",
+    "adc804bc92fd80a84300": "u015",
+    "b267e1cc2c0fd3fdfc0a": "u014",
+    "bdc8ab058f0ef928741f": "u027",
+    "cab2ca50822c483280b5": "u031",
+    "ceed2427e59f65336555": "u007",
+    "cf879007c75d1b525371": "u024",
+    "d898a47f0ef8c4cd7b80": "u008",
+    "e378a893710a0ec27967": "u020",
+    "f0dbfa6b22e11f049e16": "u039",
+    "f78a29f4279a2f5aec0f": "u029",
+    "f86839f80616ca36599b": "u033",
+    "ff1bf99a64a4262dd1f2": "u019"
+  },
+  "simulated_source": false,
+  "units": {
+    "u001": {
+      "target": "5"
+    },
+    "u002": {
+      "target": "3"
+    },
+    "u003": {
+      "target": "6"
+    },
+    "u004": {
+      "target": "6"
+    },
+    "u005": {
+      "target": "4"
+    },
+    "u006": {
+      "target": "3"
+    },
+    "u007": {
+      "target": "1"
+    },
+    "u008": {
+      "target": "0"
+    },
+    "u009": {
+      "target": "1"
+    },
+    "u010": {
+      "target": "3"
+    },
+    "u011": {
+      "target": "7"
+    },
+    "u012": {
+      "target": "4"
+    },
+    "u013": {
+      "target": "2"
+    },
+    "u014": {
+      "target": "1"
+    },
+    "u015": {
+      "target": "3"
+    },
+    "u016": {
+      "target": "6"
+    },
+    "u017": {
+      "target": "3"
+    },
+    "u018": {
+      "target": "0"
+    },
+    "u019": {
+      "target": "3"
+    },
+    "u020": {
+      "target": "2"
+    },
+    "u021": {
+      "target": "5"
+    },
+    "u022": {
+      "target": "5"
+    },
+    "u023": {
+      "target": "2"
+    },
+    "u024": {
+      "target": "2"
+    },
+    "u025": {
+      "target": "1"
+    },
+    "u026": {
+      "target": "6"
+    },
+    "u027": {
+      "target": "7"
+    },
+    "u028": {
+      "target": "0"
+    },
+    "u029": {
+      "target": "1"
+    },
+    "u030": {
+      "target": "1"
+    },
+    "u031": {
+      "target": "3"
+    },
+    "u032": {
+      "target": "1"
+    },
+    "u033": {
+      "target": "7"
+    },
+    "u034": {
+      "target": "4"
+    },
+    "u035": {
+      "target": "7"
+    },
+    "u036": {
+      "target": "7"
+    },
+    "u037": {
+      "target": "6"
+    },
+    "u038": {
+      "target": "6"
+    },
+    "u039": {
+      "target": "6"
+    },
+    "u040": {
+      "target": "6"
+    }
+  },
+  "view": "record"
+}

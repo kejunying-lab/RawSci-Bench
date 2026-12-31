@@ -1,0 +1,194 @@
+{
+  "baseline": 0.1,
+  "best": 1.0,
+  "card": {
+    "id": "w8-geobench-eurosat-rgb",
+    "metric": {
+      "direction": "higher",
+      "id": "accuracy"
+    },
+    "target": {
+      "column": "label",
+      "labels": {
+        "0": "Annual Crop",
+        "1": "Forest",
+        "2": "Herbaceous Vegetation",
+        "3": "Highway",
+        "4": "Industrial Buildings",
+        "5": "Pasture",
+        "6": "Permanent Crop",
+        "7": "Residential Buildings",
+        "8": "River",
+        "9": "Sea or Lake"
+      },
+      "type": "label"
+    },
+    "version": "1.R2.20261224"
+  },
+  "ids": {
+    "0a9c8ba0f389e257e4de": "u005",
+    "0bd6ebb0a9bff59c4fd3": "u040",
+    "10e7e2f02e431544c7c5": "u039",
+    "13dc47cc7c066f8e7443": "u026",
+    "1694ece65afc127257e2": "u023",
+    "1748fb67118119faf9d8": "u014",
+    "21bf31b729964ebbe0b4": "u030",
+    "28167baa97df3c1fc264": "u009",
+    "288684a09d89096ed9f9": "u038",
+    "28e4b71a779524dd5755": "u036",
+    "3f17a73575cceab1bb31": "u011",
+    "41a4e3a8af995d7ac85d": "u033",
+    "53f5b738487742d00704": "u010",
+    "548dd857e94d966f931c": "u016",
+    "5d5c3533de0985ce1677": "u006",
+    "6e0b9d49814c68102087": "u020",
+    "734e049ae9c6a192974b": "u004",
+    "7792868940ffb88544ef": "u018",
+    "7a08884e0ca1ef81b5c3": "u019",
+    "7b9c3f9093a5ef17e4a5": "u008",
+    "810cd5aa6394df5260d0": "u025",
+    "8264e9eba9521a80728a": "u003",
+    "8ca0b0e00c71f76f3e95": "u022",
+    "8d4c08fc0b2477ea8e6c": "u015",
+    "8e22de8eec7305d5fe2c": "u021",
+    "a4a25834a49b978a5630": "u031",
+    "a5693eee8283e4115cb1": "u007",
+    "a78c4ed3b4f9576a84ed": "u002",
+    "b1ad3009287a0e540736": "u001",
+    "b5373ff019a3695b29e8": "u027",
+    "bb1cd378f9d57d85cb85": "u028",
+    "bbd92eb84403e99791b9": "u034",
+    "be958d0e0b984d8c4a7a": "u024",
+    "cfada1476481d48bb55a": "u029",
+    "e18ec3b5e1c46e61ab50": "u012",
+    "e2cb72d63a2139db7bfa": "u017",
+    "e5a628f4b4ef29cb76e4": "u035",
+    "f087d7d720fbf7fa4bf9": "u013",
+    "f5a802e96c5d16ccf6dd": "u037",
+    "f7ab9f9cdaf25ab36e42": "u032"
+  },
+  "simulated_source": false,
+  "units": {
+    "u001": {
+      "target": "4"
+    },
+    "u002": {
+      "target": "1"
+    },
+    "u003": {
+      "target": "6"
+    },
+    "u004": {
+      "target": "6"
+    },
+    "u005": {
+      "target": "5"
+    },
+    "u006": {
+      "target": "8"
+    },
+    "u007": {
+      "target": "4"
+    },
+    "u008": {
+      "target": "4"
+    },
+    "u009": {
+      "target": "9"
+    },
+    "u010": {
+      "target": "6"
+    },
+    "u011": {
+      "target": "2"
+    },
+    "u012": {
+      "target": "0"
+    },
+    "u013": {
+      "target": "2"
+    },
+    "u014": {
+      "target": "8"
+    },
+    "u015": {
+      "target": "5"
+    },
+    "u016": {
+      "target": "9"
+    },
+    "u017": {
+      "target": "0"
+    },
+    "u018": {
+      "target": "1"
+    },
+    "u019": {
+      "target": "0"
+    },
+    "u020": {
+      "target": "7"
+    },
+    "u021": {
+      "target": "4"
+    },
+    "u022": {
+      "target": "9"
+    },
+    "u023": {
+      "target": "5"
+    },
+    "u024": {
+      "target": "1"
+    },
+    "u025": {
+      "target": "2"
+    },
+    "u026": {
+      "target": "2"
+    },
+    "u027": {
+      "target": "7"
+    },
+    "u028": {
+      "target": "3"
+    },
+    "u029": {
+      "target": "3"
+    },
+    "u030": {
+      "target": "3"
+    },
+    "u031": {
+      "target": "9"
+    },
+    "u032": {
+      "target": "5"
+    },
+    "u033": {
+      "target": "8"
+    },
+    "u034": {
+      "target": "7"
+    },
+    "u035": {
+      "target": "1"
+    },
+    "u036": {
+      "target": "3"
+    },
+    "u037": {
+      "target": "0"
+    },
+    "u038": {
+      "target": "6"
+    },
+    "u039": {
+      "target": "8"
+    },
+    "u040": {
+      "target": "7"
+    }
+  },
+  "view": "record"
+}

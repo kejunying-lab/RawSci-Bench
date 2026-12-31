@@ -1,0 +1,35 @@
+schema_version = "1.4"
+
+[task]
+name = "rawsci-bench/w6-tdc-caco2"
+version = "2.1.0"
+description = "Caco-2 apparent permeability"
+
+[metadata]
+view = "record"
+units = 40
+simulated_source = false
+source = "TDC ADMET Caco2_Wang"
+source_url = "https://tdcommons.ai/benchmark/admet_group/01caco2/"
+data_url = "https://dataverse.harvard.edu/api/access/datafile/4426004"
+data_license = "Official benchmark archive \u201cCC0 1.0\u201d in Harvard Dataverse. TDC\u2019s source task page states \u201cNot Specified. CC BY 4.0.\u201d PyTDC code is MIT."
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+adaptation = "RawSci-Bench R2 Harbor prompts and sampled records"
+redistributable = "yes"
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 900
+
+[verifier.environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 4096
