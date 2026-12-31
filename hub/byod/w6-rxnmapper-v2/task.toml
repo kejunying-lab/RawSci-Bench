@@ -1,0 +1,39 @@
+schema_version = "1.4"
+
+[task]
+name = "rawsci-bench/w6-rxnmapper-v2"
+version = "2.1.0"
+description = "Atom mapping across chemical reactions (BYOD)"
+
+[metadata]
+view = "record"
+units = 40
+simulated_source = false
+requires_local_data = true
+source = "RXNMapper-v2 Golden evaluation"
+source_url = "https://pmc.ncbi.nlm.nih.gov/articles/PMC13678721/"
+data_license = "Golden release \u201cCreative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)\u201d. Scoring code \u201cMIT License\u201d."
+redistributable = "no"
+setup_url = "https://github.com/kejunying-lab/RawSci-Bench#rebuild-the-other-11-tasks-privately"
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+docker_image = "localhost/rawsci-bench/w6-rxnmapper-v2-agent:2.1.0"
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 900
+
+[verifier.environment]
+docker_image = "localhost/rawsci-bench/w6-rxnmapper-v2-verifier:2.1.0"
+network_mode = "no-network"
+cpus = 1
+memory_mb = 4096
+
+[solution.env]
+RAWSCI_REFERENCE = "${RAWSCI_ORACLE_W6_RXNMAPPER_V2}"

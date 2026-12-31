@@ -6,3 +6,5 @@ data/revisions/R2/*.csv -text whitespace=cr-at-eol
 rawbench/harbor/notices/** -whitespace
 tasks/*/tests/notices/** -whitespace
 tasks/*/tests/conversion/source/** -whitespace
+benchmarks/BYOD.tsv -text
+hub/byod/** text eol=lf

@@ -1,0 +1,39 @@
+schema_version = "1.4"
+
+[task]
+name = "rawsci-bench/w6-tape"
+version = "2.1.0"
+description = "Protein secondary structure (BYOD)"
+
+[metadata]
+view = "record"
+units = 40
+simulated_source = false
+requires_local_data = true
+source = "TAPE CB513 secondary structure"
+source_url = "https://arxiv.org/html/1906.08230"
+data_license = "TAPE scorer: \u201cBSD 3-Clause License\u201d. wwPDB archive data: \u201cCC0 1.0 Universal (CC0 1.0) Public Domain Dedication\u201d. Separate terms for the derived CB513 annotations were not verified."
+redistributable = "unclear"
+setup_url = "https://github.com/kejunying-lab/RawSci-Bench#rebuild-the-other-11-tasks-privately"
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+docker_image = "localhost/rawsci-bench/w6-tape-agent:2.1.0"
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 900
+
+[verifier.environment]
+docker_image = "localhost/rawsci-bench/w6-tape-verifier:2.1.0"
+network_mode = "no-network"
+cpus = 1
+memory_mb = 4096
+
+[solution.env]
+RAWSCI_REFERENCE = "${RAWSCI_ORACLE_W6_TAPE}"

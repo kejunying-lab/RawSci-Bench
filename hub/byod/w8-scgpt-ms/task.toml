@@ -1,0 +1,39 @@
+schema_version = "1.4"
+
+[task]
+name = "rawsci-bench/w8-scgpt-ms"
+version = "2.1.0"
+description = "Multiple sclerosis cell type annotation (BYOD)"
+
+[metadata]
+view = "record"
+units = 40
+simulated_source = false
+requires_local_data = true
+source = "scGPT ms fixed cell type annotation evaluation"
+source_url = "https://www.nature.com/articles/s41592-024-02201-0"
+data_license = "The equivalent ScDiVa data release declares \u201clicense: apache-2.0\u201d. The scGPT Drive files do not specify separate terms. Retain attribution to the original source and verify upstream terms before distributing the derived prompts."
+redistributable = "unclear"
+setup_url = "https://github.com/kejunying-lab/RawSci-Bench#rebuild-the-other-11-tasks-privately"
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+docker_image = "localhost/rawsci-bench/w8-scgpt-ms-agent:2.1.0"
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 900
+
+[verifier.environment]
+docker_image = "localhost/rawsci-bench/w8-scgpt-ms-verifier:2.1.0"
+network_mode = "no-network"
+cpus = 1
+memory_mb = 4096
+
+[solution.env]
+RAWSCI_REFERENCE = "${RAWSCI_ORACLE_W8_SCGPT_MS}"

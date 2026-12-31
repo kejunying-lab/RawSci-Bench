@@ -7,6 +7,8 @@ the specialist models evaluated on the same test data.
 
 [Harbor Hub](https://hub.harborframework.com/datasets/rawsci-bench/rawsci-bench) · [Explorer](https://kejunying-lab.github.io/RawSci-Bench/) · [Data and model answers](https://github.com/kejunying-lab/RawSci-Bench/releases/tag/v2026.12)
 
+Another 11 tasks run with source data that you supply, from the [bring-your-own-data dataset on Harbor Hub](https://hub.harborframework.com/datasets/rawsci-bench/rawsci-bench-byod) ([instructions](#rebuild-the-other-11-tasks-privately)).
+
 ## Quick start
 
 You need [uv](https://docs.astral.sh/uv/getting-started/installation/) and a running Docker with Compose v2
@@ -108,23 +110,56 @@ Invalid or incomplete submissions receive 0.
 ### Rebuild the other 11 tasks privately
 
 The other 11 benchmarks are not redistributed here. The source terms of five do not allow it, and those of six are
-unclear. [`LICENCES.tsv`](benchmarks/LICENCES.tsv) gives the reason for each, and
-[`REBUILD.tsv`](benchmarks/REBUILD.tsv), the same file as in the data archive, lists the source files with their URLs
-and SHA-256, and the Python and package versions.
+unclear. [`LICENCES.tsv`](benchmarks/LICENCES.tsv) gives the reason for each. Their 11 tasks, with 418 units in total,
+are in a separate Harbor dataset,
+[`rawsci-bench/rawsci-bench-byod@2.1.0`](https://hub.harborframework.com/datasets/rawsci-bench/rawsci-bench-byod),
+which contains no input records or answer keys. You supply the source files and prepare each task on your computer.
 
-Check the upstream terms, install the listed dependencies in the active Python environment and place each source file at
-`$SOURCES/<benchmark>/<path>`, with `<path>` as given in the `inputs` column. Some URLs point to archives from which the
-listed file must be extracted. With `RAWSCI_DATA` set as above, the first command checks the source files of all 11
-benchmarks. The others rebuild one task and test it with the oracle agent.
+You need a local Docker engine with Compose v2, `harbor==0.29.0`, a clone of this repository and `RAWSCI_DATA` set as
+above. This example prepares TAPE, and no other task has to be prepared with it. The first command prints the file
+paths, source URLs, SHA-256 values and dependency versions.
 
 ```sh
-export SOURCES="/path/to/sources"
-python3 rawbench/rebuild_local.py --sources "$SOURCES"
-python3 rawbench/rebuild_local.py --sources "$SOURCES" --task w6-tape --out "$HOME/private-tape"
-harbor run -p "$HOME/private-tape" --agent oracle
+task=w6-tape
+SOURCES="$HOME/rawsci-sources"
+out="$HOME/private-tape"
+
+python3 rawbench/byod.py sources --task "$task"
 ```
 
-Keep the source files and the rebuilt tasks private and outside the repository.
+Check the upstream terms, install the listed dependencies in the active Python environment and place each file at
+`$SOURCES/$task/<path>`. After checking the terms, you can also fetch the files from their original sources with
+`download`. It does not accept any agreement for you, and some sources, such as Google Drive files and archives, may
+need manual steps.
+
+```sh
+python3 rawbench/byod.py download --task "$task" --sources "$SOURCES"   # optional
+python3 rawbench/byod.py prepare --task "$task" --sources "$SOURCES" --out "$out"
+python3 rawbench/byod.py oracle --task "$task" --local "$out"           # expected reward: 1
+```
+
+`prepare` verifies the source files, rebuilds the task in a new private folder and checks its records, prompts and
+answer key against the frozen hashes. It then builds two images on the local Docker engine and does not push them.
+`oracle` runs the Hub task and gives the reference answers to the oracle agent alone.
+
+After `prepare`, other agents run the task from the Hub. The second run makes paid API calls and needs your API key and
+`MODEL` set as in the [quick start](#quick-start).
+
+```sh
+harbor run -d rawsci-bench/rawsci-bench-byod@2.1.0 -i '*w6-tape' --agent nop   # expected reward: 0
+harbor run -d rawsci-bench/rawsci-bench-byod@2.1.0 -i '*w6-tape' --agent terminus-2 --model "openai/$MODEL"
+```
+
+[`BYOD.tsv`](benchmarks/BYOD.tsv) lists the files needed to rebuild and grade each task. For CASMI, the MassIVE index
+page changes over time, so the check covers the names and sizes of the relevant MGF files.
+[`REBUILD.tsv`](benchmarks/REBUILD.tsv) lists all original source files, including those that document the origin of the
+data. To check the full set and rebuild from it, use `rawbench/rebuild_local.py`.
+
+```sh
+python3 rawbench/rebuild_local.py --sources "$SOURCES" --task w6-tape --out "$HOME/private-tape-full"
+```
+
+Keep the source files, prepared folders, Docker images, caches and logs private and outside the repository.
 
 ### Run without tools
 

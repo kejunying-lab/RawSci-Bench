@@ -161,6 +161,75 @@ class HarborTasks(unittest.TestCase):
             self.assertEqual(result["score"], 1)
             self.assertEqual(result["reward"], 0)
 
+    def test_byod_inputs(self):
+        with (ROOT / "benchmarks/REBUILD.tsv").open() as f:
+            frozen = {r["benchmark"]: {i["path"]: i["sha256"] for i in json.loads(r["inputs"])}
+                      for r in csv.DictReader(f, delimiter="\t")}
+        with (ROOT / "benchmarks/BYOD.tsv").open() as f:
+            inputs = list(csv.DictReader(f, delimiter="\t"))
+        self.assertEqual(len(inputs), 62)
+        self.assertEqual(len({(i["benchmark"], i["path"]) for i in inputs}), 62)
+        self.assertEqual(set(frozen), {i["benchmark"] for i in inputs})
+        for item in inputs:
+            t, path = item["benchmark"], item["path"]
+            self.assertIn(path, frozen[t])
+            if path == "source/massive-files.html":
+                self.assertEqual(item["check"], "massive-index")
+            else:
+                self.assertEqual(item["check"], "sha256")
+                self.assertEqual(item["sha256"], frozen[t][path])
+                self.assertGreater(int(item["bytes"]), 0)
+        tape = json.loads(cli("byod.py", "sources", "--task", "w6-tape").stdout)
+        self.assertEqual(tape["inputs"], [i for i in inputs if i["benchmark"] == "w6-tape"])
+        self.assertNotEqual(cli("byod.py", "sources", "--task", MOUSE, check=False).returncode, 0)
+        with tempfile.TemporaryDirectory() as tmp:
+            source = Path(tmp) / "w6-tape" / tape["inputs"][0]["path"]
+            source.parent.mkdir(parents=True)
+            source.write_bytes(b"truncated")
+            result = cli("byod.py", "download", "--task", "w6-tape", "--sources", tmp, check=False)
+            self.assertNotEqual(result.returncode, 0)
+            self.assertIn("Size mismatch", result.stderr)
+            self.assertEqual(source.read_bytes(), b"truncated")
+
+    def test_byod_manifest(self):
+        try:
+            from harbor.models.dataset.manifest import DatasetManifest
+            from harbor.models.task.task import Task
+            from harbor.publisher.packager import Packager
+        except ModuleNotFoundError as e:
+            if e.name != "harbor":
+                raise
+            self.skipTest("Harbor is optional for checkout-only tests")
+        hub = ROOT / "hub/byod"
+        manifest = DatasetManifest.from_toml_file(hub / "dataset.toml")
+        self.assertEqual(manifest.dataset.name, "rawsci-bench/rawsci-bench-byod")
+        with (ROOT / "benchmarks/REBUILD.tsv").open() as f:
+            local = {r["benchmark"] for r in csv.DictReader(f, delimiter="\t")}
+        self.assertEqual({r.short_name for r in manifest.tasks}, local)
+        self.assertEqual(len(manifest.tasks), 11)
+        total = 0
+        for ref in manifest.tasks:
+            folder = hub / ref.short_name
+            self.assertTrue(Task.is_valid_dir(folder))
+            digest, files = Packager.compute_content_hash(folder)
+            self.assertEqual("sha256:" + digest, ref.digest)
+            self.assertEqual({p.relative_to(folder).as_posix() for p in files}, {
+                "task.toml", "instruction.md", "README.md", "solution/solve.sh",
+                "environment/docker-compose.yaml", "tests/docker-compose.yaml"})
+            config = Task(folder).config
+            total += config.metadata["units"]
+            self.assertTrue(config.metadata["requires_local_data"])
+            self.assertNotEqual(config.metadata["redistributable"], "yes")
+            self.assertFalse(config.environment.env)
+            self.assertFalse(config.verifier.env)
+            self.assertEqual(set(config.solution.env), {"RAWSCI_REFERENCE"})
+            for role, spec, subdir in (("agent", config.environment, "environment"),
+                                       ("verifier", config.verifier.environment, "tests")):
+                self.assertEqual(spec.docker_image,
+                                 f"localhost/rawsci-bench/{ref.short_name}-{role}:{manifest.dataset.version}")
+                self.assertIn("pull_policy: never", (folder / subdir / "docker-compose.yaml").read_text())
+        self.assertEqual(total, 418)
+
     def test_invalid_and_partial_submissions(self):
         task = TASKS / MOUSE
         lines = (task / "solution/answers.jsonl").read_text().splitlines()

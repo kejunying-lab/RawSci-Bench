@@ -1,0 +1,39 @@
+schema_version = "1.4"
+
+[task]
+name = "rawsci-bench/w6-scgpt-hpancreas-allgenes"
+version = "2.1.0"
+description = "Cell type annotation from gene expression (BYOD)"
+
+[metadata]
+view = "record"
+units = 40
+simulated_source = false
+requires_local_data = true
+source = "scGPT hPancreas annotation benchmark"
+source_url = "https://github.com/bowang-lab/scGPT/blob/main/data/README.md"
+data_license = "ScDiVa\u2019s exact matching dataset release declares \u201clicense: apache-2.0\u201d. The scGPT Drive files state no separate data licence. Preserve attribution to the five original studies and verify their terms before redistributing the prompts."
+redistributable = "unclear"
+setup_url = "https://github.com/kejunying-lab/RawSci-Bench#rebuild-the-other-11-tasks-privately"
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+docker_image = "localhost/rawsci-bench/w6-scgpt-hpancreas-allgenes-agent:2.1.0"
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 900
+
+[verifier.environment]
+docker_image = "localhost/rawsci-bench/w6-scgpt-hpancreas-allgenes-verifier:2.1.0"
+network_mode = "no-network"
+cpus = 1
+memory_mb = 4096
+
+[solution.env]
+RAWSCI_REFERENCE = "${RAWSCI_ORACLE_W6_SCGPT_HPANCREAS_ALLGENES}"

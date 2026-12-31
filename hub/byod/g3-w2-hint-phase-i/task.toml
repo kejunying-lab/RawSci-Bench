@@ -1,0 +1,39 @@
+schema_version = "1.4"
+
+[task]
+name = "rawsci-bench/g3-w2-hint-phase-i"
+version = "2.1.0"
+description = "HINT phase I trial outcomes (BYOD)"
+
+[metadata]
+view = "record"
+units = 40
+simulated_source = false
+requires_local_data = true
+source = "HINT Trial Outcome Prediction"
+source_url = "https://pmc.ncbi.nlm.nih.gov/articles/PMC9024011/"
+data_license = "Noncommercial use only (paper data availability)"
+redistributable = "no"
+setup_url = "https://github.com/kejunying-lab/RawSci-Bench#rebuild-the-other-11-tasks-privately"
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+docker_image = "localhost/rawsci-bench/g3-w2-hint-phase-i-agent:2.1.0"
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 900
+
+[verifier.environment]
+docker_image = "localhost/rawsci-bench/g3-w2-hint-phase-i-verifier:2.1.0"
+network_mode = "no-network"
+cpus = 1
+memory_mb = 4096
+
+[solution.env]
+RAWSCI_REFERENCE = "${RAWSCI_ORACLE_G3_W2_HINT_PHASE_I}"

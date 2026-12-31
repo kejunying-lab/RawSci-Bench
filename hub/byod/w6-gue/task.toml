@@ -1,0 +1,39 @@
+schema_version = "1.4"
+
+[task]
+name = "rawsci-bench/w6-gue"
+version = "2.1.0"
+description = "Human core promoter detection (BYOD)"
+
+[metadata]
+view = "record"
+units = 40
+simulated_source = false
+requires_local_data = true
+source = "Genome Understanding Evaluation"
+source_url = "https://arxiv.org/html/2306.15006"
+data_license = "Upstream EPD: \u201cAttribution 4.0 International (CC BY 4.0)\u201d. GUE code: \u201cApache License Version 2.0\u201d. The GUE data archive carries no separate licence."
+redistributable = "unclear"
+setup_url = "https://github.com/kejunying-lab/RawSci-Bench#rebuild-the-other-11-tasks-privately"
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+docker_image = "localhost/rawsci-bench/w6-gue-agent:2.1.0"
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 900
+
+[verifier.environment]
+docker_image = "localhost/rawsci-bench/w6-gue-verifier:2.1.0"
+network_mode = "no-network"
+cpus = 1
+memory_mb = 4096
+
+[solution.env]
+RAWSCI_REFERENCE = "${RAWSCI_ORACLE_W6_GUE}"

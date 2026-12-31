@@ -1,0 +1,39 @@
+schema_version = "1.4"
+
+[task]
+name = "rawsci-bench/w5-neuro-bci2b"
+version = "2.1.0"
+description = "EEG decoding of imagined hand movement (BYOD)"
+
+[metadata]
+view = "record"
+units = 40
+simulated_source = false
+requires_local_data = true
+source = "BCI Competition IV Dataset 2b from Graz University of Technology"
+source_url = "https://www.bbci.de/competition/iv/#dataset2b"
+data_license = "Original BBCI data terms require attribution to the recording group and citation of Leeb et al. (doi:10.1109/TNSRE.2007.906956). BNCI Horizon 2020 identifies the Graz dataset as CC BY-ND 4.0. This conversion is for local research."
+redistributable = "no"
+setup_url = "https://github.com/kejunying-lab/RawSci-Bench#rebuild-the-other-11-tasks-privately"
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+docker_image = "localhost/rawsci-bench/w5-neuro-bci2b-agent:2.1.0"
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 900
+
+[verifier.environment]
+docker_image = "localhost/rawsci-bench/w5-neuro-bci2b-verifier:2.1.0"
+network_mode = "no-network"
+cpus = 1
+memory_mb = 4096
+
+[solution.env]
+RAWSCI_REFERENCE = "${RAWSCI_ORACLE_W5_NEURO_BCI2B}"

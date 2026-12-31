@@ -1,0 +1,39 @@
+schema_version = "1.4"
+
+[task]
+name = "rawsci-bench/w8-casmi-2016-cat1-resumed"
+version = "2.1.0"
+description = "Natural product identification from tandem mass spectra (BYOD)"
+
+[metadata]
+view = "record"
+units = 18
+simulated_source = false
+requires_local_data = true
+source = "CASMI 2016 Category 1 and MassIVE MSV000079573"
+source_url = "http://casmi-contest.org/2016/results-cat1.shtml"
+data_license = "MassIVE peak lists are CC0 1.0. The organizer CSV and pages do not state a separate licence."
+redistributable = "unclear"
+setup_url = "https://github.com/kejunying-lab/RawSci-Bench#rebuild-the-other-11-tasks-privately"
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+docker_image = "localhost/rawsci-bench/w8-casmi-2016-cat1-resumed-agent:2.1.0"
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 900
+
+[verifier.environment]
+docker_image = "localhost/rawsci-bench/w8-casmi-2016-cat1-resumed-verifier:2.1.0"
+network_mode = "no-network"
+cpus = 1
+memory_mb = 4096
+
+[solution.env]
+RAWSCI_REFERENCE = "${RAWSCI_ORACLE_W8_CASMI_2016_CAT1_RESUMED}"

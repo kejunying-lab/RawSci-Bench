@@ -1,0 +1,39 @@
+schema_version = "1.4"
+
+[task]
+name = "rawsci-bench/w8-bci-iv-2a"
+version = "2.1.0"
+description = "Four-class motor imagery from scalp EEG (BYOD)"
+
+[metadata]
+view = "record"
+units = 40
+simulated_source = false
+requires_local_data = true
+source = "Graz BCI Competition IV Dataset 2a"
+source_url = "https://bnci-horizon-2020.eu/database/data-sets"
+data_license = "Creative Commons Attribution No Derivatives license (CC BY-ND 4.0)"
+redistributable = "no"
+setup_url = "https://github.com/kejunying-lab/RawSci-Bench#rebuild-the-other-11-tasks-privately"
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+docker_image = "localhost/rawsci-bench/w8-bci-iv-2a-agent:2.1.0"
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 900
+
+[verifier.environment]
+docker_image = "localhost/rawsci-bench/w8-bci-iv-2a-verifier:2.1.0"
+network_mode = "no-network"
+cpus = 1
+memory_mb = 4096
+
+[solution.env]
+RAWSCI_REFERENCE = "${RAWSCI_ORACLE_W8_BCI_IV_2A}"

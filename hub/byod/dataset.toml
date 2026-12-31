@@ -1,0 +1,97 @@
+[dataset]
+name = "rawsci-bench/rawsci-bench-byod"
+version = "2.1.0"
+description = "Eleven RawSci-Bench tasks (418 units) that you prepare locally with source data obtained from the original providers."
+keywords = []
+[[dataset.authors]]
+name = "Hanna Liu"
+
+[[dataset.authors]]
+name = "Carl Ma"
+
+[[dataset.authors]]
+name = "Kelvin Mo"
+
+[[dataset.authors]]
+name = "Zihuai He"
+
+[[dataset.authors]]
+name = "Luna Lyu"
+
+[[dataset.authors]]
+name = "Lucas Paulo de Lima Camillo"
+
+[[dataset.authors]]
+name = "Jacob Edelson"
+
+[[dataset.authors]]
+name = "Tianze Wang"
+
+[[dataset.authors]]
+name = "Minghao Guo"
+
+[[dataset.authors]]
+name = "Le Cong"
+
+[[dataset.authors]]
+name = "Eric D. Sun"
+
+[[dataset.authors]]
+name = "Hannele Ruohola-Baker"
+
+[[dataset.authors]]
+name = "Vadim N. Gladyshev"
+
+[[dataset.authors]]
+name = "James Zou"
+
+[[dataset.authors]]
+name = "Tony Wyss-Coray"
+
+[[dataset.authors]]
+name = "Kejun Ying"
+
+
+[[tasks]]
+name = "rawsci-bench/g3-w2-hint-phase-i"
+digest = "sha256:4137e8ce46bffcecafabb5a79ee7c6a1da76d42ac7083ab86b72a03017511752"
+
+[[tasks]]
+name = "rawsci-bench/w5-neuro-bci2b"
+digest = "sha256:a484adb29913f9e4667312c9b804bb6360d65199a6222f43e62ecbfefe2ae2b6"
+
+[[tasks]]
+name = "rawsci-bench/w6-gue"
+digest = "sha256:7ceb6b31d97a3adf8fbbc3e918aca4a122607578e8f0cc55ae80675b63a31ed5"
+
+[[tasks]]
+name = "rawsci-bench/w6-rxnmapper-v2"
+digest = "sha256:f5d23efa05a384a8b146c6233c7d23819978e417f20bb2a7578d100ead5b9b3a"
+
+[[tasks]]
+name = "rawsci-bench/w6-scgpt-hpancreas-allgenes"
+digest = "sha256:826981ee39983dad8d8611f9a009083936ac3e3baf09f02d89ae0b22a2cf929f"
+
+[[tasks]]
+name = "rawsci-bench/w6-tape"
+digest = "sha256:54e0087b46430bbee46ff31f8a4bba43ade611f16f6263695486d2d1d2a5c84c"
+
+[[tasks]]
+name = "rawsci-bench/w8-bci-iv-2a"
+digest = "sha256:31e86f32e1fa6212247b3a8a45c33e504df6218ef169cc754698161c27008dec"
+
+[[tasks]]
+name = "rawsci-bench/w8-casmi-2016-cat1-resumed"
+digest = "sha256:4a725fe3e40dd275942eac0d71f4dcdc22f4900ce65678485859640bb6abd310"
+
+[[tasks]]
+name = "rawsci-bench/w8-isic2018-task3"
+digest = "sha256:06aea281345c56e16b7b14bf480bdef56ce04986e15224dfe815e735f98c8184"
+
+[[tasks]]
+name = "rawsci-bench/w8-scgpt-ms"
+digest = "sha256:14c19d63e2bd7d8bfb825f14e3847d090226f3765a1e4fb7cca08f1195df1b70"
+
+[[tasks]]
+name = "rawsci-bench/w8-scgpt-myeloid"
+digest = "sha256:338f1b2adb23f2ea86e1c34c70dafa286991a26e871f74ccbc1c83c3e583346b"

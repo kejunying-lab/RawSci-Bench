@@ -39,7 +39,24 @@ def table(path, expected):
         return list(csv.DictReader(stream, delimiter="\t"))
 
 
-def build(data, sources, index, row, out):
+def frozen_bundle(folder):
+    """Generate just the stored view pair and keys. The caller checks all frozen hashes."""
+    import rawbench as rb
+
+    card = rb.load_json(folder / "card.json")
+    rb.validate_card(card)
+    if "examples" in card:
+        raise ValueError("Only the frozen zero-shot conversions support this path")
+    records = rb.read_records(folder / "records.csv", card)
+    selected = rb.sample_records(records, card["split"])
+    attachments = [obs for obs in card["observations"] if obs["kind"] in rb.ATTACHMENT_KINDS]
+    manifests = rb.record_attachments(folder, attachments, records, selected) if attachments else {}
+    prompts, grading = rb.make_bundle(card, selected, manifests)
+    (folder / "prompts.jsonl").write_bytes(rb.jsonl_bytes(prompts))
+    (folder / "grading.json").write_bytes(rb.json_bytes(grading))
+
+
+def build(data, sources, index, row, out, *, runtime_inputs=None):
     task = row["benchmark"]
     relative = CONVERSIONS / task
     if out.is_symlink() or out.exists():
@@ -65,14 +82,26 @@ def build(data, sources, index, row, out):
         for path in files:
             shutil.copyfile(data / path, work / path)
             verify(work / path, index[str(path)])
-        for item in json.loads(row["inputs"]):
+        inputs = json.loads(row["inputs"])
+        if runtime_inputs is not None:
+            from byod_download import verify_source
+            original = {i["path"]: i["sha256"] for i in inputs}
+            for item in runtime_inputs:
+                if item["path"] not in original or (item["check"] == "sha256"
+                                                    and original[item["path"]] != item["sha256"]):
+                    raise ValueError(f"Unknown source or changed digest: {item['path']}")
+            inputs = runtime_inputs
+        for item in inputs:
             dest = folder / item["path"]
             dest.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(sources / task / item["path"], dest)
-            verify(dest, item["sha256"])
+            if runtime_inputs is None:
+                verify(dest, item["sha256"])
+            else:
+                verify_source(dest, item)
 
         # Use the caller's Python environment, never an executable from the inputs.
-        if json.loads(row["dependencies"]).get("build_scorer_python"):
+        if runtime_inputs is None and json.loads(row["dependencies"]).get("build_scorer_python"):
             if sys.prefix != sys.base_prefix:
                 (folder / ".venv").symlink_to(sys.prefix, target_is_directory=True)
             else:
@@ -89,7 +118,17 @@ def build(data, sources, index, row, out):
         extra = ["--tool-dir", str(tool)] if task == "w6-rxnmapper-v2" else []
         run("rebuild.py", ".", *extra)
         verify(folder / "records.csv", row["records_sha256"])
-        run(tool / "rawbench.py", "build", ".")
+        if runtime_inputs is None:
+            run(tool / "rawbench.py", "build", ".")
+        else:
+            # The published source audit also covers old webpages and local provenance
+            # notes. Recreate the payload from the verified records. Require byte
+            # identity with the original bundle without claiming a new source audit.
+            if task == "w8-casmi-2016-cat1-resumed":
+                # This changing catalogue was checked against all 19 (name, size)
+                # pairs and consumed by rebuild.py. Keep it out of the frozen tree.
+                (folder / "source/massive-files.html").rename(work / "massive-files.html")
+            frozen_bundle(folder)
         for name, key in (("records.csv", "records"), ("prompts.jsonl", "prompts"),
                           ("grading.json", "grading"), ("card.json", "card")):
             verify(folder / name, expected[key + "_sha256"])
