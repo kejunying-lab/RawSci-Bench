@@ -206,6 +206,11 @@ def build(task, license_info, view, out):
               "w9-proteingym-clinical": "proteingym"}.get(task)
     if notice:
         shutil.copyfile(HERE / f"harbor/{notice}.LICENSE", dest / "DATA-LICENSE")
+    # Harbor omits license files at the task root from downloaded archives.
+    # Keep them in the verifier too, outside the agent's input directory.
+    for filename in ("LICENSE", "DATA-LICENSE"):
+        if (dest / filename).is_file():
+            shutil.copyfile(dest / filename, tests / filename)
     verifier = package_scorer(conv, tests)
     (dest / "task.toml").write_text(f'''schema_version = "1.4"
 

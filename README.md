@@ -5,30 +5,27 @@ on: sequences, chemical strings, spectra and peak lists, tables, waveforms and i
 the test split, question, answer key and metric of a published benchmark, so that a language model can be placed among
 the specialist models evaluated on the same test data.
 
-[Explorer](https://kejunying-lab.github.io/RawSci-Bench/) · [Data and model answers](https://github.com/kejunying-lab/RawSci-Bench/releases/tag/v2026.12)
+[Harbor Hub](https://hub.harborframework.com/datasets/rawsci-bench/rawsci-bench) · [Explorer](https://kejunying-lab.github.io/RawSci-Bench/) · [Data and model answers](https://github.com/kejunying-lab/RawSci-Bench/releases/tag/v2026.12)
 
 ## Quick start
 
-You need Git, [uv](https://docs.astral.sh/uv/getting-started/installation/) and a running Docker with Compose v2
+You need [uv](https://docs.astral.sh/uv/getting-started/installation/) and a running Docker with Compose v2
 (`docker compose version`). No model or API key is needed for the first two runs.
 
 ```sh
-git clone https://github.com/kejunying-lab/RawSci-Bench.git
-cd RawSci-Bench
 uv tool install --python 3.12 harbor==0.29.0
 
-harbor run -p tasks/genomic-benchmarks-mouse-enhancers --agent oracle   # expected reward: 1
-harbor run -p tasks/genomic-benchmarks-mouse-enhancers --agent nop      # expected reward: 0
+harbor run -d rawsci-bench/rawsci-bench@2.0.0 -i '*genomic-benchmarks-mouse-enhancers' --agent oracle   # expected reward: 1
+harbor run -d rawsci-bench/rawsci-bench@2.0.0 -i '*genomic-benchmarks-mouse-enhancers' --agent nop      # expected reward: 0
 ```
 
 The oracle agent submits the reference answers and the nop agent submits nothing. Both runs test the installation and
 the scorer. Neither measures a model.
 
-The repository includes 19 [Harbor](https://github.com/harbor-framework/harbor) tasks in `tasks/`. Each task folder is
-independent and needs no separate data download. The following command checks all 19 tasks one at a time.
+[RawSci-Bench 2.0.0](hub/dataset.toml) includes 19 [Harbor](https://github.com/harbor-framework/harbor) tasks. The following command checks all 19 tasks one at a time.
 
 ```sh
-harbor run -p tasks --agent oracle -n 1
+harbor run -d rawsci-bench/rawsci-bench@2.0.0 --agent oracle -n 1
 ```
 
 To run a model, set its identifier and your API key on the host. This makes paid API calls, billed to your account.
@@ -36,19 +33,24 @@ To run a model, set its identifier and your API key on the host. This makes paid
 ```sh
 export OPENAI_API_KEY="your-api-key"
 MODEL="your-model-id"
-harbor run -p tasks/genomic-benchmarks-mouse-enhancers --agent terminus-2 --model "openai/$MODEL"
+harbor run -d rawsci-bench/rawsci-bench@2.0.0 -i '*genomic-benchmarks-mouse-enhancers' --agent terminus-2 --model "openai/$MODEL"
 ```
 
 ### Build more tasks
 
+The repository includes 19 Harbor tasks in `tasks/`. Each task folder is independent and needs no separate data download.
 The tasks run from local folders with `-p`, as those of
-[Terminal-Bench-Science](https://github.com/harbor-framework/terminal-bench-science) do. They are not in a Harbor registry. Each task holds all sampled units of one benchmark in one view, either `record` or `record_removed`, in which the
+[Terminal-Bench-Science](https://github.com/harbor-framework/terminal-bench-science) do.
+Each task holds all sampled units of one benchmark in one view, either `record` or `record_removed`, in which the
 record is left out of the prompt.
 
-The builder needs Python 3.10 or later. `list` shows the status of all 61 benchmarks, and `build` without `--task`
+The builder needs Git and Python 3.10 or later. `list` shows the status of all 61 benchmarks, and `build` without `--task`
 builds those marked `ready`.
 
 ```sh
+git clone https://github.com/kejunying-lab/RawSci-Bench.git
+cd RawSci-Bench
+harbor run -p tasks/genomic-benchmarks-mouse-enhancers --agent oracle
 python3 rawbench/harbor_tasks.py list
 python3 rawbench/harbor_tasks.py build --out build/rawsci
 ```

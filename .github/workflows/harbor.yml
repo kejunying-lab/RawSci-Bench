@@ -19,8 +19,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python -B -m unittest discover -s tests -v
       - run: python -m pip install harbor==0.29.0
+      - run: python -B -m unittest discover -s tests -v
       - name: Check both controls in Docker
         run: |
           for agent in oracle nop; do

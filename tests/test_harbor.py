@@ -63,6 +63,33 @@ class HarborTasks(unittest.TestCase):
                     self.assertEqual((score["status"], score["reward"]), ("scored", 1))
                     self.assertEqual(grade(task, task / "missing")["reward"], 0)
 
+    def test_hub_manifest(self):
+        try:
+            from harbor.models.dataset.manifest import DatasetManifest
+            from harbor.publisher.packager import Packager
+        except ModuleNotFoundError as e:
+            if e.name != "harbor":
+                raise
+            self.skipTest("Harbor is optional for checkout-only tests")
+
+        manifest = DatasetManifest.from_toml_file(ROOT / "hub/dataset.toml")
+        self.assertEqual(manifest.dataset.name, "rawsci-bench/rawsci-bench")
+        self.assertEqual(len(manifest.tasks), 19)
+        self.assertEqual({ref.short_name for ref in manifest.tasks},
+                         {path.parent.name for path in TASKS.glob("*/task.toml")})
+        for ref in manifest.tasks:
+            task = TASKS / ref.short_name
+            with self.subTest(task=task.name):
+                self.assertEqual(ref.org, manifest.dataset.org)
+                digest, files = Packager.compute_content_hash(task)
+                self.assertEqual(ref.digest, "sha256:" + digest)
+                for filename in ("LICENSE", "DATA-LICENSE"):
+                    original = task / filename
+                    if original.exists():
+                        copy = task / "tests" / filename
+                        self.assertIn(copy, files)
+                        self.assertEqual(original.read_bytes(), copy.read_bytes())
+
     def test_invalid_and_partial_submissions(self):
         task = TASKS / MOUSE
         lines = (task / "solution/answers.jsonl").read_text().splitlines()
