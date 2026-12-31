@@ -1,0 +1,129 @@
+[dataset]
+name = "rawsci-bench/rawsci-bench"
+version = "2.0.0"
+description = "Nineteen RawSci-Bench tasks that test language models and agents on raw scientific records, with 40 units per task and separate grading."
+keywords = []
+[[dataset.authors]]
+name = "Hanna Liu"
+
+[[dataset.authors]]
+name = "Carl Ma"
+
+[[dataset.authors]]
+name = "Kelvin Mo"
+
+[[dataset.authors]]
+name = "Zihuai He"
+
+[[dataset.authors]]
+name = "Luna Lyu"
+
+[[dataset.authors]]
+name = "Lucas Paulo de Lima Camillo"
+
+[[dataset.authors]]
+name = "Jacob Edelson"
+
+[[dataset.authors]]
+name = "Tianze Wang"
+
+[[dataset.authors]]
+name = "Minghao Guo"
+
+[[dataset.authors]]
+name = "Le Cong"
+
+[[dataset.authors]]
+name = "Eric D. Sun"
+
+[[dataset.authors]]
+name = "Hannele Ruohola-Baker"
+
+[[dataset.authors]]
+name = "Vadim N. Gladyshev"
+
+[[dataset.authors]]
+name = "James Zou"
+
+[[dataset.authors]]
+name = "Tony Wyss-Coray"
+
+[[dataset.authors]]
+name = "Kejun Ying"
+
+
+[[tasks]]
+name = "rawsci-bench/care-enzyme-class"
+digest = "sha256:582fb1d51d6cdd9f6c384ec82843e51ab1101abb9516d50383d8ad727d331854"
+
+[[tasks]]
+name = "rawsci-bench/chemllmbench-iupac"
+digest = "sha256:c81984bcee80c4b67f12c121da34bf5c1ef45bd0278d118e5f4fe8f08f9f74f9"
+
+[[tasks]]
+name = "rawsci-bench/g4-german-covid-nowcast-revisions"
+digest = "sha256:6e0009714524095c452b18b518410c4d913556971fede61a4aea259dc75cad08"
+
+[[tasks]]
+name = "rawsci-bench/genomic-benchmarks-mouse-enhancers"
+digest = "sha256:15fcfd725b3e9f096af9bd182fae4e3902f3f50c0c98821323417cf5d878a8c1"
+
+[[tasks]]
+name = "rawsci-bench/matbench-bulk-modulus"
+digest = "sha256:71e312c503c3b929b7097674798c488e24b4bd107ae16b2a9fd729e92033a555"
+
+[[tasks]]
+name = "rawsci-bench/matbench-discovery-stability"
+digest = "sha256:352353a40216e7e276e25f6fe6f848b0c374fcd538e3fbef7413d63755cc44a5"
+
+[[tasks]]
+name = "rawsci-bench/monash-m1-yearly"
+digest = "sha256:e5ddd8b3cbcad088f7f81a5a5cec032b7c1a2c84952fac35b27bdd0db25439ff"
+
+[[tasks]]
+name = "rawsci-bench/w4-tu-next-residue"
+digest = "sha256:8931a671ec9871de81ec277b5a057232c22c3aca7d666b7ed629e25c8e7891e4"
+
+[[tasks]]
+name = "rawsci-bench/w5-protein-proteinshake"
+digest = "sha256:f85ac1accaea7f4772e45ebbe4d6595b17541487010f1ca814b451f384197e1b"
+
+[[tasks]]
+name = "rawsci-bench/w5-protein-stability"
+digest = "sha256:75658b06eafdd1c51fff071e0df3af86a09f7d9043bd764bb1c12dbacd697c9a"
+
+[[tasks]]
+name = "rawsci-bench/w6-neuro-sleep-edf20"
+digest = "sha256:cf722af2a723b94df182ef9dec58cfa2ff94135df185d4c2bb8ef171cce8915e"
+
+[[tasks]]
+name = "rawsci-bench/w8-bernett-human-ppi"
+digest = "sha256:a6d02c159c01a7e8766edcf4f46f5fcae3035f761cdfd27e2175d34bae48dabb"
+
+[[tasks]]
+name = "rawsci-bench/w8-physionet-2012-mortality"
+digest = "sha256:5e981fadec2fecf65f766c8c9bdff9eee4741a253e033e72702cfa2a2d28c9f3"
+
+[[tasks]]
+name = "rawsci-bench/w8-proteingym-substitutions"
+digest = "sha256:0e1816b9868d30870a27d6252f075a559c35543bccbf973b30d3e1c15147ae60"
+
+[[tasks]]
+name = "rawsci-bench/w8-uci-har"
+digest = "sha256:bd58db34d32521272ec30395ff0c249112e35a5e4e5dbeabb1fad0f2ced1cb12"
+
+[[tasks]]
+name = "rawsci-bench/w9-proteingym-clinical"
+digest = "sha256:2e064750bcb927937771be8cc8461c55d11f92163fb4c839728acb8fade02db6"
+
+[[tasks]]
+name = "rawsci-bench/w9-tdc-ames"
+digest = "sha256:0c762ad177c010665bd51f37dc72952335d0b0bfe795ac92e7ec8cf079c0081c"
+
+[[tasks]]
+name = "rawsci-bench/w9-tdc-herg"
+digest = "sha256:fca59c3688bb707f5eb4033beadb8c2e96d87d211c3f2ce2dc73d6c5caf27cc0"
+
+[[tasks]]
+name = "rawsci-bench/w9-tdc-lipophilicity"
+digest = "sha256:d87b85824c2609651678022d5717757caf602c79c4520227f7257cbcae904986"
